@@ -171,7 +171,7 @@ footer p{margin:0}
     <div class="ghead"><h2 id="o-h">Günün oyuncusu</h2><small id="o-day"></small></div>
     <div class="seg" role="group" aria-label="Zorluk" id="o-lvl"></div>
     <p class="lede">Gizli oyuncuyu <b>8 tahminde</b> bul. Her tahminde, yazdığın oyuncunun Süper Lig kariyeri gizli oyuncununkiyle karşılaştırılır. Oklar gizli oyuncunun değerini gösterir: ↑ daha yüksek, ↓ daha düşük.</p>
-    <div class="legend"><span><i style="background:var(--hit-soft);outline:1px solid var(--hit)"></i>Aynı</span><span><i style="background:var(--market-soft);outline:1px solid var(--market)"></i>Yakın (son kulüpte: gizli oyuncu orada da oynadı)</span><span><i style="background:var(--hit-soft);border-radius:999px;outline:1px solid var(--hit)"></i>Ortak kulüp</span></div>
+    <div class="legend"><span><i style="background:var(--hit-soft);outline:1px solid var(--hit)"></i>Aynı</span><span><i style="background:var(--market-soft);outline:1px solid var(--market)"></i>Yakın (son kulüpte: gizli oyuncu orada da oynadı; mevkide: komşu mevki)</span><span><i style="background:var(--hit-soft);border-radius:999px;outline:1px solid var(--hit)"></i>Ortak kulüp</span></div>
     <div class="search" id="o-search">
       <input id="o-input" type="text" autocomplete="off" spellcheck="false" placeholder="Oyuncu adı yaz…" role="combobox" aria-expanded="false" aria-controls="o-sug" aria-autocomplete="list" aria-label="Oyuncu tahmini">
       <ul class="sug" id="o-sug" role="listbox" hidden></ul>
@@ -193,7 +193,7 @@ footer p{margin:0}
 
   <footer>
     <p id="f-data"></p>
-    <p>Mevki bilgisi TFF raporlarında yok; ilk 11'in başında yazılan oyuncu kaleci sayılır. Kendi kalesine goller sayılmaz. İkinci sarıdan kırmızı, kırmızı karta dahildir.</p>
+    <p>Mevki TFF raporlarında yok, tahmin ediliyor: ilk 11'in başında yazılan kaleci; 90 dakikada 0,3'ten fazla gol atan forvet; ilk 11'de başlayıp nadiren oyundan alınan ve az gol atan defans; kalanlar orta saha. Bazı bekler ve ön liberolar orta saha görünebilir. Kendi kalesine goller sayılmaz. İkinci sarıdan kırmızı, kırmızı karta dahildir.</p>
     <p><a href="../">Haftanın maç tahminleri</a> · <a href="https://kaankara.com.tr/">kaankara.com.tr</a></p>
   </footer>
 </div>
@@ -222,6 +222,8 @@ async function share(text){
   if(navigator.share && matchMedia("(pointer:coarse)").matches){ try { await navigator.share({text}); return; } catch(e){ if(e.name === "AbortError") return; } }
   try { await navigator.clipboard.writeText(text); toast("Sonuç kopyalandı"); } catch(e){ prompt("Kopyala:", text); }
 }
+const MV = ["Kaleci", "Defans", "Orta saha", "Forvet"];
+const mvOf = p => p.mv ?? (p.k ? 0 : 2);
 const span = p => p.f === p.l ? sl(p.f) : `${sl(p.f)}–${sl(p.l)}`;
 const clubsShort = p => p.t.map(t => CL[t[0]]).slice(-3).join(", ") + (p.t.length > 3 ? ` +${p.t.length - 3}` : "");
 const SEARCH = [];
@@ -265,7 +267,7 @@ function compare(g, t){
     cls: gv === tv ? "hit" : Math.abs(gv - tv) <= near ? "close" : ""});
   return [
     {label: "Son kulüp", val: CL[g.lc], cls: g.lc === t.lc ? "hit" : tClubs.has(g.lc) ? "close" : ""},
-    {label: "Mevki", val: g.k ? "Kaleci" : "Saha", cls: g.k === t.k ? "hit" : ""},
+    {label: "Mevki", val: MV[mvOf(g)], cls: mvOf(g) === mvOf(t) ? "hit" : mvOf(g) && mvOf(t) && Math.abs(mvOf(g) - mvOf(t)) === 1 ? "close" : ""},
     num(g.f, t.f, 1, "İlk sezon", sl(g.f)),
     num(g.l, t.l, 1, "Son sezon", g.cur ? "Bu sezon" : sl(g.l)),
     num(g.a, t.a, Math.max(15, Math.round(t.a * .15)), "Maç"),
@@ -316,7 +318,7 @@ function endO(){
   }
   return `<div class="card reveal">
     <div><small class="muted">${won ? `${O.guesses.length}. tahminde buldun` : "Bu sefer olmadı. Gizli oyuncu:"}</small><h3>${esc(t.n)}</h3>
-    <span class="muted">${t.k ? "Kaleci" : "Saha oyuncusu"} · ${span(t)} · ${fmt(t.a)} maç · ${fmt(t.g)} gol · ${fmt(t.y)} sarı, ${fmt(t.r)} kırmızı</span></div>
+    <span class="muted">${MV[mvOf(t)]} · ${span(t)} · ${fmt(t.a)} maç · ${fmt(t.g)} gol · ${fmt(t.y)} sarı, ${fmt(t.r)} kırmızı</span></div>
     <table class="career"><thead><tr><th>Kulüp</th><th>Sezonlar</th><th class="n">Maç</th><th class="n">Gol</th></tr></thead><tbody>${rows}</tbody></table>
     ${stats}
     <div class="row">${O.practice ? "" : `<button class="btn pri" id="o-share">Sonucu paylaş</button>`}<button class="btn" id="o-again">Rastgele bir oyuncuyla oyna</button></div>
@@ -459,7 +461,7 @@ function renderT(){
   }).join("");
   $("t-body").innerHTML = `<div class="q">
     <div class="qhead"><span class="left">${T.step + 1} / ${TQ}</span><div class="pips" aria-hidden="true">${pips}</div></div>
-    <div class="card now"><small>Bu sezon hangi takımda?</small><b>${esc(p.n)}</b><span class="ctx">${p.k ? "Kaleci · " : ""}Süper Lig'de ${span(p)} · ${fmt(p.a)} maç, ${fmt(p.g)} gol</span></div>
+    <div class="card now"><small>Bu sezon hangi takımda?</small><b>${esc(p.n)}</b><span class="ctx">${MV[mvOf(p)]} · Süper Lig'de ${span(p)} · ${fmt(p.a)} maç, ${fmt(p.g)} gol</span></div>
     <div class="opts">${opts}</div>
     ${answered ? `<div class="card qinfo" aria-live="polite">${a === p.lc ? `<b style="color:var(--hit)">Doğru.</b> ` : `<b style="color:var(--miss)">Yanlış.</b> `}${careerLine(p)}</div>
       <div class="row"><button class="btn pri" id="t-next">${T.step + 1 < TQ ? "Sıradaki oyuncu →" : "Sonucu gör"}</button></div>` : ""}</div>`;
