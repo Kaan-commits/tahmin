@@ -1,6 +1,6 @@
 <!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Oyunlar · Süper Lig Tahmin Masası</title>
-<meta name="description" content="Her gün yeni Süper Lig oyunu: günün oyuncusunu bul, oyuncuları görmeden sırala. TFF maç raporlarından, 2015/16'dan bu yana.">
+<meta name="description" content="Her gün yeni Süper Lig oyunu: oyuncu hangi takımda, günün oyuncusunu bul, oyuncuları görmeden sırala. TFF maç raporlarından, 2015/16'dan bu yana.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tahmin.kaankara.com.tr/oyun/">
 <meta property="og:title" content="Günün oyuncusu ve kör sıralama · Tahmin Masası">
@@ -96,6 +96,27 @@ section[hidden]{display:none}
 .dist span{background:var(--cell);border-radius:3px;padding:1px 6px;font-family:var(--f-num);min-width:22px}
 .dist span.me{background:var(--model);color:var(--bg)}
 
+/* Zorluk seçici */
+.seg{display:inline-flex;justify-self:start;max-width:100%;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface)}
+.seg button{border:0;background:transparent;padding:8px 14px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;display:grid;text-align:left;line-height:1.25}
+.seg button small{font-weight:400;font-size:11.5px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.seg button+button{border-left:1px solid var(--line)}
+
+/* Hangi takımda? */
+.q{display:grid;gap:14px}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.pips{display:flex;gap:4px}
+.pips i{width:18px;height:6px;border-radius:3px;background:var(--line)} .pips i.ok{background:var(--hit)} .pips i.no{background:var(--miss)} .pips i.cur{background:var(--ink)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:14px 12px;font-weight:600;font-size:15px;cursor:pointer;text-align:center;min-height:54px}
+.opt:not(:disabled):hover{border-color:var(--model);color:var(--model)}
+.opt:disabled{cursor:default}
+.opt.ok{background:var(--hit-soft);border-color:var(--hit);color:var(--hit)}
+.opt.no{background:var(--miss-soft);border-color:var(--miss);color:var(--miss)}
+.qinfo{font-size:13.5px;color:var(--muted)}
+.qinfo b{color:var(--ink)}
+
 /* Kör sıralama */
 .now{display:grid;gap:4px;text-align:center;padding:22px 16px;border:2px solid var(--model);background:var(--model-soft)}
 .now small{font-family:var(--f-num);font-size:12px;color:var(--muted)}
@@ -126,19 +147,29 @@ footer p{margin:0}
   <header>
     <div class="eyebrow"><a href="../">← Tahmin Masası</a><span id="stamp"></span></div>
     <h1>Süper Lig oyunları</h1>
-    <p class="lede" id="lede">Her gün yeni bir oyuncu ve yeni bir sıralama. Veri TFF maç raporlarından geliyor.</p>
+    <p class="lede" id="lede">Her gün yeni sorular, yeni bir oyuncu ve yeni bir sıralama. Veri TFF maç raporlarından geliyor.</p>
   </header>
 
   <nav class="tabs" aria-label="Oyunlar">
+    <a href="#takim" data-tab="takim">Hangi takımda?</a>
     <a href="#oyuncu" data-tab="oyuncu">Günün oyuncusu</a>
     <a href="#siralama" data-tab="siralama">Kör sıralama</a>
   </nav>
 
   <p class="load" id="load">Veri yükleniyor…</p>
 
+  <!-- ===================== HANGİ TAKIMDA? ===================== -->
+  <section class="game" id="takim" hidden aria-labelledby="t-h">
+    <div class="ghead"><h2 id="t-h">Hangi takımda?</h2><small id="t-day"></small></div>
+    <p class="lede">Her gün <b>10 oyuncu</b>. Bu sezon hangi takımda oynuyor? Dört seçenekten birini seç. Yalnızca bu sezon Süper Lig'de sahaya çıkmış oyuncular.</p>
+    <div class="seg" role="group" aria-label="Zorluk" id="t-lvl"></div>
+    <div id="t-body"></div>
+  </section>
+
   <!-- ===================== GÜNÜN OYUNCUSU ===================== -->
   <section class="game" id="oyuncu" hidden aria-labelledby="o-h">
     <div class="ghead"><h2 id="o-h">Günün oyuncusu</h2><small id="o-day"></small></div>
+    <div class="seg" role="group" aria-label="Zorluk" id="o-lvl"></div>
     <p class="lede">Gizli oyuncuyu <b>8 tahminde</b> bul. Her tahminde, yazdığın oyuncunun Süper Lig kariyeri gizli oyuncununkiyle karşılaştırılır. Oklar gizli oyuncunun değerini gösterir: ↑ daha yüksek, ↓ daha düşük.</p>
     <div class="legend"><span><i style="background:var(--hit-soft);outline:1px solid var(--hit)"></i>Aynı</span><span><i style="background:var(--market-soft);outline:1px solid var(--market)"></i>Yakın (son kulüpte: gizli oyuncu orada da oynadı)</span><span><i style="background:var(--hit-soft);border-radius:999px;outline:1px solid var(--hit)"></i>Ortak kulüp</span></div>
     <div class="search" id="o-search">
@@ -195,20 +226,34 @@ const span = p => p.f === p.l ? sl(p.f) : `${sl(p.f)}–${sl(p.l)}`;
 const clubsShort = p => p.t.map(t => CL[t[0]]).slice(-3).join(", ") + (p.t.length > 3 ? ` +${p.t.length - 3}` : "");
 const SEARCH = [];
 
+function lvlSeg(el, cur, opts, onPick){
+  el.innerHTML = opts.map(([v, l, sub]) => `<button type="button" data-v="${v}" aria-pressed="${cur === v}">${l}<small>${sub}</small></button>`).join("");
+  el.onclick = e => { const b = e.target.closest("button[data-v]"); if(b && b.dataset.v !== cur) onPick(b.dataset.v); };
+}
+const getPref = (k, d) => (load().pref || {})[k] || d;
+const setPref = (k, v) => { const s = load(); s.pref = s.pref || {}; s.pref[k] = v; save(s); };
+const isBig = p => D.big4.includes(p.lc);
+
 // ---- sekmeler ---------------------------------------------------------------------------------------------------
-const TABS = {oyuncu: "Günün oyuncusu", siralama: "Kör sıralama"};
+const TABS = {takim: "Hangi takımda?", oyuncu: "Günün oyuncusu", siralama: "Kör sıralama"};
 function route(){
-  const h = location.hash.slice(1); const v = TABS[h] ? h : "oyuncu";
+  const h = location.hash.slice(1); const v = TABS[h] ? h : "takim";
   for(const k in TABS) $(k).hidden = k !== v;
   document.querySelectorAll(".tabs a").forEach(a => a.dataset.tab === v ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
 }
 window.addEventListener("hashchange", route);
 
 // ======================================= GÜNÜN OYUNCUSU =======================================
-const O = {date: null, target: null, guesses: [], done: false, practice: false};
+const O = {date: null, target: null, guesses: [], done: false, practice: false, lvl: "kolay"};
+const oKey = () => O.lvl === "kolay" ? "oyuncuK" : "oyuncu";          // eski kayıtlar (zor) "oyuncu" altında
+const easyPool = () => D.players.filter(p => isBig(p) && p.l >= D.seasons[1] - 1 && p.a >= 40);
 
 function dailyTarget(d){
   const e = D.takvim[d];
+  if(O.lvl === "kolay"){
+    if(e && P[e.pk]) return P[e.pk];
+    const pool = easyPool(); return pool[hash(d + "k") % pool.length];
+  }
   if(e && P[e.p]) return P[e.p];
   const pool = D.players.filter(p => p.a >= 90 && p.l >= D.seasons[1] - 7);       // takvim dışı gün: yedek seçim
   return pool[hash(d) % pool.length];
@@ -238,7 +283,9 @@ function guessHTML(g, t){
 
 function renderO(){
   const t = O.target;
-  $("o-day").textContent = O.practice ? "Pratik · rastgele oyuncu" : `#${dayNo(O.date)} · ${new Date(O.date + "T12:00").toLocaleDateString("tr-TR", {day: "numeric", month: "long"})}`;
+  lvlSeg($("o-lvl"), O.lvl, [["kolay", "Kolay", "4 büyükte, son 2 sezon"], ["zor", "Zor", "2015'ten beri herkes"]],
+    v => { O.lvl = v; setPref("oyuncu", v); startO(false); });
+  $("o-day").textContent = O.practice ? "Pratik · rastgele oyuncu" : `#${dayNo(O.date)}${O.lvl === "kolay" ? " · kolay" : ""} · ${new Date(O.date + "T12:00").toLocaleDateString("tr-TR", {day: "numeric", month: "long"})}`;
   $("o-guesses").innerHTML = O.guesses.map(id => guessHTML(P[id], t)).reverse().join("");
   const left = MAX_GUESS - O.guesses.length;
   $("o-left").textContent = O.done ? "" : `${left} hakkın kaldı`;
@@ -280,11 +327,11 @@ function shareO(){
   const t = O.target, won = O.guesses.includes(t.i);
   const em = {hit: "🟩", close: "🟨", "": "⬜"};
   const lines = O.guesses.map(id => id === t.i ? "🟩".repeat(6) : compare(P[id], t).map(c => em[c.cls]).join(""));
-  return `Günün oyuncusu #${dayNo(O.date)} ${won ? O.guesses.length : "X"}/${MAX_GUESS}\n${lines.join("\n")}\ntahmin.kaankara.com.tr/oyun/`;
+  return `Günün oyuncusu${O.lvl === "kolay" ? " (kolay)" : ""} #${dayNo(O.date)} ${won ? O.guesses.length : "X"}/${MAX_GUESS}\n${lines.join("\n")}\ntahmin.kaankara.com.tr/oyun/`;
 }
 
 function statsO(){
-  const st = load().oyuncu || {};
+  const st = load()[oKey()] || {};
   const days = Object.keys(st).filter(d => st[d].done).sort();
   const s = {played: days.length, won: 0, streak: 0, best: 0, dist: Array(MAX_GUESS).fill(0)};
   let run = 0, prev = null;
@@ -306,8 +353,8 @@ function guess(id){
   const won = id === O.target.i;
   O.done = won || O.guesses.length >= MAX_GUESS;
   if(!O.practice){
-    const s = load(); s.oyuncu = s.oyuncu || {};
-    s.oyuncu[O.date] = {g: O.guesses, done: O.done, won}; save(s);
+    const s = load(), k = oKey(); s[k] = s[k] || {};
+    s[k][O.date] = {g: O.guesses, done: O.done, won}; save(s);
   }
   renderO();
   if(!O.done) $("o-input").focus();
@@ -316,11 +363,11 @@ function guess(id){
 function startO(practice){
   O.practice = practice; O.date = today();
   if(practice){
-    const pool = D.players.filter(p => p.a >= 90 || p.g >= 25);
+    const pool = O.lvl === "kolay" ? easyPool() : D.players.filter(p => p.a >= 90 || p.g >= 25);
     O.target = pool[Math.floor(Math.random() * pool.length)]; O.guesses = []; O.done = false;
   } else {
     O.target = dailyTarget(O.date);
-    const s = (load().oyuncu || {})[O.date];
+    const s = (load()[oKey()] || {})[O.date];
     O.guesses = s ? s.g.filter(id => P[id]) : []; O.done = !!(s && s.done);
   }
   renderO();
@@ -358,6 +405,86 @@ function initSearch(){
   ul.addEventListener("mousedown", e => { const li = e.target.closest("li[data-i]"); if(li){ e.preventDefault(); pick(li.dataset.i); } });
   inp.addEventListener("blur", () => setTimeout(() => ul.hidden = true, 100));
 }
+
+// ======================================= HANGİ TAKIMDA? =======================================
+const TQ = 10;
+const T = {date: null, lvl: "buyuk", ids: [], ans: [], opts: [], practice: false, step: 0};
+const tKey = () => "takim-" + T.lvl;
+// Bu sezon sahaya çıkmış oyuncular; 4 büyük modunda yalnız onların oyuncuları
+const tPool = lvl => D.players.filter(p => p.cur && p.cs >= 2 && (lvl === "buyuk" ? isBig(p) : p.a >= 10)).sort((a, b) => a.i - b.i);
+const curClubs = () => [...new Set(D.players.filter(p => p.cur && p.cs >= 2).map(p => p.lc))];
+
+function tOptions(p, r){
+  if(T.lvl === "buyuk") return D.big4.slice();
+  const others = shuffle(curClubs().filter(c => c !== p.lc), r).slice(0, 3);
+  return shuffle([p.lc, ...others], r);
+}
+function tSetup(seed){
+  const r = rng(seed), pool = tPool(T.lvl);
+  T.ids = shuffle(pool, r).slice(0, TQ).map(p => p.i);
+  T.opts = T.ids.map(i => tOptions(P[i], r));
+}
+function startT(practice){
+  T.practice = practice; T.date = today(); T.ans = [];
+  if(practice) tSetup(Math.floor(Math.random() * 2 ** 30));
+  else {
+    const st = (load()[tKey()] || {})[T.date];
+    if(st && st.ids.every(i => P[i])){ T.ids = st.ids; T.opts = st.opts; T.ans = st.ans; }   // gün içinde veri değişse de aynı sorular
+    else tSetup(hash(T.date + T.lvl));
+  }
+  T.step = T.ans.length;
+  renderT();
+  if(practice) window.scrollTo({top: $("takim").offsetTop - 60, behavior: "smooth"});
+}
+function saveT(){
+  if(T.practice) return;
+  const s = load(), k = tKey(); s[k] = s[k] || {}; s[k][T.date] = {ids: T.ids, opts: T.opts, ans: T.ans}; save(s);
+}
+function careerLine(p){
+  const prev = p.t.filter(x => x[0] !== p.lc).map(x => CL[x[0]]);
+  const here = p.t.filter(x => x[0] === p.lc).reduce((a, x) => ({apps: a.apps + x[3], g: a.g + x[4], f: Math.min(a.f, x[1])}), {apps: 0, g: 0, f: 9999});
+  return `<b>${esc(CL[p.lc])}</b> formasıyla ${sl(here.f)}'dan beri ${fmt(here.apps)} maç, ${fmt(here.g)} gol · bu sezon ${p.cs} maç` +
+    (prev.length ? `<br>Süper Lig'deki önceki kulüpleri: ${esc(prev.join(", "))}` : "");
+}
+function renderT(){
+  lvlSeg($("t-lvl"), T.lvl, [["buyuk", "4 büyük", "Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor"], ["lig", "Tüm lig", "18 kulüpten, 4 seçenek"]],
+    v => { T.lvl = v; setPref("takim", v); startT(false); });
+  $("t-day").textContent = T.practice ? "Pratik · rastgele 10 oyuncu" : `#${dayNo(T.date)} · ${new Date(T.date + "T12:00").toLocaleDateString("tr-TR", {day: "numeric", month: "long"})}`;
+  const pips = T.ids.map((id, k) => `<i class="${k < T.ans.length ? (T.ans[k] === P[id].lc ? "ok" : "no") : k === T.step ? "cur" : ""}"></i>`).join("");
+  if(T.step >= TQ) return $("t-body").innerHTML = endT(pips);
+  const p = P[T.ids[T.step]], answered = T.ans.length > T.step, a = T.ans[T.step];
+  const opts = T.opts[T.step].map(c => {
+    const cls = !answered ? "" : c === p.lc ? "ok" : c === a ? "no" : "";
+    return `<button type="button" class="opt ${cls}" data-c="${c}" ${answered ? "disabled" : ""}>${esc(CL[c])}</button>`;
+  }).join("");
+  $("t-body").innerHTML = `<div class="q">
+    <div class="qhead"><span class="left">${T.step + 1} / ${TQ}</span><div class="pips" aria-hidden="true">${pips}</div></div>
+    <div class="card now"><small>Bu sezon hangi takımda?</small><b>${esc(p.n)}</b><span class="ctx">${p.k ? "Kaleci · " : ""}Süper Lig'de ${span(p)} · ${fmt(p.a)} maç, ${fmt(p.g)} gol</span></div>
+    <div class="opts">${opts}</div>
+    ${answered ? `<div class="card qinfo" aria-live="polite">${a === p.lc ? `<b style="color:var(--hit)">Doğru.</b> ` : `<b style="color:var(--miss)">Yanlış.</b> `}${careerLine(p)}</div>
+      <div class="row"><button class="btn pri" id="t-next">${T.step + 1 < TQ ? "Sıradaki oyuncu →" : "Sonucu gör"}</button></div>` : ""}</div>`;
+  $("t-body").querySelectorAll(".opt:not(:disabled)").forEach(b => b.onclick = () => { T.ans.push(+b.dataset.c); saveT(); renderT(); $("t-next").focus(); });
+  const nx = $("t-next"); if(nx) nx.onclick = () => { T.step++; renderT(); };
+}
+function endT(pips){
+  const ok = T.ids.filter((id, k) => T.ans[k] === P[id].lc).length;
+  const verdict = ok === 10 ? "Kusursuz." : ok >= 8 ? "Ligi yakından takip ediyorsun." : ok >= 5 ? "Fena değil." : "Bu sezon transfer çok oldu.";
+  const rows = T.ids.map((id, k) => { const p = P[id], good = T.ans[k] === p.lc;
+    return `<tr><td>${good ? "✓" : "✗"}</td><td>${esc(p.n)}</td><td>${esc(CL[p.lc])}${good ? "" : ` <small class="muted">(senin cevabın: ${esc(CL[T.ans[k]])})</small>`}</td></tr>`; }).join("");
+  return `<div class="card reveal">
+    <div class="qhead"><div class="score"><b>${ok}</b><span class="muted">/ 10 · ${verdict}</span></div><div class="pips" aria-hidden="true">${pips}</div></div>
+    <table class="career"><tbody>${rows}</tbody></table>
+    <div class="row">${T.practice ? "" : `<button class="btn pri" id="t-share">Sonucu paylaş</button>`}<button class="btn" id="t-again">Rastgele 10 oyuncuyla oyna</button></div>
+    ${T.practice ? "" : `<small class="muted">Yeni oyuncular yarın gece yarısı (TSİ).</small>`}</div>`;
+}
+document.addEventListener("click", e => {
+  if(e.target.id === "t-again") startT(true);
+  if(e.target.id === "t-share"){
+    const em = T.ids.map((id, k) => T.ans[k] === P[id].lc ? "🟩" : "🟥").join("");
+    const ok = T.ids.filter((id, k) => T.ans[k] === P[id].lc).length;
+    share(`Hangi takımda? #${dayNo(T.date)} (${T.lvl === "buyuk" ? "4 büyük" : "tüm lig"}) ${ok}/10\n${em}\ntahmin.kaankara.com.tr/oyun/`);
+  }
+});
 
 // ======================================= KÖR SIRALAMA =======================================
 const S = {date: null, topic: null, order: [], slots: [], practice: false};
@@ -448,8 +575,9 @@ fetch("veri.json").then(r => r.json()).then(d => {
   for(const p of d.players){ P[p.i] = p; SEARCH.push({key: " " + fold(p.n), p}); }
   $("load").remove();
   $("stamp").textContent = `Veri: ${d.generated.slice(0, 10)}`;
-  $("lede").textContent = `Her gün yeni bir oyuncu ve yeni bir sıralama. Veri TFF maç raporlarından: ${d.season_labels[0]}'dan bu yana Süper Lig, ${fmt(d.matches)} maç, ${fmt(d.players.length)} oyuncu.`;
+  $("lede").textContent = `Her gün yeni sorular, yeni bir oyuncu ve yeni bir sıralama. Veri TFF maç raporlarından: ${d.season_labels[0]}'dan bu yana Süper Lig, ${fmt(d.matches)} maç, ${fmt(d.players.length)} oyuncu.`;
   $("f-data").textContent = `Kaynak: TFF maç raporları (${d.season_labels[0]} – ${d.season_labels[1]}). Sayılar yalnızca Süper Lig maçlarını kapsar; kupa, Avrupa ve milli maçlar dahil değil. Son güncelleme ${d.generated}.`;
-  initSearch(); route(); startO(false); startS(false);
+  O.lvl = getPref("oyuncu", "kolay"); T.lvl = getPref("takim", "buyuk");
+  initSearch(); route(); startT(false); startO(false); startS(false);
 }).catch(e => { $("load").textContent = "Veri yüklenemedi. Sayfayı yenilemeyi dene."; console.error(e); });
 </script>

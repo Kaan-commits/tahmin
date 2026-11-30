@@ -254,6 +254,47 @@ details.bt[open]{display:grid;gap:10px}
   .vlist{flex-direction:column;gap:6px}
   .vlist a{border-radius:8px;padding:9px 14px}
 }
+/* Kasa panosu: toplam, birikimli grafik, pazar kartları, öne çıkanlar */
+.kdash{display:grid;gap:12px}
+.khero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:end;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;position:relative;overflow:hidden}
+.khero::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--hit)} .khero.neg::before{background:var(--miss)}
+.khero small{color:var(--muted);font-size:12.5px}
+.khero .big{font-family:var(--f-num);font-weight:500;font-size:clamp(38px,7vw,56px);line-height:1;letter-spacing:-.02em;color:var(--hit)} .khero.neg .big{color:var(--miss)}
+@media (max-width:560px){.khero{grid-template-columns:1fr}.khero .kform{justify-items:start}}
+.khero .big{white-space:nowrap}
+.khero .sub2{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--muted)}
+.khero .sub2 b{color:var(--ink);font-family:var(--f-num);font-weight:500}
+.kform{display:grid;gap:4px;justify-items:end}
+.kform div{display:flex;gap:3px}
+.kform i{width:12px;height:12px;border-radius:3px;background:var(--line)} .kform i.win{background:var(--hit)} .kform i.loss{background:var(--miss)}
+.kchart{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px 8px;position:relative}
+.kchart h4{margin:0 0 4px;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+.kchart svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
+.kchart .ax{font:11px var(--f-num);fill:var(--muted)}
+.ktip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:6px;padding:6px 9px;font-size:12px;line-height:1.35;white-space:nowrap;transform:translate(-50%,-100%);opacity:0;transition:opacity .12s}
+.ktip.on{opacity:1} .ktip b{font-family:var(--f-num);font-weight:500}
+.kmk{display:grid;gap:10px}
+@media (min-width:700px){.kmk{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.kmc{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--model);border-radius:10px;padding:12px 14px;display:grid;gap:8px;align-content:start}
+.kmc.gol{border-top-color:#2f6fd0} .kmc.kupon{border-top-color:#a855f7}
+@media (prefers-color-scheme:dark){.kmc.gol{border-top-color:#6ea2ee}}
+:root[data-theme="dark"] .kmc.gol{border-top-color:#6ea2ee}
+.kmc header{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.kmc header b{font-size:14px} .kmc header .pl{font-size:18px}
+.kmc .hb{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--line);gap:2px}
+.kmc .hb i{background:var(--hit)} .kmc .hb i.l{background:var(--miss)}
+.kmc dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:3px 10px;font-size:12.5px}
+.kmc dt{color:var(--muted)} .kmc dd{margin:0;font-family:var(--f-num);text-align:right}
+.kmc .sub3{display:grid;gap:4px;border-top:1px dashed var(--line);padding-top:6px;font-size:12.5px}
+.kmc .sub3 div{display:grid;grid-template-columns:10px minmax(0,1fr) auto auto;gap:8px;align-items:center}
+.kmc .sub3 i{width:10px;height:10px;border-radius:2px;background:var(--ink)}
+.kmc .sub3 i.ihtimal{background:var(--hit)} .kmc .sub3 i.kazanc{background:var(--market)} .kmc .sub3 i.surpriz{background:#a855f7}
+.kmc .sub3 span.n{font-family:var(--f-num);color:var(--muted)}
+.khl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.khl div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:grid;gap:2px}
+.khl small{color:var(--muted);font-size:12px} .khl b{font-size:14px} .khl .pl{font-size:17px}
+.knote{margin:0;font-size:12.5px;color:var(--muted)}
+
 /* Bahis defteri (Kasa) */
 .dfilt{display:flex;flex-wrap:wrap;gap:8px 12px}
 .dsum{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:var(--muted)}
@@ -289,7 +330,37 @@ details.lcup[open] .more::after{content:" ▴"} details.lcup:not([open]) .more::
 }
 .kpast-h{font-family:var(--f-display);font-size:20px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;margin:10px 0 0;color:var(--muted);display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
 .kpast-h small{font-family:var(--f-body);font-size:13px;text-transform:none;letter-spacing:0}
-#kup-past{display:grid;gap:12px}
+#kup-past,.kact{display:grid;gap:12px}
+.kgrp{color:var(--ink)}
+
+/* Geçmiş kuponlar: tür kutucukları (filtre) + tutan / tutmayan sütunları */
+.kptiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+@media (max-width:640px){.kptiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpt{display:grid;gap:2px;text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--ink);border-radius:8px;padding:9px 12px;cursor:pointer}
+.kpt.ihtimal{border-top-color:var(--hit)} .kpt.kazanc{border-top-color:var(--market)} .kpt.surpriz{border-top-color:#a855f7}
+.kpt span{font-size:12px;font-weight:600;color:var(--muted)}
+.kpt b{font-family:var(--f-num);font-weight:500;font-size:20px} .kpt b small{font-size:12px;color:var(--muted)}
+.kpt>small{font-size:12px;color:var(--muted)}
+.kpt[aria-pressed="true"]{outline:2px solid var(--ink);outline-offset:-1px;background:var(--model-soft)}
+.kpt:focus-visible{outline:2px solid var(--model);outline-offset:1px}
+.kpcols{display:grid;gap:12px}
+@media (min-width:760px){.kpcols{grid-template-columns:1fr 1fr;align-items:start}}
+.kpcol{display:grid;gap:6px}
+.kpcol h4{margin:4px 0 2px;font-size:12px;letter-spacing:.05em;text-transform:uppercase;display:flex;gap:6px;align-items:baseline}
+.kpcol.win h4{color:var(--hit)} .kpcol.loss h4{color:var(--miss)}
+.kpcol h4 span{font-family:var(--f-num);color:var(--muted)}
+.kprow{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--ink);border-radius:8px;overflow:hidden}
+.kprow.ihtimal{border-left-color:var(--hit)} .kprow.kazanc{border-left-color:var(--market)} .kprow.surpriz{border-left-color:#a855f7}
+.kprow>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"n d p" "n o p";gap:2px 12px;align-items:center;padding:8px 12px;font-size:13.5px}
+.kprow>summary::-webkit-details-marker{display:none}
+.kprow>summary:focus-visible{outline:2px solid var(--model);outline-offset:-2px}
+.kprow .kn{grid-area:n;min-width:0;display:grid} .kprow .kn small{color:var(--muted);font-size:12px}
+.kprow .kd{grid-area:d;display:flex;gap:3px;justify-content:flex-end}
+.kprow .kd i{width:10px;height:10px;border-radius:2px;background:var(--line)} .kprow .kd i.ok{background:var(--hit)} .kprow .kd i.no{background:var(--miss)}
+.kprow .ko{grid-area:o;font-family:var(--f-num);font-size:12px;color:var(--muted);text-align:right;white-space:nowrap}
+.kprow .kpl{grid-area:p;text-align:right;min-width:64px}
+.kprow .kplegs{display:grid;gap:0;padding:0 12px 10px;border-top:1px dashed var(--line)}
+.kprow .kplegs .kleg{padding-top:6px} .kprow .kplegs p{margin:8px 0 0;font-size:12px;color:var(--muted)}
 
 /* Öneri kuponları */
 .kups{display:grid;gap:12px}
@@ -471,7 +542,7 @@ details.more>summary:focus-visible{outline:2px solid var(--model);outline-offset
   <section class="week" data-v="kuponlar" aria-labelledby="kup-h" id="kup-sec">
     <h2 class="sec" id="kup-h">Öneri kuponları</h2>
     <p class="lede" id="kup-lede"></p>
-    <div class="kups" id="kup-active"></div>
+    <div class="kact" id="kup-active"></div>
     <div id="kup-past"></div>
   </section>
 
@@ -541,6 +612,7 @@ details.more>summary:focus-visible{outline:2px solid var(--model);outline-offset
     <h2 class="sec" id="kasa-h">Sanal kasa</h2>
     <span class="paper">Gerçek para yok · kayıt üzerinde</span>
     <p class="sub" id="kasa-rule"></p>
+    <div class="kdash" id="kdash"></div>
     <div class="kstats" id="kstats"></div>
     <h3 id="defter-h">Bahis defteri: hangi maça ne oynandı</h3>
     <p class="sub" id="defter-note"></p>
@@ -940,10 +1012,8 @@ function renderKasa(k){
   document.getElementById("kstats").innerHTML =
     `<div><small>Tahmin isabeti</small><b>${done.length?`${done.filter(r=>r.hit).length} / ${done.length}`:"–"}</b><small>${done.length?"en olası sonuç tuttu":"henüz sonuçlanan maç yok"}</small></div>
      ${(()=>{const go=preds.map(r=>(r.goal_opinions||[])[0]).filter(g=>g&&g.hit!=null);return `<div><small>Gol fikri isabeti</small><b>${go.length?`${go.filter(g=>g.hit).length} / ${go.length}`:"–"}</b><small>${go.length?"maçın en net gol fikri tuttu":"henüz sonuçlanan fikir yok"}</small></div>`})()}
-     ${(()=>{const ms=preds.filter(r=>r.flat_ms!=null).reduce((a,r)=>a+r.flat_ms,0), go=preds.filter(r=>r.flat_goal&&r.flat_goal.profit!=null).reduce((a,r)=>a+r.flat_goal.profit,0), t=ms+go;
-       return `<div><small>Her tahmine 100 TL</small><b class="${t<0?"neg":""}">${t>0?"+":""}${tl(t)}</b><small>maç sonucu ${ms>0?"+":""}${tl(ms)} · 2,5 gol ${go>0?"+":""}${tl(go)}</small></div>`})()}
-     ${(()=>{const sg=[...(k.suggestions||[]), ...(k.kuponlar||[])], d=sg.filter(x=>x.status!=="Bekliyor"), pr=d.reduce((a,x)=>a+x.profit,0);
-       return `<div><small>Öneri kuponları</small><b class="${pr<0?"neg":""}">${d.length?`${d.filter(x=>x.status==="Kazandı").length} / ${d.length} · ${pr>0?"+":""}${tl(pr)}`:"–"}</b><small>${sg.length-d.length?`${sg.length-d.length} kupon bekliyor`:"henüz sonuçlanan kupon yok"}</small></div>`})()}`;
+`;
+  renderKdash(k);
   renderKbar(k);
   renderKuponlar(k);
   renderLive(k);
@@ -971,6 +1041,80 @@ function renderKasa(k){
   }
 }
 
+
+// ---- Kasa panosu ---------------------------------------------------------------------------------------------------
+const esc = t => String(t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const signTl = v => `${v>0?"+":""}${tl(v)}`;
+const roiTxt = (pr, st) => st ? `${pr>=0?"+":"−"}%${Math.abs(Math.round(pr/st*100))}` : "–";
+function renderKdash(k){
+  const all = betRows(k), done = all.filter(x=>x.st!=="wait").sort((x,y)=>(x.date+x.time).localeCompare(y.date+y.time));
+  const el = document.getElementById("kdash");
+  if(!done.length){ el.innerHTML = ""; return; }
+  const sum = rs => { const d = rs.filter(x=>x.st!=="wait"), w = d.filter(x=>x.st==="win").length, st = d.reduce((a,x)=>a+x.stake,0), pr = d.reduce((a,x)=>a+x.pl,0);
+    return {n:d.length, w, l:d.length-w, st, pr, wait:rs.length-d.length, odds:d.length?d.reduce((a,x)=>a+x.odds,0)/d.length:0}; };
+  const T = sum(all), last10 = done.slice(-10);
+  // 1) toplam
+  const hero = `<div class="khero ${T.pr<0?"neg":""}">
+    <div><small>Toplam kâr/zarar · tekli bahisler + öneri kuponları, her biri 100 TL</small><div class="big">${signTl(T.pr)}</div></div>
+    <div class="kform"><small>Son ${last10.length} bahis</small><div>${last10.map(x=>`<i class="${x.st}" title="${esc(x.match)}: ${x.st==="win"?"tuttu":"tutmadı"}"></i>`).join("")}</div></div>
+    <div class="sub2"><span><b>${T.n}</b> sonuçlanan bahis</span><span>Tutan <b>${T.w}</b> · tutmayan <b>${T.l}</b></span><span>Yatırılan <b>${tl(T.st)}</b></span><span>Getiri <b>${roiTxt(T.pr,T.st)}</b></span>${T.wait?`<span>Bekleyen <b>${T.wait}</b></span>`:""}</div></div>`;
+  // 2) birikimli grafik (gün gün)
+  const days = [...new Set(done.map(x=>x.date))].sort(); let run = 0;
+  const pts = days.map(d=>{ const ds = done.filter(x=>x.date===d), pl = ds.reduce((a,x)=>a+x.pl,0); run += pl; return {d, pl, run, n:ds.length, w:ds.filter(x=>x.st==="win").length}; });
+  const W = innerWidth < 600 ? 380 : 640, H = innerWidth < 600 ? 190 : 200, L = 46, R = 12, Tp = 12, B = 24;
+  const vals = [0, ...pts.map(p=>p.run)], lo = Math.min(...vals), hi = Math.max(...vals), pad = (hi-lo||100)*.08;
+  const y = v => Tp + (H-Tp-B) * ((hi+pad) - v) / ((hi+pad)-(lo-pad));
+  const x = i => L + (W-L-R) * (i+1) / pts.length;
+  const xy = [[L, y(0)], ...pts.map((p,i)=>[x(i), y(p.run)])];
+  const line = xy.map(([a,b],i)=>`${i?"L":"M"}${a.toFixed(1)},${b.toFixed(1)}`).join("");
+  const area = `${line}L${xy[xy.length-1][0].toFixed(1)},${y(0).toFixed(1)}L${L},${y(0).toFixed(1)}Z`;
+  const y0 = y(0).toFixed(1);
+  const ticks = [lo<0?lo:null, 0, hi>0?hi:null].filter(v=>v!=null);
+  const step = Math.ceil(pts.length/(W<500?4:6));
+  const chart = `<div class="kchart"><h4><span>Birikimli kâr/zarar, gün gün</span><span>${days.length} gün</span></h4>
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Birikimli kâr/zarar: ${pts.map(p=>`${fmtD(p.d)} ${signTl(p.run)}`).join(", ")}">
+      <defs><clipPath id="kc-up"><rect x="0" y="0" width="${W}" height="${y0}"/></clipPath><clipPath id="kc-dn"><rect x="0" y="${y0}" width="${W}" height="${H}"/></clipPath></defs>
+      ${ticks.map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="var(--line)" ${v?`stroke-dasharray="3 4"`:""}/><text class="ax" x="${L-6}" y="${(y(v)+4).toFixed(1)}" text-anchor="end">${v?signTl(Math.round(v)).replace(" TL",""):"0"}</text>`).join("")}
+      <path d="${area}" fill="var(--hit)" opacity=".16" clip-path="url(#kc-up)"/><path d="${area}" fill="var(--miss)" opacity=".16" clip-path="url(#kc-dn)"/>
+      <path d="${line}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/>
+      ${pts.map((p,i)=>`<circle cx="${x(i).toFixed(1)}" cy="${y(p.run).toFixed(1)}" r="4" fill="${p.pl>=0?"var(--hit)":"var(--miss)"}" stroke="var(--surface)" stroke-width="2"/>`).join("")}
+      ${pts.map((p,i)=>(i%step===0&&pts.length-1-i>=step)||i===pts.length-1?`<text class="ax" x="${x(i).toFixed(1)}" y="${H-6}" text-anchor="middle">${new Date(p.d+"T12:00").toLocaleDateString("tr-TR",{day:"numeric",month:"short"})}</text>`:"").join("")}
+      <line id="kc-x" x1="0" x2="0" y1="${Tp}" y2="${H-B}" stroke="var(--muted)" stroke-dasharray="2 3" visibility="hidden"/>
+      <rect id="kc-hit" x="${L}" y="0" width="${W-L-R+R}" height="${H}" fill="transparent"/>
+    </svg><div class="ktip" id="kc-tip" role="status"></div></div>`;
+  // 3) pazar kartları
+  const card = (cls, title, rs, extra="") => { const q = sum(rs);
+    return `<div class="kmc ${cls}"><header><b>${title}</b>${q.n?plTxt(q.pr):`<span class="pl wait">–</span>`}</header>
+      <div class="hb" role="img" aria-label="${q.w} tuttu, ${q.l} tutmadı">${q.n?`<i style="flex:${q.w}"></i><i class="l" style="flex:${q.l}"></i>`:""}</div>
+      <dl><dt>Tuttu</dt><dd>${q.w} / ${q.n}${q.n?` · %${Math.round(100*q.w/q.n)}`:""}</dd><dt>Yatırılan</dt><dd>${tl(q.st)}</dd><dt>Getiri</dt><dd>${roiTxt(q.pr,q.st)}</dd><dt>Ortalama oran</dt><dd>${q.n?num(q.odds):"–"}</dd>${q.wait?`<dt>Bekleyen</dt><dd>${q.wait}</dd>`:""}</dl>${extra}</div>`; };
+  const ks = [...(k.suggestions||[]).map(c=>({...c, plan:c.plan||"eski", name:c.kind})), ...(k.kuponlar||[])];
+  const plans = [["ihtimal","En yüksek ihtimal"],["surpriz","Sürpriz"],["kazanc","En yüksek kazanç"],["eski","Haftalık öneri (eski)"]];
+  const sub = `<div class="sub3">${plans.map(([pl,nmL])=>{ const cs = ks.filter(c=>c.plan===pl && c.status!=="Bekliyor"); if(!cs.length) return "";
+      const pr = cs.reduce((a,c)=>a+c.profit,0); return `<div><i class="${pl}"></i><span>${nmL}</span><span class="n">${cs.filter(c=>c.status==="Kazandı").length}/${cs.length}</span>${plTxt(pr)}</div>`; }).join("")}</div>`;
+  const cards = `<div class="kmk">${card("ms","Maç sonucu", all.filter(x=>x.type==="ms"))}${card("gol","2,5 gol alt/üst", all.filter(x=>x.type==="gol"))}${card("kupon","Öneri kuponları", all.filter(x=>x.type==="kupon"), sub)}</div>`;
+  // 4) öne çıkanlar
+  const best = done.reduce((a,x)=>x.pl>a.pl?x:a), bd = pts.reduce((a,p)=>p.pl>a.pl?p:a), wd = pts.reduce((a,p)=>p.pl<a.pl?p:a);
+  let sr = 0, bestSr = 0; done.forEach(x=>{ sr = x.st==="win" ? sr+1 : 0; bestSr = Math.max(bestSr, sr); });
+  const hl = `<div class="khl">
+    <div><small>En büyük kazanç</small><b>${esc(best.match)}${best.type==="kupon"?" kuponu":""}</b><span>${plTxt(best.pl)} <small>· oran ${num(best.odds)} · ${fmtD(best.date)}</small></span></div>
+    <div><small>En iyi gün</small><b>${fmtDay(bd.d)}</b><span>${plTxt(bd.pl)} <small>· ${bd.w}/${bd.n} tuttu</small></span></div>
+    <div><small>En kötü gün</small><b>${fmtDay(wd.d)}</b><span>${plTxt(wd.pl)} <small>· ${wd.w}/${wd.n} tuttu</small></span></div>
+    <div><small>En uzun tutma serisi</small><b>${bestSr} bahis üst üste</b><span><small>şu anki seri: ${sr}</small></span></div></div>`;
+  const note = `<p class="knote">${T.n} bahis, şans payının çok büyük olduğu küçük bir örnek. Geçmiş testlerde iddaa'nın ~%16 kâr payı yüzünden aynı kurallar uzun vadede zarar ettiriyor (tekli bahislerde yaklaşık −%8, kuponlarda −%19 ile −%35 arası). Bu tablo modelin şansını değil, dürüst kaydını gösterir.</p>`;
+  el.innerHTML = hero + chart + cards + hl + note;
+  // grafik üzerinde gezinme: en yakın gün
+  const svg = el.querySelector(".kchart svg"), tip = document.getElementById("kc-tip"), xl = document.getElementById("kc-x");
+  const show = ev => {
+    const r = svg.getBoundingClientRect(), sx = (ev.clientX - r.left) * W / r.width;
+    let i = Math.round((sx - L) / ((W-L-R) / pts.length)) - 1; i = Math.max(0, Math.min(pts.length-1, i));
+    const p = pts[i], px = x(i), py = y(p.run);
+    xl.setAttribute("x1", px); xl.setAttribute("x2", px); xl.setAttribute("visibility", "visible");
+    tip.innerHTML = `${fmtDay(p.d)}<br>O gün <b>${signTl(p.pl)}</b> · ${p.w}/${p.n} tuttu<br>Toplam <b>${signTl(p.run)}</b>`;
+    tip.style.left = `${14 + px * r.width / W}px`; tip.style.top = `${30 + py * r.height / H - 8}px`; tip.classList.add("on");
+  };
+  const hide = () => { tip.classList.remove("on"); xl.setAttribute("visibility", "hidden"); };
+  svg.addEventListener("pointermove", show); svg.addEventListener("pointerdown", show); svg.addEventListener("pointerleave", hide);
+}
 // ---- Bahis defteri: her tekil bahis (Süper Lig MS + 2,5 gol) ve her kupon, gün gün, tuttu / tutmadı ----------------
 let dFilt = {st:"all", type:"all"}, dLimit = 40;
 function dLeg(l, preds){
@@ -1275,21 +1419,58 @@ function kupCard(c, bt){
     <div class="tot"><span>Toplam oran <b>${num(c.odds)}</b></span><span>Tutma olasılığı <b>%${pct(c.p)}</b></span><span>Yatırılan <b>${tl(c.stake)}</b></span>${res}</div>
     ${b?`<p>${b}</p>`:""}</article>`;
 }
+const PLAN_ORDER = ["ihtimal","surpriz","kazanc"];
+const PLAN_NAME = {ihtimal:"En yüksek ihtimal", surpriz:"Sürpriz", kazanc:"En yüksek kazanç"};
+let kpPlan = "all";
+// Geçmiş kupon satırı: tür şeridi, tarih, maç başına ✓/✗, oran, kâr/zarar; açılınca maçlar
+function kupRow(c){
+  const legs = [...c.legs].sort((x,y)=>(x.date+(x.time||"")).localeCompare(y.date+(y.time||"")));
+  const d0 = legs[0].date, d1 = legs[legs.length-1].date;
+  const dates = d0===d1 ? fmtD(d0) : `${fmtD(d0)} – ${fmtD(d1)}`;
+  const ok = legs.filter(l=>l.won).length;
+  const dots = legs.map(l=>`<i class="${l.won===true?"ok":l.won===false?"no":""}" title="${l.won===true?"tuttu":l.won===false?"tutmadı":"bekliyor"}"></i>`).join("");
+  const body = legs.map(l=>{
+    const [h,a] = kLegName(l), txt = l.tpl.split("§1").join(h).split("§2").join(a);
+    const rs = l.won===true?`<span class="rs ok">${l.score.join("-")} ✓</span>`:l.won===false?`<span class="rs no">${l.score.join("-")} ✗</span>`:`<span class="rs">–</span>`;
+    return `<div class="kleg"><span><span class="cb ${COMP_CLS[l.comp]||""}" title="${l.comp}">${COMP_AB[l.comp]||l.comp}</span>${h} – ${a}: <b>${txt}</b></span>${rs}<small>${fmtD(l.date)}${l.time?` ${l.time}`:""} · oran ${num(l.odds)} · olasılık %${pct(l.p)}</small></div>`;
+  }).join("");
+  return `<details class="kprow ${c.plan}"><summary>
+      <span class="kn"><b>${c.name}</b><small>${dates}</small></span>
+      <span class="kd" aria-label="${ok}/${legs.length} maç tuttu">${dots}</span>
+      <span class="ko">${legs.length} maç · ${num(c.odds)}</span>
+      <span class="kpl">${plTxt(c.profit)}</span></summary>
+    <div class="kplegs">${body}<p>Tutma olasılığı %${pct(c.p)} · yatırılan ${tl(c.stake)} · ${c.status==="Kazandı"?`ödeme ${tl(c.payout)}`:"ödeme yok"}</p></div></details>`;
+}
+function renderKupPast(ks){
+  const el = document.getElementById("kup-past"), all = ks.filter(c=>c.status!=="Bekliyor");
+  if(!all.length){ el.innerHTML = ""; return; }
+  const sum = cs => ({n:cs.length, w:cs.filter(c=>c.status==="Kazandı").length, pr:cs.reduce((a,c)=>a+c.profit,0)});
+  const t = sum(all);
+  const tile = (pl, label, cs) => { const q = sum(cs);
+    return `<button type="button" class="kpt ${pl}" data-pl="${pl}" aria-pressed="${kpPlan===pl}"><span>${label}</span><b>${q.w}/${q.n} <small>tuttu</small></b><small>net ${plTxt(q.pr)}</small></button>`; };
+  const sel = kpPlan==="all" ? all : all.filter(c=>c.plan===kpPlan);
+  const col = (cls, head, cs) => `<div class="kpcol ${cls}"><h4>${head} <span>${cs.length}</span></h4>${cs.length ? [...cs].reverse().map(kupRow).join("") : `<p class="sub">Bu türde ${cls==="win"?"tutan":"tutmayan"} kupon yok.</p>`}</div>`;
+  el.innerHTML = `<h3 class="kpast-h">Geçmiş kuponlar <small>${t.w}/${t.n} tuttu · net ${plTxt(t.pr)} · <a href="#kasa">tüm bahisler Kasa'da →</a></small></h3>
+    <div class="kptiles" role="group" aria-label="Kupon türü">${tile("all","Tüm türler",all)}${PLAN_ORDER.map(pl=>tile(pl, PLAN_NAME[pl], all.filter(c=>c.plan===pl))).join("")}</div>
+    <div class="kpcols">${col("win","Tutanlar ✓", sel.filter(c=>c.status==="Kazandı"))}${col("loss","Tutmayanlar ✗", sel.filter(c=>c.status!=="Kazandı"))}</div>`;
+  el.querySelector(".kptiles").onclick = e=>{ const b = e.target.closest("button[data-pl]"); if(!b) return; kpPlan = b.dataset.pl; renderKupPast(ks); };
+}
 function b0(b){ return `${b.coupons} kupon, ortalama ${num(b.legs,1)} maç ve ${num(b.odds)} oran, %${pct(b.hit)} tuttu, uzun vadeli getiri ${signPct(b.roi)}.`; }
 function renderKuponlar(k){
   if(!k) return;
   const ks = k.kuponlar||[], bts = Object.fromEntries((k.plans_backtest||[]).map(b=>[b.plan,b]));
   document.getElementById("kup-lede").textContent = "Sistemin üç önerisi: en yüksek ihtimal, en yüksek kazanç ve sürpriz. Süper Lig, 1. Lig ve Avrupa kupalarının önümüzdeki en fazla 3 günündeki maçlarından, her maçtan bir seçim; maç sonucu, çifte şans, alt/üst, karşılıklı gol ve birleşikleri arasından. Kupon bitince aynı türün yenisi yazılır; her maç gününden sonra seçimler tek tek sonuçlanır. Gerçek para yok. iddaa her seçimde ~%16–20 kâr payı aldığı için çok maçlı kuponlar uzun vadede kaybettirir; geçmiş test sonuçları her kuponun altında.";
-  const act = ks.filter(c=>c.status==="Bekliyor");
-  const recent = ks.filter(c=>c.status!=="Bekliyor").slice(-3).reverse();
-  const shown = [...act, ...recent.filter(c=>!act.some(a=>a.plan===c.plan))].slice(0, 6);
-  document.getElementById("kup-active").innerHTML = shown.length ? shown.map(c=>kupCard(c, bts[c.plan])).join("") :
+  // Güncel kuponlar: bekleyenler + maçı dün ya da bugün olanlar (bir kupon erken yatınca aynı türün yenisi yazılır,
+  // aynı güne iki "En yüksek kazanç" düşebilir; ikisi de görünsün). Bir türün hiç güncel kuponu yoksa son biteni.
+  const yday = new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul"}).format(new Date(Date.now()-864e5));
+  const act = ks.filter(c=>c.status==="Bekliyor" || c.legs.some(l=>l.date>=yday));
+  const lastDone = PLAN_ORDER.filter(pl=>!act.some(a=>a.plan===pl)).map(pl=>ks.filter(c=>c.plan===pl && c.status!=="Bekliyor").pop()).filter(Boolean);
+  const byPlan = (x,y)=>PLAN_ORDER.indexOf(x.plan)-PLAN_ORDER.indexOf(y.plan) || x.created.localeCompare(y.created);
+  const pend = act.filter(c=>c.status==="Bekliyor").sort(byPlan), fresh = [...act.filter(c=>c.status!=="Bekliyor"), ...lastDone].sort(byPlan);
+  const grp = (h, cs) => cs.length ? `<h3 class="kpast-h kgrp">${h} <small>${cs.length} kupon</small></h3><div class="kups">${cs.map(c=>kupCard(c, bts[c.plan])).join("")}</div>` : "";
+  document.getElementById("kup-active").innerHTML = (pend.length||fresh.length) ? grp("Bekleyen kuponlar", pend) + grp("Son sonuçlananlar", fresh) :
     `<p class="sub">Şu an önümüzdeki 3 günde oranı açılmış maç yok; bülten açılınca kuponlar burada.</p>`;
-  const done = ks.filter(c=>c.status!=="Bekliyor" && !shown.includes(c)), all = ks.filter(c=>c.status!=="Bekliyor"), pr = all.reduce((a,c)=>a+c.profit,0);
-  const old = [...done].reverse(), FIRST = 6, card = c=>kupCard(c, null);
-  document.getElementById("kup-past").innerHTML = old.length ? `<h3 class="kpast-h">Geçmiş kuponlar <small>${all.filter(c=>c.status==="Kazandı").length}/${all.length} tuttu · net ${plTxt(pr)} · <a href="#kasa">tüm bahisler Kasa'da →</a></small></h3>
-    <div class="kups">${old.slice(0,FIRST).map(card).join("")}</div>
-    ${old.length>FIRST?`<details class="bt"><summary>Daha eski ${old.length-FIRST} kupon</summary><div class="kups">${old.slice(FIRST).map(card).join("")}</div></details>`:""}` : "";
+  renderKupPast(ks);
   setTimeout(applyLive, 0);
 }
 
