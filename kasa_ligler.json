@@ -577,5 +577,257 @@
    "ll_model": null,
    "ll_market": null
   }
- }
+ },
+ "kuponlar": [
+  {
+   "id": "lig-ihtimal-202612011229",
+   "plan": "ihtimal",
+   "name": "En yüksek ihtimal",
+   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-01 12:29 UTC",
+   "days": [
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "stake": 100.0,
+   "odds": 2.03,
+   "p": 0.3351,
+   "ev": -0.3201,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "La Liga",
+     "home": "Real Sociedad",
+     "away": "Real Madrid",
+     "names": "düz",
+     "lk": "Real Sociedad|Real Madrid",
+     "settle": {
+      "kind": "api",
+      "id": "PD-564855"
+     },
+     "ko": "2026-12-02T18:00Z",
+     "date": "2026-12-02",
+     "time": "21:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "2",
+     "market": "Maç sonucu",
+     "tpl": "§2 kazanır",
+     "odds": 1.29,
+     "p": 0.6878,
+     "p_model": 0.7061,
+     "p_market": 0.6695,
+     "won": null
+    },
+    {
+     "comp": "Premier Lig",
+     "home": "Hull City",
+     "away": "Nottingham",
+     "names": "düz",
+     "lk": "Hull City|Nottingham Forest",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560664"
+     },
+     "ko": "2026-12-02T19:30Z",
+     "date": "2026-12-02",
+     "time": "22:30",
+     "code": "2_101",
+     "line": "3.5",
+     "outcome": "Alt",
+     "market": "Alt/Üst",
+     "tpl": "3,5 Alt",
+     "odds": 1.21,
+     "p": 0.7228,
+     "p_model": 0.7309,
+     "p_market": 0.7146,
+     "won": null
+    },
+    {
+     "comp": "Premier Lig",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "names": "düz",
+     "lk": "Tottenham|Fulham",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560662"
+     },
+     "ko": "2026-12-03T20:00Z",
+     "date": "2026-12-03",
+     "time": "23:00",
+     "code": "2_101",
+     "line": "3.5",
+     "outcome": "Alt",
+     "market": "Alt/Üst",
+     "tpl": "3,5 Alt",
+     "odds": 1.3,
+     "p": 0.674,
+     "p_model": 0.6823,
+     "p_market": 0.6658,
+     "won": null
+    }
+   ]
+  },
+  {
+   "id": "lig-kazanc-202612011229",
+   "plan": "kazanc",
+   "name": "En yüksek kazanç",
+   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-01 12:29 UTC",
+   "days": [
+    "2026-12-02"
+   ],
+   "stake": 100.0,
+   "odds": 8.04,
+   "p": 0.0843,
+   "ev": -0.3219,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Premier Lig",
+     "home": "Aston Villa",
+     "away": "Everton",
+     "names": "düz",
+     "lk": "Aston Villa|Everton",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560666"
+     },
+     "ko": "2026-12-02T20:15Z",
+     "date": "2026-12-02",
+     "time": "23:15",
+     "code": "1_1",
+     "line": "",
+     "outcome": "2",
+     "market": "Maç sonucu",
+     "tpl": "§2 kazanır",
+     "odds": 3.29,
+     "p": 0.2671,
+     "p_model": 0.2713,
+     "p_market": 0.2629,
+     "won": null
+    },
+    {
+     "comp": "Premier Lig",
+     "home": "Brentford",
+     "away": "Arsenal",
+     "names": "düz",
+     "lk": "Brentford|Arsenal",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560667"
+     },
+     "ko": "2026-12-02T20:15Z",
+     "date": "2026-12-02",
+     "time": "23:15",
+     "code": "2_89",
+     "line": "",
+     "outcome": "Yok",
+     "market": "Karşılıklı gol",
+     "tpl": "KG Yok",
+     "odds": 1.94,
+     "p": 0.4511,
+     "p_model": 0.4564,
+     "p_market": 0.4457,
+     "won": null
+    },
+    {
+     "comp": "La Liga",
+     "home": "Barça",
+     "away": "Atleti",
+     "names": "düz",
+     "lk": "Barcelona|Atletico Madrid",
+     "settle": {
+      "kind": "api",
+      "id": "PD-564857"
+     },
+     "ko": "2026-12-02T20:30Z",
+     "date": "2026-12-02",
+     "time": "23:30",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 1.26,
+     "p": 0.6998,
+     "p_model": 0.7144,
+     "p_market": 0.6852,
+     "won": null
+    }
+   ]
+  },
+  {
+   "id": "lig-surpriz-202612011229",
+   "plan": "surpriz",
+   "name": "Sürpriz",
+   "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
+   "created": "2026-12-01 12:29 UTC",
+   "days": [
+    "2026-12-02"
+   ],
+   "stake": 100.0,
+   "odds": 11.42,
+   "p": 0.0677,
+   "ev": -0.2267,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Premier Lig",
+     "home": "Hull City",
+     "away": "Nottingham",
+     "names": "düz",
+     "lk": "Hull City|Nottingham Forest",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560664"
+     },
+     "ko": "2026-12-02T19:30Z",
+     "date": "2026-12-02",
+     "time": "22:30",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 3.47,
+     "p": 0.2536,
+     "p_model": 0.2579,
+     "p_market": 0.2492,
+     "won": null
+    },
+    {
+     "comp": "Premier Lig",
+     "home": "Aston Villa",
+     "away": "Everton",
+     "names": "düz",
+     "lk": "Aston Villa|Everton",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560666"
+     },
+     "ko": "2026-12-02T20:15Z",
+     "date": "2026-12-02",
+     "time": "23:15",
+     "code": "1_1",
+     "line": "",
+     "outcome": "2",
+     "market": "Maç sonucu",
+     "tpl": "§2 kazanır",
+     "odds": 3.29,
+     "p": 0.2671,
+     "p_model": 0.2713,
+     "p_market": 0.2629,
+     "won": null
+    }
+   ]
+  }
+ ]
 }

@@ -434,6 +434,9 @@ details.lcup[open] .more::after{content:" ▴"} details.lcup:not([open]) .more::
 #lg-list .sum .when,#lg-list .sum .mt{color:rgba(255,255,255,.82)}
 #lg-list .sum .conf{color:#fff;border-color:rgba(255,255,255,.7)}
 #lg-table .srow.head{box-shadow:inset 0 3px 0 var(--lg-on)}
+.cb.c-pl{background:#6d28d9;color:#fff}.cb.c-laliga{background:#b45309;color:#fff}.cb.c-bl{background:#c8102e;color:#fff}
+.cb.c-seriea{background:#0f766e;color:#fff}.cb.c-ligue1{background:#1e40af;color:#fff}.cb.c-ch{background:#475569;color:#fff}
+#kup-lig{margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
 #lg-list .sum .pk small{display:block;font-weight:500;font-size:12px;color:rgba(255,255,255,.8)}
 .lkrow{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(4,minmax(52px,.5fr)) minmax(70px,.6fr) minmax(70px,.6fr);gap:8px;align-items:center;padding:8px 14px;border-top:1px solid var(--line);font-size:13px}
 .lkrow:first-child{border-top:0}
@@ -577,6 +580,12 @@ details.more>summary:focus-visible{outline:2px solid var(--model);outline-offset
     <p class="lede" id="kup-lede"></p>
     <div class="kact" id="kup-active"></div>
     <div id="kup-past"></div>
+    <div id="kup-lig" hidden>
+      <h2 class="sec">Avrupa ligleri kuponları</h2>
+      <p class="lede" id="kup-lig-lede"></p>
+      <div class="kact" id="kup-lig-active"></div>
+      <div id="kup-lig-sum"></div>
+    </div>
   </section>
 
   <section class="report" data-v="superlig" aria-label="Geçmiş test karnesi">
@@ -998,7 +1007,20 @@ function renderLeagues(D){
 // Avrupa ligleri kasası (ligler.py → kasa_ligler.json): lig lig tekil bahis, modelin kendi tahmini (B kuralı)
 const LG_NAMES = {pl:"Premier Lig", laliga:"La Liga", bl:"Bundesliga", seriea:"Serie A", ligue1:"Ligue 1", ch:"Championship"};
 const LG_COL = {pl:"#6d28d9", laliga:"#b45309", bl:"#c8102e", seriea:"#0f766e", ligue1:"#1e40af", ch:"#475569"};
+function renderLigKupon(K){
+  const ks = (K && K.kuponlar) || [], box = document.getElementById("kup-lig");
+  box.hidden = !ks.length; if(!ks.length) return;
+  document.getElementById("kup-lig-lede").textContent = "Aynı üç tür, bu kez Premier Lig, La Liga, Bundesliga, Serie A, Ligue 1 ve Championship'in karmasından (en fazla 3 gün, her maçtan bir seçim). Olasılık: oranlarla harmanlanmış model ile piyasanın ortalaması. Ayrı bir kasa; üstteki kuponlarla karışmaz.";
+  const yday = new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul"}).format(new Date(Date.now()-864e5));
+  const byPlan = (x,y)=>PLAN_ORDER.indexOf(x.plan)-PLAN_ORDER.indexOf(y.plan) || x.created.localeCompare(y.created);
+  const pend = ks.filter(c=>c.status==="Bekliyor").sort(byPlan), fresh = ks.filter(c=>c.status!=="Bekliyor" && c.legs.some(l=>l.date>=yday)).sort(byPlan);
+  const grp = (h, cs) => cs.length ? `<h3 class="kpast-h kgrp">${h} <small>${cs.length} kupon</small></h3><div class="kups">${cs.map(c=>kupCard(c, null)).join("")}</div>` : "";
+  document.getElementById("kup-lig-active").innerHTML = grp("Bekleyen kuponlar", pend) + grp("Son sonuçlananlar", fresh);
+  const done = ks.filter(c=>c.status!=="Bekliyor"), pr = done.reduce((a,c)=>a+c.profit,0);
+  document.getElementById("kup-lig-sum").innerHTML = done.length ? `<p class="sub">Şimdiye kadar ${done.length} kupon sonuçlandı, ${done.filter(c=>c.status==="Kazandı").length} tanesi tuttu · net ${plTxt(pr)}</p>` : "";
+}
 function renderLigKasa(K){
+  renderLigKupon(K);
   const box = document.getElementById("lk-sec");
   if(!K || !K.bets || !K.bets.length){ box.hidden = true; return; }
   box.hidden = false;
@@ -1525,8 +1547,10 @@ window.addEventListener("hashchange", route);
 document.addEventListener("click", e=>{ const n=document.getElementById("views"); if(n.classList.contains("open") && !n.contains(e.target)) n.classList.remove("open"); });
 
 // ---- Öneri kuponları (kuponlar.py): lig karışık, en fazla 3 gün ----------------------------------------------------
-const COMP_CLS = {"Süper Lig":"c-t1","1. Lig":"c-t2","Şampiyonlar Ligi":"c-sl","Avrupa Ligi":"c-al","Konferans Ligi":"c-kl"};
-const COMP_AB = {"Süper Lig":"SL","1. Lig":"1L","Şampiyonlar Ligi":"ŞL","Avrupa Ligi":"AL","Konferans Ligi":"KL"};
+const COMP_CLS = {"Süper Lig":"c-t1","1. Lig":"c-t2","Şampiyonlar Ligi":"c-sl","Avrupa Ligi":"c-al","Konferans Ligi":"c-kl",
+  "Premier Lig":"c-pl","La Liga":"c-laliga","Bundesliga":"c-bl","Serie A":"c-seriea","Ligue 1":"c-ligue1","Championship":"c-ch"};
+const COMP_AB = {"Süper Lig":"SL","1. Lig":"1L","Şampiyonlar Ligi":"ŞL","Avrupa Ligi":"AL","Konferans Ligi":"KL",
+  "Premier Lig":"PL","La Liga":"LL","Bundesliga":"BL","Serie A":"SA","Ligue 1":"L1","Championship":"CH"};
 const dayLong = d => new Date(d+"T12:00:00").toLocaleDateString("tr-TR",{weekday:"long",day:"numeric",month:"long"});
 function kLegName(l){ const f = l.names==="kod" ? nm : (x=>x); return [f(l.home), f(l.away)]; }
 function kupCard(c, bt){
