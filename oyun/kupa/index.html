@@ -144,6 +144,13 @@ select{font:500 14px var(--f-body);color:var(--ink);background:var(--bg);border:
 .champ{background:linear-gradient(160deg,#5a4300,#b8860b 60%,#f5c542);color:#1b1300;border-radius:14px;padding:18px 20px;font:700 22px var(--f-display);text-align:center}
 @media (max-width:860px){.ko{grid-template-columns:repeat(5,170px)}}
 
+.trf{font-size:.9em}
+.sr.turk:not(.me),.wr.turk:not(.me){background:rgba(227,10,23,.09)}
+.bc.turk:not(.me){border-color:rgba(227,10,23,.55)}
+.wkt{display:flex;flex-wrap:wrap;gap:4px;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--bg)}
+.wkt button{font:600 12px var(--f-num);min-width:34px;padding:4px 8px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.wkt button[aria-pressed="true"]{background:var(--c-on);border-color:var(--c-on);color:#fff}
+.wkt button.sim{border-style:dashed}
 /* ---- eleme ağacı ---- */
 .bk{overflow-x:auto;padding-bottom:8px;width:min(1560px,calc(100vw - 32px));margin-left:calc((100% - min(1560px,calc(100vw - 32px)))/2)}
 .bhd,.brow{display:grid;grid-template-columns:repeat(9,minmax(124px,1fr));column-gap:22px;min-width:1290px}
@@ -242,7 +249,8 @@ let D = null, C = null, IX = null;
 const st = {comp:"sl", team:null, start:null, ov:{}, fxmode:"me", mode:"game"};       // ov: fikstür sırası → 0 / 1 / 2 (ev / X / dep)
 const pct = p => p<=0 ? "–" : p<0.005 ? "<%1" : p>0.995 && p<1 ? ">%99" : `%${Math.round(p*100)}`;
 const esc = t => String(t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const nm = id => esc(IX[id].name);
+const isTR = id => IX[id] && IX[id].country==="TUR";
+const nm = id => esc(IX[id].name) + (isTR(id) ? ` <span class="trf" title="Türk takımı">🇹🇷</span>` : "");
 
 // ---- olasılık ----------------------------------------------------------------------------------------------------
 function poisson(l){ let L=Math.exp(-l), k=0, p=1; do{ k++; p*=Math.random(); } while(p>L); return k-1; }
@@ -414,7 +422,7 @@ const G = {played:{}, fixed:{}, md:1, hist:[], feed:[], prev:{}, ko:null, last:n
 const maxMd = () => Math.max(...C.fixtures.map(f=>f.md));
 const STAGES = [["po","Play-off"],["r16","Son 16"],["qf","Çeyrek final"],["sf","Yarı final"],["f","Final"]];
 function initGame(){
-  Object.assign(G, {played:{}, fixed:{}, hist:[], feed:[], ko:null, last:null});
+  Object.assign(G, {played:{}, fixed:{}, hist:[], feed:[], ko:null, last:null, view:null, autoView:true});
   C.fixtures.forEach((f,i)=>{ if(f.score && f.md < st.start && st.ov[i]==null) G.played[i] = f.score.slice(); });
   G.md = st.start; G.prev = rankOf(standings());
 }
@@ -450,7 +458,7 @@ function playWeek(){
   if(hi && hi.g >= 5){ const f=C.fixtures[hi.i], [x,y]=G.played[hi.i]; ev.push({e:"🔥", t:`Gol yağmuru: ${nm(f.h)} ${x}-${y} ${nm(f.a)}`, s:`${hi.g} gol`}); }
   ev.push({e:"👑", t:`Lider: ${nm(tab[0].id)}`, s:`${tab[0].P} puan, averaj ${tab[0].A-tab[0].Y>0?"+":""}${tab[0].A-tab[0].Y}`});
   G.feed = [{md:G.md, ev}, ...G.feed].slice(0,4);
-  G.last = {md:G.md, idx}; G.prev = before; G.md++;
+  G.last = {md:G.md, idx}; G.prev = before; G.md++; G.autoView = true;
   idx.forEach(i=>delete G.fixed[i]);
   renderGame();
 }
@@ -515,7 +523,7 @@ function renderGame(){
   document.getElementById("tbl-h").textContent = leagueDone() ? "Lig aşaması · final puan durumu" : `Puan durumu · ${G.md-1}. hafta sonrası`;
   document.getElementById("gtbl").innerHTML = `<div class="sr head"><span class="n">#</span><span></span><span>Takım</span><span class="n">O</span><span class="n w">G</span><span class="n w">B</span><span class="n w">M</span><span class="n w">A</span><span class="n w">Y</span><span class="n">AV</span><span class="n">P</span><span class="w">Form</span></div>` +
     tab.map((t,i)=>{ const d = (G.prev[t.id] ?? i) - i, av = t.A-t.Y;
-      return `<div class="sr ${i<8?"z1":i<24?"z2":"z3"} ${i===8||i===24?"cut":""} ${t.id===me?"me":""}"><span class="n">${i+1}</span><span class="mv ${d>0?"up":d<0?"dn":""}">${d>0?"▲"+d:d<0?"▼"+(-d):"·"}</span>
+      return `<div class="sr ${i<8?"z1":i<24?"z2":"z3"} ${i===8||i===24?"cut":""} ${t.id===me?"me":""} ${isTR(t.id)?"turk":""}"><span class="n">${i+1}</span><span class="mv ${d>0?"up":d<0?"dn":""}">${d>0?"▲"+d:d<0?"▼"+(-d):"·"}</span>
         <span class="tm">${nm(t.id)}<small>${esc(IX[t.id].country||"")}</small></span><span class="n">${t.O}</span><span class="n w">${t.G}</span><span class="n w">${t.B}</span><span class="n w">${t.M}</span>
         <span class="n w">${t.A}</span><span class="n w">${t.Y}</span><span class="n">${av>0?"+":""}${av}</span><span class="n pts">${t.P}</span><span class="w"><div class="chips">${t.form.slice(-5).map(f=>`<i class="chip ${f}">${f}</i>`).join("")}</div></span></div>`; }).join("");
   // bu haftanın maçları (skor girilebilir)
@@ -524,15 +532,23 @@ function renderGame(){
   else {
     const idx = C.fixtures.map((f,i)=>i).filter(i=>C.fixtures[i].md===G.md).sort((a,b)=>((C.fixtures[b].h===me||C.fixtures[b].a===me)-(C.fixtures[a].h===me||C.fixtures[a].a===me)));
     wk.innerHTML = `<h3>${G.md}. hafta · ${C.fixtures[idx[0]].date.split("-").reverse().slice(0,2).join(".")} · skor yaz ya da boş bırak</h3>` + idx.map(i=>{ const f = C.fixtures[i], p = probs3(...lams(f)), fx = G.fixed[i]||["",""];
-      return `<div class="wr ${f.h===me||f.a===me?"me":""}"><span class="h">${nm(f.h)}</span><span class="sc"><input inputmode="numeric" data-i="${i}" data-s="0" value="${fx[0]}" aria-label="ev golü">–<input inputmode="numeric" data-i="${i}" data-s="1" value="${fx[1]}" aria-label="deplasman golü"></span><span>${nm(f.a)}</span>
+      return `<div class="wr ${f.h===me||f.a===me?"me":""} ${isTR(f.h)||isTR(f.a)?"turk":""}"><span class="h">${nm(f.h)}</span><span class="sc"><input inputmode="numeric" data-i="${i}" data-s="0" value="${fx[0]}" aria-label="ev golü">–<input inputmode="numeric" data-i="${i}" data-s="1" value="${fx[1]}" aria-label="deplasman golü"></span><span>${nm(f.a)}</span>
         <span class="pr">%${Math.round(p[0]*100)} · %${Math.round(p[1]*100)} · %${Math.round(p[2]*100)} · beklenen gol ${xg(f)}${f.mkt?" · iddaa":""}</span></div>`; }).join("");
   }
-  // son oynanan hafta
+  // bütün haftaların sonuçları (hafta seçici): gerçek sonuçlar düz, simülasyonda oynananlar kesikli düğme
   const la = document.getElementById("glast");
-  if(G.last){ la.hidden = false;
-    la.innerHTML = `<h3>${G.last.md}. hafta sonuçları</h3>` + [...G.last.idx].sort((a,b)=>((C.fixtures[b].h===me||C.fixtures[b].a===me)-(C.fixtures[a].h===me||C.fixtures[a].a===me))).map(i=>{ const f=C.fixtures[i], [x,y]=G.played[i];
-      return `<div class="wr ${f.h===me||f.a===me?"me":""}"><span class="h ${x>y?"win":""}">${nm(f.h)}</span><span class="sc"><span class="res">${x} – ${y}</span></span><span class="${y>x?"win":""}">${nm(f.a)}</span></div>`; }).join("");
+  const mds = [...new Set(C.fixtures.filter((f,i)=>G.played[i]).map(f=>f.md))].sort((a,b)=>a-b);
+  if(mds.length){ la.hidden = false;
+    if(!mds.includes(G.view) || G.autoView) { G.view = mds[mds.length-1]; }
+    const simMd = m => m >= st.start;
+    const idx = C.fixtures.map((f,i)=>i).filter(i=>C.fixtures[i].md===G.view && G.played[i])
+      .sort((a,b)=>((C.fixtures[b].h===me||C.fixtures[b].a===me)-(C.fixtures[a].h===me||C.fixtures[a].a===me)) || (isTR(C.fixtures[b].h)||isTR(C.fixtures[b].a))-(isTR(C.fixtures[a].h)||isTR(C.fixtures[a].a)));
+    la.innerHTML = `<h3>Sonuçlar · ${G.view}. hafta ${simMd(G.view)?"(simülasyon)":"(gerçek)"}</h3>
+      <div class="wkt">${mds.map(m=>`<button type="button" data-md="${m}" class="${simMd(m)?"sim":""}" aria-pressed="${m===G.view}" title="${simMd(m)?"simülasyonda oynandı":"gerçek sonuçlar"}">${m}</button>`).join("")}</div>` +
+      idx.map(i=>{ const f=C.fixtures[i], [x,y]=G.played[i];
+        return `<div class="wr ${f.h===me||f.a===me?"me":""} ${isTR(f.h)||isTR(f.a)?"turk":""}"><span class="h ${x>y?"win":""}">${nm(f.h)}</span><span class="sc"><span class="res">${x} – ${y}</span></span><span class="${y>x?"win":""}">${nm(f.a)}</span></div>`; }).join("");
   } else la.hidden = true;
+  G.autoView = false;
   document.getElementById("gfeed").innerHTML = G.feed.length ? G.feed.flatMap(w=>w.ev.map(e=>`<div class="ev ${e.mine?"mine":""}"><span class="e">${e.e}</span><span>${e.t}<small>${w.md}. hafta · ${e.s}</small></span></div>`)).join("")
     : `<p class="note">Haftayı oynayınca burada takımının sonucu, haftanın sürprizi ve gol yağmurları çıkar.</p>`;
   // düğmeler
@@ -564,7 +580,7 @@ function renderKO(){
     const fin = !!t.w, cls = id => fin ? (t.w===id?"w":"l") : (t.force===id?"f":"");
     const sc = fin ? `<small>${t.l1?`${t.l1[1]}-${t.l1[0]}, ${t.l2[0]}-${t.l2[1]}`:`${t.l2[0]}-${t.l2[1]}`}${t.et?" uz.":""}${t.pens?` · pen. ${t.pens[0]}-${t.pens[1]}`:""}</small>`
                    : (K && K.stage===stage && !K.played ? `<small>tıkla: bu takım geçsin</small>` : "");
-    return `<div class="bc kt ${t.s===me||t.o===me?"me":""}" data-k="${stage}" data-j="${j}"><span class="t ${cls(t.s)}" data-id="${t.s}"><span>${nm(t.s)}</span>${fin?`<b>${t.agg[0]}</b>`:""}</span><span class="t ${cls(t.o)}" data-id="${t.o}"><span>${nm(t.o)}</span>${fin?`<b>${t.agg[1]}</b>`:""}</span>${sc}</div>`;
+    return `<div class="bc kt ${t.s===me||t.o===me?"me":""} ${isTR(t.s)||isTR(t.o)?"turk":""}" data-k="${stage}" data-j="${j}"><span class="t ${cls(t.s)}" data-id="${t.s}"><span>${nm(t.s)}</span>${fin?`<b>${t.agg[0]}</b>`:""}</span><span class="t ${cls(t.o)}" data-id="${t.o}"><span>${nm(t.o)}</span>${fin?`<b>${t.agg[1]}</b>`:""}</span>${sc}</div>`;
   };
   const half = h => {
     const r16 = K && K.r.r16, po = K && K.r.po, qf = K && K.r.qf, sf = K && K.r.sf;
@@ -601,6 +617,7 @@ document.addEventListener("click", e=>{
   const t = e.target.closest("#gko .t"); if(t && G.ko && !G.ko.played){ const kt = t.closest(".kt"), tie = G.ko.r[kt.dataset.k][+kt.dataset.j];
     if(kt.dataset.k===G.ko.stage){ tie.force = tie.force===t.dataset.id ? null : t.dataset.id; renderKO(); } }
 });
+document.addEventListener("click", e=>{ const b = e.target.closest("#glast .wkt button"); if(!b) return; G.view = +b.dataset.md; renderGame(); });
 document.addEventListener("change", e=>{
   const inp = e.target.closest("#gweek input"); if(!inp) return;
   const i = +inp.dataset.i, row = inp.closest(".wr").querySelectorAll("input"), v = [...row].map(x=>x.value.trim());
