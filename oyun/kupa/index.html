@@ -99,6 +99,8 @@ select{font:500 14px var(--f-body);color:var(--ink);background:var(--bg);border:
 .chips{display:flex;gap:3px}
 .chip{width:22px;height:22px;border-radius:5px;display:grid;place-items:center;font:700 11px var(--f-num);color:#fff}
 .chip.G{background:#22a35a}.chip.B{background:#8a949b}.chip.M{background:#d24b36}
+.chips{padding-bottom:4px}.chips .chip:last-child{box-shadow:0 4px 0 -1px var(--ink)}   /* son maç: altı çizili (ana sitedeki gibi) */
+.me-card .chips .chip:last-child{box-shadow:0 4px 0 -1px #fff}
 .actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .btn.big{font-size:16px;padding:12px 22px;border-radius:10px}
 .game{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px;align-items:start}
@@ -151,6 +153,12 @@ select{font:500 14px var(--f-body);color:var(--ink);background:var(--bg);border:
 .wkt button{font:600 12px var(--f-num);min-width:34px;padding:4px 8px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
 .wkt button[aria-pressed="true"]{background:var(--c-on);border-color:var(--c-on);color:#fff}
 .wkt button.sim{border-style:dashed}
+/* Seçili takımın renkleri (Türk takımları): kart, vurgulu satırlar, ağaçtaki çerçeve */
+body.tc .me-card{background:linear-gradient(160deg,var(--tm-a) 0%,var(--tm-a) 62%,var(--tm-b) 140%);box-shadow:inset 6px 0 0 var(--tm-y);color:var(--tm-t)}
+body.tc .me-card h2{color:var(--tm-t)} body.tc .me-card .big{color:var(--tm-y)}
+body.tc .sr.me,body.tc .wr.me{background:var(--tm-soft);box-shadow:inset 4px 0 0 var(--tm-y)}
+body.tc .bc.me{border-color:var(--tm-y);box-shadow:0 0 0 1px var(--tm-y),inset 3px 0 0 var(--tm-a)}
+body.tc .ev.mine{border-color:var(--tm-y)}
 /* ---- eleme ağacı ---- */
 .bk{overflow-x:auto;padding-bottom:8px;width:min(1560px,calc(100vw - 32px));margin-left:calc((100% - min(1560px,calc(100vw - 32px)))/2)}
 .bhd,.brow{display:grid;grid-template-columns:repeat(9,minmax(124px,1fr));column-gap:22px;min-width:1290px}
@@ -401,6 +409,19 @@ function renderOne(){
      <div class="brk"><h3>Play-off</h3>${R.po.map(tie).join("")}<h3>Son 16</h3>${R.r16.map(tie).join("")}<h3>Çeyrek final</h3>${R.qf.map(tie).join("")}
        <h3>Yarı final</h3>${R.sf.map(tie).join("")}<h3>Final</h3>${tie(R.fin)}<p class="note">🏆 ${nm(R.fin.w)} · Skorlar iki maçın toplamı, (p) uzatma/penaltı.</p></div>`;
 }
+// Türk takımlarının renkleri: a = ana (koyu), y = vurgu, t = karttaki yazı, soft = satır vurgusu
+const TEAM_COLORS = {
+  "Fenerbahçe": {a:"#0b1f4b", b:"#163a7a", y:"#f5c400", t:"#ffffff", soft:"rgba(245,196,0,.16)"},
+  "Galatasaray": {a:"#8e0f1b", b:"#b3122a", y:"#fdb912", t:"#ffffff", soft:"rgba(253,185,18,.16)"},
+  "Beşiktaş": {a:"#111111", b:"#3a3a3a", y:"#ffffff", t:"#ffffff", soft:"rgba(160,160,160,.18)"},
+  "Trabzonspor": {a:"#6d1130", b:"#8c1a3d", y:"#58b6e7", t:"#ffffff", soft:"rgba(88,182,231,.16)"},
+  "İstanbul Başakşehir": {a:"#13294b", b:"#1f3d6e", y:"#f36c21", t:"#ffffff", soft:"rgba(243,108,33,.16)"},
+};
+function teamTheme(){
+  const t = IX[st.team], c = t && (TEAM_COLORS[t.name] || TEAM_COLORS[Object.keys(TEAM_COLORS).find(k=>t.name.startsWith(k.split(" ").pop()))]);
+  document.body.classList.toggle("tc", !!c);
+  if(c) Object.entries(c).forEach(([k,v])=>document.body.style.setProperty(`--tm-${k}`, v));
+}
 function setComp(k){
   st.comp = k; C = D.comps.find(c=>c.key===k); IX = Object.fromEntries(C.teams.map(t=>[t.id,t]));
   document.body.dataset.c = k; st.ov = {};
@@ -521,7 +542,7 @@ function renderGame(){
       <span><div class="chips">${mt.form.slice(-5).map(f=>`<i class="chip ${f}">${f}</i>`).join("")}</div>form</span></div>`;
   // puan durumu
   document.getElementById("tbl-h").textContent = leagueDone() ? "Lig aşaması · final puan durumu" : `Puan durumu · ${G.md-1}. hafta sonrası`;
-  document.getElementById("gtbl").innerHTML = `<div class="sr head"><span class="n">#</span><span></span><span>Takım</span><span class="n">O</span><span class="n w">G</span><span class="n w">B</span><span class="n w">M</span><span class="n w">A</span><span class="n w">Y</span><span class="n">AV</span><span class="n">P</span><span class="w">Form</span></div>` +
+  document.getElementById("gtbl").innerHTML = `<div class="sr head"><span class="n">#</span><span></span><span>Takım</span><span class="n">O</span><span class="n w">G</span><span class="n w">B</span><span class="n w">M</span><span class="n w">A</span><span class="n w">Y</span><span class="n">AV</span><span class="n">P</span><span class="w" title="Soldan sağa eskiden yeniye; altı çizili kutu son maç">Form · son ▸</span></div>` +
     tab.map((t,i)=>{ const d = (G.prev[t.id] ?? i) - i, av = t.A-t.Y;
       return `<div class="sr ${i<8?"z1":i<24?"z2":"z3"} ${i===8||i===24?"cut":""} ${t.id===me?"me":""} ${isTR(t.id)?"turk":""}"><span class="n">${i+1}</span><span class="mv ${d>0?"up":d<0?"dn":""}">${d>0?"▲"+d:d<0?"▼"+(-d):"·"}</span>
         <span class="tm">${nm(t.id)}<small>${esc(IX[t.id].country||"")}</small></span><span class="n">${t.O}</span><span class="n w">${t.G}</span><span class="n w">${t.B}</span><span class="n w">${t.M}</span>
@@ -624,6 +645,7 @@ document.addEventListener("change", e=>{
   if(v[0]!=="" && v[1]!=="" && !isNaN(+v[0]) && !isNaN(+v[1])) G.fixed[i] = [Math.max(0,Math.min(20,+v[0]|0)), Math.max(0,Math.min(20,+v[1]|0))]; else delete G.fixed[i];
 });
 function refresh(){
+  teamTheme();
   const game = st.mode !== "prob";
   document.getElementById("m-game").hidden = !game; document.getElementById("m-prob").hidden = game;
   document.getElementById("run").hidden = game; document.getElementById("reset").hidden = game;
