@@ -438,6 +438,18 @@ details.lcup[open] .more::after{content:" ▴"} details.lcup:not([open]) .more::
 .cb.c-seriea{background:#0f766e;color:#fff}.cb.c-ligue1{background:#1e40af;color:#fff}.cb.c-ch{background:#475569;color:#fff}
 #kup-lig{margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
 #lg-list .sum .pk small{display:block;font-weight:500;font-size:12px;color:rgba(255,255,255,.8)}
+.kpools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpools>div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:grid;gap:2px}
+.kpools small{color:var(--muted);font-size:12px}.kpools b{font-family:var(--f-num);font-weight:500;font-size:20px}
+.kpools span{font-size:12.5px;color:var(--muted)}
+@media (max-width:560px){.kpools{grid-template-columns:1fr}}
+.mgrp .lrow .b small{white-space:normal}
+.kfilt{margin:2px 0 12px}
+#kup-sec [hidden]{display:none!important}
+.kfilt button small{font-family:var(--f-num);opacity:.75;margin-left:4px}
+.kfilt button i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px}
+.kgrp-h{display:flex;align-items:center;gap:8px;margin:14px 0 6px;font:700 14px var(--f-body)}
+.kgrp-h i{width:10px;height:10px;border-radius:3px;display:inline-block}
 .lkrow{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(4,minmax(52px,.5fr)) minmax(70px,.6fr) minmax(70px,.6fr);gap:8px;align-items:center;padding:8px 14px;border-top:1px solid var(--line);font-size:13px}
 .lkrow:first-child{border-top:0}
 .lkrow.head{font-family:var(--f-num);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
@@ -577,6 +589,7 @@ details.more>summary:focus-visible{outline:2px solid var(--model);outline-offset
 
   <section class="week" data-v="kuponlar" aria-labelledby="kup-h" id="kup-sec">
     <h2 class="sec" id="kup-h">Öneri kuponları</h2>
+    <div class="seg kfilt" id="kup-filt" role="group" aria-label="Lig seçimi"></div>
     <p class="lede" id="kup-lede"></p>
     <div class="kact" id="kup-active"></div>
     <div id="kup-past"></div>
@@ -673,7 +686,8 @@ details.more>summary:focus-visible{outline:2px solid var(--model);outline-offset
       <p class="sub" id="lk-rule"></p>
       <div class="etable" id="lk-sum"></div>
       <p class="sub" id="lk-note"></p>
-      <div class="dlist" id="lk-list"></div>
+      <div class="dfilt" id="lk-filt"></div>
+      <div class="defter" id="lk-list"></div>
     </div>
     <h3 id="defter-h">Bahis defteri: hangi maça ne oynandı</h3>
     <p class="sub" id="defter-note"></p>
@@ -1007,26 +1021,86 @@ function renderLeagues(D){
 
 // Avrupa ligleri kasası (ligler.py → kasa_ligler.json): lig lig tekil bahis, modelin kendi tahmini (B kuralı)
 const LG_NAMES = {pl:"Premier Lig", laliga:"La Liga", bl:"Bundesliga", seriea:"Serie A", ligue1:"Ligue 1", ch:"Championship"};
-const LG_COL = {pl:"#6d28d9", laliga:"#b45309", bl:"#c8102e", seriea:"#0f766e", ligue1:"#1e40af", ch:"#475569"};
-function renderLigKupon(K){
+const LG_COL = {pl:"#6d28d9", laliga:"#b45309", bl:"#c8102e", seriea:"#0f766e", ligue1:"#1e40af", ch:"#475569", karma:"#8a949b"};
+let lkConf = "all";
+// Lig satırı = o ligin tekil bahisleri + o ligin kupon seti; Karma = birden çok ligi karıştıran kuponlar. Hata sütunu yalnız tekil.
+function ligSummary(K){
+  const S = {}; [...Object.keys(LG_NAMES), "karma", "total"].forEach(k=>S[k] = {n:0, won:0, staked:0, profit:0});
+  const add = (k, stake, pl, won) => [k, "total"].forEach(z=>{ const x = S[z]; if(!x) return; x.n++; x.staked += stake; x.profit += pl; if(won) x.won++; });
+  (K.bets||[]).forEach(b=>{ if(!b.result) return; add(b.league, 100, b.profit, b.hit); if(b.goal && b.goal.profit!=null) add(b.league, 100, b.goal.profit, b.goal.won); });
+  (K.kuponlar||[]).forEach(c=>{ if(c.status!=="Bekliyor") add(c.group||"karma", c.stake, c.profit, c.status==="Kazandı"); });
+  Object.entries(S).forEach(([k,x])=>{ x.roi = x.staked ? x.profit/x.staked : null; const v = (K.summary||{})[k]; if(v){ x.ll_model = v.ll_model; x.ll_market = v.ll_market; } });
+  return S;
+}
+// Kuponlar sekmesi lig seçici: Hepsi / Türkiye (Süper Lig + 1. Lig + kupalar) / her Avrupa ligi / Karma
+let kupF = "all";
+function renderKupFilt(){
+  const tr = ((typeof kasaData!=="undefined" && kasaData && kasaData.kuponlar) || []), av = (window.__ligK && window.__ligK.kuponlar) || [];
+  const pend = cs => cs.filter(c=>c.status==="Bekliyor").length;
+  const opts = [["all","Hepsi", pend(tr)+pend(av), null], ["tr","🇹🇷 Türkiye", pend(tr), null],
+    ...[...Object.keys(LG_NAMES), "karma"].map(g=>[g, g==="karma"?"Karma":LG_NAMES[g], pend(av.filter(c=>(c.group||"karma")===g)), LG_COL[g]])]
+    .filter(([v,,n])=>v==="all"||v==="tr"||n>0||av.some(c=>(c.group||"karma")===v));
+  const el = document.getElementById("kup-filt");
+  el.innerHTML = opts.map(([v,l,n,col])=>`<button type="button" data-f="${v}" aria-pressed="${kupF===v}">${col?`<i style="background:${col}"></i>`:""}${l}${n?`<small>${n}</small>`:""}</button>`).join("");
+  el.onclick = e=>{ const b = e.target.closest("button[data-f]"); if(!b) return; kupF = b.dataset.f; applyKupFilt(); };
+  applyKupFilt(true);
+}
+function applyKupFilt(quiet){
+  const showTR = kupF==="all" || kupF==="tr", showAV = kupF!=="tr";
+  ["kup-lede","kup-active","kup-past"].forEach(id=>{ const e = document.getElementById(id); if(e) e.hidden = !showTR; });
+  const lig = document.getElementById("kup-lig");
+  if(window.__ligK && (window.__ligK.kuponlar||[]).length){ lig.hidden = !showAV; if(!quiet) renderLigKupon(window.__ligK, true); }
+  document.querySelectorAll("#kup-filt button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.f===kupF));
+}
+function renderLigKupon(K, noFilt){
   const ks = (K && K.kuponlar) || [], box = document.getElementById("kup-lig");
-  box.hidden = !ks.length; if(!ks.length) return;
-  document.getElementById("kup-lig-lede").textContent = "Aynı üç tür, bu kez Premier Lig, La Liga, Bundesliga, Serie A, Ligue 1 ve Championship'in karmasından (en fazla 3 gün, her maçtan bir seçim). Olasılık: oranlarla harmanlanmış model ile piyasanın ortalaması. Ayrı bir kasa; üstteki kuponlarla karışmaz.";
+  box.hidden = !ks.length; if(!noFilt) setTimeout(renderKupFilt, 0); if(!ks.length) return;
+  document.getElementById("kup-lig-lede").textContent = "Aynı üç tür, Premier Lig, La Liga, Bundesliga, Serie A, Ligue 1 ve Championship için. Önümüzdeki 3 günde oranı açık en az 6 maçı olan lig kendi üç kuponunu alır; maçı az olan ligler birleşip “Karma” setini oluşturur (her maçtan bir seçim). Olasılık: oranlarla harmanlanmış model ile piyasanın ortalaması. Ayrı bir kasa; üstteki kuponlarla karışmaz.";
   const yday = new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul"}).format(new Date(Date.now()-864e5));
   const byPlan = (x,y)=>PLAN_ORDER.indexOf(x.plan)-PLAN_ORDER.indexOf(y.plan) || x.created.localeCompare(y.created);
   const pend = ks.filter(c=>c.status==="Bekliyor").sort(byPlan), fresh = ks.filter(c=>c.status!=="Bekliyor" && c.legs.some(l=>l.date>=yday)).sort(byPlan);
-  const grp = (h, cs) => cs.length ? `<h3 class="kpast-h kgrp">${h} <small>${cs.length} kupon</small></h3><div class="kups">${cs.map(c=>kupCard(c, null)).join("")}</div>` : "";
+  const vis = cs => cs.filter(c=>kupF==="all"||kupF==="tr"||(c.group||"karma")===kupF);
+  const grp = (h, cs) => vis(cs).length ? `<h3 class="kpast-h kgrp">${h} <small>${vis(cs).length} kupon</small></h3>${
+      [...Object.keys(LG_NAMES), "karma"].filter(g=>kupF==="all"||kupF===g).map(g=>{ const xs = cs.filter(c=>(c.group||"karma")===g); return xs.length ?
+        `<div class="kgrp-h"><i style="background:${LG_COL[g]}"></i>${g==="karma"?"Karma (birden çok lig)":LG_NAMES[g]}</div><div class="kups">${xs.map(c=>kupCard(c, null)).join("")}</div>` : ""; }).join("")}` : "";
   document.getElementById("kup-lig-active").innerHTML = grp("Bekleyen kuponlar", pend) + grp("Son sonuçlananlar", fresh);
   const done = ks.filter(c=>c.status!=="Bekliyor"), pr = done.reduce((a,c)=>a+c.profit,0);
   document.getElementById("kup-lig-sum").innerHTML = done.length ? `<p class="sub">Şimdiye kadar ${done.length} kupon sonuçlandı, ${done.filter(c=>c.status==="Kazandı").length} tanesi tuttu · net ${plTxt(pr)}</p>` : "";
 }
+function lgDisp(key, n){                        // football-data adı → sitedeki ad (ligler.json'daki API adları)
+  const L = window.__lig && window.__lig.leagues.find(l=>l.key===key);
+  return (L && L.names && L.names[n]) || n;
+}
+function ligRows(K){
+  const rows = [];
+  (K.bets||[]).forEach(b=>{
+    const comp = LG_NAMES[b.league], h = lgDisp(b.league, b.home), a = lgDisp(b.league, b.away);
+    const base = {date:b.date, time:b.time||"", comp, match:`${h} – ${a}`, score:b.result};
+    const sel = b.pick==="1" ? `${h} kazanır` : b.pick==="X" ? "Beraberlik" : `${a} kazanır`;
+    rows.push({...base, type:"ms", bet:`Maç sonucu: ${sel}`, odds:b.odds, p:b.p, stake:100,
+      pl:b.result==null?null:b.profit, st:b.result==null?"wait":b.hit?"win":"loss"});
+    if(b.goal) rows.push({...base, type:"gol", bet:`2,5 gol ${b.goal.selection}`, odds:b.goal.odds, p:b.goal.p, stake:100,
+      pl:b.goal.profit, st:b.goal.won==null?"wait":b.goal.won?"win":"loss"});
+  });
+  (K.kuponlar||[]).forEach(c=>{
+    const legs = c.legs.map(l=>dLeg(l, [])).sort((x,y)=>(x.date+(x.time||"")).localeCompare(y.date+(y.time||"")));
+    const last = legs[legs.length-1] || {};
+    const g = c.group || "karma", gl = g==="karma" ? "Karma" : (COMP_AB[LG_NAMES[g]] || g);    // hangi kupon seti: PL / LL / … / Karma
+    rows.push({date:last.date||"", time:last.time||"", comp:"Kupon", match:`${gl} ${c.name}`, type:"kupon", legs,
+      bet:`${legs.length} maçlık kupon`, odds:c.odds, p:c.p, stake:c.stake,
+      pl:c.status==="Bekliyor"?null:c.profit, st:c.status==="Bekliyor"?"wait":c.status==="Kazandı"?"win":"loss",
+      score:legs.filter(l=>l.won!=null).length ? `${legs.filter(l=>l.won).length}/${legs.length}` : null});
+  });
+  return rows;
+}
 function renderLigKasa(K){
+  window.__ligK = K;
   renderLigKupon(K);
   const box = document.getElementById("lk-sec");
   if(!K || !K.bets || !K.bets.length){ box.hidden = true; return; }
   box.hidden = false;
   document.getElementById("lk-rule").textContent = K.rule;
-  const S = K.summary, ll = (a,b) => a==null ? "–" : `${num(a,3)} / ${num(b,3)}`;
+  const S = ligSummary(K), ll = (a,b) => a==null ? "–" : `${num(a,3)} / ${num(b,3)}`;
   const row = (k, lab, cls="") => { const x = S[k]; if(!x) return "";
     return `<div class="lkrow ${cls}"><span>${k==="total"?"":`<i style="background:${LG_COL[k]}"></i>`}${lab}</span><span class="n">${x.n}</span><span class="n hs">${x.won}</span>
       <span class="n">${x.n?plTxt(x.profit):"–"}</span><span class="n">${x.roi!=null?`${x.roi>=0?"+":"−"}%${Math.abs(Math.round(x.roi*100))}`:"–"}</span>
@@ -1034,18 +1108,19 @@ function renderLigKasa(K){
       <span class="n hs">${x.ll_model==null?"–":x.ll_model<x.ll_market?"model":"piyasa"}</span></div>`; };
   document.getElementById("lk-sum").innerHTML =
     `<div class="lkrow head"><span>Lig</span><span class="n">Bahis</span><span class="n hs">Tuttu</span><span class="n">Net</span><span class="n">Getiri</span><span class="n hs">Hata: model / piyasa</span><span class="n hs">Daha isabetli</span></div>` +
-    Object.keys(LG_NAMES).map(k=>row(k, LG_NAMES[k])).join("") + row("total", "Toplam", "tot");
+    Object.keys(LG_NAMES).map(k=>row(k, LG_NAMES[k])).join("") + row("karma", "Karma (birden çok lig)") + row("total", "Toplam", "tot");
   const open = K.bets.filter(b=>!b.result).length, done = K.bets.filter(b=>b.result).length;
   document.getElementById("lk-note").textContent = `${done} maç sonuçlandı, ${open} maçın bahsi bekliyor. "Hata" sütunu modelin ve piyasanın maç sonucu olasılıklarını gerçekleşen sonuçla karşılaştırır (log loss, düşük olan daha isabetli); az maçla şans payı büyüktür.`;
-  const bs = [...K.bets].sort((a,b)=>(b.date+(b.time||"")).localeCompare(a.date+(a.time||""))).slice(0, 30);
-  document.getElementById("lk-list").innerHTML = bs.map(b=>{
-    const sel = b.pick==="1" ? `${b.home} kazanır` : b.pick==="X" ? "Beraberlik" : `${b.away} kazanır`;
-    const mk = b.market[{"1":"home","X":"draw","2":"away"}[b.pick]];
-    const res = b.result ? `<b>${b.result}</b> ${plTxt(b.profit + (b.goal&&b.goal.profit||0))}` : `<span class="sub">${b.time||""}</span>`;
-    return `<div class="lkb"><span style="color:${LG_COL[b.league]};font-weight:700;font-size:12px">${LG_NAMES[b.league]}</span>
-      <span>${b.home} – ${b.away}: <b>${sel}</b> @ ${num(b.odds)}${b.goal?` · 2,5 ${b.goal.selection} @ ${num(b.goal.odds)}`:""}</span><span>${res}</span>
-      <small>${fmtDay(b.date)} · model %${pct(b.p)}, piyasa %${pct(mk)}</small></div>`;
-  }).join("");
+  // Bahis defteri (Süper Lig defteriyle aynı görünüm): gün gün tekil bahisler + kuponlar; kupona tıklayınca maçları ✓/✗.
+  // Aynı maç birden fazla kupondaysa her kuponun o maçtaki seçimi ayrı ayrı görünür.
+  const lf = document.getElementById("lk-filt");
+  lf.innerHTML = `<div class="seg" role="group">${[["all","Bütün tekil bahisler"],["60","Yalnız %60+ emin"]].map(([v,l])=>`<button type="button" data-v="${v}" aria-pressed="${lkConf===v}">${l}</button>`).join("")}</div>`;
+  lf.onclick = e=>{ const b = e.target.closest("button[data-v]"); if(!b) return; lkConf = b.dataset.v; renderLigKasa(window.__ligK); };
+  const rows = ligRows(K).filter(x=>lkConf==="all" || x.type==="kupon" || x.p>=0.6), days = dayList(rows).slice(0, 14);
+  const q60 = dSum(rows.filter(x=>x.type!=="kupon"));
+  document.getElementById("lk-list").innerHTML = (lkConf==="60" ? `<p class="sub">Yalnız modelin %60 ve üstü emin olduğu tekil bahisler: ${q60.d} sonuçlanan, ${q60.w} tuttu, net ${plTxt(q60.pr)}. (Kural her maça oynamak; bu, seçici oynasaydık ne olurdu sorusunun cevabı.)</p>` : "") +
+    days.map(d=>dayBlock(d, rows)).join("");
+  if(typeof kasaData !== "undefined" && kasaData){ renderKdash(kasaData); renderKbar(kasaData); }   // toplam kasa Avrupa ligleriyle
 }
 
 function renderSeason(S){
@@ -1195,8 +1270,12 @@ function renderKasa(k){
 const esc = t => String(t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const signTl = v => `${v>0?"+":""}${tl(v)}`;
 const roiTxt = (pr, st) => st ? `${pr>=0?"+":"−"}%${Math.abs(Math.round(pr/st*100))}` : "–";
+// Türk kasası (betRows) + Avrupa ligleri kasası (ligRows, kasa_ligler.json yüklendiyse) tek listede; pool: "tr" / "av"
+function allRows(k){
+  return [...betRows(k).map(x=>({...x, pool:"tr"})), ...(window.__ligK ? ligRows(window.__ligK).map(x=>({...x, pool:"av"})) : [])];
+}
 function renderKdash(k){
-  const all = betRows(k), done = all.filter(x=>x.st!=="wait").sort((x,y)=>(x.date+x.time).localeCompare(y.date+y.time));
+  const all = allRows(k), done = all.filter(x=>x.st!=="wait").sort((x,y)=>(x.date+x.time).localeCompare(y.date+y.time));
   const el = document.getElementById("kdash");
   if(!done.length){ el.innerHTML = ""; return; }
   const sum = rs => { const d = rs.filter(x=>x.st!=="wait"), w = d.filter(x=>x.st==="win").length, st = d.reduce((a,x)=>a+x.stake,0), pr = d.reduce((a,x)=>a+x.pl,0);
@@ -1204,9 +1283,11 @@ function renderKdash(k){
   const T = sum(all), last10 = done.slice(-10);
   // 1) toplam
   const hero = `<div class="khero ${T.pr<0?"neg":""}">
-    <div><small>Toplam kâr/zarar · tekli bahisler + öneri kuponları, her biri 100 TL</small><div class="big">${signTl(T.pr)}</div></div>
+    <div><small>Toplam kâr/zarar · Türk ligleri + Avrupa ligleri · tekli bahisler + öneri kuponları, her biri 100 TL</small><div class="big">${signTl(T.pr)}</div></div>
     <div class="kform"><small>Son ${last10.length} bahis</small><div>${last10.map(x=>`<i class="${x.st}" title="${esc(x.match)}: ${x.st==="win"?"tuttu":"tutmadı"}"></i>`).join("")}</div></div>
     <div class="sub2"><span><b>${T.n}</b> sonuçlanan bahis</span><span>Tutan <b>${T.w}</b> · tutmayan <b>${T.l}</b></span><span>Yatırılan <b>${tl(T.st)}</b></span><span>Getiri <b>${roiTxt(T.pr,T.st)}</b></span>${T.wait?`<span>Bekleyen <b>${T.wait}</b></span>`:""}</div></div>`;
+  const pool = (nm_, ic, rs) => { const q = sum(rs); return `<div><small>${ic} ${nm_}</small><b class="${q.pr>0?"pos":q.pr<0?"neg":""}">${q.n?signTl(q.pr):"–"}</b><span>${q.n} bahis · tutan ${q.w}${q.n?` · getiri ${roiTxt(q.pr,q.st)}`:""}${q.wait?` · bekleyen ${q.wait}`:""}</span></div>`; };
+  const pools = `<div class="kpools">${pool("Türk ligleri + Avrupa kupaları", "🇹🇷", all.filter(x=>x.pool==="tr"))}${pool("Avrupa ligleri (6 lig)", "🇪🇺", all.filter(x=>x.pool==="av"))}</div>`;
   // 2) birikimli grafik (gün gün)
   const days = [...new Set(done.map(x=>x.date))].sort(); let run = 0;
   const pts = days.map(d=>{ const ds = done.filter(x=>x.date===d), pl = ds.reduce((a,x)=>a+x.pl,0); run += pl; return {d, pl, run, n:ds.length, w:ds.filter(x=>x.st==="win").length}; });
@@ -1236,7 +1317,7 @@ function renderKdash(k){
     return `<div class="kmc ${cls}"><header><b>${title}</b>${q.n?plTxt(q.pr):`<span class="pl wait">–</span>`}</header>
       <div class="hb" role="img" aria-label="${q.w} tuttu, ${q.l} tutmadı">${q.n?`<i style="flex:${q.w}"></i><i class="l" style="flex:${q.l}"></i>`:""}</div>
       <dl><dt>Tuttu</dt><dd>${q.w} / ${q.n}${q.n?` · %${Math.round(100*q.w/q.n)}`:""}</dd><dt>Yatırılan</dt><dd>${tl(q.st)}</dd><dt>Getiri</dt><dd>${roiTxt(q.pr,q.st)}</dd><dt>Ortalama oran</dt><dd>${q.n?num(q.odds):"–"}</dd>${q.wait?`<dt>Bekleyen</dt><dd>${q.wait}</dd>`:""}</dl>${extra}</div>`; };
-  const ks = [...(k.suggestions||[]).map(c=>({...c, plan:c.plan||"eski", name:c.kind})), ...(k.kuponlar||[])];
+  const ks = [...(k.suggestions||[]).map(c=>({...c, plan:c.plan||"eski", name:c.kind})), ...(k.kuponlar||[]), ...((window.__ligK&&window.__ligK.kuponlar)||[])];
   const plans = [["ihtimal","En yüksek ihtimal"],["surpriz","Sürpriz"],["kazanc","En yüksek kazanç"],["eski","Haftalık öneri (eski)"]];
   const sub = `<div class="sub3">${plans.map(([pl,nmL])=>{ const cs = ks.filter(c=>c.plan===pl && c.status!=="Bekliyor"); if(!cs.length) return "";
       const pr = cs.reduce((a,c)=>a+c.profit,0); return `<div><i class="${pl}"></i><span>${nmL}</span><span class="n">${cs.filter(c=>c.status==="Kazandı").length}/${cs.length}</span>${plTxt(pr)}</div>`; }).join("")}</div>`;
@@ -1250,7 +1331,7 @@ function renderKdash(k){
     <div><small>En kötü gün</small><b>${fmtDay(wd.d)}</b><span>${plTxt(wd.pl)} <small>· ${wd.w}/${wd.n} tuttu</small></span></div>
     <div><small>En uzun tutma serisi</small><b>${bestSr} bahis üst üste</b><span><small>şu anki seri: ${sr}</small></span></div></div>`;
   const note = `<p class="knote">${T.n} bahis, şans payının çok büyük olduğu küçük bir örnek. Geçmiş testlerde iddaa'nın ~%16 kâr payı yüzünden aynı kurallar uzun vadede zarar ettiriyor (tekli bahislerde yaklaşık −%8, kuponlarda −%19 ile −%35 arası). Bu tablo modelin şansını değil, dürüst kaydını gösterir.</p>`;
-  el.innerHTML = hero + chart + cards + hl + note;
+  el.innerHTML = hero + pools + chart + cards + hl + note;
   // grafik üzerinde gezinme: en yakın gün
   const svg = el.querySelector(".kchart svg"), tip = document.getElementById("kc-tip"), xl = document.getElementById("kc-x");
   const show = ev => {
@@ -1265,7 +1346,7 @@ function renderKdash(k){
   svg.addEventListener("pointermove", show); svg.addEventListener("pointerdown", show); svg.addEventListener("pointerleave", hide);
 }
 // ---- Bahis defteri: her tekil bahis (Süper Lig MS + 2,5 gol) ve her kupon, gün gün, tuttu / tutmadı ----------------
-let dFilt = {st:"all", type:"all"}, dLimit = 40;
+let dFilt = {st:"all", type:"all", conf:"all"}, dLimit = 40;
 function dLeg(l, preds){
   if(l.tpl){ const [h,a] = kLegName(l); return {comp:l.comp, h, a, txt:l.tpl.split("§1").join(h).split("§2").join(a), score:l.score?l.score.join("-"):null, won:l.won, odds:l.odds, p:l.p, time:l.time, date:l.date}; }
   const [h,a] = l.label.split(" – "), pr = preds.find(r=>r.label===l.label && r.date===l.date);
@@ -1305,6 +1386,34 @@ function lRow(x){
   }).join("");
   return `<details class="lcup"><summary>${head}</summary><div class="legs2">${legs}</div></details>`;
 }
+// Maç maç: bir günün her maçı tek satır; açınca o maçtaki tekil bahisler + maçın girdiği her kuponun seçimi (✓/✗)
+function mGroups(d, rows){
+  const G = new Map(), add = (h,a,comp,time,score)=>{ const k = h+"|"+a;
+    if(!G.has(k)) G.set(k, {h, a, comp, time:time||"", score:score||null, bets:[], legs:[]});
+    const g = G.get(k); if(!g.score && score) g.score = score; if(!g.time && time) g.time = time; return g; };
+  rows.filter(x=>x.type!=="kupon" && x.date===d).forEach(x=>{ const [h,a] = x.match.split(" – "); add(h, a, x.comp, x.time, x.score).bets.push(x); });
+  rows.filter(x=>x.type==="kupon").forEach(c=>c.legs.forEach(l=>{ if(l.date===d) add(l.h, l.a, l.comp, l.time, l.score).legs.push({c, l}); }));
+  return [...G.values()].sort((x,y)=>(x.time||"").localeCompare(y.time||""));
+}
+function mRow(g){
+  const set = g.bets.filter(x=>x.st!=="wait"), pl = set.reduce((a,x)=>a+x.pl,0), mk = s => s==="win"?"✓":s==="loss"?"✗":"·";
+  const tags = [...g.bets.map(x=>`${x.type==="ms"?"MS":"2,5"} ${mk(x.st)}`), ...g.legs.map(({c,l})=>`${c.match.replace("En yüksek ","")} ${l.won===true?"✓":l.won===false?"✗":"·"}`)].join(" · ");
+  const chip = `<span class="cb ${COMP_CLS[g.comp]||""}" title="${g.comp}">${COMP_AB[g.comp]||g.comp}</span>`;
+  const st = !set.length ? "wait" : set.every(x=>x.st==="win") ? "win" : set.every(x=>x.st==="loss") ? "loss" : "";
+  const head = `<div class="lrow mrow ${st}"><span class="t">${g.time}</span><span class="m">${chip}${g.h} – ${g.a}</span>
+    <span class="b">${g.bets.length?`${g.bets.length} bahis`:""}${g.bets.length&&g.legs.length?" + ":""}${g.legs.length?`${g.legs.length} kupon seçimi`:""} <span class="more">ayrıntı</span><small>${tags}</small></span>
+    <span class="o"></span><span class="r">${g.score||"–"}</span><span class="p" title="tekil bahislerin neti">${set.length?plTxt(pl):"–"}</span></div>`;
+  const legs = g.legs.map(({c,l})=>{ const rs = l.won===true?`<span class="rs ok">${l.score||""} ✓</span>`:l.won===false?`<span class="rs no">${l.score||""} ✗</span>`:`<span class="rs">bekliyor</span>`;
+    return `<div class="kleg"><span><span class="cb c-kup">KUPON</span>${c.match}: <b>${l.txt}</b></span>${rs}<small>oran ${num(l.odds)}${l.p!=null?` · olasılık %${pct(l.p)}`:""} · kupon ${c.st==="wait"?"bekliyor":c.st==="win"?"tuttu ✓":"yattı ✗"} (${c.legs.length} maç, toplam oran ${num(c.odds)})</small></div>`; }).join("");
+  return `<details class="lcup mgrp"><summary>${head}</summary><div class="legs2">${g.bets.map(lRow).join("")}${legs}</div></details>`;
+}
+function dayList(rows){                         // günler: satırların tarihleri + kupon maçlarının tarihleri (yeni → eski)
+  return [...new Set([...rows.map(x=>x.date), ...rows.filter(x=>x.type==="kupon").flatMap(x=>x.legs.map(l=>l.date))])].filter(Boolean).sort().reverse();
+}
+function dayBlock(d, rows){
+  const ds = rows.filter(x=>x.date===d), q = dSum(ds), cups = ds.filter(x=>x.type==="kupon");
+  return `<div class="dday"><h4><span>${d?fmtDay(d):"Tarihsiz"}</span><span>${q.n} bahis${q.d?` · ${q.w} tuttu, ${q.l} tutmadı · net ${plTxt(q.pr)}`:""}</span></h4><div class="dlist">${mGroups(d, rows).map(mRow).join("")}${cups.map(lRow).join("")}</div></div>`;
+}
 function dSum(rs){
   const d = rs.filter(x=>x.st!=="wait"), w = d.filter(x=>x.st==="win").length, pr = d.reduce((a,x)=>a+x.pl,0), st = d.reduce((a,x)=>a+x.stake,0);
   return {n:rs.length, d:d.length, w, l:d.length-w, wait:rs.length-d.length, pr, st};
@@ -1321,19 +1430,18 @@ function renderDefter(k){
   const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v,l])=>`<button type="button" data-k="${key}" data-v="${v}" aria-pressed="${dFilt[key]===v}">${l}</button>`).join("")}</div>`;
   const fl = document.getElementById("defter-filt");
   fl.innerHTML = seg("st", [["all","Tümü"],["win","Tutan"],["loss","Tutmayan"],["wait","Bekleyen"]])
-    + seg("type", [["all","Hepsi"],["ms",`Maç sonucu (${by("ms")})`],["gol",`2,5 gol (${by("gol")})`],["kupon",`Kupon (${by("kupon")})`]]);
+    + seg("type", [["all","Hepsi"],["ms",`Maç sonucu (${by("ms")})`],["gol",`2,5 gol (${by("gol")})`],["kupon",`Kupon (${by("kupon")})`]])
+    + seg("conf", [["all","Bütün tekil bahisler"],["60","Yalnız %60+ emin"]]);
   fl.onclick = e=>{ const b = e.target.closest("button[data-k]"); if(!b) return; dFilt[b.dataset.k] = b.dataset.v; dLimit = 40; renderDefter(kasaData); };
-  const rs = all.filter(x=>(dFilt.st==="all"||x.st===dFilt.st) && (dFilt.type==="all"||x.type===dFilt.type))
+  const rs = all.filter(x=>(dFilt.st==="all"||x.st===dFilt.st) && (dFilt.type==="all"||x.type===dFilt.type) && (dFilt.conf==="all"||x.type==="kupon"||x.p>=0.6))
     .sort((x,y)=>(y.date+y.time).localeCompare(x.date+x.time));
   const s = dSum(rs);
   document.getElementById("defter-sum").innerHTML = rs.length
     ? `<span><b>${s.n}</b> bahis</span><span>Tutan <b>${s.w}</b></span><span>Tutmayan <b>${s.l}</b></span>${s.wait?`<span>Bekleyen <b>${s.wait}</b></span>`:""}<span>Sonuçlanan yatırım <b>${tl(s.st)}</b></span><span>Net ${plTxt(s.d?s.pr:null)}</span>${s.st?`<span>Getiri <b>${s.pr>=0?"+":"−"}%${Math.abs(Math.round(s.pr/s.st*100))}</b></span>`:""}`
     : "";
-  const shown = rs.slice(0, dLimit), days = [...new Set(shown.map(x=>x.date))];
-  document.getElementById("defter").innerHTML = rs.length ? days.map((d,i)=>{
-    const ds = shown.filter(x=>x.date===d).sort((x,y)=>x.time.localeCompare(y.time)||(x.type==="kupon")-(y.type==="kupon")), q = dSum(ds);
-    return `${d?switchesBefore(i?days[i-1]:null, d):""}<div class="dday"><h4><span>${d?fmtDay(d):"Tarihsiz"}</span><span>${q.n} bahis${q.d?` · ${q.w} tuttu, ${q.l} tutmadı · net ${plTxt(q.pr)}`:""}</span></h4><div class="dlist">${ds.map(lRow).join("")}</div></div>`;
-  }).join("") + (rs.length>dLimit?`<button type="button" class="dmore" id="dmore">Daha eski bahisler (${rs.length-dLimit})</button>`:"")
+  const shown = rs.slice(0, dLimit), days = dayList(shown);
+  document.getElementById("defter").innerHTML = rs.length ? days.map((d,i)=>
+    `${d?switchesBefore(i?days[i-1]:null, d):""}${dayBlock(d, shown)}`).join("") + (rs.length>dLimit?`<button type="button" class="dmore" id="dmore">Daha eski bahisler (${rs.length-dLimit})</button>`:"")
     : `<p class="sub">Bu filtrede bahis yok.</p>`;
   const m = document.getElementById("dmore"); if(m) m.onclick = ()=>{ dLimit += 60; renderDefter(kasaData); };
 }
@@ -1361,10 +1469,9 @@ let kbarShown = false, kbarObs = null;
 function renderKbar(k){
   const el = document.getElementById("kbar");
   const preds = [...(k.predictions||[])].sort((a,b)=>(a.date+(a.time||"")).localeCompare(b.date+(b.time||"")));
-  let run = 0; const pts = [0];
-  preds.forEach(r=>{ const v=(r.flat_ms||0)+((r.flat_goal&&r.flat_goal.profit)||0); if(r.flat_ms!=null||(r.flat_goal&&r.flat_goal.profit!=null)){ run+=v; pts.push(run); } });
-  const sug = [...(k.suggestions||[]), ...(k.kuponlar||[])], sd = sug.filter(x=>x.status!=="Bekliyor");
-  run += sd.reduce((a,x)=>a+x.profit,0);
+  let run = 0; const pts = [0];                               // Türk + Avrupa ligleri, sonuçlanan bütün bahisler, gün sırasıyla
+  allRows(k).filter(x=>x.st!=="wait").sort((a,b)=>(a.date+(a.time||"")).localeCompare(b.date+(b.time||""))).forEach(x=>{ run += x.pl; pts.push(run); });
+  const sug = [...(k.suggestions||[]), ...(k.kuponlar||[]), ...((window.__ligK&&window.__ligK.kuponlar)||[])], sd = sug.filter(x=>x.status!=="Bekliyor");
   const cur = k.current_week, wk = preds.filter(r=>r.round===`${cur}. hafta` && r.result!=null);
   const pends = sug.filter(x=>x.status==="Bekliyor"), pend = pends[0];
   const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,"0")}-${String(now.getDate()).padStart(2,"0")}`;
@@ -1628,6 +1735,7 @@ function renderKuponlar(k){
     `<p class="sub">Şu an önümüzdeki 3 günde oranı açılmış maç yok; bülten açılınca kuponlar burada.</p>`;
   renderKupPast(ks);
   setTimeout(applyLive, 0);
+  setTimeout(renderKupFilt, 0);
 }
 
 // Sitede: predictions.json ve kasa.json aynı klasörde durur ve her hafta yenilenir. Okunamazsa gömülü veri gösterilir.

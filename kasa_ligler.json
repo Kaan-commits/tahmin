@@ -669,7 +669,8 @@
      "p_market": 0.6658,
      "won": null
     }
-   ]
+   ],
+   "group": "karma"
   },
   {
    "id": "lig-kazanc-202612011229",
@@ -760,7 +761,8 @@
      "p_market": 0.6852,
      "won": null
     }
-   ]
+   ],
+   "group": "karma"
   },
   {
    "id": "lig-surpriz-202612011229",
@@ -827,7 +829,260 @@
      "p_market": 0.2629,
      "won": null
     }
-   ]
+   ],
+   "group": "karma"
+  },
+  {
+   "id": "lig-pl-ihtimal-202612020738",
+   "plan": "ihtimal",
+   "name": "En yüksek ihtimal",
+   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-02 07:38 UTC",
+   "days": [
+    "2026-12-02"
+   ],
+   "stake": 100.0,
+   "odds": 2.05,
+   "p": 0.3325,
+   "ev": -0.3184,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Premier Lig",
+     "home": "Chelsea",
+     "away": "Crystal Palace",
+     "names": "düz",
+     "lk": "Chelsea|Crystal Palace",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560665"
+     },
+     "ko": "2026-12-02T19:30Z",
+     "date": "2026-12-02",
+     "time": "22:30",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 1.46,
+     "p": 0.602,
+     "p_model": 0.6127,
+     "p_market": 0.5914,
+     "won": null
+    },
+    {
+     "comp": "Premier Lig",
+     "home": "Brentford",
+     "away": "Arsenal",
+     "names": "düz",
+     "lk": "Brentford|Arsenal",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560667"
+     },
+     "ko": "2026-12-02T20:15Z",
+     "date": "2026-12-02",
+     "time": "23:15",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 2",
+     "market": "Çifte şans",
+     "tpl": "Beraberlik olmaz",
+     "odds": 1.18,
+     "p": 0.7437,
+     "p_model": 0.7543,
+     "p_market": 0.7331,
+     "won": null
+    },
+    {
+     "comp": "Premier Lig",
+     "home": "Bournemouth",
+     "away": "Brighton Hove",
+     "names": "düz",
+     "lk": "Bournemouth|Brighton",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560671"
+     },
+     "ko": "2026-12-02T20:15Z",
+     "date": "2026-12-02",
+     "time": "23:15",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 2",
+     "market": "Çifte şans",
+     "tpl": "Beraberlik olmaz",
+     "odds": 1.19,
+     "p": 0.7426,
+     "p_model": 0.758,
+     "p_market": 0.7272,
+     "won": null
+    }
+   ],
+   "group": "pl"
+  },
+  {
+   "id": "lig-pl-kazanc-202612020738",
+   "plan": "kazanc",
+   "name": "En yüksek kazanç",
+   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-02 07:38 UTC",
+   "days": [
+    "2026-12-02"
+   ],
+   "stake": 100.0,
+   "odds": 8.11,
+   "p": 0.0841,
+   "ev": -0.3187,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Premier Lig",
+     "home": "Hull City",
+     "away": "Nottingham",
+     "names": "düz",
+     "lk": "Hull City|Nottingham Forest",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560664"
+     },
+     "ko": "2026-12-02T19:30Z",
+     "date": "2026-12-02",
+     "time": "22:30",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 2",
+     "market": "Çifte şans",
+     "tpl": "Beraberlik olmaz",
+     "odds": 1.19,
+     "p": 0.7371,
+     "p_model": 0.7474,
+     "p_market": 0.7269,
+     "won": null
+    },
+    {
+     "comp": "Premier Lig",
+     "home": "Brentford",
+     "away": "Arsenal",
+     "names": "düz",
+     "lk": "Brentford|Arsenal",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560667"
+     },
+     "ko": "2026-12-02T20:15Z",
+     "date": "2026-12-02",
+     "time": "23:15",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 3.44,
+     "p": 0.2576,
+     "p_model": 0.2641,
+     "p_market": 0.2512,
+     "won": null
+    },
+    {
+     "comp": "Premier Lig",
+     "home": "Bournemouth",
+     "away": "Brighton Hove",
+     "names": "düz",
+     "lk": "Bournemouth|Brighton",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560671"
+     },
+     "ko": "2026-12-02T20:15Z",
+     "date": "2026-12-02",
+     "time": "23:15",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 1.98,
+     "p": 0.4427,
+     "p_model": 0.4492,
+     "p_market": 0.4363,
+     "won": null
+    }
+   ],
+   "group": "pl"
+  },
+  {
+   "id": "lig-pl-surpriz-202612020738",
+   "plan": "surpriz",
+   "name": "Sürpriz",
+   "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
+   "created": "2026-12-02 07:38 UTC",
+   "days": [
+    "2026-12-02"
+   ],
+   "stake": 100.0,
+   "odds": 10.11,
+   "p": 0.0776,
+   "ev": -0.215,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Premier Lig",
+     "home": "Brentford",
+     "away": "Arsenal",
+     "names": "düz",
+     "lk": "Brentford|Arsenal",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560667"
+     },
+     "ko": "2026-12-02T20:15Z",
+     "date": "2026-12-02",
+     "time": "23:15",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 3.44,
+     "p": 0.2576,
+     "p_model": 0.2641,
+     "p_market": 0.2512,
+     "won": null
+    },
+    {
+     "comp": "Premier Lig",
+     "home": "Bournemouth",
+     "away": "Brighton Hove",
+     "names": "düz",
+     "lk": "Bournemouth|Brighton",
+     "settle": {
+      "kind": "api",
+      "id": "PL-560671"
+     },
+     "ko": "2026-12-02T20:15Z",
+     "date": "2026-12-02",
+     "time": "23:15",
+     "code": "1_1",
+     "line": "",
+     "outcome": "2",
+     "market": "Maç sonucu",
+     "tpl": "§2 kazanır",
+     "odds": 2.94,
+     "p": 0.3013,
+     "p_model": 0.3088,
+     "p_market": 0.2938,
+     "won": null
+    }
+   ],
+   "group": "pl"
   }
  ]
 }
