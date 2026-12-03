@@ -570,13 +570,48 @@ details.more>summary:focus-visible{outline:2px solid var(--model);outline-offset
   .kbar a{margin-left:0}
 }
 @media (min-width:1380px) and (prefers-reduced-motion:no-preference){.kbar{transition:opacity .3s ease}}
+
+/* Gün çubuğu (maç gösteren sekmeler) */
+.daybar{position:sticky;top:0;z-index:14;display:flex;align-items:center;gap:8px;background:var(--bg);padding:8px 0;margin:-14px 0 -12px;border-bottom:1px solid var(--line)}
+.daybar[hidden]{display:none}
+.daybar button{font:600 20px/1 var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;min-width:44px;height:44px;cursor:pointer}
+.daybar button:disabled{opacity:.3;cursor:default}
+.daybar button:not(:disabled):hover{border-color:var(--model);color:var(--model)}
+.daybar button:focus-visible{outline:2px solid var(--model);outline-offset:2px}
+.daybar .dlab{flex:1;text-align:center;font-family:var(--f-display);font-size:22px;font-weight:700;line-height:1.1}
+.daybar .dlab small{display:block;font-family:var(--f-body);font-size:12.5px;font-weight:500;color:var(--muted)}
+.daybar .dtoday{font-size:13px;padding:0 12px;min-width:0}
+@media (max-width:1379px){.views{position:relative}}     /* üstte sabit kalan gün çubuğu; sekme menüsü sayfayla kayar */
+.dempty{display:grid;gap:8px;justify-items:start;padding:14px 16px;background:var(--surface);border:1px dashed var(--line);border-radius:10px}
+.dempty p{margin:0;color:var(--muted)}
+.dgo{font:600 13px var(--f-body);color:var(--model);background:transparent;border:1px solid var(--line);border-radius:6px;padding:7px 12px;cursor:pointer}
+.kup .kg{font-size:12px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:5px;margin-right:auto}
+.kup .kg i,.lgdot{display:inline-block;width:9px;height:9px;border-radius:2px}
+.lgdot{margin-right:6px}
+.kleg.oth{opacity:.55}
+.kup .tot{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px}
+@media (min-width:760px){.kups{grid-template-columns:1fr 1fr;align-items:start}}
+details.bt>summary small{font-weight:500;color:var(--muted);margin-left:6px}
+.how p{margin:8px 0 0;font-size:13px;color:var(--muted);max-width:70ch}
+
+/* Dar ekranda taşma olmasın: ızgara çocukları içerikleri kadar genişlemesin, sekme şeritleri yana kaysın */
+.wrap>*{min-width:0}
+.kfilt,.lg-tabs,#cup-tabs{display:flex;max-width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.kfilt::-webkit-scrollbar,.lg-tabs::-webkit-scrollbar,#cup-tabs::-webkit-scrollbar{display:none}
+.kfilt button,.lg-tabs button,#cup-tabs button{white-space:nowrap;flex:none}
+
+.kmini .kn{display:flex!important;flex-wrap:wrap;align-items:center;gap:2px 8px}
+.kmini .kg{font-size:12px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:5px}
+.kmini .kg i{display:inline-block;width:9px;height:9px;border-radius:2px}
+.kmini .kpl small{font-family:var(--f-num);font-size:13px;color:var(--muted)}
+.kmini .tot{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.kmini .tot b{color:var(--ink);font-family:var(--f-num);font-weight:500}
 </style>
 
 <div class="wrap">
   <header>
     <div class="eyebrow"><span id="league">Trendyol Süper Lig</span><span id="stamp"></span><span id="demo" class="demo" hidden>Örnek hafta · gerçek sonuçlarla</span></div>
     <h1>Tahmin Masası</h1>
-    <p class="lede">Her maç için modelin en olası gördüğü sonuç ve olasılığı. Olasılıklar iki kaynağın harmanlanmasıyla hesaplanır: 38 ligde 238 bin maçtan öğrenen modelin tahmini ve iddaa oranları. 1 Aralık 2026'dan beri model, skorların yanında bu sezonun şut verisini de kullanıyor.</p>
   </header>
 
   <nav class="views" id="views" aria-label="Bölümler">
@@ -587,49 +622,33 @@ details.more>summary:focus-visible{outline:2px solid var(--model);outline-offset
     </div>
   </nav>
 
+  <nav class="daybar" id="daybar" aria-label="Gün seçimi"></nav>
+
   <section class="week" data-v="kuponlar" aria-labelledby="kup-h" id="kup-sec">
     <h2 class="sec" id="kup-h">Öneri kuponları</h2>
     <div class="seg kfilt" id="kup-filt" role="group" aria-label="Lig seçimi"></div>
-    <p class="lede" id="kup-lede"></p>
     <div class="kact" id="kup-active"></div>
-    <div id="kup-past"></div>
-    <div id="kup-lig" hidden>
-      <h2 class="sec">Avrupa ligleri kuponları</h2>
-      <p class="lede" id="kup-lig-lede"></p>
-      <div class="kact" id="kup-lig-active"></div>
-      <div id="kup-lig-sum"></div>
-    </div>
+    <details class="bt" id="kup-past-box"><summary id="kup-past-sum">Geçmiş kuponlar</summary><div id="kup-past"></div></details>
+    <details class="bt" id="kup-how"><summary>Kuponlar nasıl yazılıyor?</summary><div class="how" id="kup-lede"></div></details>
   </section>
 
-  <section class="report" data-v="superlig" aria-label="Geçmiş test karnesi">
+  <section class="week" data-v="superlig" aria-labelledby="detail-h">
+    <div class="wkhead"><h2 class="sec" id="detail-h">Süper Lig</h2>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--model)"></i>Model</span>
+        <span><i class="sw" style="background:var(--market)"></i>iddaa</span>
+      </div></div>
+    <main id="list"></main>
+    <details class="bt" id="future-box" hidden><summary>Sonraki haftalar: modelin erken tahmini</summary><nav class="sum" id="future"></nav></details>
+  </section>
+
+  <details class="bt" data-v="superlig"><summary>Model karnesi (geçmiş test)</summary>
+  <section class="report" aria-label="Geçmiş test karnesi">
     <div><small>En olası sonuç tuttu</small><b id="r-hit">%53</b><small id="r-hit-n">2.158 Süper Lig maçı, 2020–2026 geçmiş test</small></div>
     <div><small>"Güçlü favori" dediklerinde</small><b id="r-strong">%77</b><small>Olasılık %65 ve üstü olan maçlar</small></div>
     <div><small>Hata puanı, 1X2 (düşük daha iyi)</small><b>0,975</b><small>Oranların kendisi: 0,979</small></div>
     <div><small>iddaa'nın kâr payı</small><b id="r-margin">~%16</b><small>Arşivdeki oranlardan ölçüldü (Bet365'te ~%6); uzun vadede kârı zorlaştırır</small></div>
-  </section>
-
-  <section class="week" data-v="superlig" aria-labelledby="week-h">
-    <div class="wkhead"><h2 class="sec" id="week-h">Haftanın tahminleri</h2>
-      <nav class="wknav" id="weeknav" aria-label="Hafta seçimi"></nav></div>
-    <div id="suggest"></div>
-    <nav class="sum" id="summary" aria-label="Maç tahminleri özeti"></nav>
-    <div class="bands" id="bands"></div>
-  </section>
-
-  <section class="week" data-v="superlig" aria-labelledby="detail-h">
-    <h2 class="sec" id="detail-h">Maç maç ayrıntı</h2>
-    <div class="controls">
-      <div class="seg" role="group" aria-label="Sıralama">
-        <button type="button" id="sort-date" aria-pressed="true">Tarihe göre</button>
-        <button type="button" id="sort-conf" aria-pressed="false">En emin olduğu önce</button>
-      </div>
-      <div class="legend">
-        <span><i class="sw" style="background:var(--model)"></i>Model</span>
-        <span><i class="sw" style="background:var(--market)"></i>iddaa (kâr payı ayıklanmış)</span>
-      </div>
-    </div>
-    <main id="list"></main>
-  </section>
+  </section></details>
 
   <section class="week" data-v="birlig" aria-labelledby="l2-h" id="l2-sec" hidden>
     <h2 class="sec" id="l2-h">1. Lig tahminleri</h2>
@@ -640,18 +659,14 @@ details.more>summary:focus-visible{outline:2px solid var(--model);outline-offset
   <section class="week" data-v="ligler" aria-labelledby="lg-h" id="lg-sec" hidden>
     <h2 class="sec" id="lg-h">Avrupa ligleri</h2>
     <div class="seg lg-tabs" id="lg-tabs" role="group" aria-label="Lig seçimi"></div>
-    <p class="lede" id="lg-lede"></p>
-    <h3 class="lg-sub">Önümüzdeki 7 gün</h3>
     <div id="lg-list"></div>
-    <h3 class="lg-sub">Puan durumu ve sezon sonu tahmini</h3>
-    <div class="stbl" id="lg-table"></div>
-    <p class="lede" id="lg-note" style="font-size:13px"></p>
+    <details class="bt" id="lg-tbox"><summary id="lg-tsum">Puan durumu ve sezon sonu tahmini</summary>
+      <p class="sub" id="lg-lede"></p><div class="stbl" id="lg-table"></div><p class="sub" id="lg-note" style="font-size:13px"></p></details>
   </section>
 
   <section class="week" data-v="avrupa" aria-labelledby="cup-h" id="cup-sec" hidden>
     <h2 class="sec" id="cup-h">Avrupa kupaları</h2>
-    <p class="lede" id="cup-lede"></p>
-    <p class="lede"><a href="oyun/kupa/">Kupa simülatörü →</a> takımını seç, kalan maçları ve eleme turlarını oynat, sonuçları değiştir.</p>
+    <p class="lede"><span id="cup-lede"></span> <a href="oyun/kupa/">Kupa simülatörü →</a></p>
     <div class="seg" id="cup-tabs" role="group" aria-label="Kupa seçimi"></div>
     <div class="cup" id="cup-body"></div>
   </section>
@@ -670,9 +685,8 @@ details.more>summary:focus-visible{outline:2px solid var(--model);outline-offset
   </section>
 
   <section class="week" data-v="puan" aria-labelledby="other-h">
-    <h2 class="sec" id="other-h">Gol, kart, korner ve oyuncu bahisleri</h2>
-    <p class="lede">Model maç sonucunun yanında gol sayısı ve (hakem açıklanınca) kart sayısı için de fikir söyler. Oyuncu kart pazarında da modeli var. Korner, faul ve oyuncu gol/şut bahislerinde söyleyecek sağlam bir şeyi yok; nedenleri aşağıda.</p>
-    <div class="other" id="other"></div>
+    <details class="bt"><summary id="other-h">Gol, kart, korner ve oyuncu bahisleri: model ne biliyor?</summary>
+    <div class="other" id="other"></div></details>
   </section>
 
   <section class="kasa" data-v="kasa" aria-labelledby="kasa-h">
@@ -733,6 +747,56 @@ const fmtDay = s => new Date(s + "T12:00:00").toLocaleDateString("tr-TR",{weekda
 const shortDay = s => new Date(s + "T12:00:00").toLocaleDateString("tr-TR",{weekday:"short",day:"numeric",month:"short"});
 const mid = m => `m-${m.date}-${m.home}-${m.away}`.replace(/[^A-Za-z0-9-]/g,"");
 let sortBy = "date", kasaData = null;
+
+// ---- Gün çubuğu: maç gösteren sekmeler seçilen günü gösterir; ‹ › (ya da klavyede ← →) o sekmede maçı olan önceki/sonraki güne geçer
+const isoDay = t => new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul"}).format(t);
+const TODAY = isoDay(new Date());
+const addDay = (d, n) => isoDay(new Date(new Date(d+"T12:00:00+03:00").getTime() + n*864e5));
+let selDay = (/^\d{4}-\d\d-\d\d$/.test(new URLSearchParams(location.search).get("gun")||"") ? new URLSearchParams(location.search).get("gun") : TODAY);   // ?gun=2026-12-05
+const DAY_VIEWS = new Set(["kuponlar","superlig","birlig","ligler","avrupa"]);
+function dayName(d){
+  const rel = d===TODAY ? "Bugün" : d===addDay(TODAY,1) ? "Yarın" : d===addDay(TODAY,-1) ? "Dün" : null;
+  const long = new Date(d+"T12:00:00").toLocaleDateString("tr-TR",{day:"numeric",month:"long",weekday:"long"});
+  return rel ? `${rel}<small>${long}</small>` : `${long.split(" ").slice(-1)[0]}<small>${long.split(" ").slice(0,-1).join(" ")}</small>`;
+}
+function viewDays(v){                          // bu sekmede içerik olan günler (sıralı)
+  const s = new Set();
+  if(v==="kuponlar") kupAll().forEach(c=>c.legs.forEach(l=>s.add(l.date)));
+  else if(v==="superlig") slPool().forEach(m=>s.add(m.date));
+  else if(v==="birlig") (((window.__data||{}).league2||{}).matches||[]).forEach(m=>m.date&&s.add(m.date));
+  else if(v==="ligler") ((window.__lig||{}).leagues||[]).filter(l=>lgSel==="all"||l.key===lgSel).forEach(l=>(l.matches||[]).forEach(m=>s.add(m.date)));
+  else if(v==="avrupa"){ const K = window.__kupa; const c = K && (K.comps.find(x=>x.key===cupSel)||K.comps[0]); if(c) [...c.upcoming, ...c.results].forEach(g=>s.add(g.date)); }
+  return [...s].filter(Boolean).sort();
+}
+function renderDaybar(){
+  const el = document.getElementById("daybar");
+  el.hidden = !DAY_VIEWS.has(curView); if(el.hidden) return;
+  const ds = viewDays(curView), prev = [...ds].reverse().find(d=>d<selDay), next = ds.find(d=>d>selDay);
+  el.innerHTML = `<button type="button" data-d="${prev||""}" ${prev?"":"disabled"} aria-label="Önceki maç günü">‹</button>
+    <div class="dlab">${dayName(selDay)}</div>
+    <button type="button" data-d="${next||""}" ${next?"":"disabled"} aria-label="Sonraki maç günü">›</button>
+    ${selDay!==TODAY?`<button type="button" class="dtoday" data-d="${TODAY}">Bugün</button>`:""}`;
+}
+function emptyDay(what, v){                       // seçilen günde içerik yoksa: en yakın günlere kısayol
+  const ds = viewDays(v), prev = [...ds].reverse().find(d=>d<selDay), next = ds.find(d=>d>selDay);
+  const b = (d, t) => d ? `<button type="button" class="dgo" data-d="${d}">${t} ${shortDay(d)}</button>` : "";
+  return `<div class="dempty"><p>${shortDay(selDay)}: ${what} yok.</p>${b(next,"Sonraki maç günü:")}${b(prev,"Önceki:")}</div>`;
+}
+function setDay(d){ if(!d) return; selDay = d; renderAllDays(); }
+function renderAllDays(){
+  renderDaybar();
+  if(window.__data) render(window.__data);
+  if(kasaData) renderKuponlar(kasaData);
+  if(window.__lig) renderLeagues(window.__lig);
+  if(window.__kupa) renderCups(window.__kupa);
+  setTimeout(applyLive, 0);
+}
+document.addEventListener("click", e=>{ const b = e.target.closest && e.target.closest("#daybar button[data-d], .dgo[data-d]"); if(b && b.dataset.d) setDay(b.dataset.d); });
+document.addEventListener("keydown", e=>{
+  if(!DAY_VIEWS.has(curView) || e.altKey || e.ctrlKey || e.metaKey || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+  const k = e.key==="ArrowLeft" ? 0 : e.key==="ArrowRight" ? 1 : -1; if(k<0) return;
+  const b = document.querySelectorAll("#daybar button[data-d]")[k]; if(b && b.dataset.d){ e.preventDefault(); setDay(b.dataset.d); }
+});
 
 function probs(m){ return [m.model.home, m.model.draw, m.model.away]; }
 function pickOf(m){
@@ -876,7 +940,6 @@ function summaryRow(m){
     <span class="pp">%${pct(pk.p)}</span>${tail}</a>`;
 }
 
-let selWeek = null;
 function futureRow(m){
   if(!m.model) return `<a><span class="when">–</span><span class="mt">${nm(m.home)} – ${nm(m.away)}</span><span class="pk">Tahmin yok</span><span class="pp"></span><span></span></a>`;
   const pk = pickOf(m);
@@ -885,63 +948,40 @@ function futureRow(m){
     <span class="pp">%${pct(pk.p)}</span><span class="conf ${pk.cls}">${pk.band}</span></a>`;
 }
 
-function renderWeekNav(ws, cur){
-  const el = document.getElementById("weeknav");
-  if(!ws.length || selWeek==null){ el.innerHTML = ""; return; }
-  const i = ws.indexOf(selWeek), prev = ws[i-1], next = ws[i+1];
-  el.innerHTML = `<button type="button" data-w="${prev}" ${prev==null?"disabled":""} aria-label="Önceki hafta">‹</button>
-    <b>${selWeek}. hafta</b><button type="button" data-w="${next}" ${next==null?"disabled":""} aria-label="Sonraki hafta">›</button>
-    ${selWeek!==cur?`<button type="button" data-w="${cur}" style="padding:0 10px">Bu hafta</button>`:""}`;
-  el.querySelectorAll("button[data-w]").forEach(b=>b.onclick=()=>{ selWeek=+b.dataset.w; render(window.__data); });
-}
-
 function render(data){
   if(!data) return;
   leagueBase = data.league_base || null;
   const L2 = data.league2, sec = document.getElementById("l2-sec");
   sec.hidden = !(L2 && L2.matches && L2.matches.length);
   if(!sec.hidden){
-    const no = L2.with_odds || 0;
-    document.getElementById("l2-lede").textContent = `${L2.name}, ${L2.week}. hafta. ` + (no
-      ? `${no} maçta model iddaa oranlarıyla harmanlandı${no<L2.matches.length?", diğerlerinde oran yok, yalnızca model":""}. `
-      : `Yalnızca modelin tahmini: bu maçlar için iddaa oranı henüz arşivde yok. `) +
-      `Geçmiş testte (2.055 maç) model tek başına en olası sonucu %50 tutturdu; her maça lig ortalamasını söylemek %45'te kalıyor.`;
-    document.getElementById("l2-list").innerHTML = L2.matches.map(m=>{
+    document.getElementById("l2-lede").textContent = `${L2.week}. hafta · model ${L2.with_odds?"iddaa oranlarıyla harmanlandı":"tek başına (oran yok)"}`;
+    const ms = L2.matches.filter(m=>m.date===selDay).sort((a,b)=>(a.time||"").localeCompare(b.time||""));
+    document.getElementById("l2-list").innerHTML = ms.length ? ms.map(m=>{
       const pk = pickOf({...m, home:m.home_tr||m.home, away:m.away_tr||m.away});
-      const when = m.odds && m.time ? `${m.date.slice(8,10)}.${m.date.slice(5,7)} ${m.time}` : `${L2.week}. hafta`;
-      return `<a><span class="when">${when}</span><span class="mt">${m.home_tr||m.home} – ${m.away_tr||m.away}</span>
+      return `<a><span class="when">${m.time||""}</span><span class="mt">${m.home_tr||m.home} – ${m.away_tr||m.away}</span>
         <span class="pk">${pk.text}${m.iddaa?`<small class="lvb" data-lk="${m.iddaa}" hidden></small>`:""}</span><span class="pp">%${pct(pk.p)}</span><span class="conf ${pk.cls}">${pk.band}</span></a>`;
-    }).join("");
+    }).join("") : emptyDay("1. Lig maçı", "birlig");
   }
   renderOther(data);
   document.getElementById("demo").hidden=!data.demo;
   if(data.odds_source){document.getElementById("oddsnote").textContent=`Oran kaynağı: ${data.odds_source}. Kâr payı çıkarılıp olasılığa çevrildi. Sakat ve cezalı oyuncular bilgi amaçlı gösterilir, model bunları hesaba katmaz.${data.model_info?" Model: "+data.model_info.replace(/^şutlu model/,"şut verisiyle")+".":""}`;}
   document.getElementById("stamp").textContent=`Veri ${new Date(data.data_until+"T12:00:00").toLocaleDateString("tr-TR",{day:"numeric",month:"long",year:"numeric"})} tarihine kadar`;
-  const W = (kasaData && kasaData.weeks) || [], cur = kasaData && kasaData.current_week;
-  if(selWeek==null) selWeek = cur;
+  const cur = kasaData && kasaData.current_week;
   const UP = ((window.__season && window.__season.upcoming) || []).filter(w=>cur==null || w.week>cur);
-  renderWeekNav([...W.map(w=>w.week), ...UP.map(w=>w.week)], cur);
-  const fw = UP.find(w=>w.week===selWeek);
-  if(fw){                                                     // gelecek hafta: fikstür + modelin erken tahmini
-    document.getElementById("suggest").innerHTML = `<div class="sug none"><header><b>Öneri kuponu</b><small>${fw.week}. hafta</small></header><p>Bu haftanın kuponu iddaa bülteni açılınca (maçlardan ~4–5 gün önce) yazılır.</p></div>`;
-    document.getElementById("summary").innerHTML = fw.matches.map(futureRow).join("");
-    document.getElementById("list").innerHTML = `<p class="sub" style="color:var(--muted)">${fw.week}. hafta henüz oynanmadı. Yukarıdaki olasılıklar modelin erken tahmini: oranlar açılmadan, yalnızca takımların şimdiki gücüne göre. Bülten açılınca oranlarla harmanlanmış tahmin, gol ve kart beklentisi buraya gelir. Maç tarihleri TFF fikstüründe henüz yok.</p>`;
-    return;
-  }
-  const wk = W.find(w=>w.week===selWeek);
-  const shown = (selWeek===cur || !wk) ? data.matches : wk.matches;
-  renderSuggest();
+  const fb = document.getElementById("future-box");
+  fb.hidden = !UP.length;
+  document.getElementById("future").innerHTML = UP.map(w=>`<a><span class="when"><b>${w.week}. hafta</b></span><span class="mt"></span><span class="pk"></span><span class="pp"></span><span></span></a>${w.matches.map(futureRow).join("")}`).join("");
+  const ms = slPool().filter(m=>m.date===selDay).sort((a,b)=>(a.time||"").localeCompare(b.time||""));
+  document.getElementById("list").innerHTML = ms.length ? `<div class="day">${ms.map(card).join("")}</div>` : emptyDay("Süper Lig maçı", "superlig");
   setTimeout(applyLive, 0);
-  const byDate=[...shown].sort((a,b)=>(a.date+(a.time||"")).localeCompare(b.date+(b.time||"")));
-  document.getElementById("summary").innerHTML = byDate.map(summaryRow).join("");
-  const list=document.getElementById("list");
-  if(sortBy==="conf"){
-    const ms=[...byDate].sort((a,b)=>pickOf(b).p-pickOf(a).p);
-    list.innerHTML=`<div class="day">${ms.map(card).join("")}</div>`;
-  } else {
-    const days={}; byDate.forEach(m=>(days[m.date]=days[m.date]||[]).push(m));
-    list.innerHTML=Object.keys(days).map(d=>`<section class="day"><h3>${fmtDay(d)}</h3>${days[d].map(card).join("")}</section>`).join("");
-  }
+  renderDaybar();
+}
+// Süper Lig maçları: bu haftanınkiler + kasadaki geçmiş haftalar (aynı maç bir kez)
+function slPool(){
+  const out = new Map();
+  ((kasaData && kasaData.weeks) || []).forEach(w=>w.matches.forEach(m=>out.set(mid(m), m)));
+  ((window.__data && window.__data.matches) || []).forEach(m=>out.set(mid(m), m));
+  return [...out.values()].filter(m=>m.model);
 }
 
 function renderOther(data){
@@ -977,32 +1017,31 @@ function renderOther(data){
 
 const pctS = p => p<=0 ? "–" : p<0.005 ? "<%1" : p>0.995 && p<1 ? ">%99" : `%${pct(p)}`;
 // Avrupa ligleri (ligler.py → ligler.json): ortak modelle tahmin + puan durumu + sezon simülasyonu. Henüz oran ve kasa yok.
-let lgSel = null;
+let lgSel = "all";
 function renderLeagues(D){
   const sec = document.getElementById("lg-sec");
   const Ls = (D && D.leagues) || [];
   sec.hidden = !Ls.length; document.getElementById("lg-nav").hidden = !Ls.length; if(!Ls.length) return;
   window.__lig = D;
-  if(!Ls.find(l=>l.key===lgSel)) lgSel = Ls[0].key;
-  const L = Ls.find(l=>l.key===lgSel), ln = t => (L.names && L.names[t]) || t;
+  if(lgSel!=="all" && !Ls.find(l=>l.key===lgSel)) lgSel = "all";
   sec.dataset.l = lgSel;
-  document.getElementById("lg-tabs").innerHTML = Ls.map(l=>`<button type="button" data-l="${l.key}" aria-pressed="${l.key===lgSel}">${l.name}</button>`).join("");
-  document.querySelectorAll("#lg-tabs button").forEach(b=>b.onclick=()=>{ lgSel=b.dataset.l; renderLeagues(window.__lig); });
-  document.getElementById("lg-lede").textContent =
-    `${L.name}: ${L.played}/${L.total} maç oynandı. Tahminler Süper Lig ile aynı ortak modelden (38 lig, şut verisiyle). `+
-    (L.with_odds ? `${L.with_odds} maçta iddaa oranı var: gösterilen olasılık modelin kendi tahmini, altında piyasanın (kâr payı çıkarılmış) olasılığı. Bahisler Kasa sekmesinde.`
-                 : `Bu haftanın maçları için iddaa oranları henüz açılmadı; şimdilik yalnızca modelin kendi tahmini.`);
-  const ms = L.matches || [];
-  const row = m=>{
-    const pk = pickOf({...m, home:ln(m.home), away:ln(m.away)});
+  document.getElementById("lg-tabs").innerHTML = [["all","Hepsi"], ...Ls.map(l=>[l.key, l.name])].map(([k,n])=>`<button type="button" data-l="${k}" aria-pressed="${k===lgSel}">${n}</button>`).join("");
+  document.querySelectorAll("#lg-tabs button").forEach(b=>b.onclick=()=>{ lgSel=b.dataset.l; renderLeagues(window.__lig); renderDaybar(); });
+  const row = (L, m)=>{
+    const ln = t => (L.names && L.names[t]) || t, pk = pickOf({...m, home:ln(m.home), away:ln(m.away)});
     return `<a><span class="when">${m.time||""}</span><span class="mt">${ln(m.home)} – ${ln(m.away)}</span>
       <span class="pk">${pk.text}${m.odds?`<small>piyasa %${pct(m.odds.implied[pk.i])} · oran ${num(m.odds[["home","draw","away"][pk.i]])}</small>`:""}</span><span class="pp">%${pct(pk.p)}</span><span class="conf ${pk.cls}">${pk.band}</span></a>`;
   };
-  const days = [...new Set(ms.map(m=>m.date))].sort();
-  document.getElementById("lg-list").innerHTML = ms.length ? days.map(d=>{
-    const ds = ms.filter(m=>m.date===d).sort((a,b)=>(a.time||"").localeCompare(b.time||""));
-    return `<div><h4 class="lg-day"><span>${dayLong(d)}</span><span>${ds.length} maç</span></h4><div class="sum">${ds.map(row).join("")}</div></div>`;
-  }).join("") : `<p class="sub">Önümüzdeki 7 günde bu ligde maç yok.</p>`;
+  const blocks = Ls.filter(l=>lgSel==="all"||l.key===lgSel).map(L=>{
+    const ds = (L.matches||[]).filter(m=>m.date===selDay).sort((a,b)=>(a.time||"").localeCompare(b.time||""));
+    return ds.length ? `<div><h4 class="lg-day"><span><i class="lgdot" style="background:${LG_COL[L.key]||"var(--ink)"}"></i>${L.name}</span><span>${ds.length} maç</span></h4><div class="sum">${ds.map(m=>row(L,m)).join("")}</div></div>` : "";
+  }).join("");
+  document.getElementById("lg-list").innerHTML = blocks || emptyDay(lgSel==="all"?"Avrupa ligi maçı":`${Ls.find(l=>l.key===lgSel).name} maçı`, "ligler");
+  const tb = document.getElementById("lg-tbox");
+  tb.hidden = lgSel==="all"; if(tb.hidden) return;
+  const L = Ls.find(l=>l.key===lgSel), ln = t => (L.names && L.names[t]) || t;
+  document.getElementById("lg-tsum").textContent = `${L.name}: puan durumu ve sezon sonu tahmini`;
+  document.getElementById("lg-lede").textContent = `${L.played}/${L.total} maç oynandı.`;
   const T = L.table, n = T.length, S = L.sim;
   const head = `<div class="srow head"><span class="n">#</span><span>Takım</span><span class="n wide">O</span><span class="n wide">G</span><span class="n wide">B</span><span class="n wide">M</span><span class="n">AV</span><span class="n">P</span><span class="wide" style="padding-left:10px">Form · son maç ▸</span>
     <span class="n proj" title="Sezon sonu beklenen puan">Bek.</span><span class="n proj" title="Şampiyonluk olasılığı">Şamp.</span><span class="n proj wide">${S.top_label}</span><span class="n proj">Düşme</span></div>`;
@@ -1032,41 +1071,24 @@ function ligSummary(K){
   Object.entries(S).forEach(([k,x])=>{ x.roi = x.staked ? x.profit/x.staked : null; const v = (K.summary||{})[k]; if(v){ x.ll_model = v.ll_model; x.ll_market = v.ll_market; } });
   return S;
 }
-// Kuponlar sekmesi lig seçici: Hepsi / Türkiye (Süper Lig + 1. Lig + kupalar) / her Avrupa ligi / Karma
+// Kuponlar sekmesi: Türkiye (Süper Lig + 1. Lig + kupalar) ve Avrupa ligleri kuponları tek listede; lig seçici + gün çubuğu
 let kupF = "all";
+const kupGroup = c => c.__tr ? "tr" : (c.group||"karma");
+function kupAll(){
+  const tr = ((kasaData && kasaData.kuponlar) || []).map(c=>(c.__tr=true, c)), av = (window.__ligK && window.__ligK.kuponlar) || [];
+  return [...tr, ...av];
+}
+const kupVis = cs => cs.filter(c=>kupF==="all" || kupGroup(c)===kupF);
 function renderKupFilt(){
-  const tr = ((typeof kasaData!=="undefined" && kasaData && kasaData.kuponlar) || []), av = (window.__ligK && window.__ligK.kuponlar) || [];
-  const pend = cs => cs.filter(c=>c.status==="Bekliyor").length;
-  const opts = [["all","Hepsi", pend(tr)+pend(av), null], ["tr","🇹🇷 Türkiye", pend(tr), null],
-    ...[...Object.keys(LG_NAMES), "karma"].map(g=>[g, g==="karma"?"Karma":LG_NAMES[g], pend(av.filter(c=>(c.group||"karma")===g)), LG_COL[g]])]
-    .filter(([v,,n])=>v==="all"||v==="tr"||n>0||av.some(c=>(c.group||"karma")===v));
+  const all = kupAll(), onDay = all.filter(c=>c.legs.some(l=>l.date===selDay));
+  const n = g => onDay.filter(c=>g==="all"||kupGroup(c)===g).length;
+  const opts = [["all","Hepsi",null], ["tr","🇹🇷 Türkiye",null], ...[...Object.keys(LG_NAMES), "karma"].map(g=>[g, g==="karma"?"Karma":LG_NAMES[g], LG_COL[g]])]
+    .filter(([v])=>v==="all" || v===kupF || all.some(c=>kupGroup(c)===v));
   const el = document.getElementById("kup-filt");
-  el.innerHTML = opts.map(([v,l,n,col])=>`<button type="button" data-f="${v}" aria-pressed="${kupF===v}">${col?`<i style="background:${col}"></i>`:""}${l}${n?`<small>${n}</small>`:""}</button>`).join("");
-  el.onclick = e=>{ const b = e.target.closest("button[data-f]"); if(!b) return; kupF = b.dataset.f; applyKupFilt(); };
-  applyKupFilt(true);
+  el.innerHTML = opts.map(([v,l,col])=>`<button type="button" data-f="${v}" aria-pressed="${kupF===v}">${col?`<i style="background:${col}"></i>`:""}${l}${n(v)?`<small>${n(v)}</small>`:""}</button>`).join("");
+  el.onclick = e=>{ const b = e.target.closest("button[data-f]"); if(!b) return; kupF = b.dataset.f; renderKuponlar(kasaData); renderDaybar(); };
 }
-function applyKupFilt(quiet){
-  const showTR = kupF==="all" || kupF==="tr", showAV = kupF!=="tr";
-  ["kup-lede","kup-active","kup-past"].forEach(id=>{ const e = document.getElementById(id); if(e) e.hidden = !showTR; });
-  const lig = document.getElementById("kup-lig");
-  if(window.__ligK && (window.__ligK.kuponlar||[]).length){ lig.hidden = !showAV; if(!quiet) renderLigKupon(window.__ligK, true); }
-  document.querySelectorAll("#kup-filt button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.f===kupF));
-}
-function renderLigKupon(K, noFilt){
-  const ks = (K && K.kuponlar) || [], box = document.getElementById("kup-lig");
-  box.hidden = !ks.length; if(!noFilt) setTimeout(renderKupFilt, 0); if(!ks.length) return;
-  document.getElementById("kup-lig-lede").textContent = "Aynı üç tür, Premier Lig, La Liga, Bundesliga, Serie A, Ligue 1 ve Championship için. Önümüzdeki 3 günde oranı açık en az 6 maçı olan lig kendi üç kuponunu alır; maçı az olan ligler birleşip “Karma” setini oluşturur (her maçtan bir seçim). Olasılık: oranlarla harmanlanmış model ile piyasanın ortalaması. Ayrı bir kasa; üstteki kuponlarla karışmaz.";
-  const yday = new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul"}).format(new Date(Date.now()-864e5));
-  const byPlan = (x,y)=>PLAN_ORDER.indexOf(x.plan)-PLAN_ORDER.indexOf(y.plan) || x.created.localeCompare(y.created);
-  const pend = ks.filter(c=>c.status==="Bekliyor").sort(byPlan), fresh = ks.filter(c=>c.status!=="Bekliyor" && c.legs.some(l=>l.date>=yday)).sort(byPlan);
-  const vis = cs => cs.filter(c=>kupF==="all"||kupF==="tr"||(c.group||"karma")===kupF);
-  const grp = (h, cs) => vis(cs).length ? `<h3 class="kpast-h kgrp">${h} <small>${vis(cs).length} kupon</small></h3>${
-      [...Object.keys(LG_NAMES), "karma"].filter(g=>kupF==="all"||kupF===g).map(g=>{ const xs = cs.filter(c=>(c.group||"karma")===g); return xs.length ?
-        `<div class="kgrp-h"><i style="background:${LG_COL[g]}"></i>${g==="karma"?"Karma (birden çok lig)":LG_NAMES[g]}</div><div class="kups">${xs.map(c=>kupCard(c, null)).join("")}</div>` : ""; }).join("")}` : "";
-  document.getElementById("kup-lig-active").innerHTML = grp("Bekleyen kuponlar", pend) + grp("Son sonuçlananlar", fresh);
-  const done = ks.filter(c=>c.status!=="Bekliyor"), pr = done.reduce((a,c)=>a+c.profit,0);
-  document.getElementById("kup-lig-sum").innerHTML = done.length ? `<p class="sub">Şimdiye kadar ${done.length} kupon sonuçlandı, ${done.filter(c=>c.status==="Kazandı").length} tanesi tuttu · net ${plTxt(pr)}</p>` : "";
-}
+function renderLigKupon(K){ if(kasaData) renderKuponlar(kasaData); }
 function lgDisp(key, n){                        // football-data adı → sitedeki ad (ligler.json'daki API adları)
   const L = window.__lig && window.__lig.leagues.find(l=>l.key===key);
   return (L && L.names && L.names[n]) || n;
@@ -1155,13 +1177,6 @@ function renderSeason(S){
   document.getElementById("scorers-note").textContent = `Kaynak: TFF maç raporları, ${S.fetched}. Gol yemeyen kaleci: maça ilk 11'de başlayıp oyundan çıkmadan gol yemediği maçlar. İkinci sarıdan gelen kırmızı, hem sarı hem kırmızı olarak sayılır. Kırmızı kartta eşitlik çoksa liste ada göre sıralıdır.`;
 }
 
-function setSort(s){ sortBy=s;
-  document.getElementById("sort-date").setAttribute("aria-pressed",s==="date");
-  document.getElementById("sort-conf").setAttribute("aria-pressed",s==="conf");
-  render(window.__data); }
-document.getElementById("sort-date").addEventListener("click",()=>setSort("date"));
-document.getElementById("sort-conf").addEventListener("click",()=>setSort("conf"));
-
 const MKT = {"MS":"Maç sonucu","2,5 Alt/Üst":"2,5 gol","MS ve 2,5":"Maç sonucu ve 2,5 gol"};
 function plTxt(v){
   if(v==null) return `<span class="pl wait">bekliyor</span>`;
@@ -1182,33 +1197,6 @@ function legText(l){
   if(l.market==="MS") return selText({home:h,away:a}, l.selection);
   if(l.market==="MS ve 2,5"){ const [r,sd]=l.selection.split(" ve "); return `${selText({home:h,away:a}, r)} ve 2,5 ${sd}`; }
   return `2,5 ${l.selection}`;
-}
-
-function renderSuggest(){
-  const el = document.getElementById("suggest"), k = kasaData;
-  if(!k || selWeek==null){ el.innerHTML = ""; return; }
-  const cs = (k.suggestions||[]).filter(x=>x.round===`${selWeek}. hafta`);
-  if(!cs.length){
-    const n = (k.kuponlar||[]).filter(c=>c.status==="Bekliyor").length;
-    el.innerHTML = `<div class="sug none"><header><b>Öneri kuponları</b><small>${n?`${n} kupon bekliyor`:""}</small></header><p>Kuponlar artık Süper Lig, 1. Lig ve Avrupa kupalarını karıştırıyor ve en fazla 3 günlük: <a href="#kuponlar">Kuponlar sekmesine git →</a></p></div>`;
-    return;
-  }
-  const bts = Object.fromEntries((k.plans_backtest||[]).map(b=>[b.plan,b]));
-  el.innerHTML = cs.map(s=>{
-    const legs = s.legs.map(l=>{
-      const [h,a] = l.label.split(" – "), mark = l.won===true?" ✓":l.won===false?" ✗":"";
-      return `<div class="leg"><span>${nm(h)} – ${nm(a)}: <b>${legText(l)}</b>${mark}</span><small>oran ${num(l.odds)} · olasılık %${pct(l.p)}</small></div>`;
-    }).join("");
-    const st = s.status==="Bekliyor" ? `Olası kazanç <b>${tl(s.stake*s.odds)}</b>` : `Sonuç <b>${s.status}</b> ${plTxt(s.profit)}`;
-    const b = bts[s.plan], ob = k.suggestion_backtest;
-    const bt = b ? `Geçmiş test (Süper Lig 2020–2026, iddaa kâr payıyla): ${b.coupons} haftalık kupon, ortalama ${num(b.legs,1)} maç ve ${num(b.odds)} oran, %${pct(b.hit)} tuttu, uzun vadeli getiri ${signPct(b.roi)}. Her maçta iddaa'nın kâr payı tekrar alındığı için çok maçlı kuponlar uzun vadede yatırılanın kabaca üçte birini kaybettirir.`
-      : ob ? `Geçmiş test: ${ob.coupons} haftalık kupon, %${pct(ob.hit)} tuttu, getiri ${signPct(ob.roi)}.` : "";
-    return `<div class="sug"><header><b>${s.kind}</b><small>${selWeek}. hafta · ${s.legs.length} maç</small></header>
-      ${s.note?`<p>${s.note[0].toUpperCase()+s.note.slice(1)}. Her maçtan bir seçim; maç sonucu, çifte şans, alt/üst, karşılıklı gol ve bunların birleşikleri arasından.</p>`:""}
-      <div class="legs">${legs}</div>
-      <div class="tot"><span>Toplam oran <b>${num(s.odds)}</b></span><span>Tutma olasılığı <b>%${pct(s.p)}</b></span><span>Yatırılan <b>${tl(s.stake)}</b></span><span>${st}</span></div>
-      <p>${bt}</p></div>`;
-  }).join("");
 }
 
 function predRow(r){
@@ -1254,8 +1242,6 @@ function renderKasa(k){
 
   const b = k.backtest; if(!b) return;
   if(b.bands){
-    document.getElementById("bands").innerHTML = `<span>Etiketler geçmişte ne kadar tuttu:</span>` +
-      b.bands.map(x=>`<span>${x.label} <b>%${pct(x.hit)}</b></span>`).join("");
     const strong = b.bands.find(x=>x.label==="Güçlü favori");
     if(strong) document.getElementById("r-strong").textContent = `%${pct(strong.hit)}`;
   }
@@ -1553,9 +1539,9 @@ function renderCups(K){
   if(!K || !K.comps || !K.comps.length){ sec.hidden = true; return; }
   sec.hidden = false; window.__kupa = K;
   sec.dataset.c = (K.comps.find(x=>x.key===cupSel) || K.comps[0]).key;
-  document.getElementById("cup-lede").textContent = `2026-27 lig aşaması. Puan durumu ve sonuçlar UEFA'dan. Olasılıklar iddaa oranlarından, kâr payı çıkarılarak: bu kupalar için kendi modelimiz yok (kupa maçı verisi ve yabancı liglerin güncel sonuçları elimizde değil), o yüzden burada piyasanın görüşünü gösteriyoruz.`;
+  document.getElementById("cup-lede").textContent = `Olasılıklar iddaa oranlarından (bu kupalar için kendi modelimiz yok).`;
   document.getElementById("cup-tabs").innerHTML = K.comps.map(c=>`<button type="button" data-c="${c.key}" aria-pressed="${c.key===cupSel}">${c.name}</button>`).join("");
-  document.querySelectorAll("#cup-tabs button").forEach(b=>b.onclick=()=>{ cupSel=b.dataset.c; renderCups(window.__kupa); });
+  document.querySelectorAll("#cup-tabs button").forEach(b=>b.onclick=()=>{ cupSel=b.dataset.c; renderCups(window.__kupa); renderDaybar(); });
   const c = K.comps.find(x=>x.key===cupSel) || K.comps[0];
   const name = (h,tr)=>tr?`<b>${h}</b>`:h;
   const isTR = n => (c.table.find(t=>t.name===n)||{}).tr;
@@ -1588,11 +1574,11 @@ function renderCups(K){
   const f = c.flat;
   document.getElementById("cup-body").innerHTML =
     (setTimeout(applyLive, 0), "") + (trk?`<div class="trk">${trk}</div>`:"") +
-    (c.upcoming.length?`<h3>${c.next_md}. hafta maçları</h3><nav class="sum">${rows([...c.upcoming].sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time)))}</nav>`:"") +
-    `<details class="bt" open><summary>Puan durumu (${c.table.length} takım)</summary>
+    ((()=>{ const ds = [...c.upcoming, ...c.results].filter(g=>g.date===selDay).sort((a,b)=>(a.time||"").localeCompare(b.time||""));
+      return ds.length ? `<nav class="sum">${rows(ds)}</nav>` : emptyDay(`${c.name} maçı`, "avrupa"); })()) +
+    `<details class="bt"><summary>Puan durumu (${c.table.length} takım)</summary>
       <div class="cleg"><span><i style="background:var(--hit)"></i>1–${c.direct}: son 16'ya doğrudan</span><span><i style="background:var(--market)"></i>${c.direct+1}–${c.playoff}: play-off</span><span>${c.playoff+1} ve sonrası: elenir</span></div>
       <div class="ctbl"><div class="crow head"><span class="n">#</span><span>Takım</span><span class="n">O</span><span class="n hs">G</span><span class="n hs">B</span><span class="n hs">M</span><span class="n">AV</span><span class="n">P</span></div>${tbl}</div></details>` +
-    (c.results.length?`<details class="bt"><summary>Son sonuçlar (${c.last_md}. hafta ve öncesi)</summary><nav class="sum">${rows([...c.results].reverse())}</nav></details>`:"") +
     `<p class="sub" style="color:var(--muted);font-size:13px">${f.n?`Her maçta oranların favorisine (maç sonucu ve 2,5 gol) kapanış oranıyla 100 TL: ${f.n} bahis, net ${plTxt(f.profit)}. `:"Oran arşivi 23 Kasım 2026'da başladı; favoriye oynansaydı hesabı ilk sonuçlarla burada görünecek. "}✓/✗: maçı oranların favorisi mi kazandı.</p>`;
 }
 
@@ -1638,6 +1624,7 @@ function showView(v, target){
   document.querySelectorAll(".wrap > [data-v]").forEach(s=>s.classList.toggle("voff", s.dataset.v!==v));
   document.querySelectorAll("#vlist a").forEach(a=>{ if(a.dataset.view===v) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
   document.getElementById("vcur").textContent = VIEWS[v];
+  renderDaybar();
   document.getElementById("views").classList.remove("open");
   document.getElementById("vmenu").setAttribute("aria-expanded","false");
   if(target){ const el=document.getElementById(target); if(el) setTimeout(()=>el.scrollIntoView({block:"start"}),0); }
@@ -1661,26 +1648,28 @@ const COMP_AB = {"Süper Lig":"SL","1. Lig":"1L","Şampiyonlar Ligi":"ŞL","Avru
   "Premier Lig":"PL","La Liga":"LL","Bundesliga":"BL","Serie A":"SA","Ligue 1":"L1","Championship":"CH"};
 const dayLong = d => new Date(d+"T12:00:00").toLocaleDateString("tr-TR",{weekday:"long",day:"numeric",month:"long"});
 function kLegName(l){ const f = l.names==="kod" ? nm : (x=>x); return [f(l.home), f(l.away)]; }
-function kupCard(c, bt){
-  const days = [...new Set(c.legs.map(l=>l.date))].sort();
-  const body = days.map(d=>{
-    const ls = c.legs.filter(l=>l.date===d), done = ls.filter(l=>l.won!=null), ok = done.filter(l=>l.won).length;
-    const sum = done.length===ls.length ? (ok===ls.length?`<span class="ok">${ok}/${ls.length} tuttu ✓</span>`:`<span class="no">${ok}/${ls.length} tuttu ✗</span>`) : done.length?`${ok}/${done.length} sonuçlandı`:"";
-    return `<div class="kday"><h4><span>${dayLong(d)}</span>${sum}</h4>${ls.map(l=>{
-      const [h,a] = kLegName(l), txt = l.tpl.split("§1").join(h).split("§2").join(a);
-      const rs = l.won===true?`<span class="rs ok">${l.score.join("-")} ✓</span>`:l.won===false?`<span class="rs no">${l.score.join("-")} ✗</span>`:`<span class="rs">${l.time}</span>`;
-      return `<div class="kleg"><span><span class="cb ${COMP_CLS[l.comp]||""}" title="${l.comp}">${COMP_AB[l.comp]||l.comp}</span>${h} – ${a}: <b>${txt}</b></span>${rs}
-        <small>oran ${num(l.odds)} · olasılık %${pct(l.p)}${l.p_model!=null?` (model %${pct(l.p_model)}, piyasa %${pct(l.p_market)})`:" (piyasa)"}</small>
-        ${l.won==null?`<small class="lvb" data-lk="${l.lk}" hidden></small>`:""}</div>`;
-    }).join("")}</div>`;
+function kupCard(c, mini){
+  const legs = [...c.legs].sort((x,y)=>(x.date+(x.time||"")).localeCompare(y.date+(y.time||"")));
+  const multi = new Set(legs.map(l=>l.date)).size > 1;
+  const body = legs.map(l=>{
+    const [h,a] = kLegName(l), txt = l.tpl.split("§1").join(h).split("§2").join(a);
+    const rs = l.won===true?`<span class="rs ok">${l.score.join("-")} ✓</span>`:l.won===false?`<span class="rs no">${l.score.join("-")} ✗</span>`
+      : `<span class="rs">${multi&&l.date!==selDay?`${l.date.slice(8)}.${l.date.slice(5,7)} `:""}${l.time}</span>`;
+    return `<div class="kleg${multi&&l.date!==selDay?" oth":""}"><span><span class="cb ${COMP_CLS[l.comp]||""}" title="${l.comp}">${COMP_AB[l.comp]||l.comp}</span>${h} – ${a}: <b>${txt}</b></span>${rs}
+      <small>oran ${num(l.odds)} · %${pct(l.p)}</small>${l.won==null?`<small class="lvb" data-lk="${l.lk}" hidden></small>`:""}</div>`;
   }).join("");
   const st = c.status==="Kazandı"?"win":c.status==="Kaybetti"?"loss":"";
-  const res = c.status==="Bekliyor" ? `<span>Olası kazanç <b>${tl(c.stake*c.odds)}</b></span>` : `<span>Sonuç ${plTxt(c.profit)}</span>`;
-  const b = bt && `Geçmiş test (Süper Lig 2020–2026, iddaa kâr payıyla): ${b0(bt)}`;
-  return `<article class="kup ${c.plan}"><header><b>${c.name}</b><span class="st ${st}">${c.status}</span></header>
-    <p>${c.note[0].toUpperCase()+c.note.slice(1)}. ${c.legs.length} maç, ${days.length} gün.</p>${body}
-    <div class="tot"><span>Toplam oran <b>${num(c.odds)}</b></span><span>Tutma olasılığı <b>%${pct(c.p)}</b></span><span>Yatırılan <b>${tl(c.stake)}</b></span>${res}</div>
-    ${b?`<p>${b}</p>`:""}</article>`;
+  const g = kupGroup(c), gl = g==="tr" ? "🇹🇷 Türkiye" : g==="karma" ? "Karma" : LG_NAMES[g];
+  const kg = `<span class="kg">${g!=="tr"&&LG_COL[g]?`<i style="background:${LG_COL[g]}"></i>`:""}${gl}</span>`;
+  const res = c.status==="Bekliyor" ? `<span>Kazanç <b>${tl(c.stake*c.odds)}</b></span>` : `<span>${plTxt(c.profit)}</span>`;
+  const tot = `<div class="tot"><span>Oran <b>${num(c.odds)}</b></span><span>Tutma <b>%${pct(c.p)}</b></span><span>Yatırılan <b>${tl(c.stake)}</b></span>${res}</div>`;
+  if(mini){                                     // kalabalık günde: tek satır, dokununca maçlar açılır
+    const dots = legs.map(l=>`<i class="${l.won===true?"ok":l.won===false?"no":""}"></i>`).join("");
+    return `<details class="kprow kmini ${c.plan}"><summary><span class="kn"><b>${c.name}</b>${kg}</span><span class="kd">${dots}</span>
+      <span class="ko">${legs.length} maç · ${num(c.odds)}</span><span class="kpl">${c.status==="Bekliyor"?`<small>%${pct(c.p)}</small>`:plTxt(c.profit)}</span></summary>
+      <div class="kplegs">${body}${tot}</div></details>`;
+  }
+  return `<article class="kup ${c.plan}"><header><b>${c.name}</b>${kg}<span class="st ${st}">${c.status}</span></header>${body}${tot}</article>`;
 }
 const PLAN_ORDER = ["ihtimal","surpriz","kazanc"];
 const PLAN_NAME = {ihtimal:"En yüksek ihtimal", surpriz:"Sürpriz", kazanc:"En yüksek kazanç"};
@@ -1705,37 +1694,34 @@ function kupRow(c){
     <div class="kplegs">${body}<p>Tutma olasılığı %${pct(c.p)} · yatırılan ${tl(c.stake)} · ${c.status==="Kazandı"?`ödeme ${tl(c.payout)}`:"ödeme yok"}</p></div></details>`;
 }
 function renderKupPast(ks){
-  const el = document.getElementById("kup-past"), all = ks.filter(c=>c.status!=="Bekliyor");
-  if(!all.length){ el.innerHTML = ""; return; }
+  const all = kupVis(ks).filter(c=>c.status!=="Bekliyor");
+  const box = document.getElementById("kup-past-box"); box.hidden = !all.length;
+  if(!all.length) return;
   const sum = cs => ({n:cs.length, w:cs.filter(c=>c.status==="Kazandı").length, pr:cs.reduce((a,c)=>a+c.profit,0)});
   const t = sum(all);
+  document.getElementById("kup-past-sum").innerHTML = `Geçmiş kuponlar <small>${t.w}/${t.n} tuttu · net ${plTxt(t.pr)}</small>`;
   const tile = (pl, label, cs) => { const q = sum(cs);
     return `<button type="button" class="kpt ${pl}" data-pl="${pl}" aria-pressed="${kpPlan===pl}"><span>${label}</span><b>${q.w}/${q.n} <small>tuttu</small></b><small>net ${plTxt(q.pr)}</small></button>`; };
-  const sel = kpPlan==="all" ? all : all.filter(c=>c.plan===kpPlan);
-  const col = (cls, head, cs) => `<div class="kpcol ${cls}"><h4>${head} <span>${cs.length}</span></h4>${cs.length ? [...cs].reverse().map(kupRow).join("") : `<p class="sub">Bu türde ${cls==="win"?"tutan":"tutmayan"} kupon yok.</p>`}</div>`;
-  el.innerHTML = `<h3 class="kpast-h">Geçmiş kuponlar <small>${t.w}/${t.n} tuttu · net ${plTxt(t.pr)} · <a href="#kasa">tüm bahisler Kasa'da →</a></small></h3>
-    <div class="kptiles" role="group" aria-label="Kupon türü">${tile("all","Tüm türler",all)}${PLAN_ORDER.map(pl=>tile(pl, PLAN_NAME[pl], all.filter(c=>c.plan===pl))).join("")}</div>
-    <div class="kpcols">${col("win","Tutanlar ✓", sel.filter(c=>c.status==="Kazandı"))}${col("loss","Tutmayanlar ✗", sel.filter(c=>c.status!=="Kazandı"))}</div>`;
+  const sel = (kpPlan==="all" ? all : all.filter(c=>c.plan===kpPlan)).sort((x,y)=>y.created.localeCompare(x.created));
+  const el = document.getElementById("kup-past");
+  el.innerHTML = `<div class="kptiles" role="group" aria-label="Kupon türü">${tile("all","Tüm türler",all)}${PLAN_ORDER.map(pl=>tile(pl, PLAN_NAME[pl], all.filter(c=>c.plan===pl))).join("")}</div>
+    <div class="kpcol">${sel.map(kupRow).join("")}</div><p class="sub"><a href="#kasa">Bütün bahisler Kasa'da →</a></p>`;
   el.querySelector(".kptiles").onclick = e=>{ const b = e.target.closest("button[data-pl]"); if(!b) return; kpPlan = b.dataset.pl; renderKupPast(ks); };
 }
 function b0(b){ return `${b.coupons} kupon, ortalama ${num(b.legs,1)} maç ve ${num(b.odds)} oran, %${pct(b.hit)} tuttu, uzun vadeli getiri ${signPct(b.roi)}.`; }
 function renderKuponlar(k){
   if(!k) return;
-  const ks = k.kuponlar||[], bts = Object.fromEntries((k.plans_backtest||[]).map(b=>[b.plan,b]));
-  document.getElementById("kup-lede").textContent = "Sistemin üç önerisi: en yüksek ihtimal, en yüksek kazanç ve sürpriz. Süper Lig, 1. Lig ve Avrupa kupalarının önümüzdeki en fazla 3 günündeki maçlarından, her maçtan bir seçim; maç sonucu, çifte şans, alt/üst, karşılıklı gol ve birleşikleri arasından. Kupon bitince aynı türün yenisi yazılır; her maç gününden sonra seçimler tek tek sonuçlanır. Gerçek para yok. iddaa her seçimde ~%16–20 kâr payı aldığı için çok maçlı kuponlar uzun vadede kaybettirir; geçmiş test sonuçları her kuponun altında.";
-  // Güncel kuponlar: bekleyenler + maçı dün ya da bugün olanlar (bir kupon erken yatınca aynı türün yenisi yazılır,
-  // aynı güne iki "En yüksek kazanç" düşebilir; ikisi de görünsün). Bir türün hiç güncel kuponu yoksa son biteni.
-  const yday = new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul"}).format(new Date(Date.now()-864e5));
-  const act = ks.filter(c=>c.status==="Bekliyor" || c.legs.some(l=>l.date>=yday));
-  const lastDone = PLAN_ORDER.filter(pl=>!act.some(a=>a.plan===pl)).map(pl=>ks.filter(c=>c.plan===pl && c.status!=="Bekliyor").pop()).filter(Boolean);
-  const byPlan = (x,y)=>PLAN_ORDER.indexOf(x.plan)-PLAN_ORDER.indexOf(y.plan) || x.created.localeCompare(y.created);
-  const pend = act.filter(c=>c.status==="Bekliyor").sort(byPlan), fresh = [...act.filter(c=>c.status!=="Bekliyor"), ...lastDone].sort(byPlan);
-  const grp = (h, cs) => cs.length ? `<h3 class="kpast-h kgrp">${h} <small>${cs.length} kupon</small></h3><div class="kups">${cs.map(c=>kupCard(c, bts[c.plan])).join("")}</div>` : "";
-  document.getElementById("kup-active").innerHTML = (pend.length||fresh.length) ? grp("Bekleyen kuponlar", pend) + grp("Son sonuçlananlar", fresh) :
-    `<p class="sub">Şu an önümüzdeki 3 günde oranı açılmış maç yok; bülten açılınca kuponlar burada.</p>`;
+  const ks = kupAll(), bts = (k.plans_backtest||[]);
+  document.getElementById("kup-lede").innerHTML = `<p>Üç tür kupon: <b>En yüksek ihtimal</b> (3–4 maç, toplam oran ≥ 2), <b>En yüksek kazanç</b> (3–5 maç, oran ≥ 8) ve <b>Sürpriz</b> (2–3 favori olmayan seçim, oran ≥ 8). Her maçtan bir seçim: maç sonucu, çifte şans, alt/üst, karşılıklı gol ve birleşikleri. En fazla 3 günlük; biten kuponun yerine aynı türün yenisi yazılır.</p>
+    <p>Türkiye seti Süper Lig, 1. Lig ve Avrupa kupalarından; Avrupa ligleri setleri her lig için ayrı (3 günde en az 6 maçı olan lig kendi setini alır, maçı az olanlar “Karma”da birleşir). Kategori kuponun içeriğine göre: bütün maçları tek ligdense o lig, değilse Karma.</p>
+    <p>Olasılık = (model + piyasa) / 2. iddaa her seçimde ~%16–20 kâr payı aldığı için çok maçlı kuponlar uzun vadede kaybettirir.${bts.length?` Geçmiş test (Süper Lig 2020–2026): ${bts.map(b=>`${PLAN_NAME[b.plan]||b.plan}: ${b0(b)}`).join(" ")}`:""} Gerçek para yok.</p>`;
+  const onDay = kupVis(ks).filter(c=>c.legs.some(l=>l.date===selDay));
+  const byPlan = (x,y)=>(x.__tr?0:1)-(y.__tr?0:1) || Object.keys(LG_NAMES).indexOf(x.group)-Object.keys(LG_NAMES).indexOf(y.group) || PLAN_ORDER.indexOf(x.plan)-PLAN_ORDER.indexOf(y.plan) || x.created.localeCompare(y.created);
+  document.getElementById("kup-active").innerHTML = onDay.length ? (onDay.length>4 ? `<div class="kpcol">${onDay.sort(byPlan).map(c=>kupCard(c, true)).join("")}</div>` : `<div class="kups">${onDay.sort(byPlan).map(c=>kupCard(c)).join("")}</div>`)
+    : emptyDay(kupF==="all" ? "kupon" : `${kupF==="tr"?"Türkiye":kupF==="karma"?"Karma":LG_NAMES[kupF]} kuponu`, "kuponlar");
   renderKupPast(ks);
+  renderKupFilt();
   setTimeout(applyLive, 0);
-  setTimeout(renderKupFilt, 0);
 }
 
 // Sitede: predictions.json ve kasa.json aynı klasörde durur ve her hafta yenilenir. Okunamazsa gömülü veri gösterilir.
