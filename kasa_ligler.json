@@ -1,5 +1,5 @@
 {
- "rule": "Her maça iki bahis, her biri 100 TL: modelin kendi tahminine göre en olası sonuç (maç sonucu) ve 2,5 golde modelin tarafı; maçtan önceki son iddaa oranıyla. Oranlarla harmanlanmış olasılık bahis kararında kullanılmaz, yalnızca karşılaştırma için saklanır. Amaç: modelin piyasaya karşı dürüst karnesi.",
+ "rule": "Her maça iki bahis, her biri 100 TL: sitede gösterilen tahmine göre en olası sonuç (maç sonucu) ve 2,5 golde olası taraf, maçtan önceki son iddaa oranıyla. Gösterilen tahmin modelin kendi tahmini ile iddaa oranlarının harmanı (Premier Lig'de doğrudan piyasa). 3 Aralık 2026'ya kadar bahisler modelin kendi tahminine göre yazılıyordu; o bahisler değiştirilmedi. Modelin tek başına ne kadar isabetli olduğu \"Hata: model / piyasa\" sütununda ölçülmeye devam ediyor.",
  "bets": [
   {
    "id": "PL-560668",
@@ -41,7 +41,8 @@
     "odds": 1.57,
     "won": false,
     "profit": -100.0
-   }
+   },
+   "basis": "model"
   },
   {
    "id": "PD-564855",
@@ -83,7 +84,8 @@
     "odds": 1.17,
     "won": true,
     "profit": 17.0
-   }
+   },
+   "basis": "model"
   },
   {
    "id": "PL-560663",
@@ -125,7 +127,8 @@
     "odds": 1.44,
     "won": true,
     "profit": 44.0
-   }
+   },
+   "basis": "model"
   },
   {
    "id": "PL-560664",
@@ -167,7 +170,8 @@
     "odds": 1.75,
     "won": false,
     "profit": -100.0
-   }
+   },
+   "basis": "model"
   },
   {
    "id": "PL-560665",
@@ -209,7 +213,8 @@
     "odds": 1.36,
     "won": true,
     "profit": 36.0
-   }
+   },
+   "basis": "model"
   },
   {
    "id": "PL-560669",
@@ -251,7 +256,8 @@
     "odds": 1.48,
     "won": false,
     "profit": -100.0
-   }
+   },
+   "basis": "model"
   },
   {
    "id": "PL-560666",
@@ -293,7 +299,8 @@
     "odds": 1.58,
     "won": true,
     "profit": 58.0
-   }
+   },
+   "basis": "model"
   },
   {
    "id": "PL-560667",
@@ -335,7 +342,8 @@
     "odds": 1.64,
     "won": false,
     "profit": -100.0
-   }
+   },
+   "basis": "model"
   },
   {
    "id": "PL-560670",
@@ -377,7 +385,8 @@
     "odds": 1.34,
     "won": true,
     "profit": 34.0
-   }
+   },
+   "basis": "model"
   },
   {
    "id": "PL-560671",
@@ -419,7 +428,8 @@
     "odds": 1.51,
     "won": false,
     "profit": -100.0
-   }
+   },
+   "basis": "model"
   },
   {
    "id": "PD-564857",
@@ -461,7 +471,8 @@
     "odds": 1.15,
     "won": true,
     "profit": 15.0
-   }
+   },
+   "basis": "model"
   },
   {
    "id": "PL-560662",
@@ -491,15 +502,16 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.4807,
+   "p": 0.5368,
    "odds": 1.59,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
-    "selection": "Üst",
-    "p": 0.5039,
+    "selection": "Alt",
+    "p": 0.5,
     "odds": 1.71,
     "won": null,
     "profit": null
@@ -533,15 +545,16 @@
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.6837,
+   "p": 0.6862,
    "odds": 1.32,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6774,
+    "p": 0.6742,
     "odds": 1.29,
     "won": null,
     "profit": null
@@ -575,15 +588,16 @@
     "method": "lig harman."
    },
    "pick": "2",
-   "p": 0.5712,
+   "p": 0.6477,
    "odds": 1.5,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6106,
+    "p": 0.5728,
     "odds": 1.5,
     "won": null,
     "profit": null
@@ -617,16 +631,17 @@
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.4519,
+   "p": 0.4086,
    "odds": 2.09,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
-    "selection": "Üst",
-    "p": 0.5752,
-    "odds": 1.72,
+    "selection": "Alt",
+    "p": 0.5029,
+    "odds": 1.7,
     "won": null,
     "profit": null
    }
@@ -659,15 +674,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5297,
+   "p": 0.4829,
    "odds": 1.78,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5372,
+    "p": 0.5538,
     "odds": 1.56,
     "won": null,
     "profit": null
@@ -701,15 +717,16 @@
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.3775,
+   "p": 0.3664,
    "odds": 2.33,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5165,
+    "p": 0.5,
     "odds": 1.71,
     "won": null,
     "profit": null
@@ -743,15 +760,16 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.4326,
+   "p": 0.4069,
    "odds": 2.1,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5651,
+    "p": 0.5648,
     "odds": 1.51,
     "won": null,
     "profit": null
@@ -784,17 +802,18 @@
     "over25": 0.5146,
     "method": "piyasa"
    },
-   "pick": "1",
-   "p": 0.3695,
-   "odds": 2.63,
-   "written": "2026-12-03 16:19 UTC",
+   "pick": "2",
+   "p": 0.403,
+   "odds": 2.12,
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
-    "selection": "Alt",
-    "p": 0.5184,
-    "odds": 1.76,
+    "selection": "Üst",
+    "p": 0.5146,
+    "odds": 1.66,
     "won": null,
     "profit": null
    }
@@ -827,15 +846,16 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.7447,
+   "p": 0.7647,
    "odds": 1.12,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.627,
+    "p": 0.6525,
     "odds": 1.31,
     "won": null,
     "profit": null
@@ -869,15 +889,16 @@
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.447,
+   "p": 0.4625,
    "odds": 1.85,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5814,
+    "p": 0.6304,
     "odds": 1.36,
     "won": null,
     "profit": null
@@ -911,15 +932,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5192,
+   "p": 0.397,
    "odds": 2.08,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5992,
+    "p": 0.6345,
     "odds": 1.37,
     "won": null,
     "profit": null
@@ -953,15 +975,16 @@
     "method": "lig harman."
    },
    "pick": "2",
-   "p": 0.6908,
+   "p": 0.7789,
    "odds": 1.26,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6105,
+    "p": 0.6318,
     "odds": 1.36,
     "won": null,
     "profit": null
@@ -995,15 +1018,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4031,
+   "p": 0.3771,
    "odds": 2.2,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5228,
+    "p": 0.5305,
     "odds": 1.62,
     "won": null,
     "profit": null
@@ -1037,15 +1061,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.7565,
+   "p": 0.7632,
    "odds": 1.14,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.7235,
+    "p": 0.7496,
     "odds": 1.17,
     "won": null,
     "profit": null
@@ -1079,15 +1104,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.7046,
+   "p": 0.646,
    "odds": 1.35,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.7151,
+    "p": 0.748,
     "odds": 1.17,
     "won": null,
     "profit": null
@@ -1121,15 +1147,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5231,
+   "p": 0.5136,
    "odds": 1.67,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6113,
+    "p": 0.635,
     "odds": 1.37,
     "won": null,
     "profit": null
@@ -1163,15 +1190,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5186,
+   "p": 0.4602,
    "odds": 1.84,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6616,
+    "p": 0.6692,
     "odds": 1.3,
     "won": null,
     "profit": null
@@ -1205,15 +1233,16 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.4567,
+   "p": 0.5616,
    "odds": 1.52,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5953,
+    "p": 0.6378,
     "odds": 1.34,
     "won": null,
     "profit": null
@@ -1247,15 +1276,16 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.5692,
+   "p": 0.5329,
    "odds": 1.6,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5416,
+    "p": 0.5248,
     "odds": 1.63,
     "won": null,
     "profit": null
@@ -1289,16 +1319,17 @@
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.4689,
+   "p": 0.4953,
    "odds": 1.72,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
-    "selection": "Üst",
-    "p": 0.5623,
-    "odds": 1.72,
+    "selection": "Alt",
+    "p": 0.5029,
+    "odds": 1.7,
     "won": null,
     "profit": null
    }
@@ -1331,15 +1362,16 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.454,
+   "p": 0.5194,
    "odds": 1.65,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5419,
+    "p": 0.542,
     "odds": 1.58,
     "won": null,
     "profit": null
@@ -1373,15 +1405,16 @@
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.3898,
+   "p": 0.4126,
    "odds": 2.07,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.583,
+    "p": 0.5436,
     "odds": 1.57,
     "won": null,
     "profit": null
@@ -1415,15 +1448,16 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.5629,
+   "p": 0.633,
    "odds": 1.35,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5894,
+    "p": 0.648,
     "odds": 1.32,
     "won": null,
     "profit": null
@@ -1457,15 +1491,16 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.6979,
+   "p": 0.6514,
    "odds": 1.31,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5502,
+    "p": 0.5591,
     "odds": 1.53,
     "won": null,
     "profit": null
@@ -1499,15 +1534,16 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.737,
+   "p": 0.6833,
    "odds": 1.25,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5602,
+    "p": 0.5932,
     "odds": 1.44,
     "won": null,
     "profit": null
@@ -1541,15 +1577,16 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.6327,
+   "p": 0.5681,
    "odds": 1.5,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5692,
+    "p": 0.6061,
     "odds": 1.41,
     "won": null,
     "profit": null
@@ -1583,15 +1620,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5668,
+   "p": 0.545,
    "odds": 1.58,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5382,
+    "p": 0.5578,
     "odds": 1.55,
     "won": null,
     "profit": null
@@ -1625,15 +1663,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5948,
+   "p": 0.6503,
    "odds": 1.33,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5069,
+    "p": 0.5247,
     "odds": 1.64,
     "won": null,
     "profit": null
@@ -1667,15 +1706,16 @@
     "method": "lig harman."
    },
    "pick": "2",
-   "p": 0.6138,
+   "p": 0.7578,
    "odds": 1.33,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6906,
+    "p": 0.7584,
     "odds": 1.13,
     "won": null,
     "profit": null
@@ -1709,15 +1749,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4421,
+   "p": 0.4492,
    "odds": 1.86,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6742,
+    "p": 0.6845,
     "odds": 1.28,
     "won": null,
     "profit": null
@@ -1751,15 +1792,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5946,
+   "p": 0.5345,
    "odds": 1.58,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6158,
+    "p": 0.6986,
     "odds": 1.26,
     "won": null,
     "profit": null
@@ -1793,15 +1835,16 @@
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.5104,
+   "p": 0.3814,
    "odds": 2.24,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5301,
+    "p": 0.5219,
     "odds": 1.64,
     "won": null,
     "profit": null
@@ -1835,15 +1878,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.7439,
+   "p": 0.7816,
    "odds": 1.13,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6186,
+    "p": 0.652,
     "odds": 1.34,
     "won": null,
     "profit": null
@@ -1877,15 +1921,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.7605,
+   "p": 0.7386,
    "odds": 1.2,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6453,
+    "p": 0.6671,
     "odds": 1.31,
     "won": null,
     "profit": null
@@ -1919,16 +1964,17 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.6199,
+   "p": 0.46,
    "odds": 1.86,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
-    "selection": "Üst",
-    "p": 0.5857,
-    "odds": 1.8,
+    "selection": "Alt",
+    "p": 0.535,
+    "odds": 1.63,
     "won": null,
     "profit": null
    }
@@ -1961,15 +2007,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.707,
+   "p": 0.6604,
    "odds": 1.31,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5777,
+    "p": 0.5999,
     "odds": 1.45,
     "won": null,
     "profit": null
@@ -2003,15 +2050,16 @@
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.7098,
+   "p": 0.7039,
    "odds": 1.19,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5633,
+    "p": 0.6051,
     "odds": 1.42,
     "won": null,
     "profit": null
@@ -2045,15 +2093,16 @@
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.4317,
+   "p": 0.4694,
    "odds": 1.82,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5805,
+    "p": 0.6188,
     "odds": 1.38,
     "won": null,
     "profit": null
@@ -2087,15 +2136,16 @@
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.4499,
+   "p": 0.4156,
    "odds": 2.02,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5056,
+    "p": 0.5724,
     "odds": 1.48,
     "won": null,
     "profit": null
@@ -2129,15 +2179,16 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.5205,
+   "p": 0.5764,
    "odds": 1.48,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5509,
+    "p": 0.5812,
     "odds": 1.47,
     "won": null,
     "profit": null
@@ -2171,15 +2222,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4738,
+   "p": 0.445,
    "odds": 1.89,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5492,
+    "p": 0.553,
     "odds": 1.56,
     "won": null,
     "profit": null
@@ -2213,15 +2265,16 @@
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.4995,
+   "p": 0.5039,
    "odds": 1.74,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5029,
+    "p": 0.5131,
     "odds": 1.67,
     "won": null,
     "profit": null
@@ -2255,16 +2308,17 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.48,
+   "p": 0.544,
    "odds": 1.57,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
-    "selection": "Alt",
-    "p": 0.5378,
-    "odds": 1.8,
+    "selection": "Üst",
+    "p": 0.5248,
+    "odds": 1.63,
     "won": null,
     "profit": null
    }
@@ -2297,16 +2351,17 @@
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.3713,
+   "p": 0.3977,
    "odds": 2.15,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
-    "selection": "Üst",
-    "p": 0.5062,
-    "odds": 1.72,
+    "selection": "Alt",
+    "p": 0.5029,
+    "odds": 1.7,
     "won": null,
     "profit": null
    }
@@ -2339,15 +2394,16 @@
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.5013,
+   "p": 0.41,
    "odds": 1.82,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5829,
+    "p": 0.6444,
     "odds": 1.33,
     "won": null,
     "profit": null
@@ -2381,15 +2437,16 @@
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.6025,
+   "p": 0.6091,
    "odds": 1.47,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6335,
+    "p": 0.6132,
     "odds": 1.41,
     "won": null,
     "profit": null
@@ -2423,15 +2480,16 @@
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.5648,
+   "p": 0.6391,
    "odds": 1.42,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6451,
+    "p": 0.646,
     "odds": 1.35,
     "won": null,
     "profit": null
@@ -2465,15 +2523,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5316,
+   "p": 0.4622,
    "odds": 1.84,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6183,
+    "p": 0.5751,
     "odds": 1.5,
     "won": null,
     "profit": null
@@ -2507,15 +2566,16 @@
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.462,
+   "p": 0.5382,
    "odds": 1.67,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6738,
+    "p": 0.717,
     "odds": 1.22,
     "won": null,
     "profit": null
@@ -2549,16 +2609,17 @@
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.4745,
+   "p": 0.4614,
    "odds": 1.85,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
-    "selection": "Alt",
-    "p": 0.5004,
-    "odds": 1.72,
+    "selection": "Üst",
+    "p": 0.5044,
+    "odds": 1.69,
     "won": null,
     "profit": null
    }
@@ -2591,15 +2652,16 @@
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.6594,
+   "p": 0.6517,
    "odds": 1.29,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5724,
+    "p": 0.5296,
     "odds": 1.62,
     "won": null,
     "profit": null
@@ -2633,15 +2695,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4254,
+   "p": 0.3783,
    "odds": 2.24,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5541,
+    "p": 0.6734,
     "odds": 1.31,
     "won": null,
     "profit": null
@@ -2675,15 +2738,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5346,
+   "p": 0.4751,
    "odds": 1.78,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6231,
+    "p": 0.6409,
     "odds": 1.36,
     "won": null,
     "profit": null
@@ -2717,15 +2781,16 @@
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.7379,
+   "p": 0.8101,
    "odds": 1.08,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5986,
+    "p": 0.6204,
     "odds": 1.38,
     "won": null,
     "profit": null
@@ -2759,15 +2824,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.6606,
+   "p": 0.5934,
    "odds": 1.47,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.649,
+    "p": 0.6325,
     "odds": 1.37,
     "won": null,
     "profit": null
@@ -2801,15 +2867,16 @@
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.4874,
+   "p": 0.3762,
    "odds": 2.04,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5128,
+    "p": 0.5447,
     "odds": 1.58,
     "won": null,
     "profit": null
@@ -2843,15 +2910,16 @@
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.5217,
+   "p": 0.5609,
    "odds": 1.5,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5381,
+    "p": 0.5575,
     "odds": 1.54,
     "won": null,
     "profit": null
@@ -2885,15 +2953,16 @@
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.6002,
+   "p": 0.6908,
    "odds": 1.28,
-   "written": "2026-12-03 16:19 UTC",
+   "written": "2026-12-03 16:49 UTC",
    "result": null,
    "hit": null,
    "profit": null,
+   "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5869,
+    "p": 0.528,
     "odds": 1.61,
     "won": null,
     "profit": null
