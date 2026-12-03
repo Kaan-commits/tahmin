@@ -1051,7 +1051,7 @@
   "legs": 2.1,
   "odds": 2.36,
   "hit": 0.4154,
-  "roi": -0.1446,
+  "roi": -0.1447,
   "with_combo": 119,
   "combo_margin": 0.207,
   "min_p": 0.6,
@@ -2603,8 +2603,8 @@
   ],
   "backtest": {
    "matches": 2158,
-   "margin_ms": 0.162,
-   "margin_ou": 0.1617,
+   "margin_ms": 0.1621,
+   "margin_ou": 0.1618,
    "margin_n": 27,
    "markets": {
     "Maç sonucu": [
@@ -2613,21 +2613,21 @@
       "n": 2158,
       "hit": 0.5348,
       "roi_bet365": -0.0008,
-      "roi_iddaa": -0.0838
+      "roi_iddaa": -0.0839
      },
      {
       "name": "Olasılık %50 ve üstü",
       "n": 933,
       "hit": 0.6667,
       "roi_bet365": 0.0409,
-      "roi_iddaa": -0.0446
+      "roi_iddaa": -0.0447
      },
      {
       "name": "Olasılık %65 ve üstü",
       "n": 313,
       "hit": 0.7668,
       "roi_bet365": 0.0229,
-      "roi_iddaa": -0.0604
+      "roi_iddaa": -0.0606
      }
     ],
     "Toplam gol (2,5 alt/üst)": [
@@ -2643,7 +2643,7 @@
       "n": 242,
       "hit": 0.7066,
       "roi_bet365": 0.0497,
-      "roi_iddaa": -0.0398
+      "roi_iddaa": -0.0399
      }
     ]
    }
