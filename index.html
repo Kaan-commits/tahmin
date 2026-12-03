@@ -606,6 +606,12 @@ details.bt>summary small{font-weight:500;color:var(--muted);margin-left:6px}
 .kmini .kpl small{font-family:var(--f-num);font-size:13px;color:var(--muted)}
 .kmini .tot{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
 .kmini .tot b{color:var(--ink);font-family:var(--f-num);font-weight:500}
+
+/* Kupon maçları: oynanmış maç solda yeşil (tuttu) / kırmızı (yattı) şerit; soluk yalnız başka günün oynanmamış maçı */
+.kleg.lw,.kleg.ll{border-left:3px solid var(--hit);padding-left:8px;margin-left:-11px}
+.kleg.ll{border-left-color:var(--miss)}
+.kup .tot .kprog,.kmini .tot .kprog{flex-basis:100%;color:var(--ink);font-weight:600}
+.kprog .no{color:var(--miss)}
 </style>
 
 <div class="wrap">
@@ -1655,14 +1661,16 @@ function kupCard(c, mini){
     const [h,a] = kLegName(l), txt = l.tpl.split("§1").join(h).split("§2").join(a);
     const rs = l.won===true?`<span class="rs ok">${l.score.join("-")} ✓</span>`:l.won===false?`<span class="rs no">${l.score.join("-")} ✗</span>`
       : `<span class="rs">${multi&&l.date!==selDay?`${l.date.slice(8)}.${l.date.slice(5,7)} `:""}${l.time}</span>`;
-    return `<div class="kleg${multi&&l.date!==selDay?" oth":""}"><span><span class="cb ${COMP_CLS[l.comp]||""}" title="${l.comp}">${COMP_AB[l.comp]||l.comp}</span>${h} – ${a}: <b>${txt}</b></span>${rs}
+    return `<div class="kleg${l.won===true?" lw":l.won===false?" ll":multi&&l.date!==selDay?" oth":""}"><span><span class="cb ${COMP_CLS[l.comp]||""}" title="${l.comp}">${COMP_AB[l.comp]||l.comp}</span>${h} – ${a}: <b>${txt}</b></span>${rs}
       <small>oran ${num(l.odds)} · %${pct(l.p)}</small>${l.won==null?`<small class="lvb" data-lk="${l.lk}" hidden></small>`:""}</div>`;
   }).join("");
   const st = c.status==="Kazandı"?"win":c.status==="Kaybetti"?"loss":"";
   const g = kupGroup(c), gl = g==="tr" ? "🇹🇷 Türkiye" : g==="karma" ? "Karma" : LG_NAMES[g];
   const kg = `<span class="kg">${g!=="tr"&&LG_COL[g]?`<i style="background:${LG_COL[g]}"></i>`:""}${gl}</span>`;
   const res = c.status==="Bekliyor" ? `<span>Kazanç <b>${tl(c.stake*c.odds)}</b></span>` : `<span>${plTxt(c.profit)}</span>`;
-  const tot = `<div class="tot"><span>Oran <b>${num(c.odds)}</b></span><span>Tutma <b>%${pct(c.p)}</b></span><span>Yatırılan <b>${tl(c.stake)}</b></span>${res}</div>`;
+  const nw = legs.filter(l=>l.won===true).length, nl = legs.filter(l=>l.won===false).length, nb = legs.length-nw-nl;
+  const prog = (nw||nl) ? `<span class="kprog">${nw}/${legs.length} tuttu${nl?` · <b class="no">${nl} yattı</b>`:""}${nb?` · ${nb} maç bekliyor`:""}</span>` : "";
+  const tot = `<div class="tot">${prog}<span>Oran <b>${num(c.odds)}</b></span><span>Tutma <b>%${pct(c.p)}</b></span><span>Yatırılan <b>${tl(c.stake)}</b></span>${res}</div>`;
   if(mini){                                     // kalabalık günde: tek satır, dokununca maçlar açılır
     const dots = legs.map(l=>`<i class="${l.won===true?"ok":l.won===false?"no":""}"></i>`).join("");
     return `<details class="kprow kmini ${c.plan}"><summary><span class="kn"><b>${c.name}</b>${kg}</span><span class="kd">${dots}</span>
