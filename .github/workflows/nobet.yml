@@ -1,0 +1,30 @@
+# Nöbet: site güncel mi? Mac uyurken de çalışsın diye GitHub'da. Günde iki kez (09:00 ve 21:00, Türkiye saati) sitenin
+# derlenme zamanına (index.html → const BUILT) bakar; 26 saatten eskiyse ya da sayfa açılmıyorsa Telegram'a yazar.
+# Sırlar (Settings › Secrets › Actions): TELEGRAM_TOKEN, TELEGRAM_CHAT. Elle denemek: Actions › Nöbet › Run workflow.
+name: Nöbet
+on:
+  schedule:
+    - cron: "0 6,18 * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Son güncelleme zamanı
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT }}
+        run: |
+          built=$(curl -fsSL "https://tahmin.kaankara.com.tr/?nobet=$(date +%s)" | grep -o 'const BUILT = "[^"]*"' | cut -d'"' -f2 || true)
+          if [ -z "$built" ]; then
+            msg="⚠️ Tahmin Masası açılmıyor ya da sayfa bozuk (güncelleme zamanı okunamadı)."
+          else
+            age=$(( ( $(date +%s) - $(date -d "$built" +%s) ) / 3600 ))
+            echo "son güncelleme: $built ($age saat önce)"
+            [ "$age" -lt 26 ] && exit 0
+            msg="⚠️ Tahmin Masası $age saattir güncellenmedi (son: $built). Mac uyuyor ya da otomasyon takıldı olabilir; otomasyon/haftalik.log'a bak."
+          fi
+          echo "$msg"
+          if [ -z "$TOKEN" ] || [ -z "$CHAT" ]; then echo "Telegram sırları yok, mesaj gönderilmedi"; exit 1; fi
+          curl -fsS "https://api.telegram.org/bot$TOKEN/sendMessage" --data-urlencode "chat_id=$CHAT" --data-urlencode "text=$msg" > /dev/null
