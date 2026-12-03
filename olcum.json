@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 16:20 UTC",
+ "generated": "2026-12-03 16:47 UTC",
  "clv": {
   "all": {
    "n": 37,
@@ -39,6 +39,44 @@
     "clv": -0.0019,
     "beat": 0.556,
     "worse": 0.333
+   }
+  },
+  "markets": {
+   "Maç sonucu": {
+    "n": 16,
+    "clv": 0.0074,
+    "beat": 0.75,
+    "worse": 0.25
+   },
+   "Alt/Üst": {
+    "n": 10,
+    "clv": 0.0007,
+    "beat": 0.5,
+    "worse": 0.3
+   },
+   "Karşılıklı gol": {
+    "n": 5,
+    "clv": 0.0088,
+    "beat": 0.4,
+    "worse": 0.0
+   },
+   "Çifte şans": {
+    "n": 4,
+    "clv": 0.0043,
+    "beat": 0.5,
+    "worse": 0.25
+   },
+   "Alt/Üst 2,5 ve karşılıklı gol": {
+    "n": 1,
+    "clv": 0.0,
+    "beat": 0.0,
+    "worse": 0.0
+   },
+   "Maç sonucu ve Alt/Üst": {
+    "n": 1,
+    "clv": 0.0244,
+    "beat": 1.0,
+    "worse": 0.0
    }
   }
  },
