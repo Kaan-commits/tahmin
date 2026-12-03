@@ -1,0 +1,49 @@
+{
+ "generated": "2026-12-03 14:58 UTC",
+ "clv": {
+  "all": {
+   "n": 37,
+   "clv": 0.0057,
+   "beat": 0.595,
+   "worse": 0.216
+  },
+  "pools": {
+   "Türkiye": {
+    "n": 24,
+    "clv": 0.0045,
+    "beat": 0.542,
+    "worse": 0.25
+   },
+   "Avrupa ligleri": {
+    "n": 13,
+    "clv": 0.0079,
+    "beat": 0.692,
+    "worse": 0.154
+   }
+  },
+  "plans": {
+   "ihtimal": {
+    "n": 13,
+    "clv": 0.0146,
+    "beat": 0.769,
+    "worse": 0.154
+   },
+   "kazanc": {
+    "n": 15,
+    "clv": 0.0025,
+    "beat": 0.467,
+    "worse": 0.2
+   },
+   "surpriz": {
+    "n": 9,
+    "clv": -0.0019,
+    "beat": 0.556,
+    "worse": 0.333
+   }
+  }
+ },
+ "korner": {
+  "n": 0,
+  "matches": 0
+ }
+}
