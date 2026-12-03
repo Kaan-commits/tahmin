@@ -1,0 +1,88 @@
+{
+ "months": {
+  "2026-11": {
+   "name": "Kasım 2026",
+   "tr": {
+    "n": 46,
+    "won": 27,
+    "net": 1176.0,
+    "roi": 0.2557
+   },
+   "av": {
+    "n": 0,
+    "won": 0,
+    "net": 0,
+    "roi": null
+   },
+   "total": {
+    "n": 46,
+    "won": 27,
+    "net": 1176.0,
+    "roi": 0.2557
+   },
+   "kupon": {
+    "n": 12,
+    "won": 4,
+    "net": 872.0,
+    "best": {
+     "pool": "tr",
+     "name": "Sürpriz",
+     "group": null,
+     "status": "Kazandı",
+     "profit": 787.0,
+     "odds": 8.87
+    }
+   },
+   "isabet": {
+    "n": 18,
+    "rate": 0.722
+   },
+   "piyasa": {}
+  },
+  "2026-12": {
+   "name": "Aralık 2026",
+   "tr": {
+    "n": 0,
+    "won": 0,
+    "net": 0,
+    "roi": null
+   },
+   "av": {
+    "n": 27,
+    "won": 14,
+    "net": -624.0,
+    "roi": -0.2311
+   },
+   "total": {
+    "n": 27,
+    "won": 14,
+    "net": -624.0,
+    "roi": -0.2311
+   },
+   "kupon": {
+    "n": 5,
+    "won": 0,
+    "net": -500.0,
+    "best": null
+   },
+   "isabet": {
+    "n": 11,
+    "rate": 0.727
+   },
+   "piyasa": {
+    "model": {
+     "n": 11,
+     "ll": 0.7611
+    },
+    "market": {
+     "n": 11,
+     "ll": 0.7836
+    },
+    "blend": {
+     "n": 11,
+     "ll": 0.7764
+    }
+   }
+  }
+ }
+}
