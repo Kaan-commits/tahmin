@@ -526,36 +526,36 @@
    "home": "Toulouse",
    "away": "Paris SG",
    "model": {
-    "home": 0.1363,
-    "draw": 0.1846,
-    "away": 0.6791,
-    "over25": 0.6791
+    "home": 0.1353,
+    "draw": 0.18,
+    "away": 0.6847,
+    "over25": 0.682
    },
    "market": {
-    "home": 0.1513,
-    "draw": 0.1811,
-    "away": 0.6677,
-    "over25": 0.6786
+    "home": 0.1481,
+    "draw": 0.1791,
+    "away": 0.6728,
+    "over25": 0.6727
    },
    "blend": {
-    "home": 0.1242,
-    "draw": 0.1675,
-    "away": 0.7083,
-    "over25": 0.6948,
+    "home": 0.1218,
+    "draw": 0.1657,
+    "away": 0.7125,
+    "over25": 0.6879,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.7083,
-   "odds": 1.28,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.7125,
+   "odds": 1.27,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6948,
-    "odds": 1.26,
+    "p": 0.6879,
+    "odds": 1.27,
     "won": null,
     "profit": null
    }
@@ -569,36 +569,36 @@
    "home": "Bologna",
    "away": "Roma",
    "model": {
-    "home": 0.1916,
-    "draw": 0.2398,
-    "away": 0.5686,
-    "over25": 0.5971
+    "home": 0.1895,
+    "draw": 0.2383,
+    "away": 0.5722,
+    "over25": 0.5973
    },
    "market": {
-    "home": 0.1967,
-    "draw": 0.2453,
-    "away": 0.558,
-    "over25": 0.5146
+    "home": 0.2081,
+    "draw": 0.2517,
+    "away": 0.5401,
+    "over25": 0.519
    },
    "blend": {
-    "home": 0.139,
-    "draw": 0.234,
-    "away": 0.627,
-    "over25": 0.5182,
+    "home": 0.1538,
+    "draw": 0.2389,
+    "away": 0.6073,
+    "over25": 0.5225,
     "method": "lig harman."
    },
    "pick": "2",
-   "p": 0.627,
-   "odds": 1.53,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.6073,
+   "odds": 1.58,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5182,
-    "odds": 1.66,
+    "p": 0.5225,
+    "odds": 1.65,
     "won": null,
     "profit": null
    }
@@ -612,28 +612,28 @@
    "home": "Sheffield United",
    "away": "West Ham",
    "model": {
-    "home": 0.2986,
-    "draw": 0.2497,
-    "away": 0.4517,
-    "over25": 0.5705
+    "home": 0.2875,
+    "draw": 0.2558,
+    "away": 0.4568,
+    "over25": 0.5687
    },
    "market": {
-    "home": 0.3199,
-    "draw": 0.281,
-    "away": 0.3991,
+    "home": 0.3224,
+    "draw": 0.282,
+    "away": 0.3956,
     "over25": 0.4971
    },
    "blend": {
-    "home": 0.3199,
-    "draw": 0.281,
-    "away": 0.3991,
+    "home": 0.3224,
+    "draw": 0.282,
+    "away": 0.3956,
     "over25": 0.4971,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.3991,
-   "odds": 2.14,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.3956,
+   "odds": 2.16,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -655,36 +655,36 @@
    "home": "Alaves",
    "away": "Espanol",
    "model": {
-    "home": 0.5336,
-    "draw": 0.2656,
-    "away": 0.2008,
-    "over25": 0.4755
+    "home": 0.526,
+    "draw": 0.2646,
+    "away": 0.2095,
+    "over25": 0.479
    },
    "market": {
-    "home": 0.4881,
-    "draw": 0.2791,
-    "away": 0.2327,
-    "over25": 0.4298
+    "home": 0.4849,
+    "draw": 0.2807,
+    "away": 0.2344,
+    "over25": 0.438
    },
    "blend": {
-    "home": 0.4929,
-    "draw": 0.2863,
-    "away": 0.2208,
-    "over25": 0.4193,
+    "home": 0.4915,
+    "draw": 0.2871,
+    "away": 0.2214,
+    "over25": 0.4286,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4929,
-   "odds": 1.75,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.4915,
+   "odds": 1.76,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5807,
-    "odds": 1.5,
+    "p": 0.5714,
+    "odds": 1.52,
     "won": null,
     "profit": null
    }
@@ -698,10 +698,10 @@
    "home": "Bristol City",
    "away": "Swansea",
    "model": {
-    "home": 0.3443,
-    "draw": 0.2825,
-    "away": 0.3731,
-    "over25": 0.4993
+    "home": 0.3421,
+    "draw": 0.2864,
+    "away": 0.3715,
+    "over25": 0.4915
    },
    "market": {
     "home": 0.3572,
@@ -719,7 +719,7 @@
    "pick": "2",
    "p": 0.3664,
    "odds": 2.33,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -741,10 +741,10 @@
    "home": "Bolton",
    "away": "Blackburn",
    "model": {
-    "home": 0.4229,
-    "draw": 0.2787,
-    "away": 0.2985,
-    "over25": 0.5739
+    "home": 0.442,
+    "draw": 0.2732,
+    "away": 0.2849,
+    "over25": 0.577
    },
    "market": {
     "home": 0.4069,
@@ -762,7 +762,7 @@
    "pick": "1",
    "p": 0.4069,
    "odds": 2.1,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -784,28 +784,28 @@
    "home": "Watford",
    "away": "Millwall",
    "model": {
-    "home": 0.365,
-    "draw": 0.2753,
-    "away": 0.3597,
-    "over25": 0.4931
+    "home": 0.3741,
+    "draw": 0.278,
+    "away": 0.3478,
+    "over25": 0.4779
    },
    "market": {
-    "home": 0.3167,
-    "draw": 0.2741,
-    "away": 0.4092,
+    "home": 0.3272,
+    "draw": 0.2737,
+    "away": 0.3991,
     "over25": 0.5219
    },
    "blend": {
-    "home": 0.3167,
-    "draw": 0.2741,
-    "away": 0.4092,
+    "home": 0.3272,
+    "draw": 0.2737,
+    "away": 0.3991,
     "over25": 0.5219,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.4092,
-   "odds": 2.09,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.3991,
+   "odds": 2.14,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -827,10 +827,10 @@
    "home": "Middlesbrough",
    "away": "Derby",
    "model": {
-    "home": 0.7461,
-    "draw": 0.1575,
-    "away": 0.0964,
-    "over25": 0.6426
+    "home": 0.7588,
+    "draw": 0.1501,
+    "away": 0.0911,
+    "over25": 0.6467
    },
    "market": {
     "home": 0.7647,
@@ -848,7 +848,7 @@
    "pick": "1",
    "p": 0.7647,
    "odds": 1.12,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -870,36 +870,36 @@
    "home": "Chelsea",
    "away": "Liverpool",
    "model": {
-    "home": 0.3041,
-    "draw": 0.2682,
-    "away": 0.4278,
-    "over25": 0.5924
+    "home": 0.2969,
+    "draw": 0.275,
+    "away": 0.4281,
+    "over25": 0.6041
    },
    "market": {
-    "home": 0.2911,
-    "draw": 0.2488,
-    "away": 0.4601,
-    "over25": 0.6332
+    "home": 0.2886,
+    "draw": 0.2497,
+    "away": 0.4617,
+    "over25": 0.6294
    },
    "blend": {
-    "home": 0.2911,
-    "draw": 0.2488,
-    "away": 0.4601,
-    "over25": 0.6332,
+    "home": 0.2886,
+    "draw": 0.2497,
+    "away": 0.4617,
+    "over25": 0.6294,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.4601,
-   "odds": 1.86,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.4617,
+   "odds": 1.85,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6332,
-    "odds": 1.35,
+    "p": 0.6294,
+    "odds": 1.36,
     "won": null,
     "profit": null
    }
@@ -913,10 +913,10 @@
    "home": "Santander",
    "away": "La Coruna",
    "model": {
-    "home": 0.5072,
-    "draw": 0.2443,
-    "away": 0.2485,
-    "over25": 0.6016
+    "home": 0.5058,
+    "draw": 0.2485,
+    "away": 0.2458,
+    "over25": 0.5994
    },
    "market": {
     "home": 0.4033,
@@ -925,23 +925,23 @@
     "over25": 0.6226
    },
    "blend": {
-    "home": 0.3923,
-    "draw": 0.2652,
-    "away": 0.3424,
-    "over25": 0.6356,
+    "home": 0.3905,
+    "draw": 0.2654,
+    "away": 0.344,
+    "over25": 0.6357,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.3923,
+   "p": 0.3905,
    "odds": 2.12,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6356,
+    "p": 0.6357,
     "odds": 1.37,
     "won": null,
     "profit": null
@@ -956,36 +956,36 @@
    "home": "Monza",
    "away": "Como",
    "model": {
-    "home": 0.121,
-    "draw": 0.1939,
-    "away": 0.6851,
-    "over25": 0.6168
+    "home": 0.1219,
+    "draw": 0.1828,
+    "away": 0.6953,
+    "over25": 0.6236
    },
    "market": {
-    "home": 0.1284,
-    "draw": 0.1772,
-    "away": 0.6944,
-    "over25": 0.6332
+    "home": 0.1294,
+    "draw": 0.1776,
+    "away": 0.6931,
+    "over25": 0.6294
    },
    "blend": {
-    "home": 0.0616,
-    "draw": 0.1474,
-    "away": 0.7909,
-    "over25": 0.6346,
+    "home": 0.0633,
+    "draw": 0.1445,
+    "away": 0.7923,
+    "over25": 0.6309,
     "method": "lig harman."
    },
    "pick": "2",
-   "p": 0.7909,
+   "p": 0.7923,
    "odds": 1.23,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6346,
-    "odds": 1.35,
+    "p": 0.6309,
+    "odds": 1.36,
     "won": null,
     "profit": null
    }
@@ -999,10 +999,10 @@
    "home": "Union Berlin",
    "away": "Hamburg",
    "model": {
-    "home": 0.3938,
-    "draw": 0.2966,
-    "away": 0.3096,
-    "over25": 0.5397
+    "home": 0.3936,
+    "draw": 0.2904,
+    "away": 0.316,
+    "over25": 0.5352
    },
    "market": {
     "home": 0.387,
@@ -1011,23 +1011,23 @@
     "over25": 0.5248
    },
    "blend": {
-    "home": 0.3718,
-    "draw": 0.2818,
-    "away": 0.3464,
-    "over25": 0.526,
+    "home": 0.3742,
+    "draw": 0.2815,
+    "away": 0.3443,
+    "over25": 0.5263,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.3718,
+   "p": 0.3742,
    "odds": 2.21,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.526,
+    "p": 0.5263,
     "odds": 1.63,
     "won": null,
     "profit": null
@@ -1042,35 +1042,35 @@
    "home": "Leverkusen",
    "away": "M'gladbach",
    "model": {
-    "home": 0.757,
-    "draw": 0.1501,
-    "away": 0.0929,
-    "over25": 0.7255
+    "home": 0.7501,
+    "draw": 0.1554,
+    "away": 0.0945,
+    "over25": 0.7211
    },
    "market": {
-    "home": 0.7461,
-    "draw": 0.1437,
-    "away": 0.1102,
-    "over25": 0.7298
+    "home": 0.7402,
+    "draw": 0.146,
+    "away": 0.1138,
+    "over25": 0.7292
    },
    "blend": {
-    "home": 0.7612,
-    "draw": 0.1427,
-    "away": 0.0961,
-    "over25": 0.7494,
+    "home": 0.7535,
+    "draw": 0.1459,
+    "away": 0.1006,
+    "over25": 0.749,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.7612,
-   "odds": 1.14,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.7535,
+   "odds": 1.15,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.7494,
+    "p": 0.749,
     "odds": 1.17,
     "won": null,
     "profit": null
@@ -1085,35 +1085,35 @@
    "home": "RB Leipzig",
    "away": "Mainz",
    "model": {
-    "home": 0.6923,
-    "draw": 0.1748,
-    "away": 0.1329,
-    "over25": 0.7212
+    "home": 0.6928,
+    "draw": 0.1756,
+    "away": 0.1316,
+    "over25": 0.713
    },
    "market": {
-    "home": 0.6286,
-    "draw": 0.1883,
-    "away": 0.1831,
-    "over25": 0.7256
+    "home": 0.6256,
+    "draw": 0.1886,
+    "away": 0.1858,
+    "over25": 0.7262
    },
    "blend": {
-    "home": 0.6384,
-    "draw": 0.1923,
-    "away": 0.1693,
-    "over25": 0.745,
+    "home": 0.6339,
+    "draw": 0.1932,
+    "away": 0.1729,
+    "over25": 0.7462,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.6384,
+   "p": 0.6339,
    "odds": 1.36,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.745,
+    "p": 0.7462,
     "odds": 1.18,
     "won": null,
     "profit": null
@@ -1128,10 +1128,10 @@
    "home": "Freiburg",
    "away": "Hoffenheim",
    "model": {
-    "home": 0.5304,
-    "draw": 0.246,
-    "away": 0.2236,
-    "over25": 0.6285
+    "home": 0.529,
+    "draw": 0.2468,
+    "away": 0.2242,
+    "over25": 0.6084
    },
    "market": {
     "home": 0.5083,
@@ -1140,23 +1140,23 @@
     "over25": 0.6236
    },
    "blend": {
-    "home": 0.508,
+    "home": 0.5079,
     "draw": 0.2463,
-    "away": 0.2457,
-    "over25": 0.635,
+    "away": 0.2458,
+    "over25": 0.6363,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.508,
+   "p": 0.5079,
    "odds": 1.68,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.635,
+    "p": 0.6363,
     "odds": 1.37,
     "won": null,
     "profit": null
@@ -1171,10 +1171,10 @@
    "home": "Augsburg",
    "away": "FC Koln",
    "model": {
-    "home": 0.5113,
-    "draw": 0.2461,
-    "away": 0.2426,
-    "over25": 0.6625
+    "home": 0.5101,
+    "draw": 0.2422,
+    "away": 0.2477,
+    "over25": 0.6577
    },
    "market": {
     "home": 0.4662,
@@ -1183,23 +1183,23 @@
     "over25": 0.657
    },
    "blend": {
-    "home": 0.4584,
-    "draw": 0.2474,
-    "away": 0.2943,
-    "over25": 0.6712,
+    "home": 0.4605,
+    "draw": 0.2469,
+    "away": 0.2926,
+    "over25": 0.6715,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4584,
+   "p": 0.4605,
    "odds": 1.83,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6712,
+    "p": 0.6715,
     "odds": 1.3,
     "won": null,
     "profit": null
@@ -1214,36 +1214,36 @@
    "home": "Cardiff",
    "away": "Lincoln",
    "model": {
-    "home": 0.4574,
-    "draw": 0.2674,
-    "away": 0.2752,
-    "over25": 0.6013
+    "home": 0.4569,
+    "draw": 0.2799,
+    "away": 0.2632,
+    "over25": 0.6236
    },
    "market": {
-    "home": 0.5514,
-    "draw": 0.2226,
-    "away": 0.2261,
-    "over25": 0.6378
+    "home": 0.5416,
+    "draw": 0.2252,
+    "away": 0.2332,
+    "over25": 0.6294
    },
    "blend": {
-    "home": 0.5514,
-    "draw": 0.2226,
-    "away": 0.2261,
-    "over25": 0.6378,
+    "home": 0.5416,
+    "draw": 0.2252,
+    "away": 0.2332,
+    "over25": 0.6294,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.5514,
-   "odds": 1.55,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.5416,
+   "odds": 1.58,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6378,
-    "odds": 1.34,
+    "p": 0.6294,
+    "odds": 1.36,
     "won": null,
     "profit": null
    }
@@ -1257,10 +1257,10 @@
    "home": "Norwich",
    "away": "Wrexham",
    "model": {
-    "home": 0.5686,
-    "draw": 0.2392,
-    "away": 0.1922,
-    "over25": 0.5611
+    "home": 0.5815,
+    "draw": 0.2323,
+    "away": 0.1861,
+    "over25": 0.5574
    },
    "market": {
     "home": 0.5301,
@@ -1278,7 +1278,7 @@
    "pick": "1",
    "p": 0.5301,
    "odds": 1.61,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -1300,10 +1300,10 @@
    "home": "Charlton",
    "away": "Birmingham",
    "model": {
-    "home": 0.2639,
-    "draw": 0.2665,
-    "away": 0.4696,
-    "over25": 0.5564
+    "home": 0.2667,
+    "draw": 0.2743,
+    "away": 0.4589,
+    "over25": 0.5651
    },
    "market": {
     "home": 0.2393,
@@ -1321,7 +1321,7 @@
    "pick": "2",
    "p": 0.4953,
    "odds": 1.72,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -1343,10 +1343,10 @@
    "home": "Wolves",
    "away": "Southampton",
    "model": {
-    "home": 0.4534,
+    "home": 0.4622,
     "draw": 0.2624,
-    "away": 0.2843,
-    "over25": 0.5508
+    "away": 0.2754,
+    "over25": 0.5489
    },
    "market": {
     "home": 0.5116,
@@ -1364,7 +1364,7 @@
    "pick": "1",
    "p": 0.5116,
    "odds": 1.67,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -1386,10 +1386,10 @@
    "home": "Portsmouth",
    "away": "West Brom",
    "model": {
-    "home": 0.3242,
-    "draw": 0.2935,
-    "away": 0.3824,
-    "over25": 0.4214
+    "home": 0.3245,
+    "draw": 0.2873,
+    "away": 0.3882,
+    "over25": 0.422
    },
    "market": {
     "home": 0.3018,
@@ -1407,7 +1407,7 @@
    "pick": "2",
    "p": 0.4126,
    "odds": 2.07,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -1429,28 +1429,28 @@
    "home": "Man United",
    "away": "Coventry",
    "model": {
-    "home": 0.5216,
-    "draw": 0.2576,
-    "away": 0.2208,
-    "over25": 0.6112
+    "home": 0.5236,
+    "draw": 0.2613,
+    "away": 0.2151,
+    "over25": 0.6067
    },
    "market": {
-    "home": 0.6261,
-    "draw": 0.1994,
-    "away": 0.1745,
+    "home": 0.6271,
+    "draw": 0.1993,
+    "away": 0.1737,
     "over25": 0.6434
    },
    "blend": {
-    "home": 0.6261,
-    "draw": 0.1994,
-    "away": 0.1745,
+    "home": 0.6271,
+    "draw": 0.1993,
+    "away": 0.1737,
     "over25": 0.6434,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.6261,
+   "p": 0.6271,
    "odds": 1.36,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -1472,28 +1472,28 @@
    "home": "Leeds",
    "away": "Ipswich",
    "model": {
-    "home": 0.6981,
-    "draw": 0.1978,
-    "away": 0.1041,
-    "over25": 0.5331
+    "home": 0.7124,
+    "draw": 0.1897,
+    "away": 0.0979,
+    "over25": 0.5545
    },
    "market": {
-    "home": 0.6563,
-    "draw": 0.2003,
-    "away": 0.1434,
+    "home": 0.6577,
+    "draw": 0.1998,
+    "away": 0.1425,
     "over25": 0.5591
    },
    "blend": {
-    "home": 0.6563,
-    "draw": 0.2003,
-    "away": 0.1434,
+    "home": 0.6577,
+    "draw": 0.1998,
+    "away": 0.1425,
     "over25": 0.5591,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.6563,
+   "p": 0.6577,
    "odds": 1.3,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -1515,28 +1515,28 @@
    "home": "Bournemouth",
    "away": "Hull",
    "model": {
-    "home": 0.7289,
-    "draw": 0.1789,
-    "away": 0.0922,
-    "over25": 0.5575
+    "home": 0.7316,
+    "draw": 0.1781,
+    "away": 0.0903,
+    "over25": 0.5537
    },
    "market": {
-    "home": 0.6898,
-    "draw": 0.1835,
-    "away": 0.1267,
+    "home": 0.6878,
+    "draw": 0.1842,
+    "away": 0.1281,
     "over25": 0.5892
    },
    "blend": {
-    "home": 0.6898,
-    "draw": 0.1835,
-    "away": 0.1267,
+    "home": 0.6878,
+    "draw": 0.1842,
+    "away": 0.1281,
     "over25": 0.5892,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.6898,
+   "p": 0.6878,
    "odds": 1.24,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -1558,28 +1558,28 @@
    "home": "Aston Villa",
    "away": "Crystal Palace",
    "model": {
-    "home": 0.6562,
-    "draw": 0.2086,
-    "away": 0.1352,
-    "over25": 0.5615
+    "home": 0.6579,
+    "draw": 0.2149,
+    "away": 0.1272,
+    "over25": 0.5733
    },
    "market": {
-    "home": 0.5656,
-    "draw": 0.2271,
-    "away": 0.2073,
+    "home": 0.5689,
+    "draw": 0.227,
+    "away": 0.2041,
     "over25": 0.6061
    },
    "blend": {
-    "home": 0.5656,
-    "draw": 0.2271,
-    "away": 0.2073,
+    "home": 0.5689,
+    "draw": 0.227,
+    "away": 0.2041,
     "over25": 0.6061,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.5656,
-   "odds": 1.51,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.5689,
+   "odds": 1.5,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -1601,35 +1601,35 @@
    "home": "Vallecano",
    "away": "Levante",
    "model": {
-    "home": 0.5566,
-    "draw": 0.252,
-    "away": 0.1914,
-    "over25": 0.5523
+    "home": 0.5534,
+    "draw": 0.2556,
+    "away": 0.191,
+    "over25": 0.5595
    },
    "market": {
-    "home": 0.5372,
-    "draw": 0.2454,
-    "away": 0.2173,
+    "home": 0.5308,
+    "draw": 0.2484,
+    "away": 0.2208,
     "over25": 0.5491
    },
    "blend": {
-    "home": 0.5402,
-    "draw": 0.2517,
-    "away": 0.2081,
-    "over25": 0.5535,
+    "home": 0.5323,
+    "draw": 0.2552,
+    "away": 0.2124,
+    "over25": 0.553,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5402,
-   "odds": 1.59,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.5323,
+   "odds": 1.61,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5535,
+    "p": 0.553,
     "odds": 1.56,
     "won": null,
     "profit": null
@@ -1644,35 +1644,35 @@
    "home": "Lille",
    "away": "Auxerre",
    "model": {
-    "home": 0.5933,
-    "draw": 0.2521,
-    "away": 0.1547,
-    "over25": 0.5362
+    "home": 0.6001,
+    "draw": 0.2455,
+    "away": 0.1543,
+    "over25": 0.5348
    },
    "market": {
-    "home": 0.6459,
-    "draw": 0.2105,
-    "away": 0.1435,
+    "home": 0.6436,
+    "draw": 0.2119,
+    "away": 0.1446,
     "over25": 0.5219
    },
    "blend": {
-    "home": 0.6555,
-    "draw": 0.2121,
-    "away": 0.1324,
-    "over25": 0.5228,
+    "home": 0.6548,
+    "draw": 0.2129,
+    "away": 0.1322,
+    "over25": 0.5229,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.6555,
-   "odds": 1.32,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.6548,
+   "odds": 1.33,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5228,
+    "p": 0.5229,
     "odds": 1.64,
     "won": null,
     "profit": null
@@ -1687,28 +1687,28 @@
    "home": "Frosinone",
    "away": "Inter",
    "model": {
-    "home": 0.1725,
-    "draw": 0.2179,
-    "away": 0.6095,
-    "over25": 0.6868
+    "home": 0.177,
+    "draw": 0.2037,
+    "away": 0.6193,
+    "over25": 0.6884
    },
    "market": {
-    "home": 0.18,
-    "draw": 0.1785,
-    "away": 0.6415,
+    "home": 0.1824,
+    "draw": 0.1805,
+    "away": 0.6371,
     "over25": 0.7591
    },
    "blend": {
-    "home": 0.0866,
-    "draw": 0.1593,
-    "away": 0.7542,
+    "home": 0.0909,
+    "draw": 0.1571,
+    "away": 0.752,
     "over25": 0.7584,
     "method": "lig harman."
    },
    "pick": "2",
-   "p": 0.7542,
-   "odds": 1.33,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.752,
+   "odds": 1.34,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -1730,35 +1730,35 @@
    "home": "Ein Frankfurt",
    "away": "Werder Bremen",
    "model": {
-    "home": 0.4515,
-    "draw": 0.2704,
-    "away": 0.2781,
-    "over25": 0.69
+    "home": 0.4523,
+    "draw": 0.2752,
+    "away": 0.2726,
+    "over25": 0.6895
    },
    "market": {
-    "home": 0.4621,
-    "draw": 0.2422,
-    "away": 0.2958,
-    "over25": 0.6693
+    "home": 0.4562,
+    "draw": 0.2424,
+    "away": 0.3014,
+    "over25": 0.6684
    },
    "blend": {
-    "home": 0.451,
-    "draw": 0.2487,
-    "away": 0.3003,
-    "over25": 0.6835,
+    "home": 0.4416,
+    "draw": 0.2495,
+    "away": 0.3088,
+    "over25": 0.6825,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.451,
-   "odds": 1.85,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.4416,
+   "odds": 1.87,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6835,
+    "p": 0.6825,
     "odds": 1.28,
     "won": null,
     "profit": null
@@ -1773,35 +1773,35 @@
    "home": "Villarreal",
    "away": "Sociedad",
    "model": {
-    "home": 0.6143,
-    "draw": 0.2199,
-    "away": 0.1658,
-    "over25": 0.6062
+    "home": 0.62,
+    "draw": 0.2173,
+    "away": 0.1627,
+    "over25": 0.5869
    },
    "market": {
-    "home": 0.534,
-    "draw": 0.2219,
-    "away": 0.2441,
+    "home": 0.5311,
+    "draw": 0.2232,
+    "away": 0.2457,
     "over25": 0.6786
    },
    "blend": {
-    "home": 0.5279,
-    "draw": 0.2313,
-    "away": 0.2408,
-    "over25": 0.6992,
+    "home": 0.5252,
+    "draw": 0.2329,
+    "away": 0.242,
+    "over25": 0.7003,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5279,
-   "odds": 1.6,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.5252,
+   "odds": 1.61,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6992,
+    "p": 0.7003,
     "odds": 1.26,
     "won": null,
     "profit": null
@@ -1816,28 +1816,28 @@
    "home": "Nott'm Forest",
    "away": "Brighton",
    "model": {
-    "home": 0.2354,
-    "draw": 0.2572,
-    "away": 0.5074,
-    "over25": 0.492
+    "home": 0.2385,
+    "draw": 0.2475,
+    "away": 0.514,
+    "over25": 0.5061
    },
    "market": {
-    "home": 0.3362,
+    "home": 0.331,
     "draw": 0.2791,
-    "away": 0.3847,
+    "away": 0.3899,
     "over25": 0.5117
    },
    "blend": {
-    "home": 0.3362,
+    "home": 0.331,
     "draw": 0.2791,
-    "away": 0.3847,
+    "away": 0.3899,
     "over25": 0.5117,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.3847,
-   "odds": 2.22,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.3899,
+   "odds": 2.19,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -1859,10 +1859,10 @@
    "home": "Monaco",
    "away": "Angers",
    "model": {
-    "home": 0.7479,
-    "draw": 0.1566,
-    "away": 0.0955,
-    "over25": 0.6383
+    "home": 0.7491,
+    "draw": 0.1559,
+    "away": 0.095,
+    "over25": 0.6233
    },
    "market": {
     "home": 0.7574,
@@ -1871,23 +1871,23 @@
     "over25": 0.6378
    },
    "blend": {
-    "home": 0.7791,
+    "home": 0.7792,
     "draw": 0.1443,
     "away": 0.0766,
-    "over25": 0.6507,
+    "over25": 0.6517,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.7791,
+   "p": 0.7792,
    "odds": 1.13,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6507,
+    "p": 0.6517,
     "odds": 1.34,
     "won": null,
     "profit": null
@@ -1902,36 +1902,36 @@
    "home": "Lens",
    "away": "Le Havre",
    "model": {
-    "home": 0.7531,
-    "draw": 0.1492,
-    "away": 0.0977,
-    "over25": 0.6665
+    "home": 0.7629,
+    "draw": 0.1423,
+    "away": 0.0948,
+    "over25": 0.6701
    },
    "market": {
-    "home": 0.7134,
-    "draw": 0.1665,
-    "away": 0.1201,
-    "over25": 0.6525
+    "home": 0.7181,
+    "draw": 0.1643,
+    "away": 0.1175,
+    "over25": 0.6561
    },
    "blend": {
-    "home": 0.7348,
-    "draw": 0.1638,
-    "away": 0.1014,
-    "over25": 0.6658,
+    "home": 0.7413,
+    "draw": 0.1608,
+    "away": 0.0979,
+    "over25": 0.6697,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.7348,
-   "odds": 1.2,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.7413,
+   "odds": 1.19,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6658,
-    "odds": 1.31,
+    "p": 0.6697,
+    "odds": 1.3,
     "won": null,
     "profit": null
    }
@@ -1945,35 +1945,35 @@
    "home": "Strasbourg",
    "away": "Lorient",
    "model": {
-    "home": 0.6119,
-    "draw": 0.223,
-    "away": 0.1651,
-    "over25": 0.5782
+    "home": 0.6108,
+    "draw": 0.2275,
+    "away": 0.1617,
+    "over25": 0.5683
    },
    "market": {
-    "home": 0.4566,
-    "draw": 0.279,
-    "away": 0.2644,
+    "home": 0.4595,
+    "draw": 0.2784,
+    "away": 0.2622,
     "over25": 0.4737
    },
    "blend": {
-    "home": 0.4598,
-    "draw": 0.2901,
-    "away": 0.2502,
-    "over25": 0.4637,
+    "home": 0.4605,
+    "draw": 0.2899,
+    "away": 0.2496,
+    "over25": 0.4644,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4598,
-   "odds": 1.87,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.4605,
+   "odds": 1.86,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5363,
+    "p": 0.5356,
     "odds": 1.62,
     "won": null,
     "profit": null
@@ -1988,10 +1988,10 @@
    "home": "Paris FC",
    "away": "Le Mans",
    "model": {
-    "home": 0.7109,
-    "draw": 0.1856,
-    "away": 0.1035,
-    "over25": 0.5885
+    "home": 0.7099,
+    "draw": 0.1895,
+    "away": 0.1006,
+    "over25": 0.5843
    },
    "market": {
     "home": 0.6509,
@@ -2000,23 +2000,23 @@
     "over25": 0.5921
    },
    "blend": {
-    "home": 0.6604,
-    "draw": 0.203,
-    "away": 0.1367,
-    "over25": 0.6012,
+    "home": 0.6579,
+    "draw": 0.204,
+    "away": 0.1381,
+    "over25": 0.6014,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.6604,
+   "p": 0.6579,
    "odds": 1.31,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6012,
+    "p": 0.6014,
     "odds": 1.44,
     "won": null,
     "profit": null
@@ -2031,28 +2031,28 @@
    "home": "Napoli",
    "away": "Lecce",
    "model": {
-    "home": 0.7064,
-    "draw": 0.1952,
-    "away": 0.0984,
-    "over25": 0.5778
+    "home": 0.7125,
+    "draw": 0.1874,
+    "away": 0.1,
+    "over25": 0.5759
    },
    "market": {
-    "home": 0.715,
-    "draw": 0.1709,
-    "away": 0.1141,
+    "home": 0.7132,
+    "draw": 0.1715,
+    "away": 0.1153,
     "over25": 0.6034
    },
    "blend": {
-    "home": 0.6972,
-    "draw": 0.1956,
-    "away": 0.1071,
+    "home": 0.6992,
+    "draw": 0.1925,
+    "away": 0.1083,
     "over25": 0.6052,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.6972,
+   "p": 0.6992,
    "odds": 1.2,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -2074,28 +2074,28 @@
    "home": "Brentford",
    "away": "Man City",
    "model": {
-    "home": 0.3066,
-    "draw": 0.2658,
-    "away": 0.4277,
-    "over25": 0.5519
+    "home": 0.3113,
+    "draw": 0.2599,
+    "away": 0.4288,
+    "over25": 0.5554
    },
    "market": {
-    "home": 0.2824,
-    "draw": 0.2437,
-    "away": 0.4739,
+    "home": 0.2864,
+    "draw": 0.2446,
+    "away": 0.469,
     "over25": 0.6188
    },
    "blend": {
-    "home": 0.2824,
-    "draw": 0.2437,
-    "away": 0.4739,
+    "home": 0.2864,
+    "draw": 0.2446,
+    "away": 0.469,
     "over25": 0.6188,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.4739,
-   "odds": 1.8,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.469,
+   "odds": 1.82,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -2117,28 +2117,28 @@
    "home": "Genoa",
    "away": "Torino",
    "model": {
-    "home": 0.4541,
-    "draw": 0.2921,
-    "away": 0.2539,
-    "over25": 0.4899
+    "home": 0.4585,
+    "draw": 0.2873,
+    "away": 0.2542,
+    "over25": 0.4817
    },
    "market": {
-    "home": 0.4223,
-    "draw": 0.3025,
-    "away": 0.2752,
+    "home": 0.42,
+    "draw": 0.3023,
+    "away": 0.2777,
     "over25": 0.4229
    },
    "blend": {
-    "home": 0.4225,
-    "draw": 0.3239,
-    "away": 0.2536,
+    "home": 0.4203,
+    "draw": 0.3229,
+    "away": 0.2568,
     "over25": 0.4276,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.4225,
-   "odds": 2.02,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.4203,
+   "odds": 2.03,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -2160,10 +2160,10 @@
    "home": "Burnley",
    "away": "Preston",
    "model": {
-    "home": 0.5251,
-    "draw": 0.25,
-    "away": 0.2249,
-    "over25": 0.5476
+    "home": 0.5191,
+    "draw": 0.2672,
+    "away": 0.2137,
+    "over25": 0.5462
    },
    "market": {
     "home": 0.5682,
@@ -2181,7 +2181,7 @@
    "pick": "1",
    "p": 0.5682,
    "odds": 1.5,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -2203,35 +2203,35 @@
    "home": "Osasuna",
    "away": "Elche",
    "model": {
-    "home": 0.473,
-    "draw": 0.2864,
-    "away": 0.2407,
-    "over25": 0.4614
+    "home": 0.4687,
+    "draw": 0.2876,
+    "away": 0.2438,
+    "over25": 0.4645
    },
    "market": {
-    "home": 0.4563,
-    "draw": 0.2779,
-    "away": 0.2658,
+    "home": 0.4666,
+    "draw": 0.2754,
+    "away": 0.258,
     "over25": 0.4522
    },
    "blend": {
-    "home": 0.4525,
-    "draw": 0.2858,
-    "away": 0.2617,
-    "over25": 0.4463,
+    "home": 0.4642,
+    "draw": 0.2826,
+    "away": 0.2531,
+    "over25": 0.4461,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4525,
-   "odds": 1.87,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.4642,
+   "odds": 1.83,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5537,
+    "p": 0.5539,
     "odds": 1.56,
     "won": null,
     "profit": null
@@ -2246,10 +2246,10 @@
    "home": "Troyes",
    "away": "Lyon",
    "model": {
-    "home": 0.2666,
-    "draw": 0.2261,
-    "away": 0.5073,
-    "over25": 0.5126
+    "home": 0.2639,
+    "draw": 0.23,
+    "away": 0.5061,
+    "over25": 0.5046
    },
    "market": {
     "home": 0.2501,
@@ -2258,23 +2258,23 @@
     "over25": 0.519
    },
    "blend": {
-    "home": 0.2419,
-    "draw": 0.2632,
-    "away": 0.4949,
-    "over25": 0.521,
+    "home": 0.2406,
+    "draw": 0.2629,
+    "away": 0.4965,
+    "over25": 0.5215,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.4949,
+   "p": 0.4965,
    "odds": 1.75,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.521,
+    "p": 0.5215,
     "odds": 1.65,
     "won": null,
     "profit": null
@@ -2289,10 +2289,10 @@
    "home": "Newcastle",
    "away": "Sunderland",
    "model": {
-    "home": 0.5207,
-    "draw": 0.2779,
-    "away": 0.2014,
-    "over25": 0.4817
+    "home": 0.536,
+    "draw": 0.269,
+    "away": 0.195,
+    "over25": 0.4804
    },
    "market": {
     "home": 0.5373,
@@ -2310,7 +2310,7 @@
    "pick": "1",
    "p": 0.5373,
    "odds": 1.59,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -2332,36 +2332,36 @@
    "home": "Everton",
    "away": "Fulham",
    "model": {
-    "home": 0.3774,
-    "draw": 0.2933,
-    "away": 0.3293,
-    "over25": 0.4828
+    "home": 0.373,
+    "draw": 0.2921,
+    "away": 0.3349,
+    "over25": 0.492
    },
    "market": {
     "home": 0.4018,
     "draw": 0.2824,
     "away": 0.3158,
-    "over25": 0.4912
+    "over25": 0.4942
    },
    "blend": {
     "home": 0.4018,
     "draw": 0.2824,
     "away": 0.3158,
-    "over25": 0.4912,
+    "over25": 0.4942,
     "method": "piyasa"
    },
    "pick": "1",
    "p": 0.4018,
    "odds": 2.13,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5088,
-    "odds": 1.68,
+    "p": 0.5058,
+    "odds": 1.69,
     "won": null,
     "profit": null
    }
@@ -2375,28 +2375,28 @@
    "home": "Lazio",
    "away": "Atalanta",
    "model": {
-    "home": 0.5149,
-    "draw": 0.267,
-    "away": 0.2181,
-    "over25": 0.5792
+    "home": 0.5225,
+    "draw": 0.2543,
+    "away": 0.2231,
+    "over25": 0.5919
    },
    "market": {
-    "home": 0.474,
-    "draw": 0.2445,
-    "away": 0.2816,
+    "home": 0.4747,
+    "draw": 0.2442,
+    "away": 0.2811,
     "over25": 0.6461
    },
    "blend": {
-    "home": 0.4108,
-    "draw": 0.2904,
-    "away": 0.2987,
+    "home": 0.4177,
+    "draw": 0.2835,
+    "away": 0.2989,
     "over25": 0.6471,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.4108,
+   "p": 0.4177,
    "odds": 1.8,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -2418,10 +2418,10 @@
    "home": "Schalke 04",
    "away": "Dortmund",
    "model": {
-    "home": 0.1846,
-    "draw": 0.2142,
-    "away": 0.6012,
-    "over25": 0.6362
+    "home": 0.1798,
+    "draw": 0.2092,
+    "away": 0.611,
+    "over25": 0.6311
    },
    "market": {
     "home": 0.1972,
@@ -2430,23 +2430,23 @@
     "over25": 0.605
    },
    "blend": {
-    "home": 0.1749,
-    "draw": 0.2142,
-    "away": 0.6109,
-    "over25": 0.613,
+    "home": 0.176,
+    "draw": 0.2143,
+    "away": 0.6097,
+    "over25": 0.6133,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.6109,
+   "p": 0.6097,
    "odds": 1.47,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.613,
+    "p": 0.6133,
     "odds": 1.41,
     "won": null,
     "profit": null
@@ -2461,10 +2461,10 @@
    "home": "Ath Bilbao",
    "away": "Real Madrid",
    "model": {
-    "home": 0.2101,
-    "draw": 0.2183,
-    "away": 0.5716,
-    "over25": 0.6316
+    "home": 0.2017,
+    "draw": 0.2152,
+    "away": 0.583,
+    "over25": 0.6333
    },
    "market": {
     "home": 0.183,
@@ -2473,23 +2473,23 @@
     "over25": 0.6398
    },
    "blend": {
-    "home": 0.1564,
-    "draw": 0.1982,
-    "away": 0.6454,
-    "over25": 0.6535,
+    "home": 0.1569,
+    "draw": 0.198,
+    "away": 0.6452,
+    "over25": 0.6534,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.6454,
+   "p": 0.6452,
    "odds": 1.4,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6535,
+    "p": 0.6534,
     "odds": 1.34,
     "won": null,
     "profit": null
@@ -2504,35 +2504,35 @@
    "home": "Rennes",
    "away": "Brest",
    "model": {
-    "home": 0.5314,
-    "draw": 0.2453,
-    "away": 0.2234,
-    "over25": 0.6164
+    "home": 0.5408,
+    "draw": 0.2409,
+    "away": 0.2183,
+    "over25": 0.6263
    },
    "market": {
-    "home": 0.4673,
-    "draw": 0.2568,
-    "away": 0.2759,
+    "home": 0.4651,
+    "draw": 0.2562,
+    "away": 0.2787,
     "over25": 0.5771
    },
    "blend": {
-    "home": 0.4661,
-    "draw": 0.2648,
-    "away": 0.2691,
-    "over25": 0.5819,
+    "home": 0.4637,
+    "draw": 0.2645,
+    "away": 0.2718,
+    "over25": 0.5812,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4661,
-   "odds": 1.83,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.4637,
+   "odds": 1.84,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5819,
+    "p": 0.5812,
     "odds": 1.48,
     "won": null,
     "profit": null
@@ -2547,10 +2547,10 @@
    "home": "Elversberg",
    "away": "Stuttgart",
    "model": {
-    "home": 0.3131,
-    "draw": 0.2451,
-    "away": 0.4418,
-    "over25": 0.6687
+    "home": 0.3105,
+    "draw": 0.2452,
+    "away": 0.4442,
+    "over25": 0.6712
    },
    "market": {
     "home": 0.2669,
@@ -2560,22 +2560,22 @@
    },
    "blend": {
     "home": 0.2392,
-    "draw": 0.2238,
-    "away": 0.537,
-    "over25": 0.7173,
+    "draw": 0.2237,
+    "away": 0.5371,
+    "over25": 0.7172,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.537,
+   "p": 0.5371,
    "odds": 1.68,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.7173,
+    "p": 0.7172,
     "odds": 1.22,
     "won": null,
     "profit": null
@@ -2590,36 +2590,36 @@
    "home": "Tottenham",
    "away": "Arsenal",
    "model": {
-    "home": 0.2754,
-    "draw": 0.2447,
-    "away": 0.4799,
-    "over25": 0.5014
+    "home": 0.2766,
+    "draw": 0.2494,
+    "away": 0.474,
+    "over25": 0.4901
    },
    "market": {
-    "home": 0.2416,
-    "draw": 0.2698,
-    "away": 0.4887,
-    "over25": 0.5044
+    "home": 0.2439,
+    "draw": 0.2684,
+    "away": 0.4877,
+    "over25": 0.5029
    },
    "blend": {
-    "home": 0.2416,
-    "draw": 0.2698,
-    "away": 0.4887,
-    "over25": 0.5044,
+    "home": 0.2439,
+    "draw": 0.2684,
+    "away": 0.4877,
+    "over25": 0.5029,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.4887,
+   "p": 0.4877,
    "odds": 1.75,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5044,
-    "odds": 1.69,
+    "p": 0.5029,
+    "odds": 1.7,
     "won": null,
     "profit": null
    }
@@ -2633,10 +2633,10 @@
    "home": "Juventus",
    "away": "Udinese",
    "model": {
-    "home": 0.6634,
-    "draw": 0.2205,
-    "away": 0.1161,
-    "over25": 0.5831
+    "home": 0.666,
+    "draw": 0.2154,
+    "away": 0.1186,
+    "over25": 0.5793
    },
    "market": {
     "home": 0.6608,
@@ -2645,16 +2645,16 @@
     "over25": 0.5263
    },
    "blend": {
-    "home": 0.6533,
-    "draw": 0.2262,
-    "away": 0.1205,
+    "home": 0.6573,
+    "draw": 0.2224,
+    "away": 0.1203,
     "over25": 0.5296,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.6533,
+   "p": 0.6573,
    "odds": 1.29,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -2676,10 +2676,10 @@
    "home": "Getafe",
    "away": "Valencia",
    "model": {
-    "home": 0.4153,
-    "draw": 0.2975,
-    "away": 0.2872,
-    "over25": 0.4543
+    "home": 0.4242,
+    "draw": 0.3043,
+    "away": 0.2715,
+    "over25": 0.4453
    },
    "market": {
     "home": 0.3817,
@@ -2688,23 +2688,23 @@
     "over25": 0.343
    },
    "blend": {
-    "home": 0.3833,
-    "draw": 0.329,
-    "away": 0.2877,
-    "over25": 0.321,
+    "home": 0.3797,
+    "draw": 0.3301,
+    "away": 0.2902,
+    "over25": 0.3216,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.3833,
+   "p": 0.3797,
    "odds": 2.24,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.679,
+    "p": 0.6784,
     "odds": 1.3,
     "won": null,
     "profit": null
@@ -2719,10 +2719,10 @@
    "home": "Marseille",
    "away": "Nice",
    "model": {
-    "home": 0.5393,
-    "draw": 0.2448,
-    "away": 0.2159,
-    "over25": 0.6251
+    "home": 0.5305,
+    "draw": 0.2484,
+    "away": 0.2211,
+    "over25": 0.6404
    },
    "market": {
     "home": 0.4799,
@@ -2731,23 +2731,23 @@
     "over25": 0.6274
    },
    "blend": {
-    "home": 0.4746,
-    "draw": 0.2539,
-    "away": 0.2715,
-    "over25": 0.6396,
+    "home": 0.4743,
+    "draw": 0.2537,
+    "away": 0.272,
+    "over25": 0.6386,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4746,
+   "p": 0.4743,
    "odds": 1.78,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6396,
+    "p": 0.6386,
     "odds": 1.36,
     "won": null,
     "profit": null
@@ -2762,10 +2762,10 @@
    "home": "Milan",
    "away": "Parma",
    "model": {
-    "home": 0.7353,
-    "draw": 0.1654,
-    "away": 0.0992,
-    "over25": 0.5886
+    "home": 0.7356,
+    "draw": 0.1644,
+    "away": 0.1,
+    "over25": 0.5798
    },
    "market": {
     "home": 0.7875,
@@ -2774,16 +2774,16 @@
     "over25": 0.6188
    },
    "blend": {
-    "home": 0.8035,
-    "draw": 0.1318,
+    "home": 0.8044,
+    "draw": 0.131,
     "away": 0.0647,
     "over25": 0.6203,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.8035,
+   "p": 0.8044,
    "odds": 1.08,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -2805,36 +2805,36 @@
    "home": "Ath Madrid",
    "away": "Betis",
    "model": {
-    "home": 0.6458,
-    "draw": 0.2001,
-    "away": 0.1541,
-    "over25": 0.6464
+    "home": 0.6412,
+    "draw": 0.1993,
+    "away": 0.1595,
+    "over25": 0.6637
    },
    "market": {
-    "home": 0.5841,
-    "draw": 0.2176,
-    "away": 0.1983,
-    "over25": 0.6226
+    "home": 0.5887,
+    "draw": 0.2156,
+    "away": 0.1958,
+    "over25": 0.6264
    },
    "blend": {
-    "home": 0.5944,
-    "draw": 0.222,
-    "away": 0.1836,
-    "over25": 0.6327,
+    "home": 0.6008,
+    "draw": 0.2191,
+    "away": 0.1802,
+    "over25": 0.6359,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5944,
-   "odds": 1.46,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.6008,
+   "odds": 1.45,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6327,
-    "odds": 1.37,
+    "p": 0.6359,
+    "odds": 1.36,
     "won": null,
     "profit": null
    }
@@ -2848,35 +2848,35 @@
    "home": "Venezia",
    "away": "Sassuolo",
    "model": {
-    "home": 0.4839,
-    "draw": 0.2717,
-    "away": 0.2444,
-    "over25": 0.5127
+    "home": 0.4857,
+    "draw": 0.2732,
+    "away": 0.2412,
+    "over25": 0.5278
    },
    "market": {
-    "home": 0.4206,
-    "draw": 0.2745,
-    "away": 0.3049,
+    "home": 0.4257,
+    "draw": 0.2751,
+    "away": 0.2992,
     "over25": 0.542
    },
    "blend": {
-    "home": 0.3827,
-    "draw": 0.3102,
-    "away": 0.3071,
-    "over25": 0.5447,
+    "home": 0.3899,
+    "draw": 0.3107,
+    "away": 0.2994,
+    "over25": 0.5448,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.3827,
-   "odds": 2.03,
-   "written": "2026-12-04 07:40 UTC",
+   "p": 0.3899,
+   "odds": 2.01,
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5447,
+    "p": 0.5448,
     "odds": 1.58,
     "won": null,
     "profit": null
@@ -2891,10 +2891,10 @@
    "home": "Fiorentina",
    "away": "Cagliari",
    "model": {
-    "home": 0.5199,
-    "draw": 0.2687,
-    "away": 0.2115,
-    "over25": 0.5239
+    "home": 0.527,
+    "draw": 0.2597,
+    "away": 0.2134,
+    "over25": 0.5341
    },
    "market": {
     "home": 0.5712,
@@ -2903,23 +2903,23 @@
     "over25": 0.5549
    },
    "blend": {
-    "home": 0.5675,
-    "draw": 0.2521,
-    "away": 0.1804,
-    "over25": 0.5574,
+    "home": 0.5717,
+    "draw": 0.2481,
+    "away": 0.1802,
+    "over25": 0.5575,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.5675,
+   "p": 0.5717,
    "odds": 1.5,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5574,
+    "p": 0.5575,
     "odds": 1.54,
     "won": null,
     "profit": null
@@ -2934,35 +2934,35 @@
    "home": "Sevilla",
    "away": "Malaga",
    "model": {
-    "home": 0.61,
-    "draw": 0.211,
-    "away": 0.179,
-    "over25": 0.5849
+    "home": 0.6131,
+    "draw": 0.2131,
+    "away": 0.1738,
+    "over25": 0.5912
    },
    "market": {
-    "home": 0.6689,
+    "home": 0.6687,
     "draw": 0.2,
-    "away": 0.1311,
+    "away": 0.1313,
     "over25": 0.5306
    },
    "blend": {
-    "home": 0.6968,
-    "draw": 0.1927,
-    "away": 0.1105,
-    "over25": 0.5297,
+    "home": 0.695,
+    "draw": 0.1935,
+    "away": 0.1115,
+    "over25": 0.5293,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.6968,
+   "p": 0.695,
    "odds": 1.28,
-   "written": "2026-12-04 07:40 UTC",
+   "written": "2026-12-04 13:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5297,
+    "p": 0.5293,
     "odds": 1.61,
     "won": null,
     "profit": null
@@ -3612,1278 +3612,6 @@
    "group": "pl"
   },
   {
-   "id": "lig-laliga-ihtimal-202612030857",
-   "plan": "ihtimal",
-   "name": "En yüksek ihtimal",
-   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-06"
-   ],
-   "stake": 100.0,
-   "odds": 2.05,
-   "p": 0.3243,
-   "ev": -0.3364,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "La Liga",
-     "home": "Athletic",
-     "away": "Real Madrid",
-     "names": "düz",
-     "lk": "Athletic Bilbao|Real Madrid",
-     "settle": {
-      "kind": "api",
-      "id": "PD-564775"
-     },
-     "ko": "2026-12-06T15:15Z",
-     "date": "2026-12-06",
-     "time": "18:15",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 1.42,
-     "p": 0.6201,
-     "p_model": 0.6383,
-     "p_market": 0.6018,
-     "won": null
-    },
-    {
-     "comp": "La Liga",
-     "home": "Getafe",
-     "away": "Valencia",
-     "names": "düz",
-     "lk": "Getafe|Valencia",
-     "settle": {
-      "kind": "api",
-      "id": "PD-564774"
-     },
-     "ko": "2026-12-06T17:30Z",
-     "date": "2026-12-06",
-     "time": "20:30",
-     "code": "2_101",
-     "line": "2.5",
-     "outcome": "Alt",
-     "market": "Alt/Üst",
-     "tpl": "2,5 Alt",
-     "odds": 1.31,
-     "p": 0.6658,
-     "p_model": 0.679,
-     "p_market": 0.6525,
-     "won": null
-    },
-    {
-     "comp": "La Liga",
-     "home": "Atleti",
-     "away": "Real Betis",
-     "names": "düz",
-     "lk": "Atletico Madrid|Real Betis",
-     "settle": {
-      "kind": "api",
-      "id": "PD-564771"
-     },
-     "ko": "2026-12-06T20:00Z",
-     "date": "2026-12-06",
-     "time": "23:00",
-     "code": "2_92",
-     "line": "",
-     "outcome": "1 ve 2",
-     "market": "Çifte şans",
-     "tpl": "Beraberlik olmaz",
-     "odds": 1.1,
-     "p": 0.7855,
-     "p_model": 0.7952,
-     "p_market": 0.7758,
-     "won": null
-    }
-   ],
-   "group": "laliga"
-  },
-  {
-   "id": "lig-laliga-kazanc-202612030857",
-   "plan": "kazanc",
-   "name": "En yüksek kazanç",
-   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "stake": 100.0,
-   "odds": 8.07,
-   "p": 0.0846,
-   "ev": -0.3173,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "La Liga",
-     "home": "Santander",
-     "away": "Deportivo",
-     "names": "düz",
-     "lk": "Santander|Deportivo La Coruna",
-     "settle": {
-      "kind": "api",
-      "id": "PD-564772"
-     },
-     "ko": "2026-12-05T13:00Z",
-     "date": "2026-12-05",
-     "time": "16:00",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 2.56,
-     "p": 0.3439,
-     "p_model": 0.3536,
-     "p_market": 0.3341,
-     "won": null
-    },
-    {
-     "comp": "La Liga",
-     "home": "Athletic",
-     "away": "Real Madrid",
-     "names": "düz",
-     "lk": "Athletic Bilbao|Real Madrid",
-     "settle": {
-      "kind": "api",
-      "id": "PD-564775"
-     },
-     "ko": "2026-12-06T15:15Z",
-     "date": "2026-12-06",
-     "time": "18:15",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 1.42,
-     "p": 0.6201,
-     "p_model": 0.6383,
-     "p_market": 0.6018,
-     "won": null
-    },
-    {
-     "comp": "La Liga",
-     "home": "Getafe",
-     "away": "Valencia",
-     "names": "düz",
-     "lk": "Getafe|Valencia",
-     "settle": {
-      "kind": "api",
-      "id": "PD-564774"
-     },
-     "ko": "2026-12-06T17:30Z",
-     "date": "2026-12-06",
-     "time": "20:30",
-     "code": "2_101",
-     "line": "1.5",
-     "outcome": "Alt",
-     "market": "Alt/Üst",
-     "tpl": "1,5 Alt",
-     "odds": 2.22,
-     "p": 0.3967,
-     "p_model": 0.4084,
-     "p_market": 0.385,
-     "won": null
-    }
-   ],
-   "group": "laliga"
-  },
-  {
-   "id": "lig-laliga-surpriz-202612030857",
-   "plan": "surpriz",
-   "name": "Sürpriz",
-   "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "stake": 100.0,
-   "odds": 8.12,
-   "p": 0.0936,
-   "ev": -0.2406,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "La Liga",
-     "home": "Santander",
-     "away": "Deportivo",
-     "names": "düz",
-     "lk": "Santander|Deportivo La Coruna",
-     "settle": {
-      "kind": "api",
-      "id": "PD-564772"
-     },
-     "ko": "2026-12-05T13:00Z",
-     "date": "2026-12-05",
-     "time": "16:00",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 2.56,
-     "p": 0.3439,
-     "p_model": 0.3536,
-     "p_market": 0.3341,
-     "won": null
-    },
-    {
-     "comp": "La Liga",
-     "home": "Osasuna",
-     "away": "Elche",
-     "names": "düz",
-     "lk": "Osasuna|Elche",
-     "settle": {
-      "kind": "api",
-      "id": "PD-564768"
-     },
-     "ko": "2026-12-06T13:00Z",
-     "date": "2026-12-06",
-     "time": "16:00",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 3.17,
-     "p": 0.2721,
-     "p_model": 0.2749,
-     "p_market": 0.2693,
-     "won": null
-    }
-   ],
-   "group": "laliga"
-  },
-  {
-   "id": "lig-bl-ihtimal-202612030857",
-   "plan": "ihtimal",
-   "name": "En yüksek ihtimal",
-   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "stake": 100.0,
-   "odds": 2.02,
-   "p": 0.3235,
-   "ev": -0.3451,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Bundesliga",
-     "home": "Leverkusen",
-     "away": "M'gladbach",
-     "names": "düz",
-     "lk": "B. Leverkusen|Monchengladbach",
-     "settle": {
-      "kind": "api",
-      "id": "BL1-565877"
-     },
-     "ko": "2026-12-05T14:30Z",
-     "date": "2026-12-05",
-     "time": "17:30",
-     "code": "2_101",
-     "line": "3.5",
-     "outcome": "Üst",
-     "market": "Alt/Üst",
-     "tpl": "3,5 Üst",
-     "odds": 1.6,
-     "p": 0.54,
-     "p_model": 0.5465,
-     "p_market": 0.5335,
-     "won": null
-    },
-    {
-     "comp": "Bundesliga",
-     "home": "Frankfurt",
-     "away": "Bremen",
-     "names": "düz",
-     "lk": "Eintracht Frankfurt|Werder Bremen",
-     "settle": {
-      "kind": "api",
-      "id": "BL1-565878"
-     },
-     "ko": "2026-12-05T17:30Z",
-     "date": "2026-12-05",
-     "time": "20:30",
-     "code": "2_92",
-     "line": "",
-     "outcome": "1 ve 2",
-     "market": "Çifte şans",
-     "tpl": "Beraberlik olmaz",
-     "odds": 1.14,
-     "p": 0.7649,
-     "p_model": 0.7803,
-     "p_market": 0.7496,
-     "won": null
-    },
-    {
-     "comp": "Bundesliga",
-     "home": "Schalke",
-     "away": "Dortmund",
-     "names": "düz",
-     "lk": "Schalke 04|B. Dortmund",
-     "settle": {
-      "kind": "api",
-      "id": "BL1-565876"
-     },
-     "ko": "2026-12-06T14:30Z",
-     "date": "2026-12-06",
-     "time": "17:30",
-     "code": "2_92",
-     "line": "",
-     "outcome": "1 ve 2",
-     "market": "Çifte şans",
-     "tpl": "Beraberlik olmaz",
-     "odds": 1.11,
-     "p": 0.7831,
-     "p_model": 0.7955,
-     "p_market": 0.7707,
-     "won": null
-    }
-   ],
-   "group": "bl"
-  },
-  {
-   "id": "lig-bl-kazanc-202612030857",
-   "plan": "kazanc",
-   "name": "En yüksek kazanç",
-   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-05"
-   ],
-   "stake": 100.0,
-   "odds": 8.14,
-   "p": 0.0828,
-   "ev": -0.3261,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Bundesliga",
-     "home": "Union Berlin",
-     "away": "HSV",
-     "names": "düz",
-     "lk": "Union Berlin|Hamburg",
-     "settle": {
-      "kind": "api",
-      "id": "BL1-565875"
-     },
-     "ko": "2026-12-05T14:30Z",
-     "date": "2026-12-05",
-     "time": "17:30",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 2.52,
-     "p": 0.3502,
-     "p_model": 0.3605,
-     "p_market": 0.3398,
-     "won": null
-    },
-    {
-     "comp": "Bundesliga",
-     "home": "Freiburg",
-     "away": "Hoffenheim",
-     "names": "düz",
-     "lk": "Freiburg|Hoffenheim",
-     "settle": {
-      "kind": "api",
-      "id": "BL1-565881"
-     },
-     "ko": "2026-12-05T14:30Z",
-     "date": "2026-12-05",
-     "time": "17:30",
-     "code": "2_92",
-     "line": "",
-     "outcome": "1 ve 2",
-     "market": "Çifte şans",
-     "tpl": "Beraberlik olmaz",
-     "odds": 1.13,
-     "p": 0.7672,
-     "p_model": 0.7792,
-     "p_market": 0.7552,
-     "won": null
-    },
-    {
-     "comp": "Bundesliga",
-     "home": "Frankfurt",
-     "away": "Bremen",
-     "names": "düz",
-     "lk": "Eintracht Frankfurt|Werder Bremen",
-     "settle": {
-      "kind": "api",
-      "id": "BL1-565878"
-     },
-     "ko": "2026-12-05T17:30Z",
-     "date": "2026-12-05",
-     "time": "20:30",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 2.86,
-     "p": 0.308,
-     "p_model": 0.3171,
-     "p_market": 0.2989,
-     "won": null
-    }
-   ],
-   "group": "bl"
-  },
-  {
-   "id": "lig-bl-surpriz-202612030857",
-   "plan": "surpriz",
-   "name": "Sürpriz",
-   "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-05"
-   ],
-   "stake": 100.0,
-   "odds": 8.18,
-   "p": 0.0942,
-   "ev": -0.2298,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Bundesliga",
-     "home": "Augsburg",
-     "away": "1. FC Köln",
-     "names": "düz",
-     "lk": "Augsburg|Köln",
-     "settle": {
-      "kind": "api",
-      "id": "BL1-565883"
-     },
-     "ko": "2026-12-05T14:30Z",
-     "date": "2026-12-05",
-     "time": "17:30",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 2.86,
-     "p": 0.3057,
-     "p_model": 0.3125,
-     "p_market": 0.2989,
-     "won": null
-    },
-    {
-     "comp": "Bundesliga",
-     "home": "Frankfurt",
-     "away": "Bremen",
-     "names": "düz",
-     "lk": "Eintracht Frankfurt|Werder Bremen",
-     "settle": {
-      "kind": "api",
-      "id": "BL1-565878"
-     },
-     "ko": "2026-12-05T17:30Z",
-     "date": "2026-12-05",
-     "time": "20:30",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 2.86,
-     "p": 0.308,
-     "p_model": 0.3171,
-     "p_market": 0.2989,
-     "won": null
-    }
-   ],
-   "group": "bl"
-  },
-  {
-   "id": "lig-seriea-ihtimal-202612030857",
-   "plan": "ihtimal",
-   "name": "En yüksek ihtimal",
-   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "stake": 100.0,
-   "odds": 2.04,
-   "p": 0.3665,
-   "ev": -0.2508,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Serie A",
-     "home": "Monza",
-     "away": "Como 1907",
-     "names": "düz",
-     "lk": "AC Monza|Como 1907",
-     "settle": {
-      "kind": "api",
-      "id": "SA-558507"
-     },
-     "ko": "2026-12-05T14:00Z",
-     "date": "2026-12-05",
-     "time": "17:00",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 1.26,
-     "p": 0.7309,
-     "p_model": 0.7831,
-     "p_market": 0.6788,
-     "won": null
-    },
-    {
-     "comp": "Serie A",
-     "home": "Frosinone",
-     "away": "Inter",
-     "names": "düz",
-     "lk": "Frosinone|Inter",
-     "settle": {
-      "kind": "api",
-      "id": "SA-558501"
-     },
-     "ko": "2026-12-05T17:00Z",
-     "date": "2026-12-05",
-     "time": "20:00",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 1.33,
-     "p": 0.7045,
-     "p_model": 0.7656,
-     "p_market": 0.6434,
-     "won": null
-    },
-    {
-     "comp": "Serie A",
-     "home": "Genoa",
-     "away": "Torino",
-     "names": "düz",
-     "lk": "Genoa|Torino",
-     "settle": {
-      "kind": "api",
-      "id": "SA-558499"
-     },
-     "ko": "2026-12-06T11:30Z",
-     "date": "2026-12-06",
-     "time": "14:30",
-     "code": "2_92",
-     "line": "",
-     "outcome": "1 ve 2",
-     "market": "Çifte şans",
-     "tpl": "Beraberlik olmaz",
-     "odds": 1.22,
-     "p": 0.7117,
-     "p_model": 0.7228,
-     "p_market": 0.7005,
-     "won": null
-    }
-   ],
-   "group": "seriea"
-  },
-  {
-   "id": "lig-seriea-kazanc-202612030857",
-   "plan": "kazanc",
-   "name": "En yüksek kazanç",
-   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "stake": 100.0,
-   "odds": 8.18,
-   "p": 0.1015,
-   "ev": -0.1702,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Serie A",
-     "home": "Monza",
-     "away": "Como 1907",
-     "names": "düz",
-     "lk": "AC Monza|Como 1907",
-     "settle": {
-      "kind": "api",
-      "id": "SA-558507"
-     },
-     "ko": "2026-12-05T14:00Z",
-     "date": "2026-12-05",
-     "time": "17:00",
-     "code": "2_89",
-     "line": "",
-     "outcome": "Yok",
-     "market": "Karşılıklı gol",
-     "tpl": "KG Yok",
-     "odds": 1.89,
-     "p": 0.5006,
-     "p_model": 0.549,
-     "p_market": 0.4522,
-     "won": null
-    },
-    {
-     "comp": "Serie A",
-     "home": "Frosinone",
-     "away": "Inter",
-     "names": "düz",
-     "lk": "Frosinone|Inter",
-     "settle": {
-      "kind": "api",
-      "id": "SA-558501"
-     },
-     "ko": "2026-12-05T17:00Z",
-     "date": "2026-12-05",
-     "time": "20:00",
-     "code": "2_698",
-     "line": "",
-     "outcome": "2 ve Yok",
-     "market": "Maç sonucu ve karşılıklı gol",
-     "tpl": "§2 kazanır ve KG Yok",
-     "odds": 3.49,
-     "p": 0.2919,
-     "p_model": 0.3486,
-     "p_market": 0.2352,
-     "won": null
-    },
-    {
-     "comp": "Serie A",
-     "home": "Juventus",
-     "away": "Udinese",
-     "names": "düz",
-     "lk": "Juventus|Udinese",
-     "settle": {
-      "kind": "api",
-      "id": "SA-558500"
-     },
-     "ko": "2026-12-06T17:00Z",
-     "date": "2026-12-06",
-     "time": "20:00",
-     "code": "2_101",
-     "line": "3.5",
-     "outcome": "Alt",
-     "market": "Alt/Üst",
-     "tpl": "3,5 Alt",
-     "odds": 1.24,
-     "p": 0.6943,
-     "p_model": 0.7002,
-     "p_market": 0.6884,
-     "won": null
-    }
-   ],
-   "group": "seriea"
-  },
-  {
-   "id": "lig-seriea-surpriz-202612030857",
-   "plan": "surpriz",
-   "name": "Sürpriz",
-   "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-05"
-   ],
-   "stake": 100.0,
-   "odds": 8.24,
-   "p": 0.1198,
-   "ev": -0.0131,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Serie A",
-     "home": "Monza",
-     "away": "Como 1907",
-     "names": "düz",
-     "lk": "AC Monza|Como 1907",
-     "settle": {
-      "kind": "api",
-      "id": "SA-558507"
-     },
-     "ko": "2026-12-05T14:00Z",
-     "date": "2026-12-05",
-     "time": "17:00",
-     "code": "2_698",
-     "line": "",
-     "outcome": "2 ve Yok",
-     "market": "Maç sonucu ve karşılıklı gol",
-     "tpl": "§2 kazanır ve KG Yok",
-     "odds": 2.36,
-     "p": 0.4105,
-     "p_model": 0.4724,
-     "p_market": 0.3486,
-     "won": null
-    },
-    {
-     "comp": "Serie A",
-     "home": "Frosinone",
-     "away": "Inter",
-     "names": "düz",
-     "lk": "Frosinone|Inter",
-     "settle": {
-      "kind": "api",
-      "id": "SA-558501"
-     },
-     "ko": "2026-12-05T17:00Z",
-     "date": "2026-12-05",
-     "time": "20:00",
-     "code": "2_698",
-     "line": "",
-     "outcome": "2 ve Yok",
-     "market": "Maç sonucu ve karşılıklı gol",
-     "tpl": "§2 kazanır ve KG Yok",
-     "odds": 3.49,
-     "p": 0.2919,
-     "p_model": 0.3486,
-     "p_market": 0.2352,
-     "won": null
-    }
-   ],
-   "group": "seriea"
-  },
-  {
-   "id": "lig-ligue1-ihtimal-202612030857",
-   "plan": "ihtimal",
-   "name": "En yüksek ihtimal",
-   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-04",
-    "2026-12-06"
-   ],
-   "stake": 100.0,
-   "odds": 2.05,
-   "p": 0.3236,
-   "ev": -0.336,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Ligue 1",
-     "home": "Toulouse",
-     "away": "PSG",
-     "names": "düz",
-     "lk": "Toulouse|Paris Saint Germain",
-     "settle": {
-      "kind": "api",
-      "id": "FL1-559609"
-     },
-     "ko": "2026-12-04T19:45Z",
-     "date": "2026-12-04",
-     "time": "22:45",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 1.32,
-     "p": 0.6682,
-     "p_model": 0.6882,
-     "p_market": 0.6482,
-     "won": null
-    },
-    {
-     "comp": "Ligue 1",
-     "home": "Troyes",
-     "away": "Olympique Lyon",
-     "names": "düz",
-     "lk": "Troyes|Lyon",
-     "settle": {
-      "kind": "api",
-      "id": "FL1-559603"
-     },
-     "ko": "2026-12-06T14:00Z",
-     "date": "2026-12-06",
-     "time": "17:00",
-     "code": "2_92",
-     "line": "",
-     "outcome": "1 ve 2",
-     "market": "Çifte şans",
-     "tpl": "Beraberlik olmaz",
-     "odds": 1.16,
-     "p": 0.748,
-     "p_model": 0.7586,
-     "p_market": 0.7374,
-     "won": null
-    },
-    {
-     "comp": "Ligue 1",
-     "home": "Stade Rennais",
-     "away": "Brest",
-     "names": "düz",
-     "lk": "Rennes|Brest",
-     "settle": {
-      "kind": "api",
-      "id": "FL1-559608"
-     },
-     "ko": "2026-12-06T16:15Z",
-     "date": "2026-12-06",
-     "time": "19:15",
-     "code": "2_101",
-     "line": "3.5",
-     "outcome": "Alt",
-     "market": "Alt/Üst",
-     "tpl": "3,5 Alt",
-     "odds": 1.34,
-     "p": 0.6475,
-     "p_model": 0.6572,
-     "p_market": 0.6378,
-     "won": null
-    }
-   ],
-   "group": "ligue1"
-  },
-  {
-   "id": "lig-ligue1-kazanc-202612030857",
-   "plan": "kazanc",
-   "name": "En yüksek kazanç",
-   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "stake": 100.0,
-   "odds": 8.09,
-   "p": 0.0814,
-   "ev": -0.3416,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Ligue 1",
-     "home": "Toulouse",
-     "away": "PSG",
-     "names": "düz",
-     "lk": "Toulouse|Paris Saint Germain",
-     "settle": {
-      "kind": "api",
-      "id": "FL1-559609"
-     },
-     "ko": "2026-12-04T19:45Z",
-     "date": "2026-12-04",
-     "time": "22:45",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 1.32,
-     "p": 0.6682,
-     "p_model": 0.6882,
-     "p_market": 0.6482,
-     "won": null
-    },
-    {
-     "comp": "Ligue 1",
-     "home": "Strasbourg",
-     "away": "Lorient",
-     "names": "düz",
-     "lk": "Strasbourg|Lorient",
-     "settle": {
-      "kind": "api",
-      "id": "FL1-559610"
-     },
-     "ko": "2026-12-05T19:45Z",
-     "date": "2026-12-05",
-     "time": "22:45",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 3.26,
-     "p": 0.263,
-     "p_model": 0.2636,
-     "p_market": 0.2624,
-     "won": null
-    },
-    {
-     "comp": "Ligue 1",
-     "home": "Troyes",
-     "away": "Olympique Lyon",
-     "names": "düz",
-     "lk": "Troyes|Lyon",
-     "settle": {
-      "kind": "api",
-      "id": "FL1-559603"
-     },
-     "ko": "2026-12-06T14:00Z",
-     "date": "2026-12-06",
-     "time": "17:00",
-     "code": "2_89",
-     "line": "",
-     "outcome": "Yok",
-     "market": "Karşılıklı gol",
-     "tpl": "KG Yok",
-     "odds": 1.88,
-     "p": 0.4631,
-     "p_model": 0.4711,
-     "p_market": 0.4551,
-     "won": null
-    }
-   ],
-   "group": "ligue1"
-  },
-  {
-   "id": "lig-ligue1-surpriz-202612030857",
-   "plan": "surpriz",
-   "name": "Sürpriz",
-   "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "stake": 100.0,
-   "odds": 9.77,
-   "p": 0.0779,
-   "ev": -0.2396,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Ligue 1",
-     "home": "Strasbourg",
-     "away": "Lorient",
-     "names": "düz",
-     "lk": "Strasbourg|Lorient",
-     "settle": {
-      "kind": "api",
-      "id": "FL1-559610"
-     },
-     "ko": "2026-12-05T19:45Z",
-     "date": "2026-12-05",
-     "time": "22:45",
-     "code": "2_101",
-     "line": "1.5",
-     "outcome": "Alt",
-     "market": "Alt/Üst",
-     "tpl": "1,5 Alt",
-     "odds": 3.1,
-     "p": 0.2809,
-     "p_model": 0.286,
-     "p_market": 0.2757,
-     "won": null
-    },
-    {
-     "comp": "Ligue 1",
-     "home": "Marseille",
-     "away": "Nice",
-     "names": "düz",
-     "lk": "Marsilya|Nice",
-     "settle": {
-      "kind": "api",
-      "id": "FL1-559607"
-     },
-     "ko": "2026-12-06T19:45Z",
-     "date": "2026-12-06",
-     "time": "22:45",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 3.15,
-     "p": 0.2772,
-     "p_model": 0.2836,
-     "p_market": 0.2708,
-     "won": null
-    }
-   ],
-   "group": "ligue1"
-  },
-  {
-   "id": "lig-ch-ihtimal-202612030857",
-   "plan": "ihtimal",
-   "name": "En yüksek ihtimal",
-   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "stake": 100.0,
-   "odds": 2.03,
-   "p": 0.3199,
-   "ev": -0.352,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Championship",
-     "home": "Watford",
-     "away": "Millwall",
-     "names": "düz",
-     "lk": "Watford|Millwall",
-     "settle": {
-      "kind": "api",
-      "id": "ELC-561984"
-     },
-     "ko": "2026-12-05T12:30Z",
-     "date": "2026-12-05",
-     "time": "15:30",
-     "code": "2_101",
-     "line": "3.5",
-     "outcome": "Alt",
-     "market": "Alt/Üst",
-     "tpl": "3,5 Alt",
-     "odds": 1.24,
-     "p": 0.6965,
-     "p_model": 0.7046,
-     "p_market": 0.6884,
-     "won": null
-    },
-    {
-     "comp": "Championship",
-     "home": "Portsmouth",
-     "away": "West Brom",
-     "names": "düz",
-     "lk": "Portsmouth|West Bromwich",
-     "settle": {
-      "kind": "api",
-      "id": "ELC-561985"
-     },
-     "ko": "2026-12-05T15:00Z",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "code": "2_92",
-     "line": "",
-     "outcome": "1 ve 2",
-     "market": "Çifte şans",
-     "tpl": "Beraberlik olmaz",
-     "odds": 1.21,
-     "p": 0.7186,
-     "p_model": 0.731,
-     "p_market": 0.7062,
-     "won": null
-    },
-    {
-     "comp": "Championship",
-     "home": "Burnley",
-     "away": "Preston NE",
-     "names": "düz",
-     "lk": "Burnley|Preston",
-     "settle": {
-      "kind": "api",
-      "id": "ELC-561987"
-     },
-     "ko": "2026-12-06T12:00Z",
-     "date": "2026-12-06",
-     "time": "15:00",
-     "code": "2_101",
-     "line": "3.5",
-     "outcome": "Alt",
-     "market": "Alt/Üst",
-     "tpl": "3,5 Alt",
-     "odds": 1.35,
-     "p": 0.6392,
-     "p_model": 0.6452,
-     "p_market": 0.6332,
-     "won": null
-    }
-   ],
-   "group": "ch"
-  },
-  {
-   "id": "lig-ch-kazanc-202612030857",
-   "plan": "kazanc",
-   "name": "En yüksek kazanç",
-   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-04",
-    "2026-12-05"
-   ],
-   "stake": 100.0,
-   "odds": 8.02,
-   "p": 0.0806,
-   "ev": -0.3534,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Championship",
-     "home": "Sheffield Utd",
-     "away": "West Ham",
-     "names": "düz",
-     "lk": "Sheffield United|West Ham",
-     "settle": {
-      "kind": "api",
-      "id": "ELC-561979"
-     },
-     "ko": "2026-12-04T20:00Z",
-     "date": "2026-12-04",
-     "time": "23:00",
-     "code": "1_1",
-     "line": "",
-     "outcome": "1",
-     "market": "Maç sonucu",
-     "tpl": "§1 kazanır",
-     "odds": 2.86,
-     "p": 0.3026,
-     "p_model": 0.3062,
-     "p_market": 0.2989,
-     "won": null
-    },
-    {
-     "comp": "Championship",
-     "home": "Bristol City",
-     "away": "Swansea",
-     "names": "düz",
-     "lk": "Bristol City|Swansea City",
-     "settle": {
-      "kind": "api",
-      "id": "ELC-561977"
-     },
-     "ko": "2026-12-05T12:30Z",
-     "date": "2026-12-05",
-     "time": "15:30",
-     "code": "1_1",
-     "line": "",
-     "outcome": "2",
-     "market": "Maç sonucu",
-     "tpl": "§2 kazanır",
-     "odds": 2.46,
-     "p": 0.3521,
-     "p_model": 0.3567,
-     "p_market": 0.3474,
-     "won": null
-    },
-    {
-     "comp": "Championship",
-     "home": "Norwich",
-     "away": "Wrexham",
-     "names": "düz",
-     "lk": "Norwich City|Wrexham",
-     "settle": {
-      "kind": "api",
-      "id": "ELC-561980"
-     },
-     "ko": "2026-12-05T15:00Z",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "code": "2_92",
-     "line": "",
-     "outcome": "1 ve 2",
-     "market": "Çifte şans",
-     "tpl": "Beraberlik olmaz",
-     "odds": 1.14,
-     "p": 0.7567,
-     "p_model": 0.7643,
-     "p_market": 0.7491,
-     "won": null
-    }
-   ],
-   "group": "ch"
-  },
-  {
-   "id": "lig-ch-surpriz-202612030857",
-   "plan": "surpriz",
-   "name": "Sürpriz",
-   "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
-   "created": "2026-12-03 08:57 UTC",
-   "days": [
-    "2026-12-04",
-    "2026-12-05"
-   ],
-   "stake": 100.0,
-   "odds": 8.09,
-   "p": 0.0926,
-   "ev": -0.2508,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
-   "legs": [
-    {
-     "comp": "Championship",
-     "home": "Sheffield Utd",
-     "away": "West Ham",
-     "names": "düz",
-     "lk": "Sheffield United|West Ham",
-     "settle": {
-      "kind": "api",
-      "id": "ELC-561979"
-     },
-     "ko": "2026-12-04T20:00Z",
-     "date": "2026-12-04",
-     "time": "23:00",
-     "code": "1_1",
-     "line": "",
-     "outcome": "1",
-     "market": "Maç sonucu",
-     "tpl": "§1 kazanır",
-     "odds": 2.86,
-     "p": 0.3026,
-     "p_model": 0.3062,
-     "p_market": 0.2989,
-     "won": null
-    },
-    {
-     "comp": "Championship",
-     "home": "Portsmouth",
-     "away": "West Brom",
-     "names": "düz",
-     "lk": "Portsmouth|West Bromwich",
-     "settle": {
-      "kind": "api",
-      "id": "ELC-561985"
-     },
-     "ko": "2026-12-05T15:00Z",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "code": "1_1",
-     "line": "",
-     "outcome": "1",
-     "market": "Maç sonucu",
-     "tpl": "§1 kazanır",
-     "odds": 2.83,
-     "p": 0.3059,
-     "p_model": 0.3101,
-     "p_market": 0.3018,
-     "won": null
-    }
-   ],
-   "group": "ch"
-  },
-  {
    "id": "lig-pl-ihtimal-202612030903",
    "plan": "ihtimal",
    "name": "En yüksek ihtimal",
@@ -4981,164 +3709,378 @@
    "group": "pl"
   },
   {
-   "id": "lig-pl-kazanc-202612030903",
-   "plan": "kazanc",
-   "name": "En yüksek kazanç",
-   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-03 09:03 UTC",
+   "id": "tek-ihtimal-202612041333",
+   "set": "tek",
+   "plan": "ihtimal",
+   "name": "En yüksek ihtimal",
+   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-04 13:33 UTC",
    "days": [
-    "2026-12-05"
+    "2026-12-04"
    ],
    "stake": 100.0,
-   "odds": 8.1,
-   "p": 0.0807,
-   "ev": -0.3462,
+   "odds": 2.05,
+   "p": 0.3312,
+   "ev": -0.3199,
    "status": "Bekliyor",
    "payout": 0.0,
    "profit": 0.0,
    "legs": [
     {
-     "comp": "Premier Lig",
-     "home": "Chelsea",
-     "away": "Liverpool",
+     "comp": "Serie A",
+     "home": "Bologna",
+     "away": "Roma",
      "names": "düz",
-     "lk": "Chelsea|Liverpool",
+     "lk": "Bologna|AS Roma",
      "settle": {
       "kind": "api",
-      "id": "PL-560676"
+      "id": "SA-558502"
      },
-     "ko": "2026-12-05T12:30Z",
+     "ko": "2026-12-04T19:45Z",
+     "date": "2026-12-04",
+     "time": "22:45",
+     "code": "1_1",
+     "line": "",
+     "outcome": "2",
+     "market": "Maç sonucu",
+     "tpl": "§2 kazanır",
+     "odds": 1.58,
+     "p": 0.5788,
+     "p_model": 0.6175,
+     "p_market": 0.5401,
+     "won": null
+    },
+    {
+     "comp": "La Liga",
+     "home": "Alavés",
+     "away": "Espanyol",
+     "names": "düz",
+     "lk": "Alaves|Espanyol",
+     "settle": {
+      "kind": "api",
+      "id": "PD-564770"
+     },
+     "ko": "2026-12-04T20:00Z",
+     "date": "2026-12-04",
+     "time": "23:00",
+     "code": "2_101",
+     "line": "3.5",
+     "outcome": "Alt",
+     "market": "Alt/Üst",
+     "tpl": "3,5 Alt",
+     "odds": 1.13,
+     "p": 0.773,
+     "p_model": 0.7859,
+     "p_market": 0.7601,
+     "won": null
+    },
+    {
+     "comp": "Championship",
+     "home": "Sheffield Utd",
+     "away": "West Ham",
+     "names": "düz",
+     "lk": "Sheffield United|West Ham",
+     "settle": {
+      "kind": "api",
+      "id": "ELC-561979"
+     },
+     "ko": "2026-12-04T20:00Z",
+     "date": "2026-12-04",
+     "time": "23:00",
+     "code": "2_101",
+     "line": "1.5",
+     "outcome": "Üst",
+     "market": "Alt/Üst",
+     "tpl": "1,5 Üst",
+     "odds": 1.15,
+     "p": 0.7403,
+     "p_model": 0.7396,
+     "p_market": 0.741,
+     "won": null
+    }
+   ],
+   "group": "karma"
+  },
+  {
+   "id": "tek-kazanc-202612041333",
+   "set": "tek",
+   "plan": "kazanc",
+   "name": "En yüksek kazanç",
+   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-04 13:33 UTC",
+   "days": [
+    "2026-12-05"
+   ],
+   "stake": 100.0,
+   "odds": 8.12,
+   "p": 0.1029,
+   "ev": -0.1641,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Süper Lig",
+     "home": "Konyaspor",
+     "away": "Gaziantep",
+     "names": "kod",
+     "lk": "Konyaspor|Gaziantep FK",
+     "settle": {
+      "kind": "T1",
+      "home": "Konyaspor",
+      "away": "Gaziantep"
+     },
+     "ko": "2026-12-05T10:30Z",
      "date": "2026-12-05",
-     "time": "15:30",
+     "time": "13:30",
+     "code": "2_101",
+     "line": "3.5",
+     "outcome": "Alt",
+     "market": "Alt/Üst",
+     "tpl": "3,5 Alt",
+     "odds": 1.23,
+     "p": 0.7021,
+     "p_model": 0.7094,
+     "p_market": 0.6948,
+     "won": null
+    },
+    {
+     "comp": "Serie A",
+     "home": "Monza",
+     "away": "Como 1907",
+     "names": "düz",
+     "lk": "AC Monza|Como 1907",
+     "settle": {
+      "kind": "api",
+      "id": "SA-558507"
+     },
+     "ko": "2026-12-05T14:00Z",
+     "date": "2026-12-05",
+     "time": "17:00",
      "code": "2_89",
      "line": "",
      "outcome": "Yok",
      "market": "Karşılıklı gol",
      "tpl": "KG Yok",
-     "odds": 2.42,
-     "p": 0.3601,
-     "p_model": 0.3673,
-     "p_market": 0.3529,
+     "odds": 1.85,
+     "p": 0.5135,
+     "p_model": 0.5663,
+     "p_market": 0.4606,
      "won": null
     },
     {
-     "comp": "Premier Lig",
-     "home": "Aston Villa",
-     "away": "Crystal Palace",
+     "comp": "Serie A",
+     "home": "Frosinone",
+     "away": "Inter",
      "names": "düz",
-     "lk": "Aston Villa|Crystal Palace",
+     "lk": "Frosinone|Inter",
      "settle": {
       "kind": "api",
-      "id": "PL-560679"
+      "id": "SA-558501"
      },
-     "ko": "2026-12-05T15:00Z",
+     "ko": "2026-12-05T17:00Z",
      "date": "2026-12-05",
-     "time": "18:00",
-     "code": "2_92",
+     "time": "20:00",
+     "code": "2_698",
      "line": "",
-     "outcome": "1 ve 2",
-     "market": "Çifte şans",
-     "tpl": "Beraberlik olmaz",
-     "odds": 1.12,
-     "p": 0.7736,
-     "p_model": 0.784,
-     "p_market": 0.7633,
-     "won": null
-    },
-    {
-     "comp": "Premier Lig",
-     "home": "Brentford",
-     "away": "Man City",
-     "names": "düz",
-     "lk": "Brentford|Manchester City",
-     "settle": {
-      "kind": "api",
-      "id": "PL-560677"
-     },
-     "ko": "2026-12-05T20:00Z",
-     "date": "2026-12-05",
-     "time": "23:00",
-     "code": "1_1",
-     "line": "",
-     "outcome": "1",
-     "market": "Maç sonucu",
-     "tpl": "§1 kazanır",
-     "odds": 2.99,
-     "p": 0.2896,
-     "p_model": 0.2934,
-     "p_market": 0.2857,
+     "outcome": "2 ve Yok",
+     "market": "Maç sonucu ve karşılıklı gol",
+     "tpl": "§2 kazanır ve KG Yok",
+     "odds": 3.57,
+     "p": 0.2854,
+     "p_model": 0.3412,
+     "p_market": 0.2296,
      "won": null
     }
    ],
-   "group": "pl"
+   "group": "karma"
   },
   {
-   "id": "lig-pl-surpriz-202612030903",
+   "id": "tek-surpriz-202612041333",
+   "set": "tek",
    "plan": "surpriz",
    "name": "Sürpriz",
    "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
-   "created": "2026-12-03 09:03 UTC",
+   "created": "2026-12-04 13:33 UTC",
    "days": [
     "2026-12-05"
    ],
    "stake": 100.0,
-   "odds": 8.79,
-   "p": 0.0858,
-   "ev": -0.2462,
+   "odds": 9.85,
+   "p": 0.0783,
+   "ev": -0.2291,
    "status": "Bekliyor",
    "payout": 0.0,
    "profit": 0.0,
    "legs": [
     {
-     "comp": "Premier Lig",
-     "home": "Chelsea",
-     "away": "Liverpool",
+     "comp": "La Liga",
+     "home": "Villarreal",
+     "away": "Real Sociedad",
      "names": "düz",
-     "lk": "Chelsea|Liverpool",
+     "lk": "Villarreal|Real Sociedad",
      "settle": {
       "kind": "api",
-      "id": "PL-560676"
+      "id": "PD-564776"
      },
-     "ko": "2026-12-05T12:30Z",
+     "ko": "2026-12-05T17:30Z",
      "date": "2026-12-05",
-     "time": "15:30",
+     "time": "20:30",
      "code": "1_1",
      "line": "",
-     "outcome": "1",
+     "outcome": "2",
      "market": "Maç sonucu",
-     "tpl": "§1 kazanır",
-     "odds": 2.94,
-     "p": 0.2961,
-     "p_model": 0.3015,
-     "p_market": 0.2907,
+     "tpl": "§2 kazanır",
+     "odds": 3.48,
+     "p": 0.2505,
+     "p_model": 0.2554,
+     "p_market": 0.2457,
      "won": null
     },
     {
-     "comp": "Premier Lig",
-     "home": "Brentford",
-     "away": "Man City",
+     "comp": "Bundesliga",
+     "home": "Frankfurt",
+     "away": "Bremen",
      "names": "düz",
-     "lk": "Brentford|Manchester City",
+     "lk": "Eintracht Frankfurt|Werder Bremen",
      "settle": {
       "kind": "api",
-      "id": "PL-560677"
+      "id": "BL1-565878"
      },
-     "ko": "2026-12-05T20:00Z",
+     "ko": "2026-12-05T17:30Z",
      "date": "2026-12-05",
-     "time": "23:00",
+     "time": "20:30",
      "code": "1_1",
      "line": "",
-     "outcome": "1",
+     "outcome": "2",
      "market": "Maç sonucu",
-     "tpl": "§1 kazanır",
-     "odds": 2.99,
-     "p": 0.2896,
-     "p_model": 0.2934,
-     "p_market": 0.2857,
+     "tpl": "§2 kazanır",
+     "odds": 2.83,
+     "p": 0.3125,
+     "p_model": 0.3235,
+     "p_market": 0.3014,
      "won": null
     }
    ],
-   "group": "pl"
+   "group": "karma"
+  },
+  {
+   "id": "tek-cilgin-202612041333",
+   "set": "tek",
+   "plan": "cilgin",
+   "name": "Çılgın",
+   "note": "4–6 maç, toplam oran en az 30,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-04 13:33 UTC",
+   "days": [
+    "2026-12-05"
+   ],
+   "stake": 100.0,
+   "odds": 30.8,
+   "p": 0.0193,
+   "ev": -0.4067,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "La Liga",
+     "home": "Santander",
+     "away": "Deportivo",
+     "names": "düz",
+     "lk": "Santander|Deportivo La Coruna",
+     "settle": {
+      "kind": "api",
+      "id": "PD-564772"
+     },
+     "ko": "2026-12-05T13:00Z",
+     "date": "2026-12-05",
+     "time": "16:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "2",
+     "market": "Maç sonucu",
+     "tpl": "§2 kazanır",
+     "odds": 2.51,
+     "p": 0.3506,
+     "p_model": 0.3606,
+     "p_market": 0.3407,
+     "won": null
+    },
+    {
+     "comp": "Bundesliga",
+     "home": "Union Berlin",
+     "away": "HSV",
+     "names": "düz",
+     "lk": "Union Berlin|Hamburg",
+     "settle": {
+      "kind": "api",
+      "id": "BL1-565875"
+     },
+     "ko": "2026-12-05T14:30Z",
+     "date": "2026-12-05",
+     "time": "17:30",
+     "code": "1_1",
+     "line": "",
+     "outcome": "2",
+     "market": "Maç sonucu",
+     "tpl": "§2 kazanır",
+     "odds": 2.53,
+     "p": 0.3477,
+     "p_model": 0.3574,
+     "p_market": 0.338,
+     "won": null
+    },
+    {
+     "comp": "Süper Lig",
+     "home": "Buyuksehyr",
+     "away": "Fenerbahce",
+     "names": "kod",
+     "lk": "Başakşehir|Fenerbahçe",
+     "settle": {
+      "kind": "T1",
+      "home": "Buyuksehyr",
+      "away": "Fenerbahce"
+     },
+     "ko": "2026-12-05T16:00Z",
+     "date": "2026-12-05",
+     "time": "19:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "2",
+     "market": "Maç sonucu",
+     "tpl": "§2 kazanır",
+     "odds": 1.72,
+     "p": 0.5086,
+     "p_model": 0.5199,
+     "p_market": 0.4973,
+     "won": null
+    },
+    {
+     "comp": "1. Lig",
+     "home": "İstanbulspor",
+     "away": "Ümraniyespor",
+     "names": "düz",
+     "lk": "İstanbulspor|Ümraniyespor",
+     "settle": {
+      "kind": "T2",
+      "mac_id": 318254
+     },
+     "ko": "2026-12-05T16:00Z",
+     "date": "2026-12-05",
+     "time": "19:00",
+     "code": "2_101",
+     "line": "3.5",
+     "outcome": "Üst",
+     "market": "Alt/Üst",
+     "tpl": "3,5 Üst",
+     "odds": 2.82,
+     "p": 0.3107,
+     "p_model": 0.33,
+     "p_market": 0.2915,
+     "won": null
+    }
+   ],
+   "group": "karma"
   }
  ]
 }

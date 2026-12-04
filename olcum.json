@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 07:41 UTC",
+ "generated": "2026-12-04 13:33 UTC",
  "clv": {
   "all": {
    "n": 39,
@@ -81,8 +81,10 @@
   }
  },
  "korner": {
-  "n": 0,
-  "matches": 0
+  "n": 4,
+  "matches": 1,
+  "ll_model": 0.8247,
+  "ll_market": 0.8549
  },
  "birlesik": {
   "all": {
