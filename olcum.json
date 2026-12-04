@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-03 17:06 UTC",
+ "generated": "2026-12-04 06:26 UTC",
  "clv": {
   "all": {
-   "n": 37,
-   "clv": 0.0057,
-   "beat": 0.595,
-   "worse": 0.216
+   "n": 39,
+   "clv": 0.0078,
+   "beat": 0.615,
+   "worse": 0.205
   },
   "pools": {
    "Türkiye": {
@@ -15,18 +15,18 @@
     "worse": 0.25
    },
    "Avrupa ligleri": {
-    "n": 13,
-    "clv": 0.0079,
-    "beat": 0.692,
-    "worse": 0.154
+    "n": 15,
+    "clv": 0.013,
+    "beat": 0.733,
+    "worse": 0.133
    }
   },
   "plans": {
    "ihtimal": {
-    "n": 13,
-    "clv": 0.0146,
-    "beat": 0.769,
-    "worse": 0.154
+    "n": 15,
+    "clv": 0.0188,
+    "beat": 0.8,
+    "worse": 0.133
    },
    "kazanc": {
     "n": 15,
@@ -49,10 +49,10 @@
     "worse": 0.25
    },
    "Alt/Üst": {
-    "n": 10,
-    "clv": 0.0007,
-    "beat": 0.5,
-    "worse": 0.3
+    "n": 12,
+    "clv": 0.0083,
+    "beat": 0.583,
+    "worse": 0.25
    },
    "Karşılıklı gol": {
     "n": 5,

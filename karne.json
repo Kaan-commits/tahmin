@@ -48,39 +48,46 @@
     "roi": null
    },
    "av": {
-    "n": 27,
-    "won": 14,
-    "net": -624.0,
-    "roi": -0.2311
+    "n": 30,
+    "won": 16,
+    "net": -551.0,
+    "roi": -0.1837
    },
    "total": {
-    "n": 27,
-    "won": 14,
-    "net": -624.0,
-    "roi": -0.2311
+    "n": 30,
+    "won": 16,
+    "net": -551.0,
+    "roi": -0.1837
    },
    "kupon": {
-    "n": 5,
-    "won": 0,
-    "net": -500.0,
-    "best": null
+    "n": 6,
+    "won": 1,
+    "net": -397.0,
+    "best": {
+     "pool": "av",
+     "name": "En yüksek ihtimal",
+     "group": "karma",
+     "status": "Kazandı",
+     "profit": 103.0,
+     "odds": 2.03
+    }
    },
    "isabet": {
-    "n": 11,
-    "rate": 0.727
+    "n": 12,
+    "rate": 0.667
    },
    "piyasa": {
     "model": {
-     "n": 11,
-     "ll": 0.7611
+     "n": 12,
+     "ll": 0.8119
     },
     "market": {
-     "n": 11,
-     "ll": 0.7836
+     "n": 12,
+     "ll": 0.8327
     },
     "blend": {
-     "n": 11,
-     "ll": 0.7764
+     "n": 12,
+     "ll": 0.8261
     }
    }
   }
