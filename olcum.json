@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 06:26 UTC",
+ "generated": "2026-12-04 07:00 UTC",
  "clv": {
   "all": {
    "n": 39,
@@ -83,5 +83,24 @@
  "korner": {
   "n": 0,
   "matches": 0
+ },
+ "birlesik": {
+  "all": {
+   "n": 0,
+   "won": 0,
+   "net": 0,
+   "roi": null,
+   "ev": null,
+   "p": null
+  },
+  "pending": 0,
+  "kontrol": {
+   "n": 19,
+   "deger": 0,
+   "best_ev": -0.0961,
+   "max_ev": -0.0366
+  },
+  "by": {},
+  "son": []
  }
 }
