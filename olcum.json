@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 09:51 UTC",
+ "generated": "2026-12-05 10:18 UTC",
  "clv": {
   "all": {
    "n": 43,
@@ -116,5 +116,70 @@
   },
   "by": {},
   "son": []
+ },
+ "erken": {
+  "all": {
+   "n": 68,
+   "early_better": 0.338,
+   "early_worse": 0.353,
+   "odds_gain": -0.0038,
+   "profit_close": -297.0,
+   "profit_early": -298.0,
+   "lead_days": 2.2
+  },
+  "by": {
+   "Avrupa ligleri · 2,5 gol": {
+    "n": 16,
+    "early_better": 0.438,
+    "early_worse": 0.375,
+    "odds_gain": 0.0043,
+    "profit_close": -456.0,
+    "profit_early": -437.0,
+    "lead_days": 1.4
+   },
+   "Avrupa ligleri · Maç sonucu": {
+    "n": 16,
+    "early_better": 0.5,
+    "early_worse": 0.312,
+    "odds_gain": -0.0021,
+    "profit_close": -201.0,
+    "profit_early": -186.0,
+    "lead_days": 1.4
+   },
+   "Türkiye · 2,5 gol": {
+    "n": 18,
+    "early_better": 0.222,
+    "early_worse": 0.333,
+    "odds_gain": -0.0068,
+    "profit_close": 6.0,
+    "profit_early": -8.0,
+    "lead_days": 3.0
+   },
+   "Türkiye · Maç sonucu": {
+    "n": 18,
+    "early_better": 0.222,
+    "early_worse": 0.389,
+    "odds_gain": -0.0096,
+    "profit_close": 354.0,
+    "profit_early": 333.0,
+    "lead_days": 3.0
+   }
+  }
+ },
+ "lig2": {
+  "n": 20,
+  "ll_market": 0.9724,
+  "model": {
+   "n": 20,
+   "ll": 0.9702,
+   "net": -213.0,
+   "roi": -0.1065
+  },
+  "ham": {
+   "n": 20,
+   "ll": 0.956,
+   "net": 43.0,
+   "roi": 0.0215
+  }
  }
 }
