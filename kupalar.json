@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 06:52 UTC",
+ "generated": "2026-12-07 07:01 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -838,10 +838,10 @@
       0.331
      ],
      "ou": [
-      1.39,
-      2.21
+      1.41,
+      2.16
      ],
-     "p_over": 0.6139
+     "p_over": 0.605
     },
     {
      "date": "2026-12-09",
