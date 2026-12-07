@@ -927,17 +927,17 @@
    "away": "Goztep",
    "label": "Kasimpasa – Goztep",
    "pick": "1",
-   "p": 0.3674,
+   "p": 0.3675,
    "odds": 2.31,
-   "ev": -0.1513,
+   "ev": -0.1511,
    "best": {
     "market": "MS",
     "selection": "X",
     "odds": 3.11,
-    "ev": -0.1304
+    "ev": -0.1308
    },
    "bets": [],
-   "over25": 0.5337,
+   "over25": 0.534,
    "goal_opinions": [],
    "result": null,
    "hit": null,
@@ -945,7 +945,7 @@
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.6,
-    "p": 0.5337,
+    "p": 0.534,
     "profit": null
    }
   }
@@ -2493,6 +2493,271 @@
       6,
       2
      ]
+    }
+   ]
+  },
+  {
+   "id": "ihtimal-202612070654",
+   "plan": "ihtimal",
+   "name": "En yüksek ihtimal",
+   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-07 06:54 UTC",
+   "days": [
+    "2026-12-08"
+   ],
+   "stake": 100.0,
+   "odds": 2.02,
+   "p": 0.3103,
+   "ev": -0.3745,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Şampiyonlar Ligi",
+     "home": "Viking",
+     "away": "Feyenoord",
+     "names": "düz",
+     "lk": "Viking|Feyenoord",
+     "settle": {
+      "kind": "cup",
+      "comp": "sl",
+      "home": "Viking",
+      "away": "Feyenoord"
+     },
+     "ko": "2026-12-08T17:45Z",
+     "date": "2026-12-08",
+     "time": "20:45",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 2",
+     "market": "Çifte şans",
+     "tpl": "Beraberlik olmaz",
+     "odds": 1.14,
+     "p": 0.7505,
+     "p_model": null,
+     "p_market": 0.7505,
+     "won": null
+    },
+    {
+     "comp": "Şampiyonlar Ligi",
+     "home": "Napoli",
+     "away": "Club Brugge",
+     "names": "düz",
+     "lk": "Napoli|Club Brugge",
+     "settle": {
+      "kind": "cup",
+      "comp": "sl",
+      "home": "Napoli",
+      "away": "Club Brugge"
+     },
+     "ko": "2026-12-08T20:00Z",
+     "date": "2026-12-08",
+     "time": "23:00",
+     "code": "2_89",
+     "line": "",
+     "outcome": "Var",
+     "market": "Karşılıklı gol",
+     "tpl": "KG Var",
+     "odds": 1.31,
+     "p": 0.6525,
+     "p_model": null,
+     "p_market": 0.6525,
+     "won": null
+    },
+    {
+     "comp": "Şampiyonlar Ligi",
+     "home": "AEK Athens",
+     "away": "Galatasaray",
+     "names": "düz",
+     "lk": "AEK Athens|Galatasaray",
+     "settle": {
+      "kind": "cup",
+      "comp": "sl",
+      "home": "AEK Athens",
+      "away": "Galatasaray"
+     },
+     "ko": "2026-12-08T20:00Z",
+     "date": "2026-12-08",
+     "time": "23:00",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 0",
+     "market": "Çifte şans",
+     "tpl": "§1 kaybetmez",
+     "odds": 1.35,
+     "p": 0.6336,
+     "p_model": null,
+     "p_market": 0.6336,
+     "won": null
+    }
+   ]
+  },
+  {
+   "id": "kazanc-202612070654",
+   "plan": "kazanc",
+   "name": "En yüksek kazanç",
+   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-07 06:54 UTC",
+   "days": [
+    "2026-12-08"
+   ],
+   "stake": 100.0,
+   "odds": 8.09,
+   "p": 0.0782,
+   "ev": -0.3673,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Şampiyonlar Ligi",
+     "home": "Barcelona",
+     "away": "Man City",
+     "names": "düz",
+     "lk": "Barcelona|Manchester City",
+     "settle": {
+      "kind": "cup",
+      "comp": "sl",
+      "home": "Barcelona",
+      "away": "Man City"
+     },
+     "ko": "2026-12-08T20:00Z",
+     "date": "2026-12-08",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 1.79,
+     "p": 0.4782,
+     "p_model": null,
+     "p_market": 0.4782,
+     "won": null
+    },
+    {
+     "comp": "Şampiyonlar Ligi",
+     "home": "Roma",
+     "away": "Sporting CP",
+     "names": "düz",
+     "lk": "AS Roma|Sporting Lizbon",
+     "settle": {
+      "kind": "cup",
+      "comp": "sl",
+      "home": "Roma",
+      "away": "Sporting CP"
+     },
+     "ko": "2026-12-08T20:00Z",
+     "date": "2026-12-08",
+     "time": "23:00",
+     "code": "2_92",
+     "line": "",
+     "outcome": "0 ve 2",
+     "market": "Çifte şans",
+     "tpl": "§2 kaybetmez",
+     "odds": 2.33,
+     "p": 0.3709,
+     "p_model": null,
+     "p_market": 0.3709,
+     "won": null
+    },
+    {
+     "comp": "Şampiyonlar Ligi",
+     "home": "Aston Villa",
+     "away": "Paris",
+     "names": "düz",
+     "lk": "Aston Villa|Paris Saint Germain",
+     "settle": {
+      "kind": "cup",
+      "comp": "sl",
+      "home": "Aston Villa",
+      "away": "Paris"
+     },
+     "ko": "2026-12-08T20:00Z",
+     "date": "2026-12-08",
+     "time": "23:00",
+     "code": "2_101",
+     "line": "3.5",
+     "outcome": "Üst",
+     "market": "Alt/Üst",
+     "tpl": "3,5 Üst",
+     "odds": 1.94,
+     "p": 0.4409,
+     "p_model": null,
+     "p_market": 0.4409,
+     "won": null
+    }
+   ]
+  },
+  {
+   "id": "surpriz-202612070654",
+   "plan": "surpriz",
+   "name": "Sürpriz",
+   "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
+   "created": "2026-12-07 06:54 UTC",
+   "days": [
+    "2026-12-08"
+   ],
+   "stake": 100.0,
+   "odds": 8.47,
+   "p": 0.0842,
+   "ev": -0.2872,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Şampiyonlar Ligi",
+     "home": "Bayern München",
+     "away": "Slavia Praha",
+     "names": "düz",
+     "lk": "Bayern Münih|Slavia Prag",
+     "settle": {
+      "kind": "cup",
+      "comp": "sl",
+      "home": "Bayern München",
+      "away": "Slavia Praha"
+     },
+     "ko": "2026-12-08T20:00Z",
+     "date": "2026-12-08",
+     "time": "23:00",
+     "code": "2_700",
+     "line": "2.5",
+     "outcome": "Üst ve Yok",
+     "market": "Alt/Üst 2,5 ve karşılıklı gol",
+     "tpl": "2,5 Üst ve KG Yok",
+     "odds": 2.88,
+     "p": 0.2887,
+     "p_model": null,
+     "p_market": 0.2887,
+     "won": null
+    },
+    {
+     "comp": "Şampiyonlar Ligi",
+     "home": "Man Utd",
+     "away": "Leipzig",
+     "names": "düz",
+     "lk": "Manchester United|Leipzig",
+     "settle": {
+      "kind": "cup",
+      "comp": "sl",
+      "home": "Man Utd",
+      "away": "Leipzig"
+     },
+     "ko": "2026-12-08T20:00Z",
+     "date": "2026-12-08",
+     "time": "23:00",
+     "code": "2_89",
+     "line": "",
+     "outcome": "Yok",
+     "market": "Karşılıklı gol",
+     "tpl": "KG Yok",
+     "odds": 2.94,
+     "p": 0.2916,
+     "p_model": null,
+     "p_market": 0.2916,
+     "won": null
     }
    ]
   }
@@ -4602,37 +4867,37 @@
      "home": "Kasimpasa",
      "away": "Goztep",
      "model": {
-      "home": 0.3674,
-      "draw": 0.2796,
-      "away": 0.3529,
-      "over25": 0.5337,
+      "home": 0.3675,
+      "draw": 0.2795,
+      "away": 0.353,
+      "over25": 0.534,
       "xg_home": 1.42,
-      "xg_away": 1.44,
+      "xg_away": 1.43,
       "top_scores": [
        [
         "1-1",
-        0.1172
+        0.1174
        ],
        [
         "1-2",
-        0.0845
+        0.0839
        ],
        [
         "2-1",
-        0.0829
+        0.0835
        ]
       ],
       "goals": {
-       "o15": 0.7786,
-       "o25": 0.5442,
-       "o35": 0.321,
-       "btts": 0.5782
+       "o15": 0.7778,
+       "o25": 0.5431,
+       "o35": 0.3199,
+       "btts": 0.5774
       },
       "raw": {
-       "home": 0.3548,
-       "draw": 0.2956,
-       "away": 0.3497,
-       "over25": 0.5566
+       "home": 0.3529,
+       "draw": 0.2947,
+       "away": 0.3524,
+       "over25": 0.5543
       },
       "blended": true
      },
