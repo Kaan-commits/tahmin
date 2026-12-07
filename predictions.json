@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 07:00 UTC",
+ "generated": "2026-12-07 07:53 UTC",
  "league": "T1",
  "data_until": "2026-12-06",
  "demo": false,
@@ -1192,37 +1192,37 @@
    "home": "Kasimpasa",
    "away": "Goztep",
    "model": {
-    "home": 0.3675,
-    "draw": 0.2796,
-    "away": 0.3529,
-    "over25": 0.5345,
-    "xg_home": 1.42,
-    "xg_away": 1.43,
+    "home": 0.3673,
+    "draw": 0.28,
+    "away": 0.3527,
+    "over25": 0.5338,
+    "xg_home": 1.43,
+    "xg_away": 1.42,
     "top_scores": [
      [
       "1-1",
-      0.1176
-     ],
-     [
-      "1-2",
-      0.0841
+      0.1172
      ],
      [
       "2-1",
-      0.0832
+      0.0841
+     ],
+     [
+      "1-2",
+      0.0834
      ]
     ],
     "goals": {
-     "o15": 0.7765,
-     "o25": 0.5413,
-     "o35": 0.3182,
-     "btts": 0.576
+     "o15": 0.7784,
+     "o25": 0.5439,
+     "o35": 0.3207,
+     "btts": 0.578
     },
     "raw": {
-     "home": 0.353,
-     "draw": 0.2962,
-     "away": 0.3508,
-     "over25": 0.5508
+     "home": 0.3608,
+     "draw": 0.2997,
+     "away": 0.3395,
+     "over25": 0.5559
     },
     "blended": true
    },
@@ -1241,8 +1241,8 @@
    },
    "goal_opinions": [],
    "live": {
-    "lh": 1.193,
-    "la": 1.163
+    "lh": 1.19,
+    "la": 1.16
    },
    "home_tr": "Kasimpasa",
    "away_tr": "Goztep",
@@ -1320,380 +1320,230 @@
  ],
  "league2": {
   "name": "Trendyol 1. Lig",
-  "week": 18,
+  "week": 17,
   "matches": [
    {
     "date": "2026-12-07",
-    "time": null,
-    "home": "Antalyaspor",
-    "away": "T2:2861",
+    "time": "17:00",
+    "home": "T2:8758",
+    "away": "T2:3602",
     "model": {
-     "home": 0.5138,
-     "draw": 0.2507,
-     "away": 0.2355,
-     "over25": 0.4878,
-     "xg_home": 1.53,
-     "xg_away": 0.97,
+     "home": 0.5289,
+     "draw": 0.2542,
+     "away": 0.2169,
+     "over25": 0.4988,
+     "xg_home": 1.35,
+     "xg_away": 1.17,
+     "top_scores": [
+      [
+       "1-1",
+       0.1271
+      ],
+      [
+       "1-0",
+       0.1089
+      ],
+      [
+       "0-1",
+       0.094
+      ]
+     ],
+     "goals": {
+      "o15": 0.7166,
+      "o25": 0.4611,
+      "o35": 0.2465,
+      "btts": 0.5105
+     },
+     "raw": {
+      "home": 0.424,
+      "draw": 0.277,
+      "away": 0.299,
+      "over25": 0.4988
+     },
+     "blended": true
+    },
+    "home_tr": "Mardin 1969 Spor",
+    "away_tr": "Sms Grup Sariyer",
+    "mac_id": 318258,
+    "iddaa": "Mardin 1969 Spor|Sarıyer",
+    "odds": {
+     "home": 1.6,
+     "draw": 3.21,
+     "away": 3.56,
+     "implied": [
+      0.5134,
+      0.2559,
+      0.2307
+     ]
+    }
+   },
+   {
+    "date": "2026-12-07",
+    "time": "17:00",
+    "home": "T2:9387",
+    "away": "Sivasspor",
+    "model": {
+     "home": 0.7258,
+     "draw": 0.1713,
+     "away": 0.1029,
+     "over25": 0.5087,
+     "xg_home": 1.72,
+     "xg_away": 1.01,
+     "top_scores": [
+      [
+       "1-1",
+       0.1131
+      ],
+      [
+       "1-0",
+       0.1116
+      ],
+      [
+       "2-1",
+       0.0975
+      ]
+     ],
+     "goals": {
+      "o15": 0.7581,
+      "o25": 0.5156,
+      "o35": 0.2942,
+      "btts": 0.5235
+     },
+     "raw": {
+      "home": 0.5412,
+      "draw": 0.2314,
+      "away": 0.2274,
+      "over25": 0.5087
+     },
+     "blended": true
+    },
+    "home_tr": "Alagöz Holding Iğdır Futbol Kulübü",
+    "away_tr": "Ekenler Beton Sivasspor",
+    "mac_id": 318250,
+    "iddaa": "Iğdır FK|Sivasspor",
+    "odds": {
+     "home": 1.19,
+     "draw": 4.44,
+     "away": 6.79,
+     "implied": [
+      0.6929,
+      0.1857,
+      0.1214
+     ]
+    }
+   },
+   {
+    "date": "2026-12-07",
+    "time": "20:00",
+    "home": "Karagumruk",
+    "away": "T2:2020",
+    "model": {
+     "home": 0.4947,
+     "draw": 0.2759,
+     "away": 0.2294,
+     "over25": 0.4731,
+     "xg_home": 1.56,
+     "xg_away": 0.93,
      "top_scores": [
       [
        "1-0",
-       0.1262
+       0.1288
       ],
       [
        "1-1",
-       0.1218
+       0.1202
       ],
       [
        "2-0",
-       0.0965
+       0.1006
       ]
      ],
      "goals": {
       "o15": 0.7117,
-      "o25": 0.4549,
-      "o35": 0.2413,
-      "btts": 0.485
-     }
+      "o25": 0.455,
+      "o35": 0.2414,
+      "btts": 0.4795
+     },
+     "raw": {
+      "home": 0.5355,
+      "draw": 0.2592,
+      "away": 0.2053,
+      "over25": 0.4731
+     },
+     "blended": true
     },
-    "home_tr": "Antalyaspor",
-    "away_tr": "Manisa Futbol Kulübü",
-    "mac_id": 318262
+    "home_tr": "Mısırlıcomtr Fatih Karagümrük",
+    "away_tr": "Artı Değer Van Spor Futbol Kulübü",
+    "mac_id": 318251,
+    "iddaa": "Fatih Karagümrük|Vanspor FK",
+    "odds": {
+     "home": 1.69,
+     "draw": 3.04,
+     "away": 3.39,
+     "implied": [
+      0.4867,
+      0.2706,
+      0.2427
+     ]
+    }
    },
    {
     "date": "2026-12-07",
-    "time": null,
-    "home": "Sivasspor",
-    "away": "Karagumruk",
+    "time": "20:00",
+    "home": "T2:964",
+    "away": "Pendikspor",
     "model": {
-     "home": 0.3506,
-     "draw": 0.2657,
-     "away": 0.3837,
-     "over25": 0.4812,
-     "xg_home": 1.2,
-     "xg_away": 1.35,
-     "top_scores": [
-      [
-       "1-1",
-       0.1263
-      ],
-      [
-       "0-1",
-       0.105
-      ],
-      [
-       "1-0",
-       0.0934
-      ]
-     ],
-     "goals": {
-      "o15": 0.7241,
-      "o25": 0.4706,
-      "o35": 0.2546,
-      "btts": 0.519
-     }
-    },
-    "home_tr": "Ekenler Beton Sivasspor",
-    "away_tr": "Mısırlıcomtr Fatih Karagümrük",
-    "mac_id": 318268
-   },
-   {
-    "date": "2026-12-07",
-    "time": null,
-    "home": "Pendikspor",
-    "away": "T2:82",
-    "model": {
-     "home": 0.5223,
-     "draw": 0.2537,
-     "away": 0.224,
-     "over25": 0.5141,
-     "xg_home": 1.63,
-     "xg_away": 1.06,
-     "top_scores": [
-      [
-       "1-1",
-       0.1172
-      ],
-      [
-       "1-0",
-       0.1103
-      ],
-      [
-       "2-1",
-       0.0956
-      ]
-     ],
-     "goals": {
-      "o15": 0.7502,
-      "o25": 0.5049,
-      "o35": 0.2846,
-      "btts": 0.5263
-     }
-    },
-    "home_tr": "Orfa Yapı Pendikspor",
-    "away_tr": "Muğlaspor Kulübü",
-    "mac_id": 318261
-   },
-   {
-    "date": "2026-12-07",
-    "time": null,
-    "home": "Bodrumspor",
-    "away": "T2:9387",
-    "model": {
-     "home": 0.5682,
-     "draw": 0.2469,
-     "away": 0.1849,
-     "over25": 0.499,
-     "xg_home": 1.75,
+     "home": 0.6009,
+     "draw": 0.2246,
+     "away": 0.1746,
+     "over25": 0.5246,
+     "xg_home": 1.72,
      "xg_away": 0.92,
      "top_scores": [
       [
        "1-0",
-       0.1217
+       0.1224
       ],
       [
        "1-1",
-       0.1114
+       0.1129
       ],
       [
        "2-0",
-       0.1066
+       0.1054
       ]
      ],
      "goals": {
-      "o15": 0.7452,
-      "o25": 0.4982,
-      "o35": 0.2786,
-      "btts": 0.4955
-     }
+      "o15": 0.7409,
+      "o25": 0.4925,
+      "o35": 0.2735,
+      "btts": 0.4946
+     },
+     "raw": {
+      "home": 0.5579,
+      "draw": 0.25,
+      "away": 0.1921,
+      "over25": 0.5246
+     },
+     "blended": true
     },
-    "home_tr": "Bodrum Fk",
-    "away_tr": "Alagöz Holding Iğdır Futbol Kulübü",
-    "mac_id": 318269
-   },
-   {
-    "date": "2026-12-07",
-    "time": null,
-    "home": "T2:6",
-    "away": "T2:8758",
-    "model": {
-     "home": 0.5788,
-     "draw": 0.2409,
-     "away": 0.1803,
-     "over25": 0.5065,
-     "xg_home": 1.67,
-     "xg_away": 0.9,
-     "top_scores": [
-      [
-       "1-0",
-       0.1279
-      ],
-      [
-       "1-1",
-       0.1149
-      ],
-      [
-       "2-0",
-       0.1069
-      ]
-     ],
-     "goals": {
-      "o15": 0.7269,
-      "o25": 0.4742,
-      "o35": 0.2577,
-      "btts": 0.4815
-     }
-    },
-    "home_tr": "Keçtaş Ankara Keçiörengücü",
-    "away_tr": "Mardin 1969 Spor",
-    "mac_id": 318260
-   },
-   {
-    "date": "2026-12-07",
-    "time": null,
-    "home": "T2:3602",
-    "away": "Bursaspor",
-    "model": {
-     "home": 0.2989,
-     "draw": 0.2634,
-     "away": 0.4378,
-     "over25": 0.5286,
-     "xg_home": 1.17,
-     "xg_away": 1.44,
-     "top_scores": [
-      [
-       "1-1",
-       0.1239
-      ],
-      [
-       "0-1",
-       0.1059
-      ],
-      [
-       "1-2",
-       0.0892
-      ]
-     ],
-     "goals": {
-      "o15": 0.7343,
-      "o25": 0.4838,
-      "o35": 0.2659,
-      "btts": 0.526
-     }
-    },
-    "home_tr": "Sms Grup Sariyer",
-    "away_tr": "Bursaspor",
-    "mac_id": 318264
-   },
-   {
-    "date": "2026-12-07",
-    "time": null,
-    "home": "T2:3593",
-    "away": "Istanbulspor",
-    "model": {
-     "home": 0.3856,
-     "draw": 0.2343,
-     "away": 0.3802,
-     "over25": 0.5804,
-     "xg_home": 1.36,
-     "xg_away": 1.35,
-     "top_scores": [
-      [
-       "1-1",
-       0.1222
-      ],
-      [
-       "1-0",
-       0.0906
-      ],
-      [
-       "0-1",
-       0.09
-      ]
-     ],
-     "goals": {
-      "o15": 0.7527,
-      "o25": 0.5082,
-      "o35": 0.2876,
-      "btts": 0.5502
-     }
-    },
-    "home_tr": "Boluspor",
-    "away_tr": "İstanbulspor",
-    "mac_id": 318266
-   },
-   {
-    "date": "2026-12-07",
-    "time": null,
-    "home": "T2:130",
-    "away": "Kayserispor",
-    "model": {
-     "home": 0.3615,
-     "draw": 0.267,
-     "away": 0.3715,
-     "over25": 0.5235,
-     "xg_home": 1.35,
-     "xg_away": 1.49,
-     "top_scores": [
-      [
-       "1-1",
-       0.1176
-      ],
-      [
-       "1-2",
-       0.0875
-      ],
-      [
-       "0-1",
-       0.0871
-      ]
-     ],
-     "goals": {
-      "o15": 0.7755,
-      "o25": 0.5398,
-      "o35": 0.3167,
-      "btts": 0.5736
-     }
-    },
-    "home_tr": "Bandirma Spor",
-    "away_tr": "Metro Holding Kayserispor",
-    "mac_id": 318263
-   },
-   {
-    "date": "2026-12-07",
-    "time": null,
-    "home": "Umraniyespor",
-    "away": "T2:34",
-    "model": {
-     "home": 0.4263,
-     "draw": 0.2747,
-     "away": 0.299,
-     "over25": 0.5086,
-     "xg_home": 1.47,
-     "xg_away": 1.21,
-     "top_scores": [
-      [
-       "1-1",
-       0.1218
-      ],
-      [
-       "1-0",
-       0.1007
-      ],
-      [
-       "2-1",
-       0.0897
-      ]
-     ],
-     "goals": {
-      "o15": 0.7483,
-      "o25": 0.5023,
-      "o35": 0.2823,
-      "btts": 0.541
-     }
-    },
-    "home_tr": "Eminevim Ümraniyespor",
-    "away_tr": "Batman Petrol Spor",
-    "mac_id": 318265
-   },
-   {
-    "date": "2026-12-07",
-    "time": null,
-    "home": "T2:2020",
-    "away": "T2:964",
-    "model": {
-     "home": 0.2172,
-     "draw": 0.2402,
-     "away": 0.5426,
-     "over25": 0.5372,
-     "xg_home": 1.04,
-     "xg_away": 1.68,
-     "top_scores": [
-      [
-       "1-1",
-       0.115
-      ],
-      [
-       "0-1",
-       0.1102
-      ],
-      [
-       "1-2",
-       0.0967
-      ]
-     ],
-     "goals": {
-      "o15": 0.756,
-      "o25": 0.5127,
-      "o35": 0.2916,
-      "btts": 0.5274
-     }
-    },
-    "home_tr": "Artı Değer Van Spor Futbol Kulübü",
-    "away_tr": "Turka Esenler Erokspor",
-    "mac_id": 318267
+    "home_tr": "Turka Esenler Erokspor",
+    "away_tr": "Orfa Yapı Pendikspor",
+    "mac_id": 318255,
+    "iddaa": "Esenler Erokspor|Pendikspor",
+    "odds": {
+     "home": 1.42,
+     "draw": 3.61,
+     "away": 4.29,
+     "implied": [
+      0.5799,
+      0.2281,
+      0.192
+     ]
+    }
    }
   ],
-  "with_odds": 0
+  "with_odds": 4
  },
  "cards_backtest": {
   "matches": 2878,

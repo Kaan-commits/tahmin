@@ -927,25 +927,31 @@
    "away": "Goztep",
    "label": "Kasimpasa – Goztep",
    "pick": "1",
-   "p": 0.3675,
+   "p": 0.3673,
    "odds": 2.31,
-   "ev": -0.1511,
+   "ev": -0.1515,
    "best": {
     "market": "MS",
     "selection": "X",
     "odds": 3.11,
-    "ev": -0.1304
+    "ev": -0.1292
    },
    "bets": [],
-   "over25": 0.5345,
+   "over25": 0.5338,
    "goal_opinions": [],
    "result": null,
    "hit": null,
+   "cs": {
+    "sel": "1X",
+    "odds": 1.32,
+    "p": 0.6473,
+    "won": null
+   },
    "flat_ms": null,
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.6,
-    "p": 0.5345,
+    "p": 0.5338,
     "profit": null
    }
   }
@@ -2497,11 +2503,11 @@
    ]
   },
   {
-   "id": "ihtimal-202612070701",
+   "id": "ihtimal-202612070654",
    "plan": "ihtimal",
    "name": "En yüksek ihtimal",
    "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-07 07:01 UTC",
+   "created": "2026-12-07 06:54 UTC",
    "days": [
     "2026-12-08"
    ],
@@ -2594,11 +2600,11 @@
    ]
   },
   {
-   "id": "kazanc-202612070701",
+   "id": "kazanc-202612070654",
    "plan": "kazanc",
    "name": "En yüksek kazanç",
    "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
-   "created": "2026-12-07 07:01 UTC",
+   "created": "2026-12-07 06:54 UTC",
    "days": [
     "2026-12-08"
    ],
@@ -2691,11 +2697,11 @@
    ]
   },
   {
-   "id": "surpriz-202612070701",
+   "id": "surpriz-202612070654",
    "plan": "surpriz",
    "name": "Sürpriz",
    "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
-   "created": "2026-12-07 07:01 UTC",
+   "created": "2026-12-07 06:54 UTC",
    "days": [
     "2026-12-08"
    ],
@@ -4867,37 +4873,37 @@
      "home": "Kasimpasa",
      "away": "Goztep",
      "model": {
-      "home": 0.3675,
-      "draw": 0.2796,
-      "away": 0.3529,
-      "over25": 0.5345,
-      "xg_home": 1.42,
-      "xg_away": 1.43,
+      "home": 0.3673,
+      "draw": 0.28,
+      "away": 0.3527,
+      "over25": 0.5338,
+      "xg_home": 1.43,
+      "xg_away": 1.42,
       "top_scores": [
        [
         "1-1",
-        0.1176
-       ],
-       [
-        "1-2",
-        0.0841
+        0.1172
        ],
        [
         "2-1",
-        0.0832
+        0.0841
+       ],
+       [
+        "1-2",
+        0.0834
        ]
       ],
       "goals": {
-       "o15": 0.7765,
-       "o25": 0.5413,
-       "o35": 0.3182,
-       "btts": 0.576
+       "o15": 0.7784,
+       "o25": 0.5439,
+       "o35": 0.3207,
+       "btts": 0.578
       },
       "raw": {
-       "home": 0.353,
-       "draw": 0.2962,
-       "away": 0.3508,
-       "over25": 0.5508
+       "home": 0.3608,
+       "draw": 0.2997,
+       "away": 0.3395,
+       "over25": 0.5559
       },
       "blended": true
      },
