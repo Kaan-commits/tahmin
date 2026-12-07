@@ -811,14 +811,14 @@
    "bets": [],
    "over25": 0.5255,
    "goal_opinions": [],
-   "result": null,
-   "hit": null,
-   "flat_ms": null,
+   "result": "0-0",
+   "hit": false,
+   "flat_ms": -100.0,
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.62,
     "p": 0.5255,
-    "profit": null
+    "profit": -100.0
    }
   },
   {
@@ -848,7 +848,7 @@
      "p": 0.6663,
      "base": 0.5357,
      "gap": 0.1306,
-     "hit": null
+     "hit": true
     },
     {
      "key": "o15",
@@ -857,17 +857,17 @@
      "p": 0.8567,
      "base": 0.7718,
      "gap": 0.0849,
-     "hit": null
+     "hit": true
     }
    ],
-   "result": null,
-   "hit": null,
-   "flat_ms": null,
+   "result": "6-2",
+   "hit": true,
+   "flat_ms": 11.0,
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.25,
     "p": 0.6918,
-    "profit": null
+    "profit": 25.0
    }
   },
   {
@@ -897,7 +897,7 @@
      "p": 0.6865,
      "base": 0.5357,
      "gap": 0.1508,
-     "hit": null
+     "hit": true
     },
     {
      "key": "o15",
@@ -906,17 +906,17 @@
      "p": 0.8682,
      "base": 0.7718,
      "gap": 0.0964,
-     "hit": null
+     "hit": true
     }
    ],
-   "result": null,
-   "hit": null,
-   "flat_ms": null,
+   "result": "3-0",
+   "hit": true,
+   "flat_ms": 14.0,
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.26,
     "p": 0.6867,
-    "profit": null
+    "profit": 26.0
    }
   },
   {
@@ -934,24 +934,18 @@
     "market": "MS",
     "selection": "X",
     "odds": 3.11,
-    "ev": -0.1292
+    "ev": -0.1304
    },
    "bets": [],
-   "over25": 0.5332,
+   "over25": 0.5337,
    "goal_opinions": [],
    "result": null,
    "hit": null,
-   "cs": {
-    "sel": "1X",
-    "odds": 1.32,
-    "p": 0.6474,
-    "won": null
-   },
    "flat_ms": null,
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.6,
-    "p": 0.5332,
+    "p": 0.5337,
     "profit": null
    }
   }
@@ -2209,7 +2203,11 @@
      "p": 0.5861,
      "p_model": 0.6738,
      "p_market": 0.4985,
-     "won": null
+     "won": false,
+     "score": [
+      4,
+      1
+     ]
     }
    ]
   },
@@ -2226,9 +2224,9 @@
    "odds": 8.27,
    "p": 0.1245,
    "ev": 0.03,
-   "status": "Bekliyor",
+   "status": "Kaybetti",
    "payout": 0.0,
-   "profit": 0.0,
+   "profit": -100.0,
    "legs": [
     {
      "comp": "1. Lig",
@@ -2281,7 +2279,11 @@
      "p": 0.6875,
      "p_model": 0.7014,
      "p_market": 0.6735,
-     "won": null
+     "won": true,
+     "score": [
+      3,
+      0
+     ]
     },
     {
      "comp": "1. Lig",
@@ -2305,7 +2307,11 @@
      "p": 0.2768,
      "p_model": 0.3732,
      "p_market": 0.1804,
-     "won": null
+     "won": false,
+     "score": [
+      4,
+      1
+     ]
     }
    ]
   },
@@ -2322,9 +2328,9 @@
    "odds": 9.55,
    "p": 0.0939,
    "ev": -0.1028,
-   "status": "Bekliyor",
+   "status": "Kaybetti",
    "payout": 0.0,
-   "profit": 0.0,
+   "profit": -100.0,
    "legs": [
     {
      "comp": "1. Lig",
@@ -2376,7 +2382,11 @@
      "p": 0.374,
      "p_model": 0.4503,
      "p_market": 0.2977,
-     "won": null
+     "won": false,
+     "score": [
+      4,
+      1
+     ]
     }
    ]
   },
@@ -2449,7 +2459,11 @@
      "p": 0.6707,
      "p_model": 0.6851,
      "p_market": 0.6563,
-     "won": null
+     "won": false,
+     "score": [
+      0,
+      0
+     ]
     },
     {
      "comp": "Süper Lig",
@@ -2474,7 +2488,11 @@
      "p": 0.7865,
      "p_model": 0.802,
      "p_market": 0.771,
-     "won": null
+     "won": true,
+     "score": [
+      6,
+      2
+     ]
     }
    ]
   }
@@ -2523,30 +2541,30 @@
   {
    "group": "tüm seçimler",
    "market": "2,5",
-   "n": 44,
-   "mean_clv": 0.0012,
-   "beat": 0.2045
+   "n": 50,
+   "mean_clv": 0.001,
+   "beat": 0.18
   },
   {
    "group": "tüm seçimler",
    "market": "MS",
-   "n": 66,
-   "mean_clv": 0.0032,
-   "beat": 0.3485
+   "n": 75,
+   "mean_clv": 0.0028,
+   "beat": 0.3067
   }
  ],
  "live_eval": {
   "T1": {
-   "n": 22,
-   "model_raw": 0.8531,
-   "model": 0.904,
-   "market": 0.8983
+   "n": 25,
+   "model_raw": 0.8306,
+   "model": 0.8793,
+   "market": 0.8754
   },
   "T2": {
-   "n": 24,
-   "model_raw": 0.9988,
-   "model": 1.0211,
-   "market": 1.0232
+   "n": 25,
+   "model_raw": 1.0162,
+   "model": 1.0304,
+   "market": 1.0327
   },
   "cards": {
    "n": 0
@@ -2652,30 +2670,30 @@
     "groups": [
      {
       "name": "Tüm tahminler",
-      "n": 22,
-      "hit": 14,
-      "staked": 2200.0,
-      "returned": 2324.0,
-      "profit": 124.0,
-      "roi": 0.0564
+      "n": 25,
+      "hit": 16,
+      "staked": 2500.0,
+      "returned": 2549.0,
+      "profit": 49.0,
+      "roi": 0.0196
      },
      {
       "name": "Olasılık %50 ve üstü",
-      "n": 12,
-      "hit": 7,
-      "staked": 1200.0,
-      "returned": 972.0,
-      "profit": -228.0,
-      "roi": -0.19
+      "n": 15,
+      "hit": 9,
+      "staked": 1500.0,
+      "returned": 1197.0,
+      "profit": -303.0,
+      "roi": -0.202
      },
      {
       "name": "Olasılık %65 ve üstü",
-      "n": 4,
-      "hit": 4,
-      "staked": 400.0,
-      "returned": 481.0,
-      "profit": 81.0,
-      "roi": 0.2025
+      "n": 7,
+      "hit": 6,
+      "staked": 700.0,
+      "returned": 706.0,
+      "profit": 6.0,
+      "roi": 0.0086
      }
     ],
     "no_odds": 1,
@@ -2694,9 +2712,9 @@
      },
      {
       "round": "14. hafta",
-      "n": 5,
-      "hit": 2,
-      "profit": -201.0
+      "n": 8,
+      "hit": 4,
+      "profit": -276.0
      }
     ]
    },
@@ -2705,21 +2723,21 @@
     "groups": [
      {
       "name": "Her maçta modelin tarafı",
-      "n": 22,
-      "hit": 14,
-      "staked": 2200.0,
-      "returned": 2107.0,
-      "profit": -93.0,
-      "roi": -0.0423
+      "n": 25,
+      "hit": 16,
+      "staked": 2500.0,
+      "returned": 2358.0,
+      "profit": -142.0,
+      "roi": -0.0568
      },
      {
       "name": "Model %60 ve üstü dediğinde",
-      "n": 8,
-      "hit": 4,
-      "staked": 800.0,
-      "returned": 520.0,
-      "profit": -280.0,
-      "roi": -0.35
+      "n": 10,
+      "hit": 6,
+      "staked": 1000.0,
+      "returned": 771.0,
+      "profit": -229.0,
+      "roi": -0.229
      }
     ],
     "rounds": [
@@ -2737,9 +2755,9 @@
      },
      {
       "round": "14. hafta",
-      "n": 5,
-      "hit": 3,
-      "profit": -72.0
+      "n": 8,
+      "hit": 5,
+      "profit": -121.0
      }
     ]
    },
@@ -4423,10 +4441,10 @@
       "under25": 1.8,
       "implied_over25": 0.5263
      },
+     "result": "0-0",
      "goal_opinions": [],
      "home_tr": "Genclerbirligi",
-     "away_tr": "Eyupspor",
-     "result": null
+     "away_tr": "Eyupspor"
     },
     {
      "date": "2026-12-06",
@@ -4481,6 +4499,7 @@
       "under25": 2.68,
       "implied_over25": 0.6819
      },
+     "result": "6-2",
      "goal_opinions": [
       {
        "key": "o25",
@@ -4500,8 +4519,7 @@
       }
      ],
      "home_tr": "Besiktas",
-     "away_tr": "Samsunspor",
-     "result": null
+     "away_tr": "Samsunspor"
     },
     {
      "date": "2026-12-06",
@@ -4556,6 +4574,7 @@
       "under25": 2.67,
       "implied_over25": 0.6794
      },
+     "result": "3-0",
      "goal_opinions": [
       {
        "key": "o25",
@@ -4575,8 +4594,7 @@
       }
      ],
      "home_tr": "Trabzonspor",
-     "away_tr": "Corum",
-     "result": null
+     "away_tr": "Corum"
     },
     {
      "date": "2026-12-07",
@@ -4585,36 +4603,36 @@
      "away": "Goztep",
      "model": {
       "home": 0.3674,
-      "draw": 0.28,
-      "away": 0.3526,
-      "over25": 0.5332,
+      "draw": 0.2796,
+      "away": 0.3529,
+      "over25": 0.5337,
       "xg_home": 1.42,
-      "xg_away": 1.43,
+      "xg_away": 1.44,
       "top_scores": [
        [
         "1-1",
-        0.1174
+        0.1172
        ],
        [
         "1-2",
-        0.0841
+        0.0845
        ],
        [
         "2-1",
-        0.0833
+        0.0829
        ]
       ],
       "goals": {
-       "o15": 0.7776,
-       "o25": 0.5428,
-       "o35": 0.3196,
-       "btts": 0.5771
+       "o15": 0.7786,
+       "o25": 0.5442,
+       "o35": 0.321,
+       "btts": 0.5782
       },
       "raw": {
-       "home": 0.355,
-       "draw": 0.3039,
-       "away": 0.3411,
-       "over25": 0.5608
+       "home": 0.3548,
+       "draw": 0.2956,
+       "away": 0.3497,
+       "over25": 0.5566
       },
       "blended": true
      },
