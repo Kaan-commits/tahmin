@@ -952,7 +952,7 @@
     "selection": "Üst",
     "odds": 1.68,
     "p": 0.5067,
-    "profit": null
+    "profit": -100.0
    }
   },
   {
@@ -975,21 +975,212 @@
    "bets": [],
    "over25": 0.5067,
    "goal_opinions": [],
-   "result": null,
-   "hit": null,
+   "result": "1-1",
+   "hit": false,
    "cs": {
     "sel": "1X",
     "odds": 1.32,
     "p": 0.6493,
-    "won": null
+    "won": true
    },
-   "flat_ms": null,
+   "flat_ms": 32.0,
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.68,
     "p": 0.5067,
-    "profit": null
+    "profit": -100.0
    }
+  },
+  {
+   "round": "15. hafta",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "home": "Corum",
+   "away": "Amedspor",
+   "label": "Corum – Amedspor",
+   "pick": "2",
+   "p": 0.4555,
+   "odds": null,
+   "ev": null,
+   "best": null,
+   "bets": [],
+   "over25": 0.5841,
+   "goal_opinions": [],
+   "result": null,
+   "hit": null
+  },
+  {
+   "round": "15. hafta",
+   "date": "2026-12-12",
+   "time": "13:30",
+   "home": "Erzurumspor",
+   "away": "Kasimpasa",
+   "label": "Erzurumspor – Kasimpasa",
+   "pick": "2",
+   "p": 0.6071,
+   "odds": null,
+   "ev": null,
+   "best": null,
+   "bets": [],
+   "over25": 0.5617,
+   "goal_opinions": [],
+   "result": null,
+   "hit": null
+  },
+  {
+   "round": "15. hafta",
+   "date": "2026-12-12",
+   "time": "16:00",
+   "home": "Alanyaspor",
+   "away": "Samsunspor",
+   "label": "Alanyaspor – Samsunspor",
+   "pick": "1",
+   "p": 0.5189,
+   "odds": null,
+   "ev": null,
+   "best": null,
+   "bets": [],
+   "over25": 0.5652,
+   "goal_opinions": [],
+   "result": null,
+   "hit": null
+  },
+  {
+   "round": "15. hafta",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "home": "Eyupspor",
+   "away": "Galatasaray",
+   "label": "Eyupspor – Galatasaray",
+   "pick": "2",
+   "p": 0.7828,
+   "odds": null,
+   "ev": null,
+   "best": null,
+   "bets": [],
+   "over25": 0.6827,
+   "goal_opinions": [
+    {
+     "key": "o25",
+     "market": "2,5",
+     "side": "Üst",
+     "p": 0.6762,
+     "base": 0.5355,
+     "gap": 0.1407,
+     "hit": null
+    },
+    {
+     "key": "o15",
+     "market": "1,5",
+     "side": "Üst",
+     "p": 0.8624,
+     "base": 0.7718,
+     "gap": 0.0906,
+     "hit": null
+    }
+   ],
+   "result": null,
+   "hit": null
+  },
+  {
+   "round": "15. hafta",
+   "date": "2026-12-13",
+   "time": "13:30",
+   "home": "Kocaelispor",
+   "away": "Genclerbirligi",
+   "label": "Kocaelispor – Genclerbirligi",
+   "pick": "1",
+   "p": 0.5861,
+   "odds": null,
+   "ev": null,
+   "best": null,
+   "bets": [],
+   "over25": 0.5431,
+   "goal_opinions": [],
+   "result": null,
+   "hit": null
+  },
+  {
+   "round": "15. hafta",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "home": "Rizespor",
+   "away": "Buyuksehyr",
+   "label": "Rizespor – Buyuksehyr",
+   "pick": "2",
+   "p": 0.3942,
+   "odds": null,
+   "ev": null,
+   "best": null,
+   "bets": [],
+   "over25": 0.6371,
+   "goal_opinions": [],
+   "result": null,
+   "hit": null
+  },
+  {
+   "round": "15. hafta",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "home": "Goztep",
+   "away": "Konyaspor",
+   "label": "Goztep – Konyaspor",
+   "pick": "1",
+   "p": 0.538,
+   "odds": null,
+   "ev": null,
+   "best": null,
+   "bets": [],
+   "over25": 0.5836,
+   "goal_opinions": [],
+   "result": null,
+   "hit": null
+  },
+  {
+   "round": "15. hafta",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "home": "Fenerbahce",
+   "away": "Trabzonspor",
+   "label": "Fenerbahce – Trabzonspor",
+   "pick": "1",
+   "p": 0.4761,
+   "odds": null,
+   "ev": null,
+   "best": null,
+   "bets": [],
+   "over25": 0.679,
+   "goal_opinions": [],
+   "result": null,
+   "hit": null
+  },
+  {
+   "round": "15. hafta",
+   "date": "2026-12-14",
+   "time": "20:00",
+   "home": "Gaziantep",
+   "away": "Besiktas",
+   "label": "Gaziantep – Besiktas",
+   "pick": "2",
+   "p": 0.6423,
+   "odds": null,
+   "ev": null,
+   "best": null,
+   "bets": [],
+   "over25": 0.6479,
+   "goal_opinions": [
+    {
+     "key": "o25",
+     "market": "2,5",
+     "side": "Üst",
+     "p": 0.629,
+     "base": 0.5355,
+     "gap": 0.0935,
+     "hit": null
+    }
+   ],
+   "result": null,
+   "hit": null
   }
  ],
  "backtest": {
@@ -2848,23 +3039,23 @@
   {
    "group": "tüm seçimler",
    "market": "2,5",
-   "n": 52,
-   "mean_clv": 0.0011,
-   "beat": 0.1923
+   "n": 54,
+   "mean_clv": 0.001,
+   "beat": 0.1852
   },
   {
    "group": "tüm seçimler",
    "market": "MS",
-   "n": 78,
-   "mean_clv": 0.0029,
-   "beat": 0.3077
+   "n": 81,
+   "mean_clv": 0.0027,
+   "beat": 0.2963
   }
  ],
  "live_eval": {
   "T1": {
    "n": 26,
-   "model_raw": 0.8452,
-   "model": 0.8935,
+   "model_raw": 0.8445,
+   "model": 0.8944,
    "market": 0.8906
   },
   "T2": {
@@ -2977,12 +3168,12 @@
     "groups": [
      {
       "name": "Tüm tahminler",
-      "n": 26,
+      "n": 27,
       "hit": 16,
-      "staked": 2600.0,
+      "staked": 2700.0,
       "returned": 2549.0,
-      "profit": -51.0,
-      "roi": -0.0196
+      "profit": -151.0,
+      "roi": -0.0559
      },
      {
       "name": "Olasılık %50 ve üstü",
@@ -3019,9 +3210,9 @@
      },
      {
       "round": "14. hafta",
-      "n": 9,
+      "n": 10,
       "hit": 4,
-      "profit": -376.0
+      "profit": -476.0
      }
     ]
    },
@@ -3030,12 +3221,12 @@
     "groups": [
      {
       "name": "Her maçta modelin tarafı",
-      "n": 26,
+      "n": 27,
       "hit": 16,
-      "staked": 2600.0,
+      "staked": 2700.0,
       "returned": 2358.0,
-      "profit": -242.0,
-      "roi": -0.0931
+      "profit": -342.0,
+      "roi": -0.1267
      },
      {
       "name": "Model %60 ve üstü dediğinde",
@@ -3062,9 +3253,9 @@
      },
      {
       "round": "14. hafta",
-      "n": 9,
+      "n": 10,
       "hit": 5,
-      "profit": -221.0
+      "profit": -321.0
      }
     ]
    },
@@ -4408,7 +4599,6 @@
       "under25": 2.62,
       "implied_over25": 0.6735
      },
-     "result": "3-2",
      "goal_opinions": [
       {
        "key": "o25",
@@ -4440,7 +4630,8 @@
       "opinion": null
      },
      "home_tr": "Galatasaray",
-     "away_tr": "Rizespor"
+     "away_tr": "Rizespor",
+     "result": "3-2"
     },
     {
      "date": "2026-12-05",
@@ -4495,7 +4686,6 @@
       "under25": 1.76,
       "implied_over25": 0.5146
      },
-     "result": "2-0",
      "goal_opinions": [],
      "cards": {
       "mu": 4.43,
@@ -4510,7 +4700,8 @@
       "opinion": null
      },
      "home_tr": "Konyaspor",
-     "away_tr": "Gaziantep"
+     "away_tr": "Gaziantep",
+     "result": "2-0"
     },
     {
      "date": "2026-12-05",
@@ -4565,10 +4756,10 @@
       "under25": 1.98,
       "implied_over25": 0.569
      },
-     "result": "1-1",
      "goal_opinions": [],
      "home_tr": "Amedspor",
-     "away_tr": "Alanyaspor"
+     "away_tr": "Alanyaspor",
+     "result": "1-1"
     },
     {
      "date": "2026-12-05",
@@ -4623,7 +4814,6 @@
       "under25": 2.4,
       "implied_over25": 0.6434
      },
-     "result": "2-2",
      "goal_opinions": [
       {
        "key": "o25",
@@ -4635,7 +4825,8 @@
       }
      ],
      "home_tr": "Buyuksehyr",
-     "away_tr": "Fenerbahce"
+     "away_tr": "Fenerbahce",
+     "result": "2-2"
     },
     {
      "date": "2026-12-06",
@@ -4690,10 +4881,10 @@
       "under25": 1.42,
       "implied_over25": 0.3966
      },
-     "result": "2-2",
      "goal_opinions": [],
      "home_tr": "Erzurumspor",
-     "away_tr": "Kocaelispor"
+     "away_tr": "Kocaelispor",
+     "result": "2-2"
     },
     {
      "date": "2026-12-06",
@@ -4748,10 +4939,10 @@
       "under25": 1.8,
       "implied_over25": 0.5263
      },
-     "result": "0-0",
      "goal_opinions": [],
      "home_tr": "Genclerbirligi",
-     "away_tr": "Eyupspor"
+     "away_tr": "Eyupspor",
+     "result": "0-0"
     },
     {
      "date": "2026-12-06",
@@ -4806,7 +4997,6 @@
       "under25": 2.68,
       "implied_over25": 0.6819
      },
-     "result": "6-2",
      "goal_opinions": [
       {
        "key": "o25",
@@ -4826,7 +5016,8 @@
       }
      ],
      "home_tr": "Besiktas",
-     "away_tr": "Samsunspor"
+     "away_tr": "Samsunspor",
+     "result": "6-2"
     },
     {
      "date": "2026-12-06",
@@ -4881,7 +5072,6 @@
       "under25": 2.67,
       "implied_over25": 0.6794
      },
-     "result": "3-0",
      "goal_opinions": [
       {
        "key": "o25",
@@ -4901,7 +5091,8 @@
       }
      ],
      "home_tr": "Trabzonspor",
-     "away_tr": "Corum"
+     "away_tr": "Corum",
+     "result": "3-0"
     },
     {
      "date": "2026-12-07",
@@ -4909,52 +5100,52 @@
      "home": "Kasimpasa",
      "away": "Goztep",
      "model": {
-      "home": 0.3628,
-      "draw": 0.2865,
-      "away": 0.3507,
-      "over25": 0.5067,
-      "xg_home": 1.4,
-      "xg_away": 1.42,
+      "home": 0.3674,
+      "draw": 0.28,
+      "away": 0.3526,
+      "over25": 0.5332,
+      "xg_home": 1.42,
+      "xg_away": 1.43,
       "top_scores": [
        [
         "1-1",
-        0.1187
-       ],
-       [
-        "0-1",
-        0.0849
+        0.1174
        ],
        [
         "1-2",
         0.0841
+       ],
+       [
+        "2-1",
+        0.0833
        ]
       ],
       "goals": {
-       "o15": 0.7712,
-       "o25": 0.5338,
-       "o35": 0.3111,
-       "btts": 0.5701
+       "o15": 0.7776,
+       "o25": 0.5428,
+       "o35": 0.3196,
+       "btts": 0.5771
       },
       "raw": {
-       "home": 0.358,
-       "draw": 0.2987,
-       "away": 0.3433,
-       "over25": 0.5366
+       "home": 0.355,
+       "draw": 0.3039,
+       "away": 0.3411,
+       "over25": 0.5608
       },
       "blended": true
      },
      "odds": {
-      "home": 2.33,
-      "draw": 3.04,
-      "away": 2.42,
+      "home": 2.31,
+      "draw": 3.11,
+      "away": 2.41,
       "implied": [
-       0.3664,
-       0.2808,
-       0.3528
+       0.3702,
+       0.275,
+       0.3548
       ],
-      "over25": 1.68,
-      "under25": 1.74,
-      "implied_over25": 0.5088
+      "over25": 1.6,
+      "under25": 1.83,
+      "implied_over25": 0.5335
      },
      "goal_opinions": [],
      "home_tr": "Kasimpasa",
@@ -4962,7 +5153,533 @@
      "result": "1-1"
     }
    ]
+  },
+  {
+   "week": 15,
+   "matches": [
+    {
+     "date": "2026-12-11",
+     "time": "20:00",
+     "home": "Corum",
+     "away": "Amedspor",
+     "model": {
+      "home": 0.292,
+      "draw": 0.2525,
+      "away": 0.4555,
+      "over25": 0.5841,
+      "xg_home": 1.27,
+      "xg_away": 1.61,
+      "top_scores": [
+       [
+        "1-1",
+        0.1149
+       ],
+       [
+        "1-2",
+        0.0923
+       ],
+       [
+        "0-1",
+        0.0903
+       ]
+      ],
+      "goals": {
+       "o15": 0.782,
+       "o25": 0.5491,
+       "o35": 0.3256,
+       "btts": 0.5754
+      },
+      "raw": {
+       "home": 0.292,
+       "draw": 0.2525,
+       "away": 0.4555,
+       "over25": 0.5841
+      },
+      "blended": false
+     },
+     "odds": null,
+     "goal_opinions": [],
+     "cards": {
+      "mu": 4.05,
+      "referee": null,
+      "lines": {
+       "3.5": 0.5675,
+       "4.5": 0.3805,
+       "5.5": 0.2292
+      }
+     },
+     "home_tr": "Corum",
+     "away_tr": "Amedspor",
+     "result": null
+    },
+    {
+     "date": "2026-12-12",
+     "time": "13:30",
+     "home": "Erzurumspor",
+     "away": "Kasimpasa",
+     "model": {
+      "home": 0.1838,
+      "draw": 0.2091,
+      "away": 0.6071,
+      "over25": 0.5617,
+      "xg_home": 1.02,
+      "xg_away": 2.03,
+      "top_scores": [
+       [
+        "1-2",
+        0.0995
+       ],
+       [
+        "1-1",
+        0.0978
+       ],
+       [
+        "0-2",
+        0.0971
+       ]
+      ],
+      "goals": {
+       "o15": 0.8095,
+       "o25": 0.5899,
+       "o35": 0.366,
+       "btts": 0.5573
+      },
+      "raw": {
+       "home": 0.1838,
+       "draw": 0.2091,
+       "away": 0.6071,
+       "over25": 0.5617
+      },
+      "blended": false
+     },
+     "odds": null,
+     "goal_opinions": [],
+     "cards": {
+      "mu": 3.97,
+      "referee": null,
+      "lines": {
+       "3.5": 0.5532,
+       "4.5": 0.3661,
+       "5.5": 0.2174
+      }
+     },
+     "home_tr": "Erzurumspor",
+     "away_tr": "Kasimpasa",
+     "result": null
+    },
+    {
+     "date": "2026-12-12",
+     "time": "16:00",
+     "home": "Alanyaspor",
+     "away": "Samsunspor",
+     "model": {
+      "home": 0.5189,
+      "draw": 0.2472,
+      "away": 0.2338,
+      "over25": 0.5652,
+      "xg_home": 1.62,
+      "xg_away": 1.19,
+      "top_scores": [
+       [
+        "1-1",
+        0.1161
+       ],
+       [
+        "1-0",
+        0.0978
+       ],
+       [
+        "2-1",
+        0.0941
+       ]
+      ],
+      "goals": {
+       "o15": 0.7702,
+       "o25": 0.5323,
+       "o35": 0.3097,
+       "btts": 0.5574
+      },
+      "raw": {
+       "home": 0.5189,
+       "draw": 0.2472,
+       "away": 0.2338,
+       "over25": 0.5652
+      },
+      "blended": false
+     },
+     "odds": null,
+     "goal_opinions": [],
+     "cards": {
+      "mu": 4.18,
+      "referee": null,
+      "lines": {
+       "3.5": 0.5918,
+       "4.5": 0.4054,
+       "5.5": 0.25
+      }
+     },
+     "home_tr": "Alanyaspor",
+     "away_tr": "Samsunspor",
+     "result": null
+    },
+    {
+     "date": "2026-12-12",
+     "time": "19:00",
+     "home": "Eyupspor",
+     "away": "Galatasaray",
+     "model": {
+      "home": 0.1005,
+      "draw": 0.1167,
+      "away": 0.7828,
+      "over25": 0.6827,
+      "xg_home": 0.92,
+      "xg_away": 2.57,
+      "top_scores": [
+       [
+        "0-2",
+        0.1011
+       ],
+       [
+        "1-2",
+        0.0927
+       ],
+       [
+        "0-3",
+        0.0866
+       ]
+      ],
+      "goals": {
+       "o15": 0.8624,
+       "o25": 0.6762,
+       "o35": 0.46,
+       "btts": 0.5541
+      },
+      "raw": {
+       "home": 0.1005,
+       "draw": 0.1167,
+       "away": 0.7828,
+       "over25": 0.6827
+      },
+      "blended": false
+     },
+     "odds": null,
+     "goal_opinions": [
+      {
+       "key": "o25",
+       "market": "2,5",
+       "side": "Üst",
+       "p": 0.6762,
+       "base": 0.5355,
+       "gap": 0.1407
+      },
+      {
+       "key": "o15",
+       "market": "1,5",
+       "side": "Üst",
+       "p": 0.8624,
+       "base": 0.7718,
+       "gap": 0.0906
+      }
+     ],
+     "cards": {
+      "mu": 4.1,
+      "referee": null,
+      "lines": {
+       "3.5": 0.5763,
+       "4.5": 0.3895,
+       "5.5": 0.2366
+      }
+     },
+     "home_tr": "Eyupspor",
+     "away_tr": "Galatasaray",
+     "result": null
+    },
+    {
+     "date": "2026-12-13",
+     "time": "13:30",
+     "home": "Kocaelispor",
+     "away": "Genclerbirligi",
+     "model": {
+      "home": 0.5861,
+      "draw": 0.254,
+      "away": 0.16,
+      "over25": 0.5431,
+      "xg_home": 1.9,
+      "xg_away": 0.97,
+      "top_scores": [
+       [
+        "1-0",
+        0.1076
+       ],
+       [
+        "1-1",
+        0.1047
+       ],
+       [
+        "2-0",
+        0.102
+       ]
+      ],
+      "goals": {
+       "o15": 0.7805,
+       "o25": 0.547,
+       "o35": 0.3236,
+       "btts": 0.5288
+      },
+      "raw": {
+       "home": 0.5861,
+       "draw": 0.254,
+       "away": 0.16,
+       "over25": 0.5431
+      },
+      "blended": false
+     },
+     "odds": null,
+     "goal_opinions": [],
+     "cards": {
+      "mu": 4.24,
+      "referee": null,
+      "lines": {
+       "3.5": 0.6014,
+       "4.5": 0.4155,
+       "5.5": 0.2587
+      }
+     },
+     "home_tr": "Kocaelispor",
+     "away_tr": "Genclerbirligi",
+     "result": null
+    },
+    {
+     "date": "2026-12-13",
+     "time": "16:00",
+     "home": "Rizespor",
+     "away": "Buyuksehyr",
+     "model": {
+      "home": 0.3326,
+      "draw": 0.2732,
+      "away": 0.3942,
+      "over25": 0.6371,
+      "xg_home": 1.47,
+      "xg_away": 1.61,
+      "top_scores": [
+       [
+        "1-1",
+        0.1088
+       ],
+       [
+        "1-2",
+        0.0874
+       ],
+       [
+        "2-1",
+        0.0801
+       ]
+      ],
+      "goals": {
+       "o15": 0.8123,
+       "o25": 0.5942,
+       "o35": 0.3704,
+       "btts": 0.6161
+      },
+      "raw": {
+       "home": 0.3326,
+       "draw": 0.2732,
+       "away": 0.3942,
+       "over25": 0.6371
+      },
+      "blended": false
+     },
+     "odds": null,
+     "goal_opinions": [],
+     "cards": {
+      "mu": 4.09,
+      "referee": null,
+      "lines": {
+       "3.5": 0.5753,
+       "4.5": 0.3884,
+       "5.5": 0.2357
+      }
+     },
+     "home_tr": "Rizespor",
+     "away_tr": "Buyuksehyr",
+     "result": null
+    },
+    {
+     "date": "2026-12-13",
+     "time": "16:00",
+     "home": "Goztep",
+     "away": "Konyaspor",
+     "model": {
+      "home": 0.538,
+      "draw": 0.2527,
+      "away": 0.2094,
+      "over25": 0.5836,
+      "xg_home": 1.82,
+      "xg_away": 1.05,
+      "top_scores": [
+       [
+        "1-1",
+        0.1084
+       ],
+       [
+        "1-0",
+        0.1036
+       ],
+       [
+        "2-1",
+        0.0986
+       ]
+      ],
+      "goals": {
+       "o15": 0.7799,
+       "o25": 0.5461,
+       "o35": 0.3227,
+       "btts": 0.5436
+      },
+      "raw": {
+       "home": 0.538,
+       "draw": 0.2527,
+       "away": 0.2094,
+       "over25": 0.5836
+      },
+      "blended": false
+     },
+     "odds": null,
+     "goal_opinions": [],
+     "cards": {
+      "mu": 4.22,
+      "referee": null,
+      "lines": {
+       "3.5": 0.5977,
+       "4.5": 0.4117,
+       "5.5": 0.2554
+      }
+     },
+     "home_tr": "Goztep",
+     "away_tr": "Konyaspor",
+     "result": null
+    },
+    {
+     "date": "2026-12-13",
+     "time": "19:00",
+     "home": "Fenerbahce",
+     "away": "Trabzonspor",
+     "model": {
+      "home": 0.4761,
+      "draw": 0.2759,
+      "away": 0.2481,
+      "over25": 0.679,
+      "xg_home": 1.73,
+      "xg_away": 1.35,
+      "top_scores": [
+       [
+        "1-1",
+        0.1071
+       ],
+       [
+        "2-1",
+        0.0929
+       ],
+       [
+        "1-0",
+        0.0793
+       ]
+      ],
+      "goals": {
+       "o15": 0.8132,
+       "o25": 0.5956,
+       "o35": 0.3719,
+       "btts": 0.6102
+      },
+      "raw": {
+       "home": 0.4761,
+       "draw": 0.2759,
+       "away": 0.2481,
+       "over25": 0.679
+      },
+      "blended": false
+     },
+     "odds": null,
+     "goal_opinions": [],
+     "cards": {
+      "mu": 4.18,
+      "referee": null,
+      "lines": {
+       "3.5": 0.5905,
+       "4.5": 0.4041,
+       "5.5": 0.2489
+      }
+     },
+     "home_tr": "Fenerbahce",
+     "away_tr": "Trabzonspor",
+     "result": null
+    },
+    {
+     "date": "2026-12-14",
+     "time": "20:00",
+     "home": "Gaziantep",
+     "away": "Besiktas",
+     "model": {
+      "home": 0.1642,
+      "draw": 0.1935,
+      "away": 0.6423,
+      "over25": 0.6479,
+      "xg_home": 1.06,
+      "xg_away": 2.18,
+      "top_scores": [
+       [
+        "1-2",
+        0.0986
+       ],
+       [
+        "0-2",
+        0.0931
+       ],
+       [
+        "1-1",
+        0.0903
+       ]
+      ],
+      "goals": {
+       "o15": 0.8343,
+       "o25": 0.629,
+       "o35": 0.407,
+       "btts": 0.5796
+      },
+      "raw": {
+       "home": 0.1642,
+       "draw": 0.1935,
+       "away": 0.6423,
+       "over25": 0.6479
+      },
+      "blended": false
+     },
+     "odds": null,
+     "goal_opinions": [
+      {
+       "key": "o25",
+       "market": "2,5",
+       "side": "Üst",
+       "p": 0.629,
+       "base": 0.5355,
+       "gap": 0.0935
+      }
+     ],
+     "cards": {
+      "mu": 4.17,
+      "referee": null,
+      "lines": {
+       "3.5": 0.5892,
+       "4.5": 0.4027,
+       "5.5": 0.2478
+      }
+     },
+     "home_tr": "Gaziantep",
+     "away_tr": "Besiktas",
+     "result": null
+    }
+   ]
   }
  ],
- "current_week": 14
+ "current_week": 15
 }
