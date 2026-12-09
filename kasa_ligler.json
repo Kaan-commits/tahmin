@@ -7528,7 +7528,11 @@
      "p_model": null,
      "p_market": 0.2555,
      "p_src": "borsa",
-     "won": null
+     "won": true,
+     "score": [
+      0,
+      0
+     ]
     },
     {
      "comp": "Şampiyonlar Ligi",
@@ -7600,9 +7604,9 @@
    "odds": 31.43,
    "p": 0.0206,
    "ev": -0.3515,
-   "status": "Bekliyor",
+   "status": "Kaybetti",
    "payout": 0.0,
-   "profit": 0.0,
+   "profit": -100.0,
    "legs": [
     {
      "comp": "Şampiyonlar Ligi",
@@ -7629,7 +7633,11 @@
      "p_model": null,
      "p_market": 0.3745,
      "p_src": "borsa",
-     "won": null
+     "won": false,
+     "score": [
+      0,
+      0
+     ]
     },
     {
      "comp": "Şampiyonlar Ligi",
@@ -7709,6 +7717,134 @@
      "p": 0.4131,
      "p_model": null,
      "p_market": 0.4131,
+     "p_src": "borsa",
+     "won": null
+    }
+   ],
+   "group": "karma"
+  },
+  {
+   "id": "lig-karma-cilgin-202612092037",
+   "plan": "cilgin",
+   "name": "Çılgın",
+   "note": "4–6 maç, bütün liglerden, toplam oran en az 30,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-09 20:37 UTC",
+   "days": [
+    "2026-12-10"
+   ],
+   "stake": 100.0,
+   "odds": 30.42,
+   "p": 0.0204,
+   "ev": -0.3782,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Avrupa Ligi",
+     "home": "Marseille",
+     "away": "Celta",
+     "names": "düz",
+     "lk": "Marsilya|Celta Vigo",
+     "settle": {
+      "kind": "cup",
+      "comp": "al",
+      "home": "Marseille",
+      "away": "Celta"
+     },
+     "ko": "2026-12-10T17:45Z",
+     "date": "2026-12-10",
+     "time": "20:45",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 2.16,
+     "p": 0.4238,
+     "p_model": null,
+     "p_market": 0.4238,
+     "p_src": "borsa",
+     "won": null
+    },
+    {
+     "comp": "Konferans Ligi",
+     "home": "Trabzonspor",
+     "away": "Jablonec",
+     "names": "düz",
+     "lk": "Trabzonspor|Jablonec",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Trabzonspor",
+      "away": "Jablonec"
+     },
+     "ko": "2026-12-10T17:45Z",
+     "date": "2026-12-10",
+     "time": "20:45",
+     "code": "2_89",
+     "line": "",
+     "outcome": "Var",
+     "market": "Karşılıklı gol",
+     "tpl": "KG Var",
+     "odds": 1.65,
+     "p": 0.5472,
+     "p_model": null,
+     "p_market": 0.5472,
+     "p_src": "borsa",
+     "won": null
+    },
+    {
+     "comp": "Konferans Ligi",
+     "home": "Hajduk Split",
+     "away": "Nordsjælland",
+     "names": "düz",
+     "lk": "Hajduk Split|Nordsjælland",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Hajduk Split",
+      "away": "Nordsjælland"
+     },
+     "ko": "2026-12-10T20:00Z",
+     "date": "2026-12-10",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "2",
+     "market": "Maç sonucu",
+     "tpl": "§2 kazanır",
+     "odds": 2.78,
+     "p": 0.3104,
+     "p_model": null,
+     "p_market": 0.3104,
+     "p_src": "borsa",
+     "won": null
+    },
+    {
+     "comp": "Konferans Ligi",
+     "home": "Mjällby",
+     "away": "Pafos",
+     "names": "düz",
+     "lk": "Mjallby|Pafos FC",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Mjällby",
+      "away": "Pafos"
+     },
+     "ko": "2026-12-10T20:00Z",
+     "date": "2026-12-10",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "0",
+     "market": "Maç sonucu",
+     "tpl": "Beraberlik",
+     "odds": 3.07,
+     "p": 0.284,
+     "p_model": null,
+     "p_market": 0.284,
      "p_src": "borsa",
      "won": null
     }
