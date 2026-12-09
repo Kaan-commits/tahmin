@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 20:36 UTC",
+ "generated": "2026-12-09 21:36 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -18,8 +18,8 @@
      "won": 6,
      "drawn": 0,
      "lost": 0,
-     "gf": 21,
-     "ga": 9,
+     "gf": 22,
+     "ga": 10,
      "gd": 12,
      "points": 18
     },
@@ -39,6 +39,20 @@
     },
     {
      "rank": 3,
+     "name": "Liverpool",
+     "country": "ENG",
+     "tr": false,
+     "played": 6,
+     "won": 5,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 18,
+     "ga": 10,
+     "gd": 8,
+     "points": 15
+    },
+    {
+     "rank": 4,
      "name": "Paris",
      "country": "FRA",
      "tr": false,
@@ -52,7 +66,7 @@
      "points": 14
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Como",
      "country": "ITA",
      "tr": false,
@@ -63,20 +77,6 @@
      "gf": 20,
      "ga": 6,
      "gd": 14,
-     "points": 13
-    },
-    {
-     "rank": 5,
-     "name": "Liverpool",
-     "country": "ENG",
-     "tr": false,
-     "played": 6,
-     "won": 4,
-     "drawn": 1,
-     "lost": 1,
-     "gf": 17,
-     "ga": 10,
-     "gd": 7,
      "points": 13
     },
     {
@@ -116,8 +116,8 @@
      "won": 3,
      "drawn": 2,
      "lost": 1,
-     "gf": 10,
-     "ga": 7,
+     "gf": 11,
+     "ga": 8,
      "gd": 3,
      "points": 11
     },
@@ -130,8 +130,8 @@
      "won": 3,
      "drawn": 2,
      "lost": 1,
-     "gf": 8,
-     "ga": 6,
+     "gf": 9,
+     "ga": 7,
      "gd": 2,
      "points": 11
     },
@@ -144,8 +144,8 @@
      "won": 3,
      "drawn": 2,
      "lost": 1,
-     "gf": 8,
-     "ga": 11,
+     "gf": 9,
+     "ga": 12,
      "gd": -3,
      "points": 11
     },
@@ -186,8 +186,8 @@
      "won": 3,
      "drawn": 1,
      "lost": 2,
-     "gf": 10,
-     "ga": 6,
+     "gf": 11,
+     "ga": 7,
      "gd": 4,
      "points": 10
     },
@@ -291,20 +291,6 @@
     },
     {
      "rank": 21,
-     "name": "Porto",
-     "country": "POR",
-     "tr": false,
-     "played": 6,
-     "won": 2,
-     "drawn": 1,
-     "lost": 3,
-     "gf": 7,
-     "ga": 7,
-     "gd": 0,
-     "points": 7
-    },
-    {
-     "rank": 21,
      "name": "Stuttgart",
      "country": "GER",
      "tr": false,
@@ -318,7 +304,7 @@
      "points": 7
     },
     {
-     "rank": 23,
+     "rank": 22,
      "name": "Viking",
      "country": "NOR",
      "tr": false,
@@ -332,7 +318,7 @@
      "points": 7
     },
     {
-     "rank": 24,
+     "rank": 23,
      "name": "Napoli",
      "country": "ITA",
      "tr": false,
@@ -346,7 +332,7 @@
      "points": 7
     },
     {
-     "rank": 25,
+     "rank": 24,
      "name": "Leipzig",
      "country": "GER",
      "tr": false,
@@ -360,7 +346,7 @@
      "points": 7
     },
     {
-     "rank": 26,
+     "rank": 25,
      "name": "Lille",
      "country": "FRA",
      "tr": false,
@@ -374,7 +360,7 @@
      "points": 7
     },
     {
-     "rank": 27,
+     "rank": 26,
      "name": "Bodø/Glimt",
      "country": "NOR",
      "tr": false,
@@ -383,12 +369,12 @@
      "drawn": 1,
      "lost": 3,
      "gf": 5,
-     "ga": 11,
-     "gd": -6,
+     "ga": 13,
+     "gd": -8,
      "points": 7
     },
     {
-     "rank": 28,
+     "rank": 27,
      "name": "Roma",
      "country": "ITA",
      "tr": false,
@@ -402,7 +388,7 @@
      "points": 6
     },
     {
-     "rank": 29,
+     "rank": 28,
      "name": "LASK",
      "country": "AUT",
      "tr": false,
@@ -410,8 +396,22 @@
      "won": 2,
      "drawn": 0,
      "lost": 4,
-     "gf": 10,
-     "ga": 11,
+     "gf": 11,
+     "ga": 12,
+     "gd": -1,
+     "points": 6
+    },
+    {
+     "rank": 29,
+     "name": "Porto",
+     "country": "POR",
+     "tr": false,
+     "played": 6,
+     "won": 2,
+     "drawn": 0,
+     "lost": 4,
+     "gf": 7,
+     "ga": 8,
      "gd": -1,
      "points": 6
     },
@@ -424,9 +424,9 @@
      "won": 2,
      "drawn": 0,
      "lost": 4,
-     "gf": 7,
+     "gf": 9,
      "ga": 19,
-     "gd": -12,
+     "gd": -10,
      "points": 6
     },
     {
@@ -2938,14 +2938,14 @@
      "status": "UPCOMING",
      "iddaa": "B. Leverkusen – Beşiktaş",
      "odds": [
-      1.37,
-      4.66,
-      5.39
+      1.35,
+      4.79,
+      5.55
      ],
      "probs": [
-      0.6459,
-      0.1899,
-      0.1642
+      0.6557,
+      0.1848,
+      0.1595
      ],
      "ou": [
       1.26,
@@ -2989,14 +2989,14 @@
      "status": "UPCOMING",
      "iddaa": "AC Milan – Sunderland",
      "odds": [
-      1.58,
-      3.43,
-      4.07
+      1.61,
+      3.39,
+      3.92
      ],
      "probs": [
-      0.5409,
-      0.2492,
-      0.21
+      0.5303,
+      0.2519,
+      0.2178
      ],
      "ou": [
       1.69,
@@ -4044,14 +4044,14 @@
      "status": "UPCOMING",
      "iddaa": "B. Leverkusen – Beşiktaş",
      "odds": [
-      1.37,
-      4.66,
-      5.39
+      1.35,
+      4.79,
+      5.55
      ],
      "probs": [
-      0.6459,
-      0.1899,
-      0.1642
+      0.6557,
+      0.1848,
+      0.1595
      ],
      "ou": [
       1.26,
@@ -4708,14 +4708,14 @@
      "status": "UPCOMING",
      "iddaa": "Kuopion – CSKA Sofya",
      "odds": [
-      3.65,
-      3.34,
-      1.67
+      3.79,
+      3.38,
+      1.64
      ],
      "probs": [
-      0.2337,
-      0.2554,
-      0.5108
+      0.2256,
+      0.253,
+      0.5214
      ],
      "ou": [
       1.57,
@@ -4833,14 +4833,14 @@
      "status": "UPCOMING",
      "iddaa": "FC Iberia 1999 – Kızıl Yıldız",
      "odds": [
-      5.48,
-      4.18,
-      1.34
+      5.32,
+      4.1,
+      1.36
      ],
      "probs": [
-      0.1562,
-      0.2048,
-      0.6389
+      0.161,
+      0.209,
+      0.63
      ],
      "ou": [
       1.46,
