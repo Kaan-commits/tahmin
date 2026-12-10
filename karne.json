@@ -42,10 +42,10 @@
   "2026-12": {
    "name": "Aralık 2026",
    "tr": {
-    "n": 27,
-    "won": 13,
-    "net": -901.0,
-    "roi": -0.3337
+    "n": 29,
+    "won": 14,
+    "net": -897.0,
+    "roi": -0.3093
    },
    "av": {
     "n": 202,
@@ -54,22 +54,22 @@
     "roi": -0.3188
    },
    "total": {
-    "n": 229,
-    "won": 105,
-    "net": -7340.0,
-    "roi": -0.3205
+    "n": 231,
+    "won": 106,
+    "net": -7336.0,
+    "roi": -0.3176
    },
    "kupon": {
-    "n": 47,
-    "won": 5,
-    "net": -3687.0,
+    "n": 49,
+    "won": 6,
+    "net": -3683.0,
     "best": {
-     "pool": "av",
+     "pool": "tr",
      "name": "En yüksek ihtimal",
-     "group": "karma",
+     "group": null,
      "status": "Kazandı",
-     "profit": 103.0,
-     "odds": 2.03
+     "profit": 104.0,
+     "odds": 2.04
     }
    },
    "isabet": {

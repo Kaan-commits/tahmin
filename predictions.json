@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10 05:09 UTC",
+ "generated": "2026-12-10 17:07 UTC",
  "league": "T1",
  "data_until": "2026-12-07",
  "demo": false,
- "odds_source": "oran yok",
+ "odds_source": "iddaa bülteni (arşiv, son kayıt 2026-12-10 07:01 UTC)",
  "notes": [],
  "results_source": "TFF maç raporları (hepsi football-data'da da var)",
  "model_info": "şutlu model (bu sezon Süper Lig şut verisi %100)",
@@ -26,65 +26,80 @@
    "home": "Corum",
    "away": "Amedspor",
    "model": {
-    "home": 0.2956,
-    "draw": 0.2525,
-    "away": 0.4519,
-    "over25": 0.5717,
-    "xg_home": 1.28,
-    "xg_away": 1.61,
+    "home": 0.3612,
+    "draw": 0.2717,
+    "away": 0.3671,
+    "over25": 0.5243,
+    "xg_home": 1.27,
+    "xg_away": 1.59,
     "top_scores": [
      [
       "1-1",
-      0.1144
+      0.1158
      ],
      [
       "1-2",
-      0.0921
+      0.0919
      ],
      [
       "0-1",
-      0.0891
+      0.0914
      ]
     ],
     "goals": {
-     "o15": 0.7846,
-     "o25": 0.5528,
-     "o35": 0.3292,
-     "btts": 0.5787
+     "o15": 0.7782,
+     "o25": 0.5436,
+     "o35": 0.3204,
+     "btts": 0.5716
     },
     "raw": {
-     "home": 0.2956,
-     "draw": 0.2525,
-     "away": 0.4519,
-     "over25": 0.5717
+     "home": 0.3016,
+     "draw": 0.2415,
+     "away": 0.4569,
+     "over25": 0.5756
     },
-    "blended": false
+    "blended": true
    },
-   "odds": null,
+   "odds": {
+    "home": 2.35,
+    "draw": 3.15,
+    "away": 2.34,
+    "implied": [
+     0.3636,
+     0.2713,
+     0.3651
+    ],
+    "over25": 1.62,
+    "under25": 1.81,
+    "implied_over25": 0.5277
+   },
    "goal_opinions": [],
    "live": {
-    "lh": 1.191,
-    "la": 1.533
+    "lh": 1.231,
+    "la": 1.243
    },
    "home_tr": "Corum",
    "away_tr": "Amedspor",
    "extra_markets": [],
    "cards": {
-    "mu": 4.05,
-    "referee": null,
-    "referee_id": null,
+    "mu": 4.09,
+    "referee": "ALİ YILMAZ",
+    "referee_id": 1053352,
     "lines": {
-     "3.5": 0.5675,
-     "4.5": 0.3805,
-     "5.5": 0.2292
+     "3.5": 0.5783,
+     "4.5": 0.3889,
+     "5.5": 0.2341
     },
+    "ref_matches": 22,
+    "ref_avg": 4.55,
+    "opinion": null,
     "iddaa": {
      "mu": 4.25,
      "lines": {
-      "3.5": 0.5913,
-      "4.5": 0.4144,
-      "5.5": 0.2657,
-      "6.5": 0.1572
+      "3.5": 0.5943,
+      "4.5": 0.4152,
+      "5.5": 0.2643,
+      "6.5": 0.1546
      },
      "odds": {},
      "value": []
@@ -96,7 +111,7 @@
       "id": 2828089,
       "name": "Samuel Leo Beat Ballet",
       "team": "Amedspor",
-      "p": 0.2383,
+      "p": 0.2546,
       "odds": null,
       "ev": null
      },
@@ -104,7 +119,7 @@
       "id": 2935108,
       "name": "Lumbardh Dellova",
       "team": "Amedspor",
-      "p": 0.2116,
+      "p": 0.2266,
       "odds": null,
       "ev": null
      },
@@ -112,7 +127,7 @@
       "id": 1612907,
       "name": "Serdar Saatçı",
       "team": "Corum",
-      "p": 0.2011,
+      "p": 0.2156,
       "odds": null,
       "ev": null
      },
@@ -120,7 +135,7 @@
       "id": 2420938,
       "name": "Diaa Sabi'a",
       "team": "Amedspor",
-      "p": 0.1983,
+      "p": 0.2126,
       "odds": null,
       "ev": null
      }
@@ -134,30 +149,30 @@
    },
    "kk": {
     "korner": {
-     "mu": 9.2,
+     "mu": 9.3,
      "lig": 9.4,
      "lines": {
-      "8.5": 0.566,
-      "9.5": 0.439,
-      "10.5": 0.322,
-      "11.5": 0.224
+      "8.5": 0.575,
+      "9.5": 0.448,
+      "10.5": 0.331,
+      "11.5": 0.232
      },
      "line": 9.5,
      "side": "Alt",
-     "p": 0.561
+     "p": 0.552
     },
     "kart": {
-     "mu": 3.9,
+     "mu": 4.8,
      "lig": 4.4,
      "lines": {
-      "3.5": 0.521,
-      "4.5": 0.35,
-      "5.5": 0.216
+      "3.5": 0.66,
+      "4.5": 0.497,
+      "5.5": 0.348
      },
      "line": 4.5,
      "side": "Alt",
-     "p": 0.65,
-     "hakem": false
+     "p": 0.503,
+     "hakem": true
     }
    }
   },
@@ -167,65 +182,80 @@
    "home": "Erzurumspor",
    "away": "Kasimpasa",
    "model": {
-    "home": 0.1821,
-    "draw": 0.2091,
-    "away": 0.6088,
-    "over25": 0.5447,
+    "home": 0.3848,
+    "draw": 0.2838,
+    "away": 0.3314,
+    "over25": 0.4426,
     "xg_home": 1.02,
-    "xg_away": 2.08,
+    "xg_away": 2.04,
     "top_scores": [
      [
       "1-2",
-      0.0994
+      0.0995
      ],
      [
       "0-2",
-      0.0971
+      0.0977
      ],
      [
       "1-1",
-      0.0957
+      0.0974
      ]
     ],
     "goals": {
-     "o15": 0.8154,
-     "o25": 0.599,
-     "o35": 0.3753,
-     "btts": 0.5606
+     "o15": 0.8099,
+     "o25": 0.5905,
+     "o35": 0.3666,
+     "btts": 0.5561
     },
     "raw": {
-     "home": 0.1821,
-     "draw": 0.2091,
-     "away": 0.6088,
-     "over25": 0.5447
+     "home": 0.1818,
+     "draw": 0.2031,
+     "away": 0.6151,
+     "over25": 0.5616
     },
-    "blended": false
+    "blended": true
    },
-   "odds": null,
+   "odds": {
+    "home": 2.24,
+    "draw": 2.97,
+    "away": 2.59,
+    "implied": [
+     0.3818,
+     0.288,
+     0.3302
+    ],
+    "over25": 1.87,
+    "under25": 1.58,
+    "implied_over25": 0.458
+   },
    "goal_opinions": [],
    "live": {
-    "lh": 1.017,
-    "la": 2.033
+    "lh": 1.2,
+    "la": 1.092
    },
    "home_tr": "Erzurumspor",
    "away_tr": "Kasimpasa",
    "extra_markets": [],
    "cards": {
-    "mu": 3.97,
-    "referee": null,
-    "referee_id": null,
+    "mu": 4.07,
+    "referee": "ALPASLAN ŞEN",
+    "referee_id": 753589,
     "lines": {
-     "3.5": 0.5532,
-     "4.5": 0.3661,
-     "5.5": 0.2174
+     "3.5": 0.5747,
+     "4.5": 0.3852,
+     "5.5": 0.231
     },
+    "ref_matches": 4,
+    "ref_avg": 5.5,
+    "opinion": null,
     "iddaa": {
-     "mu": 4.14,
+     "mu": 4.23,
      "lines": {
-      "3.5": 0.5728,
-      "4.5": 0.3952,
-      "5.5": 0.2491,
-      "6.5": 0.1446
+      "3.5": 0.5909,
+      "4.5": 0.4115,
+      "5.5": 0.2612,
+      "6.5": 0.1522
      },
      "odds": {},
      "value": []
@@ -237,7 +267,7 @@
       "id": 1689339,
       "name": "Ayberk Karapo",
       "team": "Kasimpasa",
-      "p": 0.2204,
+      "p": 0.2364,
       "odds": null,
       "ev": null
      },
@@ -245,7 +275,7 @@
       "id": 2931316,
       "name": "Elson Mendes Da Silva",
       "team": "Kasimpasa",
-      "p": 0.2024,
+      "p": 0.2175,
       "odds": null,
       "ev": null
      },
@@ -253,7 +283,7 @@
       "id": 2552001,
       "name": "Claudio Winck Neto",
       "team": "Kasimpasa",
-      "p": 0.1995,
+      "p": 0.2144,
       "odds": null,
       "ev": null
      },
@@ -261,7 +291,7 @@
       "id": 2820839,
       "name": "Andri Fannar Baldursson",
       "team": "Kasimpasa",
-      "p": 0.195,
+      "p": 0.2096,
       "odds": null,
       "ev": null
      }
@@ -275,30 +305,30 @@
    },
    "kk": {
     "korner": {
-     "mu": 9.0,
+     "mu": 9.1,
      "lig": 9.4,
      "lines": {
-      "8.5": 0.54,
-      "9.5": 0.413,
-      "10.5": 0.298,
-      "11.5": 0.204
+      "8.5": 0.551,
+      "9.5": 0.424,
+      "10.5": 0.309,
+      "11.5": 0.213
      },
      "line": 9.5,
      "side": "Alt",
-     "p": 0.587
+     "p": 0.576
     },
     "kart": {
-     "mu": 3.7,
+     "mu": 4.5,
      "lig": 4.4,
      "lines": {
-      "3.5": 0.486,
-      "4.5": 0.316,
-      "5.5": 0.188
+      "3.5": 0.62,
+      "4.5": 0.453,
+      "5.5": 0.306
      },
      "line": 4.5,
      "side": "Alt",
-     "p": 0.684,
-     "hakem": false
+     "p": 0.547,
+     "hakem": true
     }
    }
   },
@@ -308,65 +338,83 @@
    "home": "Alanyaspor",
    "away": "Samsunspor",
    "model": {
-    "home": 0.508,
-    "draw": 0.2508,
-    "away": 0.2412,
-    "over25": 0.5587,
-    "xg_home": 1.62,
-    "xg_away": 1.19,
+    "home": 0.3942,
+    "draw": 0.2874,
+    "away": 0.3184,
+    "over25": 0.5081,
+    "xg_home": 1.64,
+    "xg_away": 1.18,
     "top_scores": [
      [
       "1-1",
-      0.1161
+      0.1153
      ],
      [
       "1-0",
-      0.0979
+      0.0973
      ],
      [
       "2-1",
-      0.0941
+      0.0945
      ]
     ],
     "goals": {
-     "o15": 0.77,
-     "o25": 0.5321,
-     "o35": 0.3095,
-     "btts": 0.5571
+     "o15": 0.7731,
+     "o25": 0.5365,
+     "o35": 0.3136,
+     "btts": 0.5596
     },
     "raw": {
-     "home": 0.508,
-     "draw": 0.2508,
-     "away": 0.2412,
-     "over25": 0.5587
+     "home": 0.5271,
+     "draw": 0.242,
+     "away": 0.2309,
+     "over25": 0.5523
     },
-    "blended": false
+    "blended": true
    },
-   "odds": null,
+   "odds": {
+    "home": 2.15,
+    "draw": 3.07,
+    "away": 2.64,
+    "implied": [
+     0.3977,
+     0.2785,
+     0.3239
+    ],
+    "over25": 1.67,
+    "under25": 1.75,
+    "implied_over25": 0.5117
+   },
    "goal_opinions": [],
    "live": {
-    "lh": 1.591,
-    "la": 1.013
+    "lh": 1.194,
+    "la": 1.042
    },
    "home_tr": "Alanyaspor",
    "away_tr": "Samsunspor",
    "extra_markets": [],
    "cards": {
-    "mu": 4.18,
-    "referee": null,
-    "referee_id": null,
+    "mu": 4.03,
+    "referee": "ALPER AKARSU",
+    "referee_id": 1590532,
     "lines": {
-     "3.5": 0.5918,
-     "4.5": 0.4054,
-     "5.5": 0.25
+     "3.5": 0.5661,
+     "4.5": 0.3766,
+     "5.5": 0.2239
+    },
+    "ref_matches": 33,
+    "ref_avg": 4.15,
+    "opinion": {
+     "side": "Alt",
+     "p": 0.6234
     },
     "iddaa": {
-     "mu": 4.38,
+     "mu": 4.14,
      "lines": {
-      "3.5": 0.6121,
-      "4.5": 0.4366,
-      "5.5": 0.2854,
-      "6.5": 0.1723
+      "3.5": 0.5753,
+      "4.5": 0.3954,
+      "5.5": 0.2472,
+      "6.5": 0.1419
      },
      "odds": {},
      "value": []
@@ -378,7 +426,7 @@
       "id": 2561880,
       "name": "Nuno Miguel Reis Lima",
       "team": "Alanyaspor",
-      "p": 0.219,
+      "p": 0.2243,
       "odds": null,
       "ev": null
      },
@@ -386,7 +434,7 @@
       "id": 2552290,
       "name": "Fidan Aliti",
       "team": "Alanyaspor",
-      "p": 0.2158,
+      "p": 0.2211,
       "odds": null,
       "ev": null
      },
@@ -394,7 +442,7 @@
       "id": 2935086,
       "name": "Elliot William Watt",
       "team": "Samsunspor",
-      "p": 0.2135,
+      "p": 0.2188,
       "odds": null,
       "ev": null
      },
@@ -402,7 +450,7 @@
       "id": 2938470,
       "name": "Strahinja Erakovic",
       "team": "Samsunspor",
-      "p": 0.2111,
+      "p": 0.2163,
       "odds": null,
       "ev": null
      }
@@ -416,30 +464,30 @@
    },
    "kk": {
     "korner": {
-     "mu": 9.2,
+     "mu": 9.4,
      "lig": 9.4,
      "lines": {
-      "8.5": 0.56,
-      "9.5": 0.433,
-      "10.5": 0.317,
-      "11.5": 0.22
+      "8.5": 0.586,
+      "9.5": 0.46,
+      "10.5": 0.342,
+      "11.5": 0.241
      },
      "line": 9.5,
      "side": "Alt",
-     "p": 0.567
+     "p": 0.54
     },
     "kart": {
-     "mu": 3.9,
+     "mu": 4.4,
      "lig": 4.4,
      "lines": {
-      "3.5": 0.528,
-      "4.5": 0.357,
-      "5.5": 0.222
+      "3.5": 0.609,
+      "4.5": 0.44,
+      "5.5": 0.295
      },
      "line": 4.5,
      "side": "Alt",
-     "p": 0.643,
-     "hakem": false
+     "p": 0.56,
+     "hakem": true
     }
    }
   },
@@ -449,37 +497,37 @@
    "home": "Eyupspor",
    "away": "Galatasaray",
    "model": {
-    "home": 0.0987,
-    "draw": 0.1199,
-    "away": 0.7814,
-    "over25": 0.7047,
+    "home": 0.1008,
+    "draw": 0.1237,
+    "away": 0.7755,
+    "over25": 0.685,
     "xg_home": 0.93,
-    "xg_away": 2.55,
+    "xg_away": 2.59,
     "top_scores": [
      [
       "0-2",
-      0.1
+      0.0993
      ],
      [
       "1-2",
-      0.0931
+      0.0924
      ],
      [
       "0-3",
-      0.0851
+      0.0856
      ]
     ],
     "goals": {
-     "o15": 0.8624,
-     "o25": 0.6763,
-     "o35": 0.46,
-     "btts": 0.5586
+     "o15": 0.8658,
+     "o25": 0.6822,
+     "o35": 0.467,
+     "btts": 0.5599
     },
     "raw": {
-     "home": 0.0987,
-     "draw": 0.1199,
-     "away": 0.7814,
-     "over25": 0.7047
+     "home": 0.1008,
+     "draw": 0.1237,
+     "away": 0.7755,
+     "over25": 0.685
     },
     "blended": false
    },
@@ -489,42 +537,45 @@
      "key": "o25",
      "market": "2,5",
      "side": "Üst",
-     "p": 0.6763,
+     "p": 0.6822,
      "base": 0.5355,
-     "gap": 0.1408
+     "gap": 0.1467
     },
     {
      "key": "o15",
      "market": "1,5",
      "side": "Üst",
-     "p": 0.8624,
+     "p": 0.8658,
      "base": 0.7718,
-     "gap": 0.0906
+     "gap": 0.094
     }
    ],
    "live": {
-    "lh": 1.224,
-    "la": 3.372
+    "lh": 1.195,
+    "la": 3.283
    },
    "home_tr": "Eyupspor",
    "away_tr": "Galatasaray",
    "extra_markets": [],
    "cards": {
-    "mu": 4.1,
-    "referee": null,
-    "referee_id": null,
+    "mu": 4.13,
+    "referee": "FATİH TOKAİL",
+    "referee_id": 1623229,
     "lines": {
-     "3.5": 0.5763,
-     "4.5": 0.3895,
-     "5.5": 0.2366
+     "3.5": 0.5857,
+     "4.5": 0.3966,
+     "5.5": 0.2404
     },
+    "ref_matches": 6,
+    "ref_avg": 4.83,
+    "opinion": null,
     "iddaa": {
-     "mu": 4.33,
+     "mu": 4.35,
      "lines": {
-      "3.5": 0.605,
-      "4.5": 0.429,
-      "5.5": 0.2786,
-      "6.5": 0.167
+      "3.5": 0.6112,
+      "4.5": 0.4331,
+      "5.5": 0.2802,
+      "6.5": 0.1666
      },
      "odds": {},
      "value": []
@@ -536,7 +587,7 @@
       "id": 1616083,
       "name": "Seyfettin Anıl Yaşar",
       "team": "Eyupspor",
-      "p": 0.2082,
+      "p": 0.2197,
       "odds": null,
       "ev": null
      },
@@ -544,7 +595,7 @@
       "id": 1928722,
       "name": "Taşkın İlter",
       "team": "Eyupspor",
-      "p": 0.2066,
+      "p": 0.2181,
       "odds": null,
       "ev": null
      },
@@ -552,7 +603,7 @@
       "id": 2556114,
       "name": "Davinson Sanchez Mina",
       "team": "Galatasaray",
-      "p": 0.1989,
+      "p": 0.2101,
       "odds": null,
       "ev": null
      },
@@ -560,7 +611,7 @@
       "id": 1462850,
       "name": "Barış Alper Yılmaz",
       "team": "Galatasaray",
-      "p": 0.1985,
+      "p": 0.2097,
       "odds": null,
       "ev": null
      }
@@ -574,30 +625,30 @@
    },
    "kk": {
     "korner": {
-     "mu": 9.5,
+     "mu": 9.4,
      "lig": 9.4,
      "lines": {
-      "8.5": 0.599,
-      "9.5": 0.473,
-      "10.5": 0.354,
-      "11.5": 0.252
+      "8.5": 0.594,
+      "9.5": 0.468,
+      "10.5": 0.349,
+      "11.5": 0.247
      },
      "line": 9.5,
      "side": "Alt",
-     "p": 0.527
+     "p": 0.532
     },
     "kart": {
-     "mu": 3.7,
+     "mu": 3.9,
      "lig": 4.4,
      "lines": {
-      "3.5": 0.485,
-      "4.5": 0.315,
-      "5.5": 0.188
+      "3.5": 0.518,
+      "4.5": 0.347,
+      "5.5": 0.214
      },
      "line": 4.5,
      "side": "Alt",
-     "p": 0.685,
-     "hakem": false
+     "p": 0.653,
+     "hakem": true
     }
    }
   },
@@ -607,65 +658,80 @@
    "home": "Kocaelispor",
    "away": "Genclerbirligi",
    "model": {
-    "home": 0.5911,
-    "draw": 0.2538,
-    "away": 0.1552,
-    "over25": 0.5545,
+    "home": 0.5471,
+    "draw": 0.2577,
+    "away": 0.1952,
+    "over25": 0.4797,
     "xg_home": 1.88,
     "xg_away": 0.97,
     "top_scores": [
      [
       "1-0",
-      0.1088
+      0.1083
      ],
      [
       "1-1",
-      0.1056
+      0.1055
      ],
      [
       "2-0",
-      0.1022
+      0.1018
      ]
     ],
     "goals": {
-     "o15": 0.7771,
-     "o25": 0.5421,
-     "o35": 0.319,
-     "btts": 0.5262
+     "o15": 0.7781,
+     "o25": 0.5435,
+     "o35": 0.3203,
+     "btts": 0.5276
     },
     "raw": {
-     "home": 0.5911,
-     "draw": 0.2538,
-     "away": 0.1552,
-     "over25": 0.5545
+     "home": 0.5829,
+     "draw": 0.2579,
+     "away": 0.1592,
+     "over25": 0.555
     },
-    "blended": false
+    "blended": true
    },
-   "odds": null,
+   "odds": {
+    "home": 1.6,
+    "draw": 3.36,
+    "away": 4.04,
+    "implied": [
+     0.5341,
+     0.2543,
+     0.2115
+    ],
+    "over25": 1.75,
+    "under25": 1.67,
+    "implied_over25": 0.4883
+   },
    "goal_opinions": [],
    "live": {
-    "lh": 1.551,
-    "la": 0.652
+    "lh": 1.534,
+    "la": 0.8
    },
    "home_tr": "Kocaelispor",
    "away_tr": "Genclerbirligi",
    "extra_markets": [],
    "cards": {
-    "mu": 4.24,
-    "referee": null,
-    "referee_id": null,
+    "mu": 4.54,
+    "referee": "DAVUT DAKUL ÇELİK",
+    "referee_id": 1280632,
     "lines": {
-     "3.5": 0.6014,
-     "4.5": 0.4155,
-     "5.5": 0.2587
+     "3.5": 0.655,
+     "4.5": 0.4712,
+     "5.5": 0.3058
     },
+    "ref_matches": 5,
+    "ref_avg": 5.8,
+    "opinion": null,
     "iddaa": {
-     "mu": 4.43,
+     "mu": 4.66,
      "lines": {
-      "3.5": 0.6206,
-      "4.5": 0.4457,
-      "5.5": 0.2937,
-      "6.5": 0.1787
+      "3.5": 0.6593,
+      "4.5": 0.4862,
+      "5.5": 0.3288,
+      "6.5": 0.2051
      },
      "odds": {},
      "value": []
@@ -677,7 +743,7 @@
       "id": 2935506,
       "name": "Cheikh Ahmet Tidiane Niasse",
       "team": "Genclerbirligi",
-      "p": 0.243,
+      "p": 0.2668,
       "odds": null,
       "ev": null
      },
@@ -685,7 +751,7 @@
       "id": 1087701,
       "name": "Oğulcan Ülgün",
       "team": "Genclerbirligi",
-      "p": 0.2384,
+      "p": 0.2619,
       "odds": null,
       "ev": null
      },
@@ -693,7 +759,7 @@
       "id": 2420216,
       "name": "Pedro Miguel De Almeida Lopes Pereira",
       "team": "Genclerbirligi",
-      "p": 0.2365,
+      "p": 0.26,
       "odds": null,
       "ev": null
      },
@@ -701,7 +767,7 @@
       "id": 2010642,
       "name": "Arda Çağan Çelik",
       "team": "Genclerbirligi",
-      "p": 0.2302,
+      "p": 0.2532,
       "odds": null,
       "ev": null
      }
@@ -715,30 +781,30 @@
    },
    "kk": {
     "korner": {
-     "mu": 9.1,
+     "mu": 9.2,
      "lig": 9.4,
      "lines": {
-      "8.5": 0.552,
-      "9.5": 0.425,
-      "10.5": 0.309,
-      "11.5": 0.213
+      "8.5": 0.568,
+      "9.5": 0.441,
+      "10.5": 0.324,
+      "11.5": 0.225
      },
      "line": 9.5,
      "side": "Alt",
-     "p": 0.575
+     "p": 0.559
     },
     "kart": {
-     "mu": 3.9,
+     "mu": 4.9,
      "lig": 4.4,
      "lines": {
-      "3.5": 0.531,
-      "4.5": 0.359,
-      "5.5": 0.224
+      "3.5": 0.682,
+      "4.5": 0.523,
+      "5.5": 0.373
      },
      "line": 4.5,
-     "side": "Alt",
-     "p": 0.641,
-     "hakem": false
+     "side": "Üst",
+     "p": 0.523,
+     "hakem": true
     }
    }
   },
@@ -748,65 +814,80 @@
    "home": "Rizespor",
    "away": "Buyuksehyr",
    "model": {
-    "home": 0.3319,
-    "draw": 0.2709,
-    "away": 0.3971,
-    "over25": 0.6367,
-    "xg_home": 1.48,
-    "xg_away": 1.6,
+    "home": 0.4364,
+    "draw": 0.2466,
+    "away": 0.3171,
+    "over25": 0.661,
+    "xg_home": 1.49,
+    "xg_away": 1.59,
     "top_scores": [
      [
       "1-1",
-      0.109
+      0.1091
      ],
      [
       "1-2",
-      0.0871
+      0.0866
      ],
      [
       "2-1",
-      0.0805
+      0.081
      ]
     ],
     "goals": {
-     "o15": 0.812,
-     "o25": 0.5937,
-     "o35": 0.3699,
+     "o15": 0.8117,
+     "o25": 0.5934,
+     "o35": 0.3695,
      "btts": 0.6158
     },
     "raw": {
-     "home": 0.3319,
-     "draw": 0.2709,
-     "away": 0.3971,
-     "over25": 0.6367
+     "home": 0.3381,
+     "draw": 0.2714,
+     "away": 0.3905,
+     "over25": 0.6194
     },
-    "blended": false
+    "blended": true
    },
-   "odds": null,
+   "odds": {
+    "home": 1.99,
+    "draw": 3.44,
+    "away": 2.65,
+    "implied": [
+     0.4293,
+     0.2483,
+     0.3224
+    ],
+    "over25": 1.32,
+    "under25": 2.42,
+    "implied_over25": 0.6471
+   },
    "goal_opinions": [],
    "live": {
-    "lh": 1.169,
-    "la": 1.305
+    "lh": 1.57,
+    "la": 1.304
    },
    "home_tr": "Rizespor",
    "away_tr": "Buyuksehyr",
    "extra_markets": [],
    "cards": {
-    "mu": 4.09,
-    "referee": null,
-    "referee_id": null,
+    "mu": 4.73,
+    "referee": "KADİR SAĞLAM",
+    "referee_id": 20668,
     "lines": {
-     "3.5": 0.5753,
-     "4.5": 0.3884,
-     "5.5": 0.2357
+     "3.5": 0.6848,
+     "4.5": 0.5054,
+     "5.5": 0.3376
     },
+    "ref_matches": 77,
+    "ref_avg": 5.25,
+    "opinion": null,
     "iddaa": {
-     "mu": 4.26,
+     "mu": 4.92,
      "lines": {
-      "3.5": 0.5925,
-      "4.5": 0.4158,
-      "5.5": 0.2669,
-      "6.5": 0.158
+      "3.5": 0.6967,
+      "4.5": 0.5297,
+      "5.5": 0.3708,
+      "6.5": 0.2401
      },
      "odds": {},
      "value": []
@@ -818,7 +899,7 @@
       "id": 2562580,
       "name": "Jerome Opoku",
       "team": "Buyuksehyr",
-      "p": 0.2229,
+      "p": 0.2676,
       "odds": null,
       "ev": null
      },
@@ -826,7 +907,7 @@
       "id": 2934997,
       "name": "Saba Kharebashvili",
       "team": "Buyuksehyr",
-      "p": 0.1882,
+      "p": 0.228,
       "odds": null,
       "ev": null
      },
@@ -834,7 +915,7 @@
       "id": 2294103,
       "name": "Oliver Michel Kemen",
       "team": "Buyuksehyr",
-      "p": 0.1842,
+      "p": 0.2234,
       "odds": null,
       "ev": null
      },
@@ -842,7 +923,7 @@
       "id": 2552446,
       "name": "Jakub Kaluzinski",
       "team": "Buyuksehyr",
-      "p": 0.1809,
+      "p": 0.2196,
       "odds": null,
       "ev": null
      }
@@ -856,30 +937,30 @@
    },
    "kk": {
     "korner": {
-     "mu": 9.3,
+     "mu": 9.7,
      "lig": 9.4,
      "lines": {
-      "8.5": 0.576,
-      "9.5": 0.449,
-      "10.5": 0.332,
-      "11.5": 0.232
+      "8.5": 0.63,
+      "9.5": 0.506,
+      "10.5": 0.386,
+      "11.5": 0.28
      },
      "line": 9.5,
-     "side": "Alt",
-     "p": 0.551
+     "side": "Üst",
+     "p": 0.506
     },
     "kart": {
-     "mu": 3.7,
+     "mu": 4.7,
      "lig": 4.4,
      "lines": {
-      "3.5": 0.49,
-      "4.5": 0.319,
-      "5.5": 0.191
+      "3.5": 0.648,
+      "4.5": 0.484,
+      "5.5": 0.335
      },
      "line": 4.5,
      "side": "Alt",
-     "p": 0.681,
-     "hakem": false
+     "p": 0.516,
+     "hakem": true
     }
    }
   },
@@ -889,16 +970,16 @@
    "home": "Goztep",
    "away": "Konyaspor",
    "model": {
-    "home": 0.5442,
-    "draw": 0.2547,
-    "away": 0.2011,
-    "over25": 0.5869,
+    "home": 0.496,
+    "draw": 0.2698,
+    "away": 0.2342,
+    "over25": 0.4903,
     "xg_home": 1.8,
     "xg_away": 1.04,
     "top_scores": [
      [
       "1-1",
-      0.1092
+      0.1093
      ],
      [
       "1-0",
@@ -906,48 +987,63 @@
      ],
      [
       "2-1",
-      0.0985
+      0.0984
      ]
     ],
     "goals": {
-     "o15": 0.7763,
-     "o25": 0.541,
-     "o35": 0.3179,
+     "o15": 0.7759,
+     "o25": 0.5404,
+     "o35": 0.3174,
      "btts": 0.5401
     },
     "raw": {
-     "home": 0.5442,
-     "draw": 0.2547,
-     "away": 0.2011,
-     "over25": 0.5869
+     "home": 0.5421,
+     "draw": 0.2546,
+     "away": 0.2032,
+     "over25": 0.5811
     },
-    "blended": false
+    "blended": true
    },
-   "odds": null,
+   "odds": {
+    "home": 1.75,
+    "draw": 3.22,
+    "away": 3.45,
+    "implied": [
+     0.4876,
+     0.265,
+     0.2473
+    ],
+    "over25": 1.71,
+    "under25": 1.71,
+    "implied_over25": 0.5
+   },
    "goal_opinions": [],
    "live": {
-    "lh": 1.56,
-    "la": 0.836
+    "lh": 1.425,
+    "la": 0.887
    },
    "home_tr": "Goztep",
    "away_tr": "Konyaspor",
    "extra_markets": [],
    "cards": {
-    "mu": 4.22,
-    "referee": null,
-    "referee_id": null,
+    "mu": 4.53,
+    "referee": "ALİ ŞANSALAN",
+    "referee_id": 1141865,
     "lines": {
-     "3.5": 0.5977,
-     "4.5": 0.4117,
-     "5.5": 0.2554
+     "3.5": 0.6544,
+     "4.5": 0.4705,
+     "5.5": 0.3052
     },
+    "ref_matches": 142,
+    "ref_avg": 4.77,
+    "opinion": null,
     "iddaa": {
-     "mu": 4.4,
+     "mu": 4.75,
      "lines": {
-      "3.5": 0.6154,
-      "4.5": 0.4402,
-      "5.5": 0.2886,
-      "6.5": 0.1748
+      "3.5": 0.6733,
+      "4.5": 0.5023,
+      "5.5": 0.3441,
+      "6.5": 0.2177
      },
      "odds": {},
      "value": []
@@ -959,7 +1055,7 @@
       "id": 1822311,
       "name": "Deniz Türüç",
       "team": "Konyaspor",
-      "p": 0.2866,
+      "p": 0.3223,
       "odds": null,
       "ev": null
      },
@@ -967,7 +1063,7 @@
       "id": 2419666,
       "name": "Fuka Arthur Masuaku Kawela",
       "team": "Konyaspor",
-      "p": 0.2181,
+      "p": 0.2482,
       "odds": null,
       "ev": null
      },
@@ -975,7 +1071,7 @@
       "id": 654985,
       "name": "Ahmet Oğuz",
       "team": "Konyaspor",
-      "p": 0.2163,
+      "p": 0.2462,
       "odds": null,
       "ev": null
      },
@@ -983,7 +1079,7 @@
       "id": 2685818,
       "name": "Malcom Narcisse Bokele Mputu",
       "team": "Goztep",
-      "p": 0.202,
+      "p": 0.2305,
       "odds": null,
       "ev": null
      }
@@ -997,30 +1093,30 @@
    },
    "kk": {
     "korner": {
-     "mu": 9.4,
+     "mu": 9.7,
      "lig": 9.4,
      "lines": {
-      "8.5": 0.585,
-      "9.5": 0.458,
-      "10.5": 0.34,
-      "11.5": 0.239
+      "8.5": 0.629,
+      "9.5": 0.505,
+      "10.5": 0.385,
+      "11.5": 0.279
      },
      "line": 9.5,
-     "side": "Alt",
-     "p": 0.542
+     "side": "Üst",
+     "p": 0.505
     },
     "kart": {
-     "mu": 4.0,
+     "mu": 5.1,
      "lig": 4.4,
      "lines": {
-      "3.5": 0.536,
-      "4.5": 0.365,
-      "5.5": 0.228
+      "3.5": 0.702,
+      "4.5": 0.546,
+      "5.5": 0.397
      },
      "line": 4.5,
-     "side": "Alt",
-     "p": 0.635,
-     "hakem": false
+     "side": "Üst",
+     "p": 0.546,
+     "hakem": true
     }
    }
   },
@@ -1030,65 +1126,83 @@
    "home": "Fenerbahce",
    "away": "Trabzonspor",
    "model": {
-    "home": 0.4847,
-    "draw": 0.266,
-    "away": 0.2493,
-    "over25": 0.6711,
+    "home": 0.5621,
+    "draw": 0.2204,
+    "away": 0.2174,
+    "over25": 0.6706,
     "xg_home": 1.73,
-    "xg_away": 1.36,
+    "xg_away": 1.37,
     "top_scores": [
      [
       "1-1",
-      0.1071
+      0.1068
      ],
      [
       "2-1",
-      0.0925
+      0.0922
      ],
      [
       "1-0",
-      0.0787
+      0.0777
      ]
     ],
     "goals": {
-     "o15": 0.8137,
-     "o25": 0.5964,
-     "o35": 0.3727,
-     "btts": 0.6115
+     "o15": 0.8155,
+     "o25": 0.5991,
+     "o35": 0.3754,
+     "btts": 0.6141
     },
     "raw": {
-     "home": 0.4847,
-     "draw": 0.266,
-     "away": 0.2493,
-     "over25": 0.6711
+     "home": 0.4684,
+     "draw": 0.2695,
+     "away": 0.2621,
+     "over25": 0.6765
     },
-    "blended": false
+    "blended": true
    },
-   "odds": null,
+   "odds": {
+    "home": 1.58,
+    "draw": 3.81,
+    "away": 3.68,
+    "implied": [
+     0.5423,
+     0.2249,
+     0.2328
+    ],
+    "over25": 1.29,
+    "under25": 2.52,
+    "implied_over25": 0.6614
+   },
    "goal_opinions": [],
    "live": {
-    "lh": 1.448,
-    "la": 0.957
+    "lh": 1.928,
+    "la": 1.119
    },
    "home_tr": "Fenerbahce",
    "away_tr": "Trabzonspor",
    "extra_markets": [],
    "cards": {
-    "mu": 4.18,
-    "referee": null,
-    "referee_id": null,
+    "mu": 3.68,
+    "referee": "ABDULLAH BUĞRA TAŞKINSOY",
+    "referee_id": 1266124,
     "lines": {
-     "3.5": 0.5905,
-     "4.5": 0.4041,
-     "5.5": 0.2489
+     "3.5": 0.4982,
+     "4.5": 0.311,
+     "5.5": 0.1725
+    },
+    "ref_matches": 19,
+    "ref_avg": 3.53,
+    "opinion": {
+     "side": "Alt",
+     "p": 0.689
     },
     "iddaa": {
-     "mu": 4.36,
+     "mu": 3.83,
      "lines": {
-      "3.5": 0.6101,
-      "4.5": 0.4344,
-      "5.5": 0.2835,
-      "6.5": 0.1708
+      "3.5": 0.5198,
+      "4.5": 0.3401,
+      "5.5": 0.2015,
+      "6.5": 0.1092
      },
      "odds": {},
      "value": []
@@ -1100,7 +1214,7 @@
       "id": 2820853,
       "name": "Nelson Cabral Semedo",
       "team": "Fenerbahce",
-      "p": 0.2051,
+      "p": 0.1937,
       "odds": null,
       "ev": null
      },
@@ -1108,7 +1222,7 @@
       "id": 2935737,
       "name": "Fabio Henrique Tavares",
       "team": "Trabzonspor",
-      "p": 0.1971,
+      "p": 0.186,
       "odds": null,
       "ev": null
      },
@@ -1116,7 +1230,7 @@
       "id": 2878392,
       "name": "Chibuike Godfrey Nwaiwu",
       "team": "Trabzonspor",
-      "p": 0.1853,
+      "p": 0.1748,
       "odds": null,
       "ev": null
      },
@@ -1124,7 +1238,7 @@
       "id": 2766836,
       "name": "Milan Skriniar",
       "team": "Fenerbahce",
-      "p": 0.185,
+      "p": 0.1744,
       "odds": null,
       "ev": null
      }
@@ -1138,30 +1252,30 @@
    },
    "kk": {
     "korner": {
-     "mu": 9.8,
+     "mu": 10.3,
      "lig": 9.4,
      "lines": {
-      "8.5": 0.634,
-      "9.5": 0.511,
-      "10.5": 0.391,
-      "11.5": 0.284
+      "8.5": 0.693,
+      "9.5": 0.576,
+      "10.5": 0.456,
+      "11.5": 0.344
      },
      "line": 9.5,
      "side": "Üst",
-     "p": 0.511
+     "p": 0.576
     },
     "kart": {
-     "mu": 4.0,
+     "mu": 4.5,
      "lig": 4.4,
      "lines": {
-      "3.5": 0.539,
-      "4.5": 0.368,
-      "5.5": 0.231
+      "3.5": 0.617,
+      "4.5": 0.449,
+      "5.5": 0.303
      },
      "line": 4.5,
      "side": "Alt",
-     "p": 0.632,
-     "hakem": false
+     "p": 0.551,
+     "hakem": true
     }
    }
   },
@@ -1171,74 +1285,92 @@
    "home": "Gaziantep",
    "away": "Besiktas",
    "model": {
-    "home": 0.1615,
-    "draw": 0.1971,
-    "away": 0.6414,
-    "over25": 0.6584,
-    "xg_home": 1.04,
-    "xg_away": 2.2,
+    "home": 0.1428,
+    "draw": 0.1886,
+    "away": 0.6686,
+    "over25": 0.6373,
+    "xg_home": 1.05,
+    "xg_away": 2.19,
     "top_scores": [
      [
       "1-2",
-      0.0986
+      0.0987
      ],
      [
       "0-2",
-      0.0944
+      0.094
      ],
      [
       "1-1",
-      0.0896
+      0.0903
      ]
     ],
     "goals": {
-     "o15": 0.8344,
-     "o25": 0.6292,
-     "o35": 0.4072,
-     "btts": 0.5761
+     "o15": 0.8333,
+     "o25": 0.6273,
+     "o35": 0.4053,
+     "btts": 0.5768
     },
     "raw": {
-     "home": 0.1615,
-     "draw": 0.1971,
-     "away": 0.6414,
-     "over25": 0.6584
+     "home": 0.157,
+     "draw": 0.1983,
+     "away": 0.6447,
+     "over25": 0.6666
     },
-    "blended": false
+    "blended": true
    },
-   "odds": null,
+   "odds": {
+    "home": 5.28,
+    "draw": 4.29,
+    "away": 1.34,
+    "implied": [
+     0.162,
+     0.1994,
+     0.6385
+    ],
+    "over25": 1.35,
+    "under25": 2.32,
+    "implied_over25": 0.6322
+   },
    "goal_opinions": [
     {
      "key": "o25",
      "market": "2,5",
      "side": "Üst",
-     "p": 0.6292,
+     "p": 0.6273,
      "base": 0.5355,
-     "gap": 0.0937
+     "gap": 0.0918
     }
    ],
    "live": {
-    "lh": 0.982,
-    "la": 2.153
+    "lh": 0.919,
+    "la": 2.218
    },
    "home_tr": "Gaziantep",
    "away_tr": "Besiktas",
    "extra_markets": [],
    "cards": {
-    "mu": 4.17,
-    "referee": null,
-    "referee_id": null,
+    "mu": 3.31,
+    "referee": "MEHMET TÜRKMEN",
+    "referee_id": 1483599,
     "lines": {
-     "3.5": 0.5892,
-     "4.5": 0.4027,
-     "5.5": 0.2478
+     "3.5": 0.4201,
+     "4.5": 0.2423,
+     "5.5": 0.1234
+    },
+    "ref_matches": 48,
+    "ref_avg": 3.19,
+    "opinion": {
+     "side": "Alt",
+     "p": 0.7577
     },
     "iddaa": {
-     "mu": 4.39,
+     "mu": 3.5,
      "lines": {
-      "3.5": 0.6144,
-      "4.5": 0.4391,
-      "5.5": 0.2876,
-      "6.5": 0.174
+      "3.5": 0.4554,
+      "4.5": 0.2804,
+      "5.5": 0.1556,
+      "6.5": 0.0787
      },
      "odds": {},
      "value": []
@@ -1250,7 +1382,7 @@
       "id": 1529926,
       "name": "Emirhan Topçu",
       "team": "Besiktas",
-      "p": 0.242,
+      "p": 0.2119,
       "odds": null,
       "ev": null
      },
@@ -1258,7 +1390,7 @@
       "id": 2935002,
       "name": "Kassoum Ouattara",
       "team": "Besiktas",
-      "p": 0.2379,
+      "p": 0.2081,
       "odds": null,
       "ev": null
      },
@@ -1266,7 +1398,7 @@
       "id": 2886165,
       "name": "Michael Amir Murillo Bermudez",
       "team": "Besiktas",
-      "p": 0.2164,
+      "p": 0.1886,
       "odds": null,
       "ev": null
      },
@@ -1274,7 +1406,7 @@
       "id": 2935080,
       "name": "Leandro Trossard",
       "team": "Besiktas",
-      "p": 0.2144,
+      "p": 0.1868,
       "odds": null,
       "ev": null
      }
@@ -1288,30 +1420,30 @@
    },
    "kk": {
     "korner": {
-     "mu": 9.4,
+     "mu": 9.6,
      "lig": 9.4,
      "lines": {
-      "8.5": 0.588,
-      "9.5": 0.462,
-      "10.5": 0.344,
-      "11.5": 0.242
+      "8.5": 0.616,
+      "9.5": 0.491,
+      "10.5": 0.371,
+      "11.5": 0.267
      },
      "line": 9.5,
      "side": "Alt",
-     "p": 0.538
+     "p": 0.509
     },
     "kart": {
-     "mu": 4.2,
+     "mu": 4.1,
      "lig": 4.4,
      "lines": {
-      "3.5": 0.578,
-      "4.5": 0.407,
-      "5.5": 0.264
+      "3.5": 0.561,
+      "4.5": 0.39,
+      "5.5": 0.25
      },
      "line": 4.5,
      "side": "Alt",
-     "p": 0.593,
-     "hakem": false
+     "p": 0.61,
+     "hakem": true
     }
    }
   }
@@ -1319,8 +1451,559 @@
  "league2": {
   "name": "Trendyol 1. Lig",
   "week": 17,
-  "matches": [],
-  "with_odds": 0
+  "matches": [
+   {
+    "date": "2026-12-11",
+    "time": "20:00",
+    "home": "Antalyaspor",
+    "away": "T2:2861",
+    "model": {
+     "home": 0.5162,
+     "draw": 0.2605,
+     "away": 0.2233,
+     "over25": 0.4843,
+     "xg_home": 1.56,
+     "xg_away": 0.98,
+     "top_scores": [
+      [
+       "1-0",
+       0.1236
+      ],
+      [
+       "1-1",
+       0.1206
+      ],
+      [
+       "2-0",
+       0.0963
+      ]
+     ],
+     "goals": {
+      "o15": 0.7198,
+      "o25": 0.4651,
+      "o35": 0.2499,
+      "btts": 0.4921
+     },
+     "raw": {
+      "home": 0.5125,
+      "draw": 0.2584,
+      "away": 0.2291,
+      "over25": 0.4843
+     },
+     "blended": true
+    },
+    "home_tr": "Antalyaspor",
+    "away_tr": "Manisa Futbol Kulübü",
+    "mac_id": 318262,
+    "iddaa": "Antalyaspor|Manisa FK",
+    "odds": {
+     "home": 1.63,
+     "draw": 3.18,
+     "away": 3.47,
+     "implied": [
+      0.5045,
+      0.2586,
+      0.237
+     ]
+    }
+   },
+   {
+    "date": "2026-12-12",
+    "time": "13:30",
+    "home": "Sivasspor",
+    "away": "Karagumruk",
+    "model": {
+     "home": 0.2819,
+     "draw": 0.28,
+     "away": 0.4381,
+     "over25": 0.4714,
+     "xg_home": 1.17,
+     "xg_away": 1.44,
+     "top_scores": [
+      [
+       "1-1",
+       0.124
+      ],
+      [
+       "0-1",
+       0.106
+      ],
+      [
+       "1-2",
+       0.0891
+      ]
+     ],
+     "goals": {
+      "o15": 0.734,
+      "o25": 0.4833,
+      "o35": 0.2655,
+      "btts": 0.5258
+     },
+     "raw": {
+      "home": 0.33,
+      "draw": 0.2806,
+      "away": 0.3895,
+      "over25": 0.4714
+     },
+     "blended": true
+    },
+    "home_tr": "Ekenler Beton Sivasspor",
+    "away_tr": "Mısırlıcomtr Fatih Karagümrük",
+    "mac_id": 318268,
+    "iddaa": "Sivasspor|Fatih Karagümrük",
+    "odds": {
+     "home": 2.8,
+     "draw": 2.99,
+     "away": 1.91,
+     "implied": [
+      0.2939,
+      0.2752,
+      0.4309
+     ]
+    }
+   },
+   {
+    "date": "2026-12-12",
+    "time": "13:30",
+    "home": "T2:6",
+    "away": "T2:8758",
+    "model": {
+     "home": 0.4612,
+     "draw": 0.2639,
+     "away": 0.2749,
+     "over25": 0.5014,
+     "xg_home": 1.68,
+     "xg_away": 0.89,
+     "top_scores": [
+      [
+       "1-0",
+       0.1281
+      ],
+      [
+       "1-1",
+       0.1143
+      ],
+      [
+       "2-0",
+       0.1078
+      ]
+     ],
+     "goals": {
+      "o15": 0.7278,
+      "o25": 0.4754,
+      "o35": 0.2587,
+      "btts": 0.4807
+     },
+     "raw": {
+      "home": 0.5665,
+      "draw": 0.2462,
+      "away": 0.1874,
+      "over25": 0.5014
+     },
+     "blended": true
+    },
+    "home_tr": "Keçtaş Ankara Keçiörengücü",
+    "away_tr": "Mardin 1969 Spor",
+    "mac_id": 318260,
+    "iddaa": "Ankara Keçiörengücü|Mardin 1969 Spor",
+    "odds": {
+     "home": 1.8,
+     "draw": 3.19,
+     "away": 2.88,
+     "implied": [
+      0.4568,
+      0.2577,
+      0.2855
+     ]
+    }
+   },
+   {
+    "date": "2026-12-12",
+    "time": "16:00",
+    "home": "Pendikspor",
+    "away": "T2:82",
+    "model": {
+     "home": 0.4472,
+     "draw": 0.2819,
+     "away": 0.2709,
+     "over25": 0.5001,
+     "xg_home": 1.6,
+     "xg_away": 1.04,
+     "top_scores": [
+      [
+       "1-1",
+       0.119
+      ],
+      [
+       "1-0",
+       0.1148
+      ],
+      [
+       "2-1",
+       0.0949
+      ]
+     ],
+     "goals": {
+      "o15": 0.7387,
+      "o25": 0.4895,
+      "o35": 0.2709,
+      "btts": 0.5143
+     },
+     "raw": {
+      "home": 0.5261,
+      "draw": 0.2483,
+      "away": 0.2256,
+      "over25": 0.5001
+     },
+     "blended": true
+    },
+    "home_tr": "Orfa Yapı Pendikspor",
+    "away_tr": "Muğlaspor Kulübü",
+    "mac_id": 318261,
+    "iddaa": "Pendikspor|Muğlaspor Kulübü",
+    "odds": {
+     "home": 1.85,
+     "draw": 2.99,
+     "away": 2.93,
+     "implied": [
+      0.4444,
+      0.275,
+      0.2806
+     ]
+    }
+   },
+   {
+    "date": "2026-12-12",
+    "time": "19:00",
+    "home": "Bodrumspor",
+    "away": "T2:9387",
+    "model": {
+     "home": 0.4012,
+     "draw": 0.2865,
+     "away": 0.3123,
+     "over25": 0.49,
+     "xg_home": 1.76,
+     "xg_away": 0.9,
+     "top_scores": [
+      [
+       "1-0",
+       0.1233
+      ],
+      [
+       "1-1",
+       0.1107
+      ],
+      [
+       "2-0",
+       0.1086
+      ]
+     ],
+     "goals": {
+      "o15": 0.7439,
+      "o25": 0.4964,
+      "o35": 0.277,
+      "btts": 0.4908
+     },
+     "raw": {
+      "home": 0.5665,
+      "draw": 0.2501,
+      "away": 0.1835,
+      "over25": 0.49
+     },
+     "blended": true
+    },
+    "home_tr": "Bodrum Fk",
+    "away_tr": "Alagöz Holding Iğdır Futbol Kulübü",
+    "mac_id": 318269,
+    "iddaa": "Bodrum FK|Iğdır FK",
+    "odds": {
+     "home": 2.03,
+     "draw": 2.98,
+     "away": 2.57,
+     "implied": [
+      0.4047,
+      0.2757,
+      0.3196
+     ]
+    }
+   },
+   {
+    "date": "2026-12-13",
+    "time": "13:30",
+    "home": "T2:3593",
+    "away": "Istanbulspor",
+    "model": {
+     "home": 0.3173,
+     "draw": 0.2741,
+     "away": 0.4086,
+     "over25": 0.5703,
+     "xg_home": 1.39,
+     "xg_away": 1.34,
+     "top_scores": [
+      [
+       "1-1",
+       0.1217
+      ],
+      [
+       "1-0",
+       0.0911
+      ],
+      [
+       "0-1",
+       0.0879
+      ]
+     ],
+     "goals": {
+      "o15": 0.7553,
+      "o25": 0.5118,
+      "o35": 0.2908,
+      "btts": 0.5528
+     },
+     "raw": {
+      "home": 0.3804,
+      "draw": 0.2355,
+      "away": 0.384,
+      "over25": 0.5703
+     },
+     "blended": true
+    },
+    "home_tr": "Boluspor",
+    "away_tr": "İstanbulspor",
+    "mac_id": 318266,
+    "iddaa": "Boluspor|İstanbulspor",
+    "odds": {
+     "home": 2.52,
+     "draw": 3.04,
+     "away": 2.04,
+     "implied": [
+      0.3263,
+      0.2705,
+      0.4031
+     ]
+    }
+   },
+   {
+    "date": "2026-12-13",
+    "time": "13:30",
+    "home": "T2:130",
+    "away": "Kayserispor",
+    "model": {
+     "home": 0.1982,
+     "draw": 0.2504,
+     "away": 0.5514,
+     "over25": 0.5119,
+     "xg_home": 1.36,
+     "xg_away": 1.49,
+     "top_scores": [
+      [
+       "1-1",
+       0.1172
+      ],
+      [
+       "1-2",
+       0.0875
+      ],
+      [
+       "0-1",
+       0.0864
+      ]
+     ],
+     "goals": {
+      "o15": 0.7773,
+      "o25": 0.5424,
+      "o35": 0.3192,
+      "btts": 0.5757
+     },
+     "raw": {
+      "home": 0.3626,
+      "draw": 0.2686,
+      "away": 0.3688,
+      "over25": 0.5119
+     },
+     "blended": true
+    },
+    "home_tr": "Bandirma Spor",
+    "away_tr": "Metro Holding Kayserispor",
+    "mac_id": 318263,
+    "iddaa": "Bandırmaspor|Kayserispor",
+    "odds": {
+     "home": 3.79,
+     "draw": 3.32,
+     "away": 1.54,
+     "implied": [
+      0.2173,
+      0.248,
+      0.5347
+     ]
+    }
+   },
+   {
+    "date": "2026-12-13",
+    "time": "16:00",
+    "home": "Umraniyespor",
+    "away": "T2:34",
+    "model": {
+     "home": 0.3948,
+     "draw": 0.2835,
+     "away": 0.3217,
+     "over25": 0.4949,
+     "xg_home": 1.47,
+     "xg_away": 1.19,
+     "top_scores": [
+      [
+       "1-1",
+       0.1223
+      ],
+      [
+       "1-0",
+       0.1028
+      ],
+      [
+       "2-1",
+       0.09
+      ]
+     ],
+     "goals": {
+      "o15": 0.7443,
+      "o25": 0.497,
+      "o35": 0.2775,
+      "btts": 0.5361
+     },
+     "raw": {
+      "home": 0.4238,
+      "draw": 0.2808,
+      "away": 0.2954,
+      "over25": 0.4949
+     },
+     "blended": true
+    },
+    "home_tr": "Eminevim Ümraniyespor",
+    "away_tr": "Batman Petrol Spor",
+    "mac_id": 318265,
+    "iddaa": "Ümraniyespor|Batman Petrolspor",
+    "odds": {
+     "home": 2.08,
+     "draw": 2.97,
+     "away": 2.52,
+     "implied": [
+      0.3959,
+      0.2773,
+      0.3268
+     ]
+    }
+   },
+   {
+    "date": "2026-12-13",
+    "time": "19:00",
+    "home": "T2:3602",
+    "away": "Bursaspor",
+    "model": {
+     "home": 0.1174,
+     "draw": 0.2027,
+     "away": 0.6799,
+     "over25": 0.516,
+     "xg_home": 1.15,
+     "xg_away": 1.43,
+     "top_scores": [
+      [
+       "1-1",
+       0.1246
+      ],
+      [
+       "0-1",
+       0.1082
+      ],
+      [
+       "1-2",
+       0.089
+      ]
+     ],
+     "goals": {
+      "o15": 0.7289,
+      "o25": 0.4767,
+      "o35": 0.2598,
+      "btts": 0.5201
+     },
+     "raw": {
+      "home": 0.2969,
+      "draw": 0.269,
+      "away": 0.4341,
+      "over25": 0.516
+     },
+     "blended": true
+    },
+    "home_tr": "Sms Grup Sariyer",
+    "away_tr": "Bursaspor",
+    "mac_id": 318264,
+    "iddaa": "Sarıyer|Bursaspor",
+    "odds": {
+     "home": 5.97,
+     "draw": 3.98,
+     "away": 1.26,
+     "implied": [
+      0.1382,
+      0.2072,
+      0.6546
+     ]
+    }
+   },
+   {
+    "date": "2026-12-14",
+    "time": "20:00",
+    "home": "T2:2020",
+    "away": "T2:964",
+    "model": {
+     "home": 0.2959,
+     "draw": 0.2755,
+     "away": 0.4286,
+     "over25": 0.5156,
+     "xg_home": 1.01,
+     "xg_away": 1.74,
+     "top_scores": [
+      [
+       "1-1",
+       0.1126
+      ],
+      [
+       "0-1",
+       0.1117
+      ],
+      [
+       "1-2",
+       0.0977
+      ]
+     ],
+     "goals": {
+      "o15": 0.759,
+      "o25": 0.5168,
+      "o35": 0.2953,
+      "btts": 0.5229
+     },
+     "raw": {
+      "home": 0.215,
+      "draw": 0.233,
+      "away": 0.5521,
+      "over25": 0.5156
+     },
+     "blended": true
+    },
+    "home_tr": "Artı Değer Van Spor Futbol Kulübü",
+    "away_tr": "Turka Esenler Erokspor",
+    "mac_id": 318267,
+    "iddaa": "Vanspor FK|Esenler Erokspor",
+    "odds": {
+     "home": 2.7,
+     "draw": 2.97,
+     "away": 1.96,
+     "implied": [
+      0.3043,
+      0.2766,
+      0.4191
+     ]
+    }
+   }
+  ],
+  "with_odds": 10
  },
  "cards_backtest": {
   "matches": 2879,
