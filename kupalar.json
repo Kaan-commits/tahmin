@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 17:08 UTC",
+ "generated": "2026-12-10 20:38 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -2066,492 +2066,492 @@
    "table": [
     {
      "rank": 1,
+     "name": "Juventus",
+     "country": "ITA",
+     "tr": false,
+     "played": 6,
+     "won": 5,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 20,
+     "ga": 6,
+     "gd": 14,
+     "points": 16
+    },
+    {
+     "rank": 2,
      "name": "Bournemouth",
      "country": "ENG",
      "tr": false,
-     "played": 5,
+     "played": 6,
+     "won": 5,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 14,
+     "ga": 4,
+     "gd": 10,
+     "points": 16
+    },
+    {
+     "rank": 3,
+     "name": "Leverkusen",
+     "country": "GER",
+     "tr": false,
+     "played": 6,
      "won": 5,
      "drawn": 0,
-     "lost": 0,
-     "gf": 13,
-     "ga": 3,
+     "lost": 1,
+     "gf": 11,
+     "ga": 1,
      "gd": 10,
      "points": 15
     },
     {
-     "rank": 2,
-     "name": "Juventus",
-     "country": "ITA",
-     "tr": false,
-     "played": 5,
-     "won": 4,
-     "drawn": 1,
-     "lost": 0,
-     "gf": 15,
-     "ga": 5,
-     "gd": 10,
-     "points": 13
-    },
-    {
-     "rank": 3,
-     "name": "Ferencváros",
-     "country": "HUN",
-     "tr": false,
-     "played": 5,
-     "won": 4,
-     "drawn": 1,
-     "lost": 0,
-     "gf": 11,
-     "ga": 3,
-     "gd": 8,
-     "points": 13
-    },
-    {
      "rank": 4,
-     "name": "Leverkusen",
-     "country": "GER",
-     "tr": false,
-     "played": 5,
-     "won": 4,
-     "drawn": 0,
-     "lost": 1,
-     "gf": 10,
-     "ga": 1,
-     "gd": 9,
-     "points": 12
-    },
-    {
-     "rank": 5,
      "name": "Benfica",
      "country": "POR",
      "tr": false,
-     "played": 5,
-     "won": 4,
+     "played": 6,
+     "won": 5,
      "drawn": 0,
      "lost": 1,
-     "gf": 13,
+     "gf": 16,
      "ga": 7,
-     "gd": 6,
-     "points": 12
+     "gd": 9,
+     "points": 15
     },
     {
-     "rank": 6,
-     "name": "Union SG",
-     "country": "BEL",
+     "rank": 5,
+     "name": "Ferencváros",
+     "country": "HUN",
      "tr": false,
-     "played": 5,
-     "won": 3,
+     "played": 6,
+     "won": 4,
      "drawn": 2,
      "lost": 0,
      "gf": 12,
      "ga": 4,
      "gd": 8,
-     "points": 11
+     "points": 14
     },
     {
-     "rank": 7,
-     "name": "Beşiktaş",
-     "country": "TUR",
-     "tr": true,
-     "played": 5,
-     "won": 3,
-     "drawn": 1,
-     "lost": 1,
-     "gf": 13,
-     "ga": 9,
-     "gd": 4,
-     "points": 10
-    },
-    {
-     "rank": 8,
+     "rank": 6,
      "name": "N.E.C.",
      "country": "NED",
      "tr": false,
-     "played": 5,
-     "won": 3,
+     "played": 6,
+     "won": 4,
      "drawn": 1,
      "lost": 1,
-     "gf": 11,
-     "ga": 10,
-     "gd": 1,
-     "points": 10
+     "gf": 14,
+     "ga": 12,
+     "gd": 2,
+     "points": 13
+    },
+    {
+     "rank": 7,
+     "name": "Union SG",
+     "country": "BEL",
+     "tr": false,
+     "played": 6,
+     "won": 3,
+     "drawn": 3,
+     "lost": 0,
+     "gf": 13,
+     "ga": 5,
+     "gd": 8,
+     "points": 12
+    },
+    {
+     "rank": 8,
+     "name": "AZ Alkmaar",
+     "country": "NED",
+     "tr": false,
+     "played": 6,
+     "won": 4,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 12,
+     "ga": 6,
+     "gd": 6,
+     "points": 12
     },
     {
      "rank": 9,
      "name": "Olympiacos",
      "country": "GRE",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 3,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 1,
-     "gf": 6,
-     "ga": 5,
+     "gf": 7,
+     "ga": 6,
      "gd": 1,
-     "points": 10
+     "points": 11
     },
     {
      "rank": 10,
-     "name": "AZ Alkmaar",
-     "country": "NED",
+     "name": "Hoffenheim",
+     "country": "GER",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 3,
-     "drawn": 0,
+     "drawn": 1,
      "lost": 2,
-     "gf": 11,
-     "ga": 6,
+     "gf": 13,
+     "ga": 8,
      "gd": 5,
-     "points": 9
+     "points": 10
     },
     {
      "rank": 11,
-     "name": "Anderlecht",
-     "country": "BEL",
-     "tr": false,
-     "played": 5,
+     "name": "Beşiktaş",
+     "country": "TUR",
+     "tr": true,
+     "played": 6,
      "won": 3,
-     "drawn": 0,
+     "drawn": 1,
      "lost": 2,
-     "gf": 9,
-     "ga": 4,
-     "gd": 5,
-     "points": 9
+     "gf": 13,
+     "ga": 10,
+     "gd": 3,
+     "points": 10
     },
     {
      "rank": 12,
      "name": "Crystal Palace",
      "country": "ENG",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 2,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 1,
-     "gf": 11,
-     "ga": 7,
+     "gf": 13,
+     "ga": 9,
      "gd": 4,
-     "points": 8
+     "points": 9
     },
     {
      "rank": 13,
-     "name": "Sunderland",
-     "country": "ENG",
+     "name": "Anderlecht",
+     "country": "BEL",
      "tr": false,
-     "played": 5,
+     "played": 6,
+     "won": 3,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 10,
+     "ga": 8,
+     "gd": 2,
+     "points": 9
+    },
+    {
+     "rank": 14,
+     "name": "Milan",
+     "country": "ITA",
+     "tr": false,
+     "played": 6,
+     "won": 3,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 10,
+     "ga": 9,
+     "gd": 1,
+     "points": 9
+    },
+    {
+     "rank": 15,
+     "name": "Rennes",
+     "country": "FRA",
+     "tr": false,
+     "played": 6,
+     "won": 2,
+     "drawn": 3,
+     "lost": 1,
+     "gf": 7,
+     "ga": 7,
+     "gd": 0,
+     "points": 9
+    },
+    {
+     "rank": 16,
+     "name": "Lyon",
+     "country": "FRA",
+     "tr": false,
+     "played": 6,
+     "won": 2,
+     "drawn": 3,
+     "lost": 1,
+     "gf": 7,
+     "ga": 8,
+     "gd": -1,
+     "points": 9
+    },
+    {
+     "rank": 17,
+     "name": "Celtic",
+     "country": "SCO",
+     "tr": false,
+     "played": 6,
+     "won": 3,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 11,
+     "ga": 14,
+     "gd": -3,
+     "points": 9
+    },
+    {
+     "rank": 18,
+     "name": "Levski Sofia",
+     "country": "BUL",
+     "tr": false,
+     "played": 6,
      "won": 2,
      "drawn": 2,
-     "lost": 1,
+     "lost": 2,
      "gf": 5,
      "ga": 5,
      "gd": 0,
      "points": 8
     },
     {
-     "rank": 14,
-     "name": "Lyon",
-     "country": "FRA",
+     "rank": 19,
+     "name": "Sunderland",
+     "country": "ENG",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 2,
      "drawn": 2,
-     "lost": 1,
-     "gf": 6,
+     "lost": 2,
+     "gf": 5,
      "ga": 7,
-     "gd": -1,
+     "gd": -2,
      "points": 8
     },
     {
-     "rank": 15,
-     "name": "Hoffenheim",
-     "country": "GER",
-     "tr": false,
-     "played": 5,
-     "won": 2,
-     "drawn": 1,
-     "lost": 2,
-     "gf": 9,
-     "ga": 7,
-     "gd": 2,
-     "points": 7
-    },
-    {
-     "rank": 16,
-     "name": "Levski Sofia",
-     "country": "BUL",
-     "tr": false,
-     "played": 5,
-     "won": 2,
-     "drawn": 1,
-     "lost": 2,
-     "gf": 4,
-     "ga": 4,
-     "gd": 0,
-     "points": 7
-    },
-    {
-     "rank": 17,
-     "name": "GNK Dinamo",
-     "country": "CRO",
-     "tr": false,
-     "played": 5,
-     "won": 2,
-     "drawn": 1,
-     "lost": 2,
-     "gf": 5,
-     "ga": 6,
-     "gd": -1,
-     "points": 7
-    },
-    {
-     "rank": 18,
+     "rank": 20,
      "name": "Salzburg",
      "country": "AUT",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 2,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 2,
      "gf": 5,
      "ga": 8,
      "gd": -3,
-     "points": 7
-    },
-    {
-     "rank": 19,
-     "name": "Viktoria Plzeň",
-     "country": "CZE",
-     "tr": false,
-     "played": 5,
-     "won": 2,
-     "drawn": 0,
-     "lost": 3,
-     "gf": 7,
-     "ga": 7,
-     "gd": 0,
-     "points": 6
-    },
-    {
-     "rank": 20,
-     "name": "Milan",
-     "country": "ITA",
-     "tr": false,
-     "played": 5,
-     "won": 2,
-     "drawn": 0,
-     "lost": 3,
-     "gf": 8,
-     "ga": 9,
-     "gd": -1,
-     "points": 6
+     "points": 8
     },
     {
      "rank": 21,
-     "name": "OFI Crete",
-     "country": "GRE",
+     "name": "Viktoria Plzeň",
+     "country": "CZE",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 2,
-     "drawn": 0,
+     "drawn": 1,
      "lost": 3,
-     "gf": 6,
-     "ga": 7,
-     "gd": -1,
-     "points": 6
+     "gf": 8,
+     "ga": 8,
+     "gd": 0,
+     "points": 7
     },
     {
      "rank": 22,
-     "name": "Rennes",
-     "country": "FRA",
+     "name": "GNK Dinamo",
+     "country": "CRO",
      "tr": false,
-     "played": 5,
-     "won": 1,
-     "drawn": 3,
-     "lost": 1,
-     "gf": 5,
-     "ga": 6,
-     "gd": -1,
-     "points": 6
+     "played": 6,
+     "won": 2,
+     "drawn": 1,
+     "lost": 3,
+     "gf": 6,
+     "ga": 8,
+     "gd": -2,
+     "points": 7
     },
     {
      "rank": 23,
      "name": "Torreense",
      "country": "POR",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 2,
-     "drawn": 0,
+     "drawn": 1,
      "lost": 3,
      "gf": 8,
      "ga": 11,
      "gd": -3,
-     "points": 6
+     "points": 7
     },
     {
      "rank": 24,
      "name": "Marseille",
      "country": "FRA",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 2,
-     "drawn": 0,
+     "drawn": 1,
      "lost": 3,
-     "gf": 3,
-     "ga": 6,
+     "gf": 4,
+     "ga": 7,
      "gd": -3,
-     "points": 6
+     "points": 7
     },
     {
      "rank": 25,
-     "name": "Celtic",
-     "country": "SCO",
+     "name": "Real Sociedad",
+     "country": "ESP",
      "tr": false,
-     "played": 5,
-     "won": 2,
-     "drawn": 0,
-     "lost": 3,
-     "gf": 8,
-     "ga": 12,
-     "gd": -4,
+     "played": 6,
+     "won": 1,
+     "drawn": 3,
+     "lost": 2,
+     "gf": 10,
+     "ga": 6,
+     "gd": 4,
      "points": 6
     },
     {
      "rank": 26,
-     "name": "Omonia",
-     "country": "CYP",
+     "name": "OFI Crete",
+     "country": "GRE",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 2,
      "drawn": 0,
-     "lost": 3,
-     "gf": 7,
-     "ga": 11,
+     "lost": 4,
+     "gf": 6,
+     "ga": 10,
      "gd": -4,
      "points": 6
     },
     {
      "rank": 27,
-     "name": "Real Sociedad",
-     "country": "ESP",
-     "tr": false,
-     "played": 5,
-     "won": 1,
-     "drawn": 2,
-     "lost": 2,
-     "gf": 10,
-     "ga": 6,
-     "gd": 4,
-     "points": 5
-    },
-    {
-     "rank": 28,
      "name": "Celje",
      "country": "SVN",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 1,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 2,
-     "gf": 5,
-     "ga": 9,
+     "gf": 6,
+     "ga": 10,
      "gd": -4,
-     "points": 5
+     "points": 6
+    },
+    {
+     "rank": 28,
+     "name": "Omonia",
+     "country": "CYP",
+     "tr": false,
+     "played": 6,
+     "won": 2,
+     "drawn": 0,
+     "lost": 4,
+     "gf": 9,
+     "ga": 14,
+     "gd": -5,
+     "points": 6
     },
     {
      "rank": 29,
      "name": "Sparta Praha",
      "country": "CZE",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 1,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 3,
      "gf": 8,
      "ga": 10,
      "gd": -2,
-     "points": 4
+     "points": 5
     },
     {
      "rank": 30,
      "name": "Jagiellonia",
      "country": "POL",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 1,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 3,
-     "gf": 5,
-     "ga": 8,
+     "gf": 7,
+     "ga": 10,
      "gd": -3,
-     "points": 4
+     "points": 5
     },
     {
      "rank": 31,
-     "name": "Sturm Graz",
-     "country": "AUT",
+     "name": "Celta",
+     "country": "ESP",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 1,
      "drawn": 1,
-     "lost": 3,
-     "gf": 4,
+     "lost": 4,
+     "gf": 6,
      "ga": 9,
-     "gd": -5,
+     "gd": -3,
      "points": 4
     },
     {
      "rank": 32,
-     "name": "Celta",
-     "country": "ESP",
+     "name": "Sturm Graz",
+     "country": "AUT",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 1,
-     "drawn": 0,
+     "drawn": 1,
      "lost": 4,
-     "gf": 5,
-     "ga": 8,
-     "gd": -3,
-     "points": 3
+     "gf": 4,
+     "ga": 10,
+     "gd": -6,
+     "points": 4
     },
     {
      "rank": 33,
      "name": "Lillestrøm",
      "country": "NOR",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 0,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 3,
-     "gf": 2,
-     "ga": 10,
+     "gf": 3,
+     "ga": 11,
      "gd": -8,
-     "points": 2
+     "points": 3
     },
     {
      "rank": 34,
      "name": "Lech Poznań",
      "country": "POL",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 0,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 3,
-     "gf": 4,
-     "ga": 14,
+     "gf": 5,
+     "ga": 15,
      "gd": -10,
-     "points": 2
+     "points": 3
     },
     {
      "rank": 35,
      "name": "H. Beer-Sheva",
      "country": "ISR",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 0,
      "drawn": 1,
-     "lost": 4,
-     "gf": 2,
-     "ga": 10,
-     "gd": -8,
+     "lost": 5,
+     "gf": 3,
+     "ga": 15,
+     "gd": -12,
      "points": 1
     },
     {
@@ -2559,17 +2559,17 @@
      "name": "Ararat-Armenia",
      "country": "ARM",
      "tr": false,
-     "played": 5,
+     "played": 6,
      "won": 0,
      "drawn": 0,
-     "lost": 5,
-     "gf": 4,
-     "ga": 16,
-     "gd": -12,
+     "lost": 6,
+     "gf": 6,
+     "ga": 19,
+     "gd": -13,
      "points": 0
     }
    ],
-   "last_md": 5,
+   "last_md": 6,
    "next_md": 6,
    "upcoming": [
     {
@@ -2579,7 +2579,11 @@
      "home": "AZ Alkmaar",
      "away": "Sturm Graz",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      1,
+      0
+     ],
      "iddaa": "AZ Alkmaar – Sturm Graz",
      "odds": [
       1.31,
@@ -2595,7 +2599,9 @@
       1.28,
       2.57
      ],
-     "p_over": 0.6675
+     "p_over": 0.6675,
+     "flat_ms": 31.0,
+     "flat_ou": -100.0
     },
     {
      "date": "2026-12-10",
@@ -2604,7 +2610,11 @@
      "home": "Marseille",
      "away": "Celta",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      1,
+      1
+     ],
      "iddaa": "Marsilya – Celta Vigo",
      "odds": [
       2.29,
@@ -2620,7 +2630,9 @@
       1.83,
       1.6
      ],
-     "p_over": 0.4665
+     "p_over": 0.4665,
+     "flat_ms": -100.0,
+     "flat_ou": 60.0
     },
     {
      "date": "2026-12-10",
@@ -2629,7 +2641,11 @@
      "home": "Rennes",
      "away": "GNK Dinamo",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      2,
+      1
+     ],
      "iddaa": "Rennes – Dinamo Zagreb",
      "odds": [
       1.57,
@@ -2645,7 +2661,9 @@
       1.3,
       2.47
      ],
-     "p_over": 0.6552
+     "p_over": 0.6552,
+     "flat_ms": 57.0,
+     "flat_ou": 30.0
     },
     {
      "date": "2026-12-10",
@@ -2654,7 +2672,11 @@
      "home": "Anderlecht",
      "away": "Hoffenheim",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      1,
+      4
+     ],
      "iddaa": "Anderlecht – Hoffenheim",
      "odds": [
       2.55,
@@ -2670,7 +2692,9 @@
       1.36,
       2.29
      ],
-     "p_over": 0.6274
+     "p_over": 0.6274,
+     "flat_ms": 106.0,
+     "flat_ou": 36.0
     },
     {
      "date": "2026-12-10",
@@ -2679,7 +2703,11 @@
      "home": "Celje",
      "away": "Olympiacos",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      1,
+      1
+     ],
      "iddaa": "NK Celje – Olympiacos",
      "odds": [
       6.1,
@@ -2695,7 +2723,9 @@
       1.48,
       2.03
      ],
-     "p_over": 0.5783
+     "p_over": 0.5783,
+     "flat_ms": -100.0,
+     "flat_ou": -100.0
     },
     {
      "date": "2026-12-10",
@@ -2704,7 +2734,11 @@
      "home": "Jagiellonia",
      "away": "Crystal Palace",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      2,
+      2
+     ],
      "iddaa": "Jagiellonia Bialystok – Crystal Palace",
      "odds": [
       3.55,
@@ -2720,7 +2754,9 @@
       1.47,
       2.04
      ],
-     "p_over": 0.5812
+     "p_over": 0.5812,
+     "flat_ms": -100.0,
+     "flat_ou": 47.0
     },
     {
      "date": "2026-12-10",
@@ -2729,7 +2765,11 @@
      "home": "Omonia",
      "away": "Celtic",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      2,
+      3
+     ],
      "iddaa": "Omonia – Celtic",
      "odds": [
       2.65,
@@ -2745,7 +2785,9 @@
       1.41,
       2.16
      ],
-     "p_over": 0.605
+     "p_over": 0.605,
+     "flat_ms": 102.0,
+     "flat_ou": 41.0
     },
     {
      "date": "2026-12-10",
@@ -2754,7 +2796,11 @@
      "home": "H. Beer-Sheva",
      "away": "Juventus",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      1,
+      5
+     ],
      "iddaa": "Hapoel Beer Sheva – Juventus",
      "odds": [
       8.89,
@@ -2770,7 +2816,9 @@
       1.32,
       2.43
      ],
-     "p_over": 0.648
+     "p_over": 0.648,
+     "flat_ms": 13.0,
+     "flat_ou": 32.0
     },
     {
      "date": "2026-12-10",
@@ -2779,7 +2827,11 @@
      "home": "Ararat-Armenia",
      "away": "N.E.C.",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      2,
+      3
+     ],
      "iddaa": "Ararat – NEC Nijmegen",
      "odds": [
       5.25,
@@ -2795,7 +2847,9 @@
       1.3,
       2.48
      ],
-     "p_over": 0.6561
+     "p_over": 0.6561,
+     "flat_ms": 32.0,
+     "flat_ou": 30.0
     },
     {
      "date": "2026-12-10",
@@ -2804,7 +2858,7 @@
      "home": "Leverkusen",
      "away": "Beşiktaş",
      "tr": true,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "B. Leverkusen – Beşiktaş",
      "odds": [
       1.3,
@@ -2829,7 +2883,7 @@
      "home": "Benfica",
      "away": "OFI Crete",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Benfica – Ofi Crete",
      "odds": [
       null,
@@ -2855,7 +2909,7 @@
      "home": "Milan",
      "away": "Sunderland",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "AC Milan – Sunderland",
      "odds": [
       1.68,
@@ -2880,7 +2934,7 @@
      "home": "Lyon",
      "away": "Union SG",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Lyon – Union Saint Gilloise",
      "odds": [
       2.12,
@@ -2905,7 +2959,7 @@
      "home": "Real Sociedad",
      "away": "Torreense",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Real Sociedad – Torreense",
      "odds": [
       null,
@@ -2931,7 +2985,7 @@
      "home": "Salzburg",
      "away": "Sparta Praha",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Salzburg – Sparta Prag",
      "odds": [
       1.8,
@@ -2956,7 +3010,7 @@
      "home": "Lech Poznań",
      "away": "Ferencváros",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Lech Poznan – Ferencvaros",
      "odds": [
       2.58,
@@ -2981,7 +3035,7 @@
      "home": "Bournemouth",
      "away": "Viktoria Plzeň",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Bournemouth – Viktoria Plzen",
      "odds": [
       1.16,
@@ -3006,7 +3060,7 @@
      "home": "Levski Sofia",
      "away": "Lillestrøm",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Levski Sofya – Lillestrom",
      "odds": [
       1.57,
@@ -3026,240 +3080,6 @@
     }
    ],
    "results": [
-    {
-     "date": "2026-11-04",
-     "time": "18:30",
-     "md": 4,
-     "home": "Rennes",
-     "away": "Olympiacos",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      0,
-      0
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 4,
-     "home": "Milan",
-     "away": "Ferencváros",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      0,
-      2
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 4,
-     "home": "Real Sociedad",
-     "away": "Lyon",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 4,
-     "home": "Sparta Praha",
-     "away": "Bournemouth",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      3
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 4,
-     "home": "Anderlecht",
-     "away": "Salzburg",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      0
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 4,
-     "home": "Crystal Palace",
-     "away": "Hoffenheim",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 4,
-     "home": "N.E.C.",
-     "away": "Omonia",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      3,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 4,
-     "home": "Lillestrøm",
-     "away": "Viktoria Plzeň",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 4,
-     "home": "Levski Sofia",
-     "away": "Jagiellonia",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      0
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 4,
-     "home": "Leverkusen",
-     "away": "Marseille",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 4,
-     "home": "Benfica",
-     "away": "Lech Poznań",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      3,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 4,
-     "home": "AZ Alkmaar",
-     "away": "Juventus",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      2
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 4,
-     "home": "Celtic",
-     "away": "Beşiktaş",
-     "tr": true,
-     "status": "FINISHED",
-     "score": [
-      3,
-      2
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 4,
-     "home": "Sturm Graz",
-     "away": "Celje",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      3
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 4,
-     "home": "Sunderland",
-     "away": "GNK Dinamo",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      0,
-      2
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 4,
-     "home": "Celta",
-     "away": "Union SG",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      2
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 4,
-     "home": "Torreense",
-     "away": "Ararat-Armenia",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      3,
-      2
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 4,
-     "home": "H. Beer-Sheva",
-     "away": "OFI Crete",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      0,
-      2
-     ]
-    },
     {
      "date": "2026-11-26",
      "time": "20:45",
@@ -3817,6 +3637,285 @@
      "p_over": 0.5543,
      "flat_ms": 62.0,
      "flat_ou": 56.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 6,
+     "home": "AZ Alkmaar",
+     "away": "Sturm Graz",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      0
+     ],
+     "iddaa": "AZ Alkmaar – Sturm Graz",
+     "odds": [
+      1.31,
+      4.52,
+      5.32
+     ],
+     "probs": [
+      0.651,
+      0.1887,
+      0.1603
+     ],
+     "ou": [
+      1.28,
+      2.57
+     ],
+     "p_over": 0.6675,
+     "flat_ms": 31.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 6,
+     "home": "Marseille",
+     "away": "Celta",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      1
+     ],
+     "iddaa": "Marsilya – Celta Vigo",
+     "odds": [
+      2.29,
+      3.04,
+      2.48
+     ],
+     "probs": [
+      0.3736,
+      0.2814,
+      0.345
+     ],
+     "ou": [
+      1.83,
+      1.6
+     ],
+     "p_over": 0.4665,
+     "flat_ms": -100.0,
+     "flat_ou": 60.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 6,
+     "home": "Rennes",
+     "away": "GNK Dinamo",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      2,
+      1
+     ],
+     "iddaa": "Rennes – Dinamo Zagreb",
+     "odds": [
+      1.57,
+      3.84,
+      3.7
+     ],
+     "probs": [
+      0.5455,
+      0.223,
+      0.2315
+     ],
+     "ou": [
+      1.3,
+      2.47
+     ],
+     "p_over": 0.6552,
+     "flat_ms": 57.0,
+     "flat_ou": 30.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 6,
+     "home": "Anderlecht",
+     "away": "Hoffenheim",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      4
+     ],
+     "iddaa": "Anderlecht – Hoffenheim",
+     "odds": [
+      2.55,
+      3.41,
+      2.06
+     ],
+     "probs": [
+      0.3349,
+      0.2505,
+      0.4146
+     ],
+     "ou": [
+      1.36,
+      2.29
+     ],
+     "p_over": 0.6274,
+     "flat_ms": 106.0,
+     "flat_ou": 36.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 6,
+     "home": "Celje",
+     "away": "Olympiacos",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      1
+     ],
+     "iddaa": "NK Celje – Olympiacos",
+     "odds": [
+      6.1,
+      4.3,
+      1.29
+     ],
+     "probs": [
+      0.1399,
+      0.1985,
+      0.6616
+     ],
+     "ou": [
+      1.48,
+      2.03
+     ],
+     "p_over": 0.5783,
+     "flat_ms": -100.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 6,
+     "home": "Jagiellonia",
+     "away": "Crystal Palace",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      2,
+      2
+     ],
+     "iddaa": "Jagiellonia Bialystok – Crystal Palace",
+     "odds": [
+      3.55,
+      3.46,
+      1.67
+     ],
+     "probs": [
+      0.2409,
+      0.2471,
+      0.512
+     ],
+     "ou": [
+      1.47,
+      2.04
+     ],
+     "p_over": 0.5812,
+     "flat_ms": -100.0,
+     "flat_ou": 47.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 6,
+     "home": "Omonia",
+     "away": "Celtic",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      2,
+      3
+     ],
+     "iddaa": "Omonia – Celtic",
+     "odds": [
+      2.65,
+      3.35,
+      2.02
+     ],
+     "probs": [
+      0.3223,
+      0.2549,
+      0.4228
+     ],
+     "ou": [
+      1.41,
+      2.16
+     ],
+     "p_over": 0.605,
+     "flat_ms": 102.0,
+     "flat_ou": 41.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 6,
+     "home": "H. Beer-Sheva",
+     "away": "Juventus",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      5
+     ],
+     "iddaa": "Hapoel Beer Sheva – Juventus",
+     "odds": [
+      8.89,
+      5.76,
+      1.13
+     ],
+     "probs": [
+      0.0961,
+      0.1483,
+      0.7557
+     ],
+     "ou": [
+      1.32,
+      2.43
+     ],
+     "p_over": 0.648,
+     "flat_ms": 13.0,
+     "flat_ou": 32.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 6,
+     "home": "Ararat-Armenia",
+     "away": "N.E.C.",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      2,
+      3
+     ],
+     "iddaa": "Ararat – NEC Nijmegen",
+     "odds": [
+      5.25,
+      4.46,
+      1.32
+     ],
+     "probs": [
+      0.1625,
+      0.1913,
+      0.6462
+     ],
+     "ou": [
+      1.3,
+      2.48
+     ],
+     "p_over": 0.6561,
+     "flat_ms": 32.0,
+     "flat_ou": 30.0
     }
    ],
    "turkish": [
@@ -3910,7 +4009,7 @@
      "home": "Leverkusen",
      "away": "Beşiktaş",
      "tr": true,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "B. Leverkusen – Beşiktaş",
      "odds": [
       1.3,
@@ -3948,8 +4047,8 @@
     }
    ],
    "flat": {
-    "n": 35,
-    "profit": -64.0
+    "n": 53,
+    "profit": 53.0
    },
    "unmatched": 0
   },
@@ -3961,48 +4060,132 @@
    "table": [
     {
      "rank": 1,
-     "name": "Monaco",
-     "country": "FRA",
-     "tr": false,
-     "played": 4,
-     "won": 4,
-     "drawn": 0,
-     "lost": 0,
-     "gf": 10,
-     "ga": 3,
-     "gd": 7,
-     "points": 12
-    },
-    {
-     "rank": 2,
      "name": "Brighton",
      "country": "ENG",
      "tr": false,
-     "played": 4,
-     "won": 3,
+     "played": 5,
+     "won": 4,
      "drawn": 1,
      "lost": 0,
-     "gf": 9,
+     "gf": 10,
      "ga": 0,
-     "gd": 9,
-     "points": 10
+     "gd": 10,
+     "points": 13
+    },
+    {
+     "rank": 2,
+     "name": "Trabzonspor",
+     "country": "TUR",
+     "tr": true,
+     "played": 5,
+     "won": 4,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 10,
+     "ga": 4,
+     "gd": 6,
+     "points": 12
     },
     {
      "rank": 3,
+     "name": "Monaco",
+     "country": "FRA",
+     "tr": false,
+     "played": 5,
+     "won": 4,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 10,
+     "ga": 4,
+     "gd": 6,
+     "points": 12
+    },
+    {
+     "rank": 4,
+     "name": "Freiburg",
+     "country": "GER",
+     "tr": false,
+     "played": 5,
+     "won": 4,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 8,
+     "ga": 7,
+     "gd": 1,
+     "points": 12
+    },
+    {
+     "rank": 5,
      "name": "Sint-Truidense",
      "country": "BEL",
      "tr": false,
-     "played": 4,
+     "played": 5,
      "won": 3,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 0,
      "gf": 6,
      "ga": 1,
      "gd": 5,
+     "points": 11
+    },
+    {
+     "rank": 6,
+     "name": "Ajax",
+     "country": "NED",
+     "tr": false,
+     "played": 5,
+     "won": 3,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 13,
+     "ga": 3,
+     "gd": 10,
      "points": 10
     },
     {
-     "rank": 4,
+     "rank": 7,
+     "name": "Atalanta",
+     "country": "ITA",
+     "tr": false,
+     "played": 5,
+     "won": 3,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 13,
+     "ga": 7,
+     "gd": 6,
+     "points": 10
+    },
+    {
+     "rank": 8,
+     "name": "Lugano",
+     "country": "SUI",
+     "tr": false,
+     "played": 5,
+     "won": 3,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 12,
+     "ga": 7,
+     "gd": 5,
+     "points": 10
+    },
+    {
+     "rank": 9,
+     "name": "Twente",
+     "country": "NED",
+     "tr": false,
+     "played": 5,
+     "won": 3,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 9,
+     "ga": 4,
+     "gd": 5,
+     "points": 10
+    },
+    {
+     "rank": 10,
      "name": "Univ. Craiova",
      "country": "ROU",
      "tr": false,
@@ -4016,259 +4199,189 @@
      "points": 10
     },
     {
-     "rank": 5,
-     "name": "Ajax",
-     "country": "NED",
-     "tr": false,
-     "played": 4,
-     "won": 3,
-     "drawn": 0,
-     "lost": 1,
-     "gf": 13,
-     "ga": 3,
-     "gd": 10,
-     "points": 9
-    },
-    {
-     "rank": 6,
-     "name": "Panathinaikos",
-     "country": "GRE",
-     "tr": false,
-     "played": 4,
-     "won": 3,
-     "drawn": 0,
-     "lost": 1,
-     "gf": 11,
-     "ga": 6,
-     "gd": 5,
-     "points": 9
-    },
-    {
-     "rank": 7,
-     "name": "Lugano",
-     "country": "SUI",
-     "tr": false,
-     "played": 4,
-     "won": 3,
-     "drawn": 0,
-     "lost": 1,
-     "gf": 11,
-     "ga": 6,
-     "gd": 5,
-     "points": 9
-    },
-    {
-     "rank": 8,
-     "name": "Twente",
-     "country": "NED",
-     "tr": false,
-     "played": 4,
-     "won": 3,
-     "drawn": 0,
-     "lost": 1,
-     "gf": 9,
-     "ga": 4,
-     "gd": 5,
-     "points": 9
-    },
-    {
-     "rank": 9,
-     "name": "Trabzonspor",
-     "country": "TUR",
-     "tr": true,
-     "played": 4,
-     "won": 3,
-     "drawn": 0,
-     "lost": 1,
-     "gf": 8,
-     "ga": 4,
-     "gd": 4,
-     "points": 9
-    },
-    {
-     "rank": 10,
-     "name": "Freiburg",
-     "country": "GER",
-     "tr": false,
-     "played": 4,
-     "won": 3,
-     "drawn": 0,
-     "lost": 1,
-     "gf": 6,
-     "ga": 6,
-     "gd": 0,
-     "points": 9
-    },
-    {
      "rank": 11,
-     "name": "Braga",
-     "country": "POR",
+     "name": "Brann",
+     "country": "NOR",
      "tr": false,
-     "played": 4,
-     "won": 2,
+     "played": 5,
+     "won": 3,
      "drawn": 1,
      "lost": 1,
-     "gf": 6,
-     "ga": 3,
-     "gd": 3,
-     "points": 7
+     "gf": 9,
+     "ga": 7,
+     "gd": 2,
+     "points": 10
     },
     {
      "rank": 12,
-     "name": "Mjällby",
-     "country": "SWE",
+     "name": "Panathinaikos",
+     "country": "GRE",
      "tr": false,
-     "played": 4,
-     "won": 2,
-     "drawn": 1,
-     "lost": 1,
-     "gf": 5,
-     "ga": 2,
-     "gd": 3,
-     "points": 7
+     "played": 5,
+     "won": 3,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 12,
+     "ga": 8,
+     "gd": 4,
+     "points": 9
     },
     {
      "rank": 13,
      "name": "Copenhagen",
      "country": "DEN",
      "tr": false,
-     "played": 4,
+     "played": 5,
      "won": 2,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 1,
-     "gf": 7,
-     "ga": 5,
+     "gf": 8,
+     "ga": 6,
      "gd": 2,
-     "points": 7
+     "points": 8
     },
     {
      "rank": 14,
-     "name": "Brann",
-     "country": "NOR",
+     "name": "Crvena Zvezda",
+     "country": "SRB",
      "tr": false,
-     "played": 4,
+     "played": 5,
      "won": 2,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 1,
      "gf": 8,
      "ga": 7,
      "gd": 1,
-     "points": 7
+     "points": 8
     },
     {
      "rank": 15,
-     "name": "Atalanta",
-     "country": "ITA",
-     "tr": false,
-     "played": 4,
-     "won": 2,
-     "drawn": 1,
-     "lost": 1,
-     "gf": 7,
-     "ga": 6,
-     "gd": 1,
-     "points": 7
-    },
-    {
-     "rank": 16,
-     "name": "Hajduk Split",
-     "country": "CRO",
-     "tr": false,
-     "played": 4,
-     "won": 2,
-     "drawn": 0,
-     "lost": 2,
-     "gf": 3,
-     "ga": 4,
-     "gd": -1,
-     "points": 6
-    },
-    {
-     "rank": 17,
-     "name": "Aarhus",
+     "name": "Nordsjælland",
      "country": "DEN",
      "tr": false,
-     "played": 4,
-     "won": 1,
-     "drawn": 2,
-     "lost": 1,
-     "gf": 5,
-     "ga": 3,
-     "gd": 2,
-     "points": 5
-    },
-    {
-     "rank": 18,
-     "name": "Jablonec",
-     "country": "CZE",
-     "tr": false,
-     "played": 4,
-     "won": 1,
-     "drawn": 2,
-     "lost": 1,
-     "gf": 5,
-     "ga": 4,
-     "gd": 1,
-     "points": 5
-    },
-    {
-     "rank": 19,
-     "name": "Crvena Zvezda",
-     "country": "SRB",
-     "tr": false,
-     "played": 4,
-     "won": 1,
+     "played": 5,
+     "won": 2,
      "drawn": 2,
      "lost": 1,
      "gf": 7,
      "ga": 7,
      "gd": 0,
-     "points": 5
+     "points": 8
     },
     {
-     "rank": 20,
-     "name": "Nordsjælland",
-     "country": "DEN",
-     "tr": false,
-     "played": 4,
-     "won": 1,
-     "drawn": 2,
-     "lost": 1,
-     "gf": 6,
-     "ga": 7,
-     "gd": -1,
-     "points": 5
-    },
-    {
-     "rank": 21,
+     "rank": 16,
      "name": "Egnatia",
      "country": "ALB",
      "tr": false,
-     "played": 4,
-     "won": 1,
+     "played": 5,
+     "won": 2,
      "drawn": 2,
+     "lost": 1,
+     "gf": 5,
+     "ga": 5,
+     "gd": 0,
+     "points": 8
+    },
+    {
+     "rank": 17,
+     "name": "Braga",
+     "country": "POR",
+     "tr": false,
+     "played": 5,
+     "won": 2,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 6,
+     "ga": 4,
+     "gd": 2,
+     "points": 7
+    },
+    {
+     "rank": 18,
+     "name": "Mjällby",
+     "country": "SWE",
+     "tr": false,
+     "played": 5,
+     "won": 2,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 5,
+     "ga": 3,
+     "gd": 2,
+     "points": 7
+    },
+    {
+     "rank": 19,
+     "name": "Midtjylland",
+     "country": "DEN",
+     "tr": false,
+     "played": 5,
+     "won": 2,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 8,
+     "ga": 8,
+     "gd": 0,
+     "points": 7
+    },
+    {
+     "rank": 20,
+     "name": "Aarhus",
+     "country": "DEN",
+     "tr": false,
+     "played": 5,
+     "won": 1,
+     "drawn": 3,
+     "lost": 1,
+     "gf": 5,
+     "ga": 3,
+     "gd": 2,
+     "points": 6
+    },
+    {
+     "rank": 21,
+     "name": "Gent",
+     "country": "BEL",
+     "tr": false,
+     "played": 5,
+     "won": 1,
+     "drawn": 3,
      "lost": 1,
      "gf": 4,
      "ga": 5,
      "gd": -1,
-     "points": 5
+     "points": 6
     },
     {
      "rank": 22,
-     "name": "Gent",
-     "country": "BEL",
+     "name": "Hajduk Split",
+     "country": "CRO",
      "tr": false,
-     "played": 4,
+     "played": 5,
+     "won": 2,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 3,
+     "ga": 5,
+     "gd": -2,
+     "points": 6
+    },
+    {
+     "rank": 23,
+     "name": "Jablonec",
+     "country": "CZE",
+     "tr": false,
+     "played": 5,
      "won": 1,
      "drawn": 2,
-     "lost": 1,
-     "gf": 2,
-     "ga": 3,
+     "lost": 2,
+     "gf": 5,
+     "ga": 6,
      "gd": -1,
      "points": 5
     },
     {
-     "rank": 23,
+     "rank": 24,
      "name": "Kairat Almaty",
      "country": "KAZ",
      "tr": false,
@@ -4282,189 +4395,175 @@
      "points": 5
     },
     {
-     "rank": 24,
-     "name": "Iberia Tbilisi",
-     "country": "GEO",
-     "tr": false,
-     "played": 4,
-     "won": 1,
-     "drawn": 1,
-     "lost": 2,
-     "gf": 3,
-     "ga": 5,
-     "gd": -2,
-     "points": 4
-    },
-    {
      "rank": 25,
-     "name": "Midtjylland",
-     "country": "DEN",
+     "name": "Getafe",
+     "country": "ESP",
      "tr": false,
-     "played": 4,
+     "played": 5,
      "won": 1,
      "drawn": 1,
-     "lost": 2,
-     "gf": 4,
-     "ga": 8,
-     "gd": -4,
+     "lost": 3,
+     "gf": 7,
+     "ga": 9,
+     "gd": -2,
      "points": 4
     },
     {
      "rank": 26,
+     "name": "CSKA Sofia",
+     "country": "BUL",
+     "tr": false,
+     "played": 5,
+     "won": 1,
+     "drawn": 1,
+     "lost": 3,
+     "gf": 6,
+     "ga": 8,
+     "gd": -2,
+     "points": 4
+    },
+    {
+     "rank": 27,
      "name": "Borac",
      "country": "BIH",
      "tr": false,
-     "played": 4,
+     "played": 5,
      "won": 1,
-     "drawn": 0,
+     "drawn": 1,
      "lost": 3,
      "gf": 5,
      "ga": 7,
      "gd": -2,
-     "points": 3
-    },
-    {
-     "rank": 27,
-     "name": "Riga",
-     "country": "LVA",
-     "tr": false,
-     "played": 4,
-     "won": 0,
-     "drawn": 3,
-     "lost": 1,
-     "gf": 3,
-     "ga": 5,
-     "gd": -2,
-     "points": 3
+     "points": 4
     },
     {
      "rank": 28,
-     "name": "Inter Escaldes",
-     "country": "AND",
+     "name": "Iberia Tbilisi",
+     "country": "GEO",
      "tr": false,
-     "played": 4,
+     "played": 5,
      "won": 1,
-     "drawn": 0,
+     "drawn": 1,
      "lost": 3,
-     "gf": 4,
-     "ga": 7,
+     "gf": 3,
+     "ga": 6,
      "gd": -3,
-     "points": 3
+     "points": 4
     },
     {
      "rank": 29,
-     "name": "L. Red Imps",
-     "country": "GIB",
-     "tr": false,
-     "played": 4,
-     "won": 1,
-     "drawn": 0,
-     "lost": 3,
-     "gf": 4,
-     "ga": 8,
-     "gd": -4,
-     "points": 3
-    },
-    {
-     "rank": 30,
      "name": "Thun",
      "country": "SUI",
      "tr": false,
-     "played": 4,
+     "played": 5,
      "won": 1,
-     "drawn": 0,
+     "drawn": 1,
      "lost": 3,
-     "gf": 3,
-     "ga": 7,
+     "gf": 5,
+     "ga": 9,
      "gd": -4,
-     "points": 3
+     "points": 4
+    },
+    {
+     "rank": 30,
+     "name": "Pafos",
+     "country": "CYP",
+     "tr": false,
+     "played": 5,
+     "won": 1,
+     "drawn": 1,
+     "lost": 3,
+     "gf": 4,
+     "ga": 9,
+     "gd": -5,
+     "points": 4
     },
     {
      "rank": 31,
-     "name": "Kauno Žalgiris",
-     "country": "LTU",
+     "name": "Inter Escaldes",
+     "country": "AND",
      "tr": false,
-     "played": 4,
+     "played": 5,
      "won": 1,
      "drawn": 0,
-     "lost": 3,
-     "gf": 3,
+     "lost": 4,
+     "gf": 5,
      "ga": 11,
-     "gd": -8,
+     "gd": -6,
      "points": 3
     },
     {
      "rank": 32,
-     "name": "CSKA Sofia",
-     "country": "BUL",
+     "name": "Riga",
+     "country": "LVA",
      "tr": false,
-     "played": 4,
+     "played": 5,
      "won": 0,
-     "drawn": 1,
-     "lost": 3,
-     "gf": 5,
-     "ga": 8,
-     "gd": -3,
-     "points": 1
+     "drawn": 3,
+     "lost": 2,
+     "gf": 4,
+     "ga": 11,
+     "gd": -7,
+     "points": 3
     },
     {
      "rank": 33,
+     "name": "L. Red Imps",
+     "country": "GIB",
+     "tr": false,
+     "played": 5,
+     "won": 1,
+     "drawn": 0,
+     "lost": 4,
+     "gf": 4,
+     "ga": 12,
+     "gd": -8,
+     "points": 3
+    },
+    {
+     "rank": 34,
+     "name": "Kauno Žalgiris",
+     "country": "LTU",
+     "tr": false,
+     "played": 5,
+     "won": 1,
+     "drawn": 0,
+     "lost": 4,
+     "gf": 3,
+     "ga": 12,
+     "gd": -9,
+     "points": 3
+    },
+    {
+     "rank": 35,
      "name": "Hearts",
      "country": "SCO",
      "tr": false,
-     "played": 4,
+     "played": 5,
      "won": 0,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 3,
      "gf": 4,
      "ga": 9,
      "gd": -5,
-     "points": 1
-    },
-    {
-     "rank": 34,
-     "name": "Getafe",
-     "country": "ESP",
-     "tr": false,
-     "played": 4,
-     "won": 0,
-     "drawn": 1,
-     "lost": 3,
-     "gf": 3,
-     "ga": 8,
-     "gd": -5,
-     "points": 1
-    },
-    {
-     "rank": 35,
-     "name": "Pafos",
-     "country": "CYP",
-     "tr": false,
-     "played": 4,
-     "won": 0,
-     "drawn": 1,
-     "lost": 3,
-     "gf": 3,
-     "ga": 9,
-     "gd": -6,
-     "points": 1
+     "points": 2
     },
     {
      "rank": 36,
      "name": "KuPS Kuopio",
      "country": "FIN",
      "tr": false,
-     "played": 4,
+     "played": 5,
      "won": 0,
      "drawn": 1,
-     "lost": 3,
+     "lost": 4,
      "gf": 2,
-     "ga": 10,
-     "gd": -8,
+     "ga": 11,
+     "gd": -9,
      "points": 1
     }
    ],
-   "last_md": 4,
+   "last_md": 5,
    "next_md": 5,
    "upcoming": [
     {
@@ -4474,7 +4573,11 @@
      "home": "Kairat Almaty",
      "away": "Univ. Craiova",
      "tr": false,
-     "status": "LIVE",
+     "status": "FINISHED",
+     "score": [
+      0,
+      3
+     ],
      "iddaa": "K Almaty – Un. Craiova",
      "odds": [
       2.8,
@@ -4490,7 +4593,9 @@
       1.94,
       1.52
      ],
-     "p_over": 0.4393
+     "p_over": 0.4393,
+     "flat_ms": 111.0,
+     "flat_ou": -100.0
     },
     {
      "date": "2026-12-10",
@@ -4499,7 +4604,11 @@
      "home": "Freiburg",
      "away": "Panathinaikos",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      2,
+      1
+     ],
      "iddaa": "Freiburg – Panathinaikos",
      "odds": [
       1.5,
@@ -4515,7 +4624,9 @@
       1.49,
       2.0
      ],
-     "p_over": 0.5731
+     "p_over": 0.5731,
+     "flat_ms": 50.0,
+     "flat_ou": 49.0
     },
     {
      "date": "2026-12-10",
@@ -4524,7 +4635,11 @@
      "home": "Copenhagen",
      "away": "Lugano",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      1,
+      1
+     ],
      "iddaa": "Kopenhag – Lugano",
      "odds": [
       1.55,
@@ -4540,7 +4655,9 @@
       1.53,
       1.94
      ],
-     "p_over": 0.5591
+     "p_over": 0.5591,
+     "flat_ms": -100.0,
+     "flat_ou": -100.0
     },
     {
      "date": "2026-12-10",
@@ -4549,7 +4666,11 @@
      "home": "Getafe",
      "away": "Inter Escaldes",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      4,
+      1
+     ],
      "iddaa": "Getafe – Inter Club De Escaldes",
      "odds": [
       null,
@@ -4566,7 +4687,8 @@
       1.36,
       2.28
      ],
-     "p_over": 0.6264
+     "p_over": 0.6264,
+     "flat_ou": 36.0
     },
     {
      "date": "2026-12-10",
@@ -4575,7 +4697,11 @@
      "home": "KuPS Kuopio",
      "away": "CSKA Sofia",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      0,
+      1
+     ],
      "iddaa": "Kuopion – CSKA Sofya",
      "odds": [
       4.51,
@@ -4591,7 +4717,9 @@
       1.57,
       1.87
      ],
-     "p_over": 0.5436
+     "p_over": 0.5436,
+     "flat_ms": 48.0,
+     "flat_ou": -100.0
     },
     {
      "date": "2026-12-10",
@@ -4600,7 +4728,11 @@
      "home": "L. Red Imps",
      "away": "Midtjylland",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      0,
+      4
+     ],
      "iddaa": "Lincoln Red – Midtjylland",
      "odds": [
       9.55,
@@ -4616,7 +4748,9 @@
       1.28,
       2.6
      ],
-     "p_over": 0.6701
+     "p_over": 0.6701,
+     "flat_ms": 12.0,
+     "flat_ou": 28.0
     },
     {
      "date": "2026-12-10",
@@ -4625,7 +4759,11 @@
      "home": "Brann",
      "away": "Braga",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      1,
+      0
+     ],
      "iddaa": "Brann – Braga",
      "odds": [
       3.92,
@@ -4641,7 +4779,9 @@
       1.36,
       2.29
      ],
-     "p_over": 0.6274
+     "p_over": 0.6274,
+     "flat_ms": -100.0,
+     "flat_ou": -100.0
     },
     {
      "date": "2026-12-10",
@@ -4650,7 +4790,11 @@
      "home": "Trabzonspor",
      "away": "Jablonec",
      "tr": true,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      2,
+      0
+     ],
      "iddaa": "Trabzonspor – Jablonec",
      "odds": [
       1.29,
@@ -4666,7 +4810,9 @@
       1.38,
       2.44
      ],
-     "p_over": 0.6387
+     "p_over": 0.6387,
+     "flat_ms": 29.0,
+     "flat_ou": -100.0
     },
     {
      "date": "2026-12-10",
@@ -4675,7 +4821,11 @@
      "home": "Riga",
      "away": "Atalanta",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      1,
+      6
+     ],
      "iddaa": "Riga FC – Atalanta",
      "odds": [
       5.61,
@@ -4691,7 +4841,9 @@
       1.38,
       2.24
      ],
-     "p_over": 0.6188
+     "p_over": 0.6188,
+     "flat_ms": 31.0,
+     "flat_ou": 38.0
     },
     {
      "date": "2026-12-10",
@@ -4700,7 +4852,11 @@
      "home": "Iberia Tbilisi",
      "away": "Crvena Zvezda",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      0,
+      1
+     ],
      "iddaa": "FC Iberia 1999 – Kızıl Yıldız",
      "odds": [
       7.08,
@@ -4716,7 +4872,9 @@
       1.38,
       2.24
      ],
-     "p_over": 0.6188
+     "p_over": 0.6188,
+     "flat_ms": 21.0,
+     "flat_ou": -100.0
     },
     {
      "date": "2026-12-10",
@@ -4725,7 +4883,7 @@
      "home": "Brighton",
      "away": "Monaco",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Brighton – Monaco",
      "odds": [
       1.36,
@@ -4750,7 +4908,7 @@
      "home": "Sint-Truidense",
      "away": "Ajax",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "St. Truidense – Ajax",
      "odds": [
       2.75,
@@ -4775,7 +4933,7 @@
      "home": "Hearts",
      "away": "Borac",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Hearts – Banja Luka",
      "odds": [
       1.37,
@@ -4800,7 +4958,7 @@
      "home": "Hajduk Split",
      "away": "Nordsjælland",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Hajduk Split – Nordsjælland",
      "odds": [
       2.33,
@@ -4825,7 +4983,7 @@
      "home": "Aarhus",
      "away": "Twente",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "AGF Aarhus – Twente",
      "odds": [
       2.73,
@@ -4850,7 +5008,7 @@
      "home": "Thun",
      "away": "Gent",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Thun – KAA Gent",
      "odds": [
       2.82,
@@ -4875,7 +5033,7 @@
      "home": "Mjällby",
      "away": "Pafos",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "Mjallby – Pafos FC",
      "odds": [
       2.11,
@@ -4900,7 +5058,7 @@
      "home": "Egnatia",
      "away": "Kauno Žalgiris",
      "tr": false,
-     "status": "UPCOMING",
+     "status": "LIVE",
      "iddaa": "KF Egnatia Rrogozhine – Zalgiris Kaunas",
      "odds": [
       1.49,
@@ -4920,240 +5078,6 @@
     }
    ],
    "results": [
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 3,
-     "home": "Atalanta",
-     "away": "Kairat Almaty",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 3,
-     "home": "Midtjylland",
-     "away": "Ajax",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      6
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 3,
-     "home": "Crvena Zvezda",
-     "away": "Inter Escaldes",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 3,
-     "home": "KuPS Kuopio",
-     "away": "Gent",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      0,
-      0
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 3,
-     "home": "L. Red Imps",
-     "away": "Hajduk Split",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      0
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 3,
-     "home": "Trabzonspor",
-     "away": "Freiburg",
-     "tr": true,
-     "status": "FINISHED",
-     "score": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 3,
-     "home": "Aarhus",
-     "away": "Braga",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      0,
-      0
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 3,
-     "home": "Thun",
-     "away": "Hearts",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      3,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "20:45",
-     "md": 3,
-     "home": "Mjällby",
-     "away": "Borac",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      0
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 3,
-     "home": "Monaco",
-     "away": "Nordsjælland",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      0
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 3,
-     "home": "Copenhagen",
-     "away": "Iberia Tbilisi",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 3,
-     "home": "Panathinaikos",
-     "away": "CSKA Sofia",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 3,
-     "home": "Lugano",
-     "away": "Kauno Žalgiris",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      3,
-      0
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 3,
-     "home": "Getafe",
-     "away": "Brighton",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 3,
-     "home": "Twente",
-     "away": "Pafos",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      3,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 3,
-     "home": "Sint-Truidense",
-     "away": "Brann",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 3,
-     "home": "Univ. Craiova",
-     "away": "Egnatia",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      0
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "time": "23:00",
-     "md": 3,
-     "home": "Riga",
-     "away": "Jablonec",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      1
-     ]
-    },
     {
      "date": "2026-11-26",
      "time": "18:30",
@@ -5711,6 +5635,316 @@
      "p_over": 0.6148,
      "flat_ms": 55.0,
      "flat_ou": 41.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "18:30",
+     "md": 5,
+     "home": "Kairat Almaty",
+     "away": "Univ. Craiova",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      0,
+      3
+     ],
+     "iddaa": "K Almaty – Un. Craiova",
+     "odds": [
+      2.8,
+      2.93,
+      2.11
+     ],
+     "probs": [
+      0.3046,
+      0.2911,
+      0.4043
+     ],
+     "ou": [
+      1.94,
+      1.52
+     ],
+     "p_over": 0.4393,
+     "flat_ms": 111.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 5,
+     "home": "Freiburg",
+     "away": "Panathinaikos",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      2,
+      1
+     ],
+     "iddaa": "Freiburg – Panathinaikos",
+     "odds": [
+      1.5,
+      3.64,
+      4.36
+     ],
+     "probs": [
+      0.5694,
+      0.2347,
+      0.1959
+     ],
+     "ou": [
+      1.49,
+      2.0
+     ],
+     "p_over": 0.5731,
+     "flat_ms": 50.0,
+     "flat_ou": 49.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 5,
+     "home": "Copenhagen",
+     "away": "Lugano",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      1
+     ],
+     "iddaa": "Kopenhag – Lugano",
+     "odds": [
+      1.55,
+      3.54,
+      4.12
+     ],
+     "probs": [
+      0.5512,
+      0.2414,
+      0.2074
+     ],
+     "ou": [
+      1.53,
+      1.94
+     ],
+     "p_over": 0.5591,
+     "flat_ms": -100.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 5,
+     "home": "Getafe",
+     "away": "Inter Escaldes",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      4,
+      1
+     ],
+     "iddaa": "Getafe – Inter Club De Escaldes",
+     "odds": [
+      null,
+      7.84,
+      17.6
+     ],
+     "probs": [
+      0.8406,
+      0.1102,
+      0.0491
+     ],
+     "closed": 0,
+     "ou": [
+      1.36,
+      2.28
+     ],
+     "p_over": 0.6264,
+     "flat_ou": 36.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 5,
+     "home": "KuPS Kuopio",
+     "away": "CSKA Sofia",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      0,
+      1
+     ],
+     "iddaa": "Kuopion – CSKA Sofya",
+     "odds": [
+      4.51,
+      3.66,
+      1.48
+     ],
+     "probs": [
+      0.1894,
+      0.2334,
+      0.5772
+     ],
+     "ou": [
+      1.57,
+      1.87
+     ],
+     "p_over": 0.5436,
+     "flat_ms": 48.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 5,
+     "home": "L. Red Imps",
+     "away": "Midtjylland",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      0,
+      4
+     ],
+     "iddaa": "Lincoln Red – Midtjylland",
+     "odds": [
+      9.55,
+      5.95,
+      1.12
+     ],
+     "probs": [
+      0.0898,
+      0.1442,
+      0.766
+     ],
+     "ou": [
+      1.28,
+      2.6
+     ],
+     "p_over": 0.6701,
+     "flat_ms": 12.0,
+     "flat_ou": 28.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 5,
+     "home": "Brann",
+     "away": "Braga",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      0
+     ],
+     "iddaa": "Brann – Braga",
+     "odds": [
+      3.92,
+      3.75,
+      1.54
+     ],
+     "probs": [
+      0.2178,
+      0.2277,
+      0.5545
+     ],
+     "ou": [
+      1.36,
+      2.29
+     ],
+     "p_over": 0.6274,
+     "flat_ms": -100.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 5,
+     "home": "Trabzonspor",
+     "away": "Jablonec",
+     "tr": true,
+     "status": "FINISHED",
+     "score": [
+      2,
+      0
+     ],
+     "iddaa": "Trabzonspor – Jablonec",
+     "odds": [
+      1.29,
+      4.89,
+      6.52
+     ],
+     "probs": [
+      0.6842,
+      0.1805,
+      0.1354
+     ],
+     "ou": [
+      1.38,
+      2.44
+     ],
+     "p_over": 0.6387,
+     "flat_ms": 29.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 5,
+     "home": "Riga",
+     "away": "Atalanta",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      6
+     ],
+     "iddaa": "Riga FC – Atalanta",
+     "odds": [
+      5.61,
+      4.36,
+      1.31
+     ],
+     "probs": [
+      0.1522,
+      0.1959,
+      0.6519
+     ],
+     "ou": [
+      1.38,
+      2.24
+     ],
+     "p_over": 0.6188,
+     "flat_ms": 31.0,
+     "flat_ou": 38.0
+    },
+    {
+     "date": "2026-12-10",
+     "time": "20:45",
+     "md": 5,
+     "home": "Iberia Tbilisi",
+     "away": "Crvena Zvezda",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      0,
+      1
+     ],
+     "iddaa": "FC Iberia 1999 – Kızıl Yıldız",
+     "odds": [
+      7.08,
+      4.82,
+      1.21
+     ],
+     "probs": [
+      0.1202,
+      0.1765,
+      0.7033
+     ],
+     "ou": [
+      1.38,
+      2.24
+     ],
+     "p_over": 0.6188,
+     "flat_ms": 21.0,
+     "flat_ou": -100.0
     }
    ],
    "turkish": [
@@ -5791,7 +6025,11 @@
      "home": "Trabzonspor",
      "away": "Jablonec",
      "tr": true,
-     "status": "UPCOMING",
+     "status": "FINISHED",
+     "score": [
+      2,
+      0
+     ],
      "iddaa": "Trabzonspor – Jablonec",
      "odds": [
       1.29,
@@ -5807,7 +6045,9 @@
       1.38,
       2.44
      ],
-     "p_over": 0.6387
+     "p_over": 0.6387,
+     "flat_ms": 29.0,
+     "flat_ou": -100.0
     },
     {
      "date": "2026-12-17",
@@ -5820,8 +6060,8 @@
     }
    ],
    "flat": {
-    "n": 35,
-    "profit": -75.0
+    "n": 54,
+    "profit": -422.0
    },
    "unmatched": 0
   }
