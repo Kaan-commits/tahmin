@@ -3420,23 +3420,23 @@
    "p": 0.4035,
    "odds": 2.12,
    "written": "2026-12-09 05:10 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "0-1",
+   "hit": true,
+   "profit": 23.0,
    "basis": "harman",
    "cs": {
     "sel": "X2",
     "odds": 1.23,
     "p": 0.6935,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 23.0
    },
    "goal": {
     "selection": "Alt",
     "p": 0.5648,
     "odds": 1.51,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 51.0
    }
   },
   {
@@ -3470,23 +3470,23 @@
    "p": 0.4091,
    "odds": 2.09,
    "written": "2026-12-09 05:10 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "2-0",
+   "hit": false,
+   "profit": -100.0,
    "basis": "harman",
    "cs": {
     "sel": "X2",
     "odds": 1.22,
     "p": 0.6999,
-    "won": null,
-    "profit": null
+    "won": false,
+    "profit": -100.0
    },
    "goal": {
     "selection": "Alt",
     "p": 0.5478,
     "odds": 1.56,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 56.0
    }
   },
   {
@@ -3520,23 +3520,23 @@
    "p": 0.3571,
    "odds": 2.39,
    "written": "2026-12-09 05:10 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "3-0",
+   "hit": true,
+   "profit": 32.0,
    "basis": "harman",
    "cs": {
     "sel": "1X",
     "odds": 1.32,
     "p": 0.6444,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 32.0
    },
    "goal": {
     "selection": "Alt",
     "p": 0.5306,
     "odds": 1.61,
-    "won": null,
-    "profit": null
+    "won": false,
+    "profit": -100.0
    }
   },
   {
@@ -3570,16 +3570,16 @@
    "p": 0.5843,
    "odds": 1.46,
    "written": "2026-12-09 05:10 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "1-1",
+   "hit": false,
+   "profit": -100.0,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
     "p": 0.605,
     "odds": 1.41,
-    "won": null,
-    "profit": null
+    "won": false,
+    "profit": -100.0
    }
   }
  ],
@@ -3635,24 +3635,24 @@
    "ll_market": 1.0704
   },
   "ch": {
-   "matches": 18,
-   "n": 36,
-   "won": 19,
-   "staked": 3600.0,
-   "profit": -599.0,
-   "roi": -0.1664,
-   "ll_model": 1.2079,
-   "ll_market": 1.1778
+   "matches": 22,
+   "n": 44,
+   "won": 23,
+   "staked": 4400.0,
+   "profit": -837.0,
+   "roi": -0.1902,
+   "ll_model": 1.1845,
+   "ll_market": 1.1752
   },
   "total": {
-   "matches": 77,
-   "n": 154,
-   "won": 84,
-   "staked": 15400.0,
-   "profit": -3012.0,
-   "roi": -0.1956,
-   "ll_model": 1.0961,
-   "ll_market": 1.0773
+   "matches": 81,
+   "n": 162,
+   "won": 88,
+   "staked": 16200.0,
+   "profit": -3250.0,
+   "roi": -0.2006,
+   "ll_model": 1.0953,
+   "ll_market": 1.0816
   }
  },
  "kuponlar": [
@@ -7399,9 +7399,9 @@
    "odds": 8.05,
    "p": 0.0921,
    "ev": -0.258,
-   "status": "Bekliyor",
+   "status": "Kaybetti",
    "payout": 0.0,
-   "profit": 0.0,
+   "profit": -100.0,
    "legs": [
     {
      "comp": "Championship",
@@ -7425,7 +7425,11 @@
      "p": 0.3175,
      "p_model": 0.322,
      "p_market": 0.313,
-     "won": null
+     "won": false,
+     "score": [
+      0,
+      1
+     ]
     },
     {
      "comp": "Championship",
@@ -7449,7 +7453,11 @@
      "p": 0.2902,
      "p_model": 0.2895,
      "p_market": 0.2909,
-     "won": null
+     "won": false,
+     "score": [
+      2,
+      0
+     ]
     }
    ],
    "group": "ch"
@@ -7559,7 +7567,11 @@
      "p_model": null,
      "p_market": 0.4185,
      "p_src": "borsa",
-     "won": null
+     "won": false,
+     "score": [
+      2,
+      2
+     ]
     },
     {
      "comp": "Şampiyonlar Ligi",
@@ -7586,7 +7598,11 @@
      "p_model": null,
      "p_market": 0.4215,
      "p_src": "borsa",
-     "won": null
+     "won": true,
+     "score": [
+      4,
+      0
+     ]
     }
    ],
    "group": "karma"
@@ -7664,7 +7680,11 @@
      "p_model": null,
      "p_market": 0.3208,
      "p_src": "borsa",
-     "won": null
+     "won": true,
+     "score": [
+      2,
+      4
+     ]
     },
     {
      "comp": "Şampiyonlar Ligi",
@@ -7691,7 +7711,11 @@
      "p_model": null,
      "p_market": 0.4158,
      "p_src": "borsa",
-     "won": null
+     "won": false,
+     "score": [
+      2,
+      2
+     ]
     },
     {
      "comp": "Şampiyonlar Ligi",
@@ -7718,7 +7742,11 @@
      "p_model": null,
      "p_market": 0.4131,
      "p_src": "borsa",
-     "won": null
+     "won": true,
+     "score": [
+      4,
+      0
+     ]
     }
    ],
    "group": "karma"
