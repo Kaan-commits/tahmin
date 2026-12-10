@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 20:38 UTC",
+ "generated": "2026-12-10 21:37 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -2080,20 +2080,6 @@
     },
     {
      "rank": 2,
-     "name": "Bournemouth",
-     "country": "ENG",
-     "tr": false,
-     "played": 6,
-     "won": 5,
-     "drawn": 1,
-     "lost": 0,
-     "gf": 14,
-     "ga": 4,
-     "gd": 10,
-     "points": 16
-    },
-    {
-     "rank": 3,
      "name": "Leverkusen",
      "country": "GER",
      "tr": false,
@@ -2101,13 +2087,13 @@
      "won": 5,
      "drawn": 0,
      "lost": 1,
-     "gf": 11,
+     "gf": 12,
      "ga": 1,
-     "gd": 10,
+     "gd": 11,
      "points": 15
     },
     {
-     "rank": 4,
+     "rank": 3,
      "name": "Benfica",
      "country": "POR",
      "tr": false,
@@ -2115,8 +2101,22 @@
      "won": 5,
      "drawn": 0,
      "lost": 1,
-     "gf": 16,
-     "ga": 7,
+     "gf": 18,
+     "ga": 8,
+     "gd": 10,
+     "points": 15
+    },
+    {
+     "rank": 4,
+     "name": "Bournemouth",
+     "country": "ENG",
+     "tr": false,
+     "played": 6,
+     "won": 5,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 15,
+     "ga": 6,
      "gd": 9,
      "points": 15
     },
@@ -2127,12 +2127,12 @@
      "tr": false,
      "played": 6,
      "won": 4,
-     "drawn": 2,
-     "lost": 0,
+     "drawn": 1,
+     "lost": 1,
      "gf": 12,
-     "ga": 4,
-     "gd": 8,
-     "points": 14
+     "ga": 5,
+     "gd": 7,
+     "points": 13
     },
     {
      "rank": 6,
@@ -2150,20 +2150,6 @@
     },
     {
      "rank": 7,
-     "name": "Union SG",
-     "country": "BEL",
-     "tr": false,
-     "played": 6,
-     "won": 3,
-     "drawn": 3,
-     "lost": 0,
-     "gf": 13,
-     "ga": 5,
-     "gd": 8,
-     "points": 12
-    },
-    {
-     "rank": 8,
      "name": "AZ Alkmaar",
      "country": "NED",
      "tr": false,
@@ -2175,6 +2161,20 @@
      "ga": 6,
      "gd": 6,
      "points": 12
+    },
+    {
+     "rank": 8,
+     "name": "Union SG",
+     "country": "BEL",
+     "tr": false,
+     "played": 6,
+     "won": 3,
+     "drawn": 2,
+     "lost": 1,
+     "gf": 13,
+     "ga": 6,
+     "gd": 7,
+     "points": 11
     },
     {
      "rank": 9,
@@ -2192,6 +2192,20 @@
     },
     {
      "rank": 10,
+     "name": "Lyon",
+     "country": "FRA",
+     "tr": false,
+     "played": 6,
+     "won": 3,
+     "drawn": 2,
+     "lost": 1,
+     "gf": 8,
+     "ga": 8,
+     "gd": 0,
+     "points": 11
+    },
+    {
+     "rank": 11,
      "name": "Hoffenheim",
      "country": "GER",
      "tr": false,
@@ -2205,7 +2219,7 @@
      "points": 10
     },
     {
-     "rank": 11,
+     "rank": 12,
      "name": "Beşiktaş",
      "country": "TUR",
      "tr": true,
@@ -2214,12 +2228,26 @@
      "drawn": 1,
      "lost": 2,
      "gf": 13,
-     "ga": 10,
-     "gd": 3,
+     "ga": 11,
+     "gd": 2,
      "points": 10
     },
     {
-     "rank": 12,
+     "rank": 13,
+     "name": "Salzburg",
+     "country": "AUT",
+     "tr": false,
+     "played": 6,
+     "won": 3,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 6,
+     "ga": 8,
+     "gd": -2,
+     "points": 10
+    },
+    {
+     "rank": 14,
      "name": "Crystal Palace",
      "country": "ENG",
      "tr": false,
@@ -2233,7 +2261,21 @@
      "points": 9
     },
     {
-     "rank": 13,
+     "rank": 15,
+     "name": "Milan",
+     "country": "ITA",
+     "tr": false,
+     "played": 6,
+     "won": 3,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 11,
+     "ga": 9,
+     "gd": 2,
+     "points": 9
+    },
+    {
+     "rank": 16,
      "name": "Anderlecht",
      "country": "BEL",
      "tr": false,
@@ -2247,9 +2289,9 @@
      "points": 9
     },
     {
-     "rank": 14,
-     "name": "Milan",
-     "country": "ITA",
+     "rank": 17,
+     "name": "Viktoria Plzeň",
+     "country": "CZE",
      "tr": false,
      "played": 6,
      "won": 3,
@@ -2261,7 +2303,7 @@
      "points": 9
     },
     {
-     "rank": 15,
+     "rank": 18,
      "name": "Rennes",
      "country": "FRA",
      "tr": false,
@@ -2275,21 +2317,7 @@
      "points": 9
     },
     {
-     "rank": 16,
-     "name": "Lyon",
-     "country": "FRA",
-     "tr": false,
-     "played": 6,
-     "won": 2,
-     "drawn": 3,
-     "lost": 1,
-     "gf": 7,
-     "ga": 8,
-     "gd": -1,
-     "points": 9
-    },
-    {
-     "rank": 17,
+     "rank": 19,
      "name": "Celtic",
      "country": "SCO",
      "tr": false,
@@ -2303,37 +2331,9 @@
      "points": 9
     },
     {
-     "rank": 18,
-     "name": "Levski Sofia",
-     "country": "BUL",
-     "tr": false,
-     "played": 6,
-     "won": 2,
-     "drawn": 2,
-     "lost": 2,
-     "gf": 5,
-     "ga": 5,
-     "gd": 0,
-     "points": 8
-    },
-    {
-     "rank": 19,
+     "rank": 20,
      "name": "Sunderland",
      "country": "ENG",
-     "tr": false,
-     "played": 6,
-     "won": 2,
-     "drawn": 2,
-     "lost": 2,
-     "gf": 5,
-     "ga": 7,
-     "gd": -2,
-     "points": 8
-    },
-    {
-     "rank": 20,
-     "name": "Salzburg",
-     "country": "AUT",
      "tr": false,
      "played": 6,
      "won": 2,
@@ -2346,16 +2346,16 @@
     },
     {
      "rank": 21,
-     "name": "Viktoria Plzeň",
-     "country": "CZE",
+     "name": "Levski Sofia",
+     "country": "BUL",
      "tr": false,
      "played": 6,
      "won": 2,
      "drawn": 1,
      "lost": 3,
-     "gf": 8,
-     "ga": 8,
-     "gd": 0,
+     "gf": 6,
+     "ga": 7,
+     "gd": -1,
      "points": 7
     },
     {
@@ -2381,8 +2381,8 @@
      "won": 2,
      "drawn": 1,
      "lost": 3,
-     "gf": 8,
-     "ga": 11,
+     "gf": 10,
+     "ga": 13,
      "gd": -3,
      "points": 7
     },
@@ -2409,27 +2409,13 @@
      "won": 1,
      "drawn": 3,
      "lost": 2,
-     "gf": 10,
-     "ga": 6,
+     "gf": 12,
+     "ga": 8,
      "gd": 4,
      "points": 6
     },
     {
      "rank": 26,
-     "name": "OFI Crete",
-     "country": "GRE",
-     "tr": false,
-     "played": 6,
-     "won": 2,
-     "drawn": 0,
-     "lost": 4,
-     "gf": 6,
-     "ga": 10,
-     "gd": -4,
-     "points": 6
-    },
-    {
-     "rank": 27,
      "name": "Celje",
      "country": "SVN",
      "tr": false,
@@ -2443,7 +2429,7 @@
      "points": 6
     },
     {
-     "rank": 28,
+     "rank": 27,
      "name": "Omonia",
      "country": "CYP",
      "tr": false,
@@ -2457,21 +2443,21 @@
      "points": 6
     },
     {
-     "rank": 29,
-     "name": "Sparta Praha",
-     "country": "CZE",
+     "rank": 28,
+     "name": "OFI Crete",
+     "country": "GRE",
      "tr": false,
      "played": 6,
-     "won": 1,
-     "drawn": 2,
-     "lost": 3,
-     "gf": 8,
-     "ga": 10,
-     "gd": -2,
-     "points": 5
+     "won": 2,
+     "drawn": 0,
+     "lost": 4,
+     "gf": 7,
+     "ga": 12,
+     "gd": -5,
+     "points": 6
     },
     {
-     "rank": 30,
+     "rank": 29,
      "name": "Jagiellonia",
      "country": "POL",
      "tr": false,
@@ -2485,7 +2471,49 @@
      "points": 5
     },
     {
+     "rank": 30,
+     "name": "Lillestrøm",
+     "country": "NOR",
+     "tr": false,
+     "played": 6,
+     "won": 1,
+     "drawn": 2,
+     "lost": 3,
+     "gf": 5,
+     "ga": 12,
+     "gd": -7,
+     "points": 5
+    },
+    {
      "rank": 31,
+     "name": "Lech Poznań",
+     "country": "POL",
+     "tr": false,
+     "played": 6,
+     "won": 1,
+     "drawn": 2,
+     "lost": 3,
+     "gf": 6,
+     "ga": 15,
+     "gd": -9,
+     "points": 5
+    },
+    {
+     "rank": 32,
+     "name": "Sparta Praha",
+     "country": "CZE",
+     "tr": false,
+     "played": 6,
+     "won": 1,
+     "drawn": 1,
+     "lost": 4,
+     "gf": 8,
+     "ga": 11,
+     "gd": -3,
+     "points": 4
+    },
+    {
+     "rank": 33,
      "name": "Celta",
      "country": "ESP",
      "tr": false,
@@ -2499,7 +2527,7 @@
      "points": 4
     },
     {
-     "rank": 32,
+     "rank": 34,
      "name": "Sturm Graz",
      "country": "AUT",
      "tr": false,
@@ -2511,34 +2539,6 @@
      "ga": 10,
      "gd": -6,
      "points": 4
-    },
-    {
-     "rank": 33,
-     "name": "Lillestrøm",
-     "country": "NOR",
-     "tr": false,
-     "played": 6,
-     "won": 0,
-     "drawn": 3,
-     "lost": 3,
-     "gf": 3,
-     "ga": 11,
-     "gd": -8,
-     "points": 3
-    },
-    {
-     "rank": 34,
-     "name": "Lech Poznań",
-     "country": "POL",
-     "tr": false,
-     "played": 6,
-     "won": 0,
-     "drawn": 3,
-     "lost": 3,
-     "gf": 5,
-     "ga": 15,
-     "gd": -10,
-     "points": 3
     },
     {
      "rank": 35,
@@ -4060,37 +4060,37 @@
    "table": [
     {
      "rank": 1,
-     "name": "Brighton",
-     "country": "ENG",
+     "name": "Monaco",
+     "country": "FRA",
      "tr": false,
      "played": 5,
      "won": 4,
      "drawn": 1,
      "lost": 0,
-     "gf": 10,
-     "ga": 0,
-     "gd": 10,
+     "gf": 12,
+     "ga": 5,
+     "gd": 7,
      "points": 13
     },
     {
      "rank": 2,
-     "name": "Trabzonspor",
-     "country": "TUR",
-     "tr": true,
+     "name": "Sint-Truidense",
+     "country": "BEL",
+     "tr": false,
      "played": 5,
      "won": 4,
-     "drawn": 0,
-     "lost": 1,
-     "gf": 10,
-     "ga": 4,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 7,
+     "ga": 1,
      "gd": 6,
-     "points": 12
+     "points": 13
     },
     {
      "rank": 3,
-     "name": "Monaco",
-     "country": "FRA",
-     "tr": false,
+     "name": "Trabzonspor",
+     "country": "TUR",
+     "tr": true,
      "played": 5,
      "won": 4,
      "drawn": 0,
@@ -4116,34 +4116,20 @@
     },
     {
      "rank": 5,
-     "name": "Sint-Truidense",
-     "country": "BEL",
+     "name": "Brighton",
+     "country": "ENG",
      "tr": false,
      "played": 5,
      "won": 3,
      "drawn": 2,
      "lost": 0,
-     "gf": 6,
-     "ga": 1,
-     "gd": 5,
+     "gf": 11,
+     "ga": 2,
+     "gd": 9,
      "points": 11
     },
     {
      "rank": 6,
-     "name": "Ajax",
-     "country": "NED",
-     "tr": false,
-     "played": 5,
-     "won": 3,
-     "drawn": 1,
-     "lost": 1,
-     "gf": 13,
-     "ga": 3,
-     "gd": 10,
-     "points": 10
-    },
-    {
-     "rank": 7,
      "name": "Atalanta",
      "country": "ITA",
      "tr": false,
@@ -4157,7 +4143,7 @@
      "points": 10
     },
     {
-     "rank": 8,
+     "rank": 7,
      "name": "Lugano",
      "country": "SUI",
      "tr": false,
@@ -4171,21 +4157,7 @@
      "points": 10
     },
     {
-     "rank": 9,
-     "name": "Twente",
-     "country": "NED",
-     "tr": false,
-     "played": 5,
-     "won": 3,
-     "drawn": 1,
-     "lost": 1,
-     "gf": 9,
-     "ga": 4,
-     "gd": 5,
-     "points": 10
-    },
-    {
-     "rank": 10,
+     "rank": 8,
      "name": "Univ. Craiova",
      "country": "ROU",
      "tr": false,
@@ -4199,7 +4171,7 @@
      "points": 10
     },
     {
-     "rank": 11,
+     "rank": 9,
      "name": "Brann",
      "country": "NOR",
      "tr": false,
@@ -4213,7 +4185,21 @@
      "points": 10
     },
     {
-     "rank": 12,
+     "rank": 10,
+     "name": "Ajax",
+     "country": "NED",
+     "tr": false,
+     "played": 5,
+     "won": 3,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 13,
+     "ga": 4,
+     "gd": 9,
+     "points": 9
+    },
+    {
+     "rank": 11,
      "name": "Panathinaikos",
      "country": "GRE",
      "tr": false,
@@ -4227,7 +4213,49 @@
      "points": 9
     },
     {
+     "rank": 12,
+     "name": "Twente",
+     "country": "NED",
+     "tr": false,
+     "played": 5,
+     "won": 3,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 9,
+     "ga": 5,
+     "gd": 4,
+     "points": 9
+    },
+    {
      "rank": 13,
+     "name": "Nordsjælland",
+     "country": "DEN",
+     "tr": false,
+     "played": 5,
+     "won": 2,
+     "drawn": 2,
+     "lost": 1,
+     "gf": 10,
+     "ga": 7,
+     "gd": 3,
+     "points": 8
+    },
+    {
+     "rank": 14,
+     "name": "Aarhus",
+     "country": "DEN",
+     "tr": false,
+     "played": 5,
+     "won": 2,
+     "drawn": 2,
+     "lost": 1,
+     "gf": 6,
+     "ga": 3,
+     "gd": 3,
+     "points": 8
+    },
+    {
+     "rank": 15,
      "name": "Copenhagen",
      "country": "DEN",
      "tr": false,
@@ -4241,7 +4269,7 @@
      "points": 8
     },
     {
-     "rank": 14,
+     "rank": 16,
      "name": "Crvena Zvezda",
      "country": "SRB",
      "tr": false,
@@ -4255,23 +4283,23 @@
      "points": 8
     },
     {
-     "rank": 15,
-     "name": "Nordsjælland",
-     "country": "DEN",
+     "rank": 17,
+     "name": "Egnatia",
+     "country": "ALB",
      "tr": false,
      "played": 5,
      "won": 2,
      "drawn": 2,
      "lost": 1,
-     "gf": 7,
-     "ga": 7,
+     "gf": 6,
+     "ga": 6,
      "gd": 0,
      "points": 8
     },
     {
-     "rank": 16,
-     "name": "Egnatia",
-     "country": "ALB",
+     "rank": 18,
+     "name": "Gent",
+     "country": "BEL",
      "tr": false,
      "played": 5,
      "won": 2,
@@ -4283,7 +4311,7 @@
      "points": 8
     },
     {
-     "rank": 17,
+     "rank": 19,
      "name": "Braga",
      "country": "POR",
      "tr": false,
@@ -4297,7 +4325,7 @@
      "points": 7
     },
     {
-     "rank": 18,
+     "rank": 20,
      "name": "Mjällby",
      "country": "SWE",
      "tr": false,
@@ -4311,7 +4339,7 @@
      "points": 7
     },
     {
-     "rank": 19,
+     "rank": 21,
      "name": "Midtjylland",
      "country": "DEN",
      "tr": false,
@@ -4325,34 +4353,6 @@
      "points": 7
     },
     {
-     "rank": 20,
-     "name": "Aarhus",
-     "country": "DEN",
-     "tr": false,
-     "played": 5,
-     "won": 1,
-     "drawn": 3,
-     "lost": 1,
-     "gf": 5,
-     "ga": 3,
-     "gd": 2,
-     "points": 6
-    },
-    {
-     "rank": 21,
-     "name": "Gent",
-     "country": "BEL",
-     "tr": false,
-     "played": 5,
-     "won": 1,
-     "drawn": 3,
-     "lost": 1,
-     "gf": 4,
-     "ga": 5,
-     "gd": -1,
-     "points": 6
-    },
-    {
      "rank": 22,
      "name": "Hajduk Split",
      "country": "CRO",
@@ -4362,8 +4362,8 @@
      "drawn": 0,
      "lost": 3,
      "gf": 3,
-     "ga": 5,
-     "gd": -2,
+     "ga": 8,
+     "gd": -5,
      "points": 6
     },
     {
@@ -4452,20 +4452,6 @@
     },
     {
      "rank": 29,
-     "name": "Thun",
-     "country": "SUI",
-     "tr": false,
-     "played": 5,
-     "won": 1,
-     "drawn": 1,
-     "lost": 3,
-     "gf": 5,
-     "ga": 9,
-     "gd": -4,
-     "points": 4
-    },
-    {
-     "rank": 30,
      "name": "Pafos",
      "country": "CYP",
      "tr": false,
@@ -4477,6 +4463,20 @@
      "ga": 9,
      "gd": -5,
      "points": 4
+    },
+    {
+     "rank": 30,
+     "name": "Thun",
+     "country": "SUI",
+     "tr": false,
+     "played": 5,
+     "won": 1,
+     "drawn": 0,
+     "lost": 4,
+     "gf": 5,
+     "ga": 10,
+     "gd": -5,
+     "points": 3
     },
     {
      "rank": 31,
@@ -4529,8 +4529,8 @@
      "won": 1,
      "drawn": 0,
      "lost": 4,
-     "gf": 3,
-     "ga": 12,
+     "gf": 4,
+     "ga": 13,
      "gd": -9,
      "points": 3
     },
