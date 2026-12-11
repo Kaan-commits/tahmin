@@ -1,38 +1,38 @@
 {
- "generated": "2026-12-11 05:13 UTC",
+ "generated": "2026-12-11 20:38 UTC",
  "clv": {
   "all": {
-   "n": 164,
-   "clv": 0.0116,
-   "beat": 0.537,
-   "worse": 0.311
+   "n": 171,
+   "clv": 0.0124,
+   "beat": 0.538,
+   "worse": 0.304
   },
   "pools": {
    "Türkiye": {
-    "n": 56,
-    "clv": 0.0102,
-    "beat": 0.482,
-    "worse": 0.339
+    "n": 58,
+    "clv": 0.0098,
+    "beat": 0.466,
+    "worse": 0.328
    },
    "Avrupa ligleri": {
-    "n": 108,
-    "clv": 0.0124,
-    "beat": 0.565,
-    "worse": 0.296
+    "n": 113,
+    "clv": 0.0138,
+    "beat": 0.575,
+    "worse": 0.292
    }
   },
   "plans": {
    "ihtimal": {
-    "n": 59,
-    "clv": 0.0121,
-    "beat": 0.492,
-    "worse": 0.322
+    "n": 62,
+    "clv": 0.0116,
+    "beat": 0.484,
+    "worse": 0.323
    },
    "kazanc": {
-    "n": 52,
-    "clv": 0.0162,
-    "beat": 0.615,
-    "worse": 0.192
+    "n": 55,
+    "clv": 0.0188,
+    "beat": 0.618,
+    "worse": 0.182
    },
    "surpriz": {
     "n": 28,
@@ -41,36 +41,36 @@
     "worse": 0.571
    },
    "cilgin": {
-    "n": 25,
-    "clv": 0.0272,
-    "beat": 0.64,
-    "worse": 0.24
+    "n": 26,
+    "clv": 0.0269,
+    "beat": 0.654,
+    "worse": 0.231
    }
   },
   "markets": {
    "Maç sonucu": {
-    "n": 64,
-    "clv": 0.0161,
-    "beat": 0.625,
-    "worse": 0.344
+    "n": 66,
+    "clv": 0.0166,
+    "beat": 0.636,
+    "worse": 0.333
    },
    "Alt/Üst": {
-    "n": 42,
-    "clv": 0.0138,
-    "beat": 0.5,
-    "worse": 0.286
+    "n": 45,
+    "clv": 0.0167,
+    "beat": 0.511,
+    "worse": 0.267
    },
    "Çifte şans": {
-    "n": 29,
-    "clv": 0.0094,
-    "beat": 0.414,
-    "worse": 0.31
+    "n": 30,
+    "clv": 0.0091,
+    "beat": 0.4,
+    "worse": 0.3
    },
    "Karşılıklı gol": {
-    "n": 18,
-    "clv": 0.0139,
-    "beat": 0.556,
-    "worse": 0.167
+    "n": 19,
+    "clv": 0.0122,
+    "beat": 0.526,
+    "worse": 0.211
    },
    "Alt/Üst 2,5 ve karşılıklı gol": {
     "n": 5,
@@ -109,9 +109,9 @@
   },
   "pending": 0,
   "kontrol": {
-   "n": 98,
+   "n": 104,
    "deger": 2,
-   "best_ev": -0.1158,
+   "best_ev": -0.1142,
    "max_ev": 0.062
   },
   "by": {
