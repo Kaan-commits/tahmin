@@ -999,17 +999,17 @@
    "away": "Amedspor",
    "label": "Corum – Amedspor",
    "pick": "2",
-   "p": 0.3668,
+   "p": 0.3663,
    "odds": 2.34,
-   "ev": -0.1417,
+   "ev": -0.1429,
    "best": {
     "market": "2,5 Alt/Üst",
     "selection": "Alt",
     "odds": 1.81,
-    "ev": -0.1363
+    "ev": -0.1386
    },
    "bets": [],
-   "over25": 0.5228,
+   "over25": 0.5241,
    "goal_opinions": [],
    "result": null,
    "hit": null,
@@ -1017,7 +1017,7 @@
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.62,
-    "p": 0.5228,
+    "p": 0.5241,
     "profit": null
    }
   },
@@ -1029,17 +1029,17 @@
    "away": "Kasimpasa",
    "label": "Erzurumspor – Kasimpasa",
    "pick": "1",
-   "p": 0.3848,
+   "p": 0.3846,
    "odds": 2.24,
-   "ev": -0.138,
+   "ev": -0.1385,
    "best": {
     "market": "2,5 Alt/Üst",
     "selection": "Alt",
-    "odds": 1.58,
-    "ev": -0.1203
+    "odds": 1.59,
+    "ev": -0.1245
    },
    "bets": [],
-   "over25": 0.4432,
+   "over25": 0.4494,
    "goal_opinions": [],
    "result": null,
    "hit": null,
@@ -1052,8 +1052,8 @@
    "flat_ms": null,
    "flat_goal": {
     "selection": "Alt",
-    "odds": 1.58,
-    "p": 0.5568,
+    "odds": 1.59,
+    "p": 0.5506,
     "profit": null
    }
   },
@@ -1072,24 +1072,24 @@
     "market": "MS",
     "selection": "X",
     "odds": 3.07,
-    "ev": -0.1189
+    "ev": -0.1183
    },
    "bets": [],
-   "over25": 0.5076,
+   "over25": 0.5073,
    "goal_opinions": [],
    "result": null,
    "hit": null,
    "cs": {
     "sel": "1X",
     "odds": 1.26,
-    "p": 0.6815,
+    "p": 0.6817,
     "won": null
    },
    "flat_ms": null,
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.67,
-    "p": 0.5076,
+    "p": 0.5073,
     "profit": null
    }
   },
@@ -1101,29 +1101,29 @@
    "away": "Galatasaray",
    "label": "Eyupspor – Galatasaray",
    "pick": "2",
-   "p": 0.779,
+   "p": 0.7823,
    "odds": null,
    "ev": null,
    "best": null,
    "bets": [],
-   "over25": 0.7075,
+   "over25": 0.697,
    "goal_opinions": [
     {
      "key": "o25",
      "market": "2,5",
      "side": "Üst",
-     "p": 0.6748,
+     "p": 0.6857,
      "base": 0.5355,
-     "gap": 0.1393,
+     "gap": 0.1502,
      "hit": null
     },
     {
      "key": "o15",
      "market": "1,5",
      "side": "Üst",
-     "p": 0.8616,
+     "p": 0.8678,
      "base": 0.7718,
-     "gap": 0.0898,
+     "gap": 0.096,
      "hit": null
     }
    ],
@@ -1138,17 +1138,17 @@
    "away": "Genclerbirligi",
    "label": "Kocaelispor – Genclerbirligi",
    "pick": "1",
-   "p": 0.5471,
+   "p": 0.547,
    "odds": 1.6,
-   "ev": -0.1246,
+   "ev": -0.1248,
    "best": {
     "market": "MS",
     "selection": "1",
     "odds": 1.6,
-    "ev": -0.1246
+    "ev": -0.1248
    },
    "bets": [],
-   "over25": 0.4804,
+   "over25": 0.481,
    "goal_opinions": [],
    "result": null,
    "hit": null,
@@ -1156,7 +1156,7 @@
    "flat_goal": {
     "selection": "Alt",
     "odds": 1.67,
-    "p": 0.5196,
+    "p": 0.519,
     "profit": null
    }
   },
@@ -1168,17 +1168,17 @@
    "away": "Buyuksehyr",
    "label": "Rizespor – Buyuksehyr",
    "pick": "1",
-   "p": 0.4367,
+   "p": 0.4366,
    "odds": 1.99,
-   "ev": -0.131,
+   "ev": -0.1312,
    "best": {
     "market": "2,5 Alt/Üst",
     "selection": "Üst",
     "odds": 1.32,
-    "ev": -0.1291
+    "ev": -0.1292
    },
    "bets": [],
-   "over25": 0.6598,
+   "over25": 0.6597,
    "goal_opinions": [],
    "result": null,
    "hit": null,
@@ -1186,7 +1186,7 @@
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.32,
-    "p": 0.6598,
+    "p": 0.6597,
     "profit": null
    }
   },
@@ -1205,10 +1205,10 @@
     "market": "2,5 Alt/Üst",
     "selection": "Alt",
     "odds": 1.71,
-    "ev": -0.1264
+    "ev": -0.1279
    },
    "bets": [],
-   "over25": 0.4891,
+   "over25": 0.49,
    "goal_opinions": [],
    "result": null,
    "hit": null,
@@ -1216,7 +1216,7 @@
    "flat_goal": {
     "selection": "Alt",
     "odds": 1.71,
-    "p": 0.5109,
+    "p": 0.51,
     "profit": null
    }
   },
@@ -1238,7 +1238,7 @@
     "ev": -0.1119
    },
    "bets": [],
-   "over25": 0.6727,
+   "over25": 0.6723,
    "goal_opinions": [],
    "result": null,
    "hit": null,
@@ -1246,7 +1246,7 @@
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.29,
-    "p": 0.6727,
+    "p": 0.6723,
     "profit": null
    }
   },
@@ -1258,25 +1258,25 @@
    "away": "Besiktas",
    "label": "Gaziantep – Besiktas",
    "pick": "2",
-   "p": 0.6687,
+   "p": 0.6684,
    "odds": 1.34,
-   "ev": -0.1039,
+   "ev": -0.1043,
    "best": {
     "market": "MS",
     "selection": "2",
     "odds": 1.34,
-    "ev": -0.1039
+    "ev": -0.1043
    },
    "bets": [],
-   "over25": 0.6351,
+   "over25": 0.6362,
    "goal_opinions": [
     {
      "key": "o25",
      "market": "2,5",
      "side": "Üst",
-     "p": 0.6297,
+     "p": 0.6332,
      "base": 0.5355,
-     "gap": 0.0942,
+     "gap": 0.0977,
      "hit": null
     }
    ],
@@ -1286,7 +1286,7 @@
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.35,
-    "p": 0.6351,
+    "p": 0.6362,
     "profit": null
    }
   }
@@ -3319,7 +3319,11 @@
      "p_model": null,
      "p_market": 0.6366,
      "p_src": "borsa",
-     "won": null
+     "won": true,
+     "score": [
+      4,
+      0
+     ]
     },
     {
      "comp": "Avrupa Ligi",
@@ -3346,7 +3350,11 @@
      "p_model": null,
      "p_market": 0.3116,
      "p_src": "borsa",
-     "won": null
+     "won": false,
+     "score": [
+      2,
+      2
+     ]
     }
    ]
   },
@@ -3444,9 +3452,9 @@
    "odds": 2.03,
    "p": 0.3469,
    "ev": -0.2941,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
+   "status": "Kazandı",
+   "payout": 203.0,
+   "profit": 103.0,
    "legs": [
     {
      "comp": "Avrupa Ligi",
@@ -3535,7 +3543,11 @@
      "p_model": null,
      "p_market": 0.6413,
      "p_src": "borsa",
-     "won": null
+     "won": true,
+     "score": [
+      1,
+      0
+     ]
     }
    ]
   },
@@ -3612,7 +3624,11 @@
      "p_model": null,
      "p_market": 0.2501,
      "p_src": "borsa",
-     "won": null
+     "won": false,
+     "score": [
+      2,
+      0
+     ]
     }
    ]
   },
@@ -3779,6 +3795,101 @@
      "p": 0.271,
      "p_model": 0.2651,
      "p_market": 0.271,
+     "p_src": "iddaa",
+     "won": null
+    }
+   ]
+  },
+  {
+   "id": "ihtimal-202612110512",
+   "plan": "ihtimal",
+   "name": "En yüksek ihtimal",
+   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-11 05:12 UTC",
+   "days": [
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "stake": 100.0,
+   "odds": 2.02,
+   "p": 0.2747,
+   "ev": -0.4438,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "1. Lig",
+     "home": "Antalyaspor",
+     "away": "Manisa FK",
+     "names": "düz",
+     "lk": "Antalyaspor|Manisa FK",
+     "settle": {
+      "kind": "T2",
+      "mac_id": 318262
+     },
+     "ko": "2026-12-11T17:00Z",
+     "date": "2026-12-11",
+     "time": "20:00",
+     "code": "2_101",
+     "line": "3.5",
+     "outcome": "Alt",
+     "market": "Alt/Üst",
+     "tpl": "3,5 Alt",
+     "odds": 1.2,
+     "p": 0.6859,
+     "p_model": 0.7391,
+     "p_market": 0.6859,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "1. Lig",
+     "home": "Sivasspor",
+     "away": "Fatih Karagümrük",
+     "names": "düz",
+     "lk": "Sivasspor|Fatih Karagümrük",
+     "settle": {
+      "kind": "T2",
+      "mac_id": 318268
+     },
+     "ko": "2026-12-12T10:30Z",
+     "date": "2026-12-12",
+     "time": "13:30",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 2",
+     "market": "Çifte şans",
+     "tpl": "Beraberlik olmaz",
+     "odds": 1.14,
+     "p": 0.7202,
+     "p_model": 0.7387,
+     "p_market": 0.7202,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "1. Lig",
+     "home": "Ankara Keçiörengücü",
+     "away": "Mardin 1969 Spor",
+     "names": "düz",
+     "lk": "Ankara Keçiörengücü|Mardin 1969 Spor",
+     "settle": {
+      "kind": "T2",
+      "mac_id": 318260
+     },
+     "ko": "2026-12-12T10:30Z",
+     "date": "2026-12-12",
+     "time": "13:30",
+     "code": "2_92",
+     "line": "",
+     "outcome": "0 ve 2",
+     "market": "Çifte şans",
+     "tpl": "§2 kaybetmez",
+     "odds": 1.48,
+     "p": 0.5561,
+     "p_model": 0.5342,
+     "p_market": 0.5561,
      "p_src": "iddaa",
      "won": null
     }
@@ -4057,7 +4168,7 @@
   "backtest": {
    "matches": 2158,
    "margin_ms": 0.1637,
-   "margin_ou": 0.1639,
+   "margin_ou": 0.1641,
    "margin_n": 36,
    "markets": {
     "Maç sonucu": [
@@ -4089,7 +4200,7 @@
       "n": 2158,
       "hit": 0.5278,
       "roi_bet365": -0.0812,
-      "roi_iddaa": -0.165
+      "roi_iddaa": -0.1651
      },
      {
       "name": "Model %60 ve üstü dediğinde",
@@ -5953,37 +6064,37 @@
      "home": "Corum",
      "away": "Amedspor",
      "model": {
-      "home": 0.3614,
-      "draw": 0.2718,
-      "away": 0.3668,
-      "over25": 0.5228,
-      "xg_home": 1.28,
-      "xg_away": 1.57,
+      "home": 0.3617,
+      "draw": 0.2719,
+      "away": 0.3663,
+      "over25": 0.5241,
+      "xg_home": 1.29,
+      "xg_away": 1.59,
       "top_scores": [
        [
         "1-1",
-        0.1161
+        0.1152
        ],
        [
         "1-2",
-        0.0914
+        0.0915
        ],
        [
         "0-1",
-        0.0907
+        0.0893
        ]
       ],
       "goals": {
-       "o15": 0.7779,
-       "o25": 0.5433,
-       "o35": 0.3201,
-       "btts": 0.5723
+       "o15": 0.782,
+       "o25": 0.5491,
+       "o35": 0.3256,
+       "btts": 0.5767
       },
       "raw": {
-       "home": 0.2958,
-       "draw": 0.25,
-       "away": 0.4541,
-       "over25": 0.5865
+       "home": 0.2852,
+       "draw": 0.263,
+       "away": 0.4518,
+       "over25": 0.5765
       },
       "blended": true
      },
@@ -6023,10 +6134,10 @@
      "home": "Erzurumspor",
      "away": "Kasimpasa",
      "model": {
-      "home": 0.3848,
-      "draw": 0.2839,
+      "home": 0.3846,
+      "draw": 0.2841,
       "away": 0.3313,
-      "over25": 0.4432,
+      "over25": 0.4494,
       "xg_home": 1.02,
       "xg_away": 2.06,
       "top_scores": [
@@ -6036,24 +6147,24 @@
        ],
        [
         "0-2",
-        0.0975
+        0.0978
        ],
        [
         "1-1",
-        0.0966
+        0.0967
        ]
       ],
       "goals": {
-       "o15": 0.8123,
-       "o25": 0.5942,
-       "o35": 0.3704,
-       "btts": 0.5579
+       "o15": 0.8118,
+       "o25": 0.5934,
+       "o35": 0.3696,
+       "btts": 0.5569
       },
       "raw": {
-       "home": 0.182,
-       "draw": 0.204,
-       "away": 0.614,
-       "over25": 0.5569
+       "home": 0.1862,
+       "draw": 0.205,
+       "away": 0.6088,
+       "over25": 0.5606
       },
       "blended": true
      },
@@ -6066,9 +6177,9 @@
        0.288,
        0.3302
       ],
-      "over25": 1.87,
-      "under25": 1.58,
-      "implied_over25": 0.458
+      "over25": 1.84,
+      "under25": 1.59,
+      "implied_over25": 0.4636
      },
      "goal_opinions": [],
      "cards": {
@@ -6094,19 +6205,19 @@
      "away": "Samsunspor",
      "model": {
       "home": 0.3945,
-      "draw": 0.287,
-      "away": 0.3184,
-      "over25": 0.5076,
+      "draw": 0.2872,
+      "away": 0.3183,
+      "over25": 0.5073,
       "xg_home": 1.64,
       "xg_away": 1.18,
       "top_scores": [
        [
         "1-1",
-        0.1153
+        0.1155
        ],
        [
         "1-0",
-        0.0973
+        0.0978
        ],
        [
         "2-1",
@@ -6114,16 +6225,16 @@
        ]
       ],
       "goals": {
-       "o15": 0.7731,
-       "o25": 0.5364,
-       "o35": 0.3135,
-       "btts": 0.5594
+       "o15": 0.7718,
+       "o25": 0.5346,
+       "o35": 0.3119,
+       "btts": 0.5581
       },
       "raw": {
-       "home": 0.5147,
-       "draw": 0.247,
-       "away": 0.2382,
-       "over25": 0.5562
+       "home": 0.5161,
+       "draw": 0.2485,
+       "away": 0.2354,
+       "over25": 0.5588
       },
       "blended": true
      },
@@ -6166,37 +6277,37 @@
      "home": "Eyupspor",
      "away": "Galatasaray",
      "model": {
-      "home": 0.1022,
-      "draw": 0.1187,
-      "away": 0.779,
-      "over25": 0.7075,
+      "home": 0.0992,
+      "draw": 0.1186,
+      "away": 0.7823,
+      "over25": 0.697,
       "xg_home": 0.92,
-      "xg_away": 2.55,
+      "xg_away": 2.61,
       "top_scores": [
        [
         "0-2",
-        0.1007
+        0.0995
        ],
        [
         "1-2",
-        0.0931
+        0.0918
        ],
        [
         "0-3",
-        0.0856
+        0.0867
        ]
       ],
       "goals": {
-       "o15": 0.8616,
-       "o25": 0.6748,
-       "o35": 0.4583,
-       "btts": 0.5562
+       "o15": 0.8678,
+       "o25": 0.6857,
+       "o35": 0.4711,
+       "btts": 0.5581
       },
       "raw": {
-       "home": 0.1022,
-       "draw": 0.1187,
-       "away": 0.779,
-       "over25": 0.7075
+       "home": 0.0992,
+       "draw": 0.1186,
+       "away": 0.7823,
+       "over25": 0.697
       },
       "blended": false
      },
@@ -6206,17 +6317,17 @@
        "key": "o25",
        "market": "2,5",
        "side": "Üst",
-       "p": 0.6748,
+       "p": 0.6857,
        "base": 0.5355,
-       "gap": 0.1393
+       "gap": 0.1502
       },
       {
        "key": "o15",
        "market": "1,5",
        "side": "Üst",
-       "p": 0.8616,
+       "p": 0.8678,
        "base": 0.7718,
-       "gap": 0.0898
+       "gap": 0.096
       }
      ],
      "cards": {
@@ -6241,20 +6352,20 @@
      "home": "Kocaelispor",
      "away": "Genclerbirligi",
      "model": {
-      "home": 0.5471,
-      "draw": 0.2575,
+      "home": 0.547,
+      "draw": 0.2576,
       "away": 0.1954,
-      "over25": 0.4804,
-      "xg_home": 1.86,
+      "over25": 0.481,
+      "xg_home": 1.87,
       "xg_away": 0.97,
       "top_scores": [
        [
         "1-0",
-        0.1095
+        0.1092
        ],
        [
         "1-1",
-        0.1063
+        0.106
        ],
        [
         "2-0",
@@ -6262,16 +6373,16 @@
        ]
       ],
       "goals": {
-       "o15": 0.7747,
-       "o25": 0.5387,
-       "o35": 0.3157,
-       "btts": 0.5248
+       "o15": 0.7756,
+       "o25": 0.54,
+       "o35": 0.3169,
+       "btts": 0.5255
       },
       "raw": {
-       "home": 0.5876,
-       "draw": 0.2503,
-       "away": 0.1622,
-       "over25": 0.5498
+       "home": 0.5918,
+       "draw": 0.2487,
+       "away": 0.1595,
+       "over25": 0.5451
       },
       "blended": true
      },
@@ -6311,37 +6422,37 @@
      "home": "Rizespor",
      "away": "Buyuksehyr",
      "model": {
-      "home": 0.4367,
-      "draw": 0.2463,
-      "away": 0.317,
-      "over25": 0.6598,
+      "home": 0.4366,
+      "draw": 0.2465,
+      "away": 0.3169,
+      "over25": 0.6597,
       "xg_home": 1.49,
       "xg_away": 1.59,
       "top_scores": [
        [
         "1-1",
-        0.1089
+        0.1088
        ],
        [
         "1-2",
-        0.0864
+        0.0866
        ],
        [
         "2-1",
-        0.0814
+        0.081
        ]
       ],
       "goals": {
-       "o15": 0.8126,
-       "o25": 0.5947,
-       "o35": 0.3709,
-       "btts": 0.6169
+       "o15": 0.8129,
+       "o25": 0.5951,
+       "o35": 0.3714,
+       "btts": 0.6171
       },
       "raw": {
-       "home": 0.3273,
-       "draw": 0.2755,
-       "away": 0.3972,
-       "over25": 0.6286
+       "home": 0.3306,
+       "draw": 0.278,
+       "away": 0.3914,
+       "over25": 0.6297
       },
       "blended": true
      },
@@ -6383,35 +6494,35 @@
      "model": {
       "home": 0.496,
       "draw": 0.2697,
-      "away": 0.2343,
-      "over25": 0.4891,
-      "xg_home": 1.8,
+      "away": 0.2342,
+      "over25": 0.49,
+      "xg_home": 1.81,
       "xg_away": 1.05,
       "top_scores": [
        [
         "1-1",
-        0.1094
+        0.109
        ],
        [
         "1-0",
-        0.1047
+        0.1039
        ],
        [
         "2-1",
-        0.0984
+        0.0985
        ]
       ],
       "goals": {
-       "o15": 0.7763,
-       "o25": 0.541,
-       "o35": 0.3179,
-       "btts": 0.5411
+       "o15": 0.7781,
+       "o25": 0.5436,
+       "o35": 0.3204,
+       "btts": 0.543
       },
       "raw": {
-       "home": 0.5407,
-       "draw": 0.2539,
-       "away": 0.2054,
-       "over25": 0.5903
+       "home": 0.5396,
+       "draw": 0.2566,
+       "away": 0.2038,
+       "over25": 0.5832
       },
       "blended": true
      },
@@ -6452,36 +6563,36 @@
      "away": "Trabzonspor",
      "model": {
       "home": 0.5621,
-      "draw": 0.2209,
-      "away": 0.2169,
-      "over25": 0.6727,
-      "xg_home": 1.74,
-      "xg_away": 1.36,
+      "draw": 0.221,
+      "away": 0.217,
+      "over25": 0.6723,
+      "xg_home": 1.73,
+      "xg_away": 1.37,
       "top_scores": [
        [
         "1-1",
-        0.1066
+        0.1069
        ],
        [
         "2-1",
-        0.0926
+        0.0923
        ],
        [
         "1-0",
-        0.0782
+        0.078
        ]
       ],
       "goals": {
-       "o15": 0.8155,
-       "o25": 0.5991,
-       "o35": 0.3754,
-       "btts": 0.6133
+       "o15": 0.8149,
+       "o25": 0.5983,
+       "o35": 0.3746,
+       "btts": 0.6134
       },
       "raw": {
-       "home": 0.4648,
-       "draw": 0.2865,
-       "away": 0.2487,
-       "over25": 0.6604
+       "home": 0.4671,
+       "draw": 0.2845,
+       "away": 0.2484,
+       "over25": 0.6639
       },
       "blended": true
      },
@@ -6524,37 +6635,37 @@
      "home": "Gaziantep",
      "away": "Besiktas",
      "model": {
-      "home": 0.1426,
-      "draw": 0.1886,
-      "away": 0.6687,
-      "over25": 0.6351,
-      "xg_home": 1.05,
-      "xg_away": 2.2,
+      "home": 0.1428,
+      "draw": 0.1888,
+      "away": 0.6684,
+      "over25": 0.6362,
+      "xg_home": 1.06,
+      "xg_away": 2.21,
       "top_scores": [
        [
         "1-2",
-        0.0986
+        0.0984
        ],
        [
         "0-2",
-        0.0939
+        0.0933
        ],
        [
         "1-1",
-        0.0897
+        0.0891
        ]
       ],
       "goals": {
-       "o15": 0.8348,
-       "o25": 0.6297,
-       "o35": 0.4078,
-       "btts": 0.5777
+       "o15": 0.8369,
+       "o25": 0.6332,
+       "o35": 0.4116,
+       "btts": 0.5803
       },
       "raw": {
-       "home": 0.1642,
-       "draw": 0.194,
-       "away": 0.6418,
-       "over25": 0.6825
+       "home": 0.1586,
+       "draw": 0.2024,
+       "away": 0.639,
+       "over25": 0.6746
       },
       "blended": true
      },
@@ -6576,9 +6687,9 @@
        "key": "o25",
        "market": "2,5",
        "side": "Üst",
-       "p": 0.6297,
+       "p": 0.6332,
        "base": 0.5355,
-       "gap": 0.0942
+       "gap": 0.0977
       }
      ],
      "cards": {
