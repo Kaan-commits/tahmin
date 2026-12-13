@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 20:35 UTC",
+ "generated": "2026-12-13 21:36 UTC",
  "clv": {
   "all": {
    "n": 236,
@@ -217,31 +217,31 @@
  },
  "erken": {
   "all": {
-   "n": 317,
-   "early_better": 0.404,
-   "early_worse": 0.413,
+   "n": 327,
+   "early_better": 0.401,
+   "early_worse": 0.41,
    "odds_gain": -0.0008,
-   "profit_close": -5010.0,
-   "profit_early": -4992.0,
+   "profit_close": -5046.0,
+   "profit_early": -5031.0,
    "lead_days": 2.5
   },
   "by": {
    "Avrupa ligleri · 2,5 gol": {
-    "n": 129,
-    "early_better": 0.419,
-    "early_worse": 0.419,
-    "odds_gain": 0.0022,
-    "profit_close": -1159.0,
-    "profit_early": -1130.0,
+    "n": 130,
+    "early_better": 0.423,
+    "early_worse": 0.415,
+    "odds_gain": 0.0024,
+    "profit_close": -1123.0,
+    "profit_early": -1090.0,
     "lead_days": 2.4
    },
    "Avrupa ligleri · Maç sonucu": {
-    "n": 102,
-    "early_better": 0.373,
-    "early_worse": 0.52,
-    "odds_gain": -0.0097,
-    "profit_close": -2880.0,
-    "profit_early": -2931.0,
+    "n": 103,
+    "early_better": 0.369,
+    "early_worse": 0.524,
+    "odds_gain": -0.0099,
+    "profit_close": -2980.0,
+    "profit_early": -3031.0,
     "lead_days": 2.3
    },
    "Avrupa ligleri · Çifte şans": {
@@ -254,22 +254,22 @@
     "lead_days": 2.5
    },
    "Türkiye · 2,5 gol": {
-    "n": 30,
-    "early_better": 0.367,
-    "early_worse": 0.3,
-    "odds_gain": 0.0016,
-    "profit_close": -158.0,
-    "profit_early": -153.0,
-    "lead_days": 2.9
+    "n": 34,
+    "early_better": 0.382,
+    "early_worse": 0.294,
+    "odds_gain": 0.0023,
+    "profit_close": -427.0,
+    "profit_early": -424.0,
+    "lead_days": 3.0
    },
    "Türkiye · Maç sonucu": {
-    "n": 25,
-    "early_better": 0.36,
-    "early_worse": 0.32,
-    "odds_gain": 0.0048,
-    "profit_close": 49.0,
-    "profit_early": 44.0,
-    "lead_days": 2.8
+    "n": 29,
+    "early_better": 0.31,
+    "early_worse": 0.31,
+    "odds_gain": 0.0031,
+    "profit_close": 346.0,
+    "profit_early": 336.0,
+    "lead_days": 2.9
    },
    "Türkiye · Çifte şans": {
     "n": 5,
