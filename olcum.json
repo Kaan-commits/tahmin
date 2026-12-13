@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 21:39 UTC",
+ "generated": "2026-12-13 05:12 UTC",
  "clv": {
   "all": {
    "n": 208,
@@ -217,41 +217,41 @@
  },
  "erken": {
   "all": {
-   "n": 273,
-   "early_better": 0.403,
-   "early_worse": 0.403,
-   "odds_gain": -0.0007,
-   "profit_close": -4068.0,
-   "profit_early": -4067.0,
+   "n": 291,
+   "early_better": 0.405,
+   "early_worse": 0.399,
+   "odds_gain": -0.0005,
+   "profit_close": -4837.0,
+   "profit_early": -4808.0,
    "lead_days": 2.4
   },
   "by": {
    "Avrupa ligleri · 2,5 gol": {
-    "n": 107,
-    "early_better": 0.411,
-    "early_worse": 0.421,
-    "odds_gain": 0.0007,
-    "profit_close": -905.0,
-    "profit_early": -880.0,
+    "n": 116,
+    "early_better": 0.414,
+    "early_worse": 0.405,
+    "odds_gain": 0.0016,
+    "profit_close": -1177.0,
+    "profit_early": -1132.0,
     "lead_days": 2.3
    },
    "Avrupa ligleri · Maç sonucu": {
-    "n": 86,
-    "early_better": 0.384,
-    "early_worse": 0.488,
-    "odds_gain": -0.0069,
-    "profit_close": -2418.0,
-    "profit_early": -2465.0,
+    "n": 92,
+    "early_better": 0.38,
+    "early_worse": 0.5,
+    "odds_gain": -0.0078,
+    "profit_close": -2875.0,
+    "profit_early": -2923.0,
     "lead_days": 2.2
    },
    "Avrupa ligleri · Çifte şans": {
-    "n": 20,
-    "early_better": 0.6,
-    "early_worse": 0.3,
-    "odds_gain": 0.0055,
-    "profit_close": -530.0,
-    "profit_early": -513.0,
-    "lead_days": 2.5
+    "n": 23,
+    "early_better": 0.609,
+    "early_worse": 0.261,
+    "odds_gain": 0.0078,
+    "profit_close": -570.0,
+    "profit_early": -544.0,
+    "lead_days": 2.4
    },
    "Türkiye · 2,5 gol": {
     "n": 30,
@@ -283,19 +283,19 @@
   }
  },
  "lig2": {
-  "n": 32,
-  "ll_market": 0.9734,
+  "n": 33,
+  "ll_market": 0.9652,
   "model": {
-   "n": 32,
-   "ll": 0.9725,
-   "net": -479.0,
-   "roi": -0.1497
+   "n": 33,
+   "ll": 0.9637,
+   "net": -413.0,
+   "roi": -0.1252
   },
   "ham": {
-   "n": 32,
-   "ll": 0.9972,
-   "net": -389.0,
-   "roi": -0.1216
+   "n": 33,
+   "ll": 0.9869,
+   "net": -323.0,
+   "roi": -0.0979
   }
  }
 }
