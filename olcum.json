@@ -1,44 +1,44 @@
 {
- "generated": "2026-12-13 05:12 UTC",
+ "generated": "2026-12-13 20:35 UTC",
  "clv": {
   "all": {
-   "n": 208,
-   "clv": 0.0126,
-   "beat": 0.548,
-   "worse": 0.293
+   "n": 236,
+   "clv": 0.011,
+   "beat": 0.534,
+   "worse": 0.297
   },
   "pools": {
    "Türkiye": {
-    "n": 64,
-    "clv": 0.0074,
-    "beat": 0.438,
-    "worse": 0.328
+    "n": 72,
+    "clv": 0.0073,
+    "beat": 0.431,
+    "worse": 0.306
    },
    "Avrupa ligleri": {
-    "n": 144,
-    "clv": 0.0149,
-    "beat": 0.597,
-    "worse": 0.278
+    "n": 164,
+    "clv": 0.0126,
+    "beat": 0.579,
+    "worse": 0.293
    }
   },
   "plans": {
    "ihtimal": {
-    "n": 80,
-    "clv": 0.01,
-    "beat": 0.512,
-    "worse": 0.312
+    "n": 87,
+    "clv": 0.0097,
+    "beat": 0.506,
+    "worse": 0.299
    },
    "kazanc": {
-    "n": 66,
-    "clv": 0.0172,
-    "beat": 0.591,
-    "worse": 0.197
+    "n": 79,
+    "clv": 0.0122,
+    "beat": 0.544,
+    "worse": 0.241
    },
    "surpriz": {
-    "n": 33,
-    "clv": -0.005,
-    "beat": 0.424,
-    "worse": 0.515
+    "n": 41,
+    "clv": -0.0016,
+    "beat": 0.463,
+    "worse": 0.463
    },
    "cilgin": {
     "n": 29,
@@ -49,34 +49,34 @@
   },
   "markets": {
    "Maç sonucu": {
-    "n": 76,
-    "clv": 0.0151,
-    "beat": 0.605,
-    "worse": 0.316
+    "n": 89,
+    "clv": 0.0141,
+    "beat": 0.596,
+    "worse": 0.303
    },
    "Alt/Üst": {
-    "n": 56,
-    "clv": 0.0191,
-    "beat": 0.554,
-    "worse": 0.25
+    "n": 63,
+    "clv": 0.0146,
+    "beat": 0.508,
+    "worse": 0.286
    },
    "Çifte şans": {
-    "n": 37,
-    "clv": 0.0069,
-    "beat": 0.432,
-    "worse": 0.297
+    "n": 41,
+    "clv": 0.0065,
+    "beat": 0.439,
+    "worse": 0.293
    },
    "Karşılıklı gol": {
-    "n": 28,
-    "clv": 0.0134,
-    "beat": 0.571,
-    "worse": 0.25
+    "n": 31,
+    "clv": 0.0114,
+    "beat": 0.548,
+    "worse": 0.258
    },
    "Alt/Üst 2,5 ve karşılıklı gol": {
-    "n": 5,
-    "clv": -0.0054,
-    "beat": 0.6,
-    "worse": 0.2
+    "n": 6,
+    "clv": -0.0012,
+    "beat": 0.667,
+    "worse": 0.167
    },
    "Maç sonucu ve karşılıklı gol": {
     "n": 4,
@@ -109,7 +109,7 @@
   },
   "pending": 0,
   "kontrol": {
-   "n": 137,
+   "n": 161,
    "deger": 6,
    "best_ev": -0.1016,
    "max_ev": 0.7511
@@ -217,41 +217,41 @@
  },
  "erken": {
   "all": {
-   "n": 291,
-   "early_better": 0.405,
-   "early_worse": 0.399,
-   "odds_gain": -0.0005,
-   "profit_close": -4837.0,
-   "profit_early": -4808.0,
-   "lead_days": 2.4
+   "n": 317,
+   "early_better": 0.404,
+   "early_worse": 0.413,
+   "odds_gain": -0.0008,
+   "profit_close": -5010.0,
+   "profit_early": -4992.0,
+   "lead_days": 2.5
   },
   "by": {
    "Avrupa ligleri · 2,5 gol": {
-    "n": 116,
-    "early_better": 0.414,
-    "early_worse": 0.405,
-    "odds_gain": 0.0016,
-    "profit_close": -1177.0,
-    "profit_early": -1132.0,
-    "lead_days": 2.3
+    "n": 129,
+    "early_better": 0.419,
+    "early_worse": 0.419,
+    "odds_gain": 0.0022,
+    "profit_close": -1159.0,
+    "profit_early": -1130.0,
+    "lead_days": 2.4
    },
    "Avrupa ligleri · Maç sonucu": {
-    "n": 92,
-    "early_better": 0.38,
-    "early_worse": 0.5,
-    "odds_gain": -0.0078,
-    "profit_close": -2875.0,
-    "profit_early": -2923.0,
-    "lead_days": 2.2
+    "n": 102,
+    "early_better": 0.373,
+    "early_worse": 0.52,
+    "odds_gain": -0.0097,
+    "profit_close": -2880.0,
+    "profit_early": -2931.0,
+    "lead_days": 2.3
    },
    "Avrupa ligleri · Çifte şans": {
-    "n": 23,
-    "early_better": 0.609,
-    "early_worse": 0.261,
-    "odds_gain": 0.0078,
-    "profit_close": -570.0,
-    "profit_early": -544.0,
-    "lead_days": 2.4
+    "n": 26,
+    "early_better": 0.577,
+    "early_worse": 0.269,
+    "odds_gain": 0.009,
+    "profit_close": -756.0,
+    "profit_early": -722.0,
+    "lead_days": 2.5
    },
    "Türkiye · 2,5 gol": {
     "n": 30,
@@ -283,19 +283,19 @@
   }
  },
  "lig2": {
-  "n": 33,
-  "ll_market": 0.9652,
+  "n": 37,
+  "ll_market": 0.9332,
   "model": {
-   "n": 33,
-   "ll": 0.9637,
-   "net": -413.0,
-   "roi": -0.1252
+   "n": 37,
+   "ll": 0.9293,
+   "net": -162.0,
+   "roi": -0.0438
   },
   "ham": {
-   "n": 33,
-   "ll": 0.9869,
-   "net": -323.0,
-   "roi": -0.0979
+   "n": 37,
+   "ll": 0.9782,
+   "net": -72.0,
+   "roi": -0.0195
   }
  }
 }
