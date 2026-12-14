@@ -1277,6 +1277,46 @@
      "p": 0.6306,
      "base": 0.537,
      "gap": 0.0936,
+     "hit": true
+    }
+   ],
+   "result": "1-3",
+   "hit": true,
+   "flat_ms": 37.0,
+   "flat_goal": {
+    "selection": "Üst",
+    "odds": 1.36,
+    "p": 0.6294,
+    "profit": null
+   }
+  },
+  {
+   "round": "15. hafta",
+   "date": "2026-12-14",
+   "time": "20:00",
+   "home": "Gaziantep",
+   "away": "Besiktas",
+   "label": "Gaziantep – Besiktas",
+   "pick": "2",
+   "p": 0.6751,
+   "odds": 1.37,
+   "ev": -0.0751,
+   "best": {
+    "market": "MS",
+    "selection": "2",
+    "odds": 1.37,
+    "ev": -0.0751
+   },
+   "bets": [],
+   "over25": 0.6294,
+   "goal_opinions": [
+    {
+     "key": "o25",
+     "market": "2,5",
+     "side": "Üst",
+     "p": 0.6561,
+     "base": 0.5374,
+     "gap": 0.1187,
      "hit": null
     }
    ],
@@ -1286,7 +1326,7 @@
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.36,
-    "p": 0.6301,
+    "p": 0.6294,
     "profit": null
    }
   }
@@ -4233,9 +4273,9 @@
    "odds": 8.06,
    "p": 0.0851,
    "ev": -0.3142,
-   "status": "Bekliyor",
+   "status": "Kaybetti",
    "payout": 0.0,
-   "profit": 0.0,
+   "profit": -100.0,
    "legs": [
     {
      "comp": "Süper Lig",
@@ -4261,7 +4301,11 @@
      "p_model": 0.2798,
      "p_market": 0.2731,
      "p_src": "iddaa",
-     "won": null
+     "won": false,
+     "score": [
+      1,
+      3
+     ]
     },
     {
      "comp": "1. Lig",
@@ -4285,6 +4329,283 @@
      "p": 0.3117,
      "p_model": 0.2899,
      "p_market": 0.3117,
+     "p_src": "iddaa",
+     "won": false,
+     "score": [
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ihtimal-202612142035",
+   "plan": "ihtimal",
+   "name": "En yüksek ihtimal",
+   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-14 20:35 UTC",
+   "days": [
+    "2026-12-17"
+   ],
+   "stake": 100.0,
+   "odds": 2.05,
+   "p": 0.3295,
+   "ev": -0.3241,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Konferans Ligi",
+     "home": "Braga",
+     "away": "Egnatia",
+     "names": "düz",
+     "lk": "Braga|KF Egnatia Rrogozhine",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Braga",
+      "away": "Egnatia"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 1.1,
+     "p": 0.7951,
+     "p_model": null,
+     "p_market": 0.7951,
+     "p_src": "borsa",
+     "won": null
+    },
+    {
+     "comp": "Konferans Ligi",
+     "home": "Midtjylland",
+     "away": "Hajduk Split",
+     "names": "düz",
+     "lk": "Midtjylland|Hajduk Split",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Midtjylland",
+      "away": "Hajduk Split"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 2",
+     "market": "Çifte şans",
+     "tpl": "Beraberlik olmaz",
+     "odds": 1.11,
+     "p": 0.7856,
+     "p_model": null,
+     "p_market": 0.7856,
+     "p_src": "borsa",
+     "won": null
+    },
+    {
+     "comp": "Konferans Ligi",
+     "home": "Panathinaikos",
+     "away": "Brighton",
+     "names": "düz",
+     "lk": "Panathinaikos|Brighton",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Panathinaikos",
+      "away": "Brighton"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "2",
+     "market": "Maç sonucu",
+     "tpl": "§2 kazanır",
+     "odds": 1.68,
+     "p": 0.5275,
+     "p_model": null,
+     "p_market": 0.5275,
+     "p_src": "borsa",
+     "won": null
+    }
+   ]
+  },
+  {
+   "id": "kazanc-202612142035",
+   "plan": "kazanc",
+   "name": "En yüksek kazanç",
+   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-14 20:35 UTC",
+   "days": [
+    "2026-12-17"
+   ],
+   "stake": 100.0,
+   "odds": 8.17,
+   "p": 0.0827,
+   "ev": -0.3247,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Konferans Ligi",
+     "home": "Ajax",
+     "away": "Getafe",
+     "names": "düz",
+     "lk": "Ajax|Getafe",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Ajax",
+      "away": "Getafe"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "2_101",
+     "line": "2.5",
+     "outcome": "Alt",
+     "market": "Alt/Üst",
+     "tpl": "2,5 Alt",
+     "odds": 2.12,
+     "p": 0.4028,
+     "p_model": null,
+     "p_market": 0.4028,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "Konferans Ligi",
+     "home": "Pafos",
+     "away": "Hearts",
+     "names": "düz",
+     "lk": "Pafos FC|Hearts",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Pafos",
+      "away": "Hearts"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 2.06,
+     "p": 0.4317,
+     "p_model": null,
+     "p_market": 0.4317,
+     "p_src": "borsa",
+     "won": null
+    },
+    {
+     "comp": "Konferans Ligi",
+     "home": "Borac",
+     "away": "Riga",
+     "names": "düz",
+     "lk": "Banja Luka|Riga FC",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Borac",
+      "away": "Riga"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 1.87,
+     "p": 0.4755,
+     "p_model": null,
+     "p_market": 0.4755,
+     "p_src": "borsa",
+     "won": null
+    }
+   ]
+  },
+  {
+   "id": "surpriz-202612142035",
+   "plan": "surpriz",
+   "name": "Sürpriz",
+   "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
+   "created": "2026-12-14 20:35 UTC",
+   "days": [
+    "2026-12-17"
+   ],
+   "stake": 100.0,
+   "odds": 8.12,
+   "p": 0.092,
+   "ev": -0.2529,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Konferans Ligi",
+     "home": "Jablonec",
+     "away": "Iberia Tbilisi",
+     "names": "düz",
+     "lk": "Jablonec|FC Iberia 1999",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Jablonec",
+      "away": "Iberia Tbilisi"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "2_92",
+     "line": "",
+     "outcome": "0 ve 2",
+     "market": "Çifte şans",
+     "tpl": "§2 kaybetmez",
+     "odds": 2.53,
+     "p": 0.3416,
+     "p_model": null,
+     "p_market": 0.3416,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "Konferans Ligi",
+     "home": "Kauno Žalgiris",
+     "away": "Freiburg",
+     "names": "düz",
+     "lk": "Zalgiris Kaunas|Freiburg",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Kauno Žalgiris",
+      "away": "Freiburg"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 0",
+     "market": "Çifte şans",
+     "tpl": "§1 kaybetmez",
+     "odds": 3.21,
+     "p": 0.2693,
+     "p_model": null,
+     "p_market": 0.2693,
      "p_src": "iddaa",
      "won": null
     }
@@ -4335,30 +4656,30 @@
   {
    "group": "tüm seçimler",
    "market": "2,5",
-   "n": 68,
-   "mean_clv": 0.001,
-   "beat": 0.1912
+   "n": 70,
+   "mean_clv": 0.0009,
+   "beat": 0.1857
   },
   {
    "group": "tüm seçimler",
    "market": "MS",
-   "n": 102,
-   "mean_clv": 0.0025,
-   "beat": 0.2549
+   "n": 105,
+   "mean_clv": 0.0024,
+   "beat": 0.2476
   }
  ],
  "live_eval": {
   "T1": {
-   "n": 33,
-   "model_raw": 0.8399,
-   "model": 0.887,
-   "market": 0.8871
+   "n": 34,
+   "model_raw": 0.8265,
+   "model": 0.8725,
+   "market": 0.8739
   },
   "T2": {
-   "n": 37,
-   "model_raw": 0.9782,
-   "model": 0.9293,
-   "market": 0.9354
+   "n": 38,
+   "model_raw": 0.9682,
+   "model": 0.9252,
+   "market": 0.9319
   },
   "cards": {
    "n": 0
@@ -4464,30 +4785,30 @@
     "groups": [
      {
       "name": "Tüm tahminler",
-      "n": 34,
-      "hit": 20,
-      "staked": 3400.0,
-      "returned": 3246.0,
-      "profit": -154.0,
-      "roi": -0.0453
+      "n": 35,
+      "hit": 21,
+      "staked": 3500.0,
+      "returned": 3383.0,
+      "profit": -117.0,
+      "roi": -0.0334
      },
      {
       "name": "Olasılık %50 ve üstü",
-      "n": 17,
-      "hit": 11,
-      "staked": 1700.0,
-      "returned": 1520.0,
-      "profit": -180.0,
-      "roi": -0.1059
+      "n": 18,
+      "hit": 12,
+      "staked": 1800.0,
+      "returned": 1657.0,
+      "profit": -143.0,
+      "roi": -0.0794
      },
      {
       "name": "Olasılık %65 ve üstü",
-      "n": 7,
-      "hit": 6,
-      "staked": 700.0,
-      "returned": 706.0,
-      "profit": 6.0,
-      "roi": 0.0086
+      "n": 8,
+      "hit": 7,
+      "staked": 800.0,
+      "returned": 843.0,
+      "profit": 43.0,
+      "roi": 0.0537
      }
     ],
     "no_odds": 2,
@@ -4512,9 +4833,9 @@
      },
      {
       "round": "15. hafta",
-      "n": 7,
-      "hit": 4,
-      "profit": -3.0
+      "n": 8,
+      "hit": 5,
+      "profit": 34.0
      }
     ]
    },
@@ -4523,21 +4844,21 @@
     "groups": [
      {
       "name": "Her maçta modelin tarafı",
-      "n": 34,
-      "hit": 20,
-      "staked": 3400.0,
-      "returned": 2973.0,
-      "profit": -427.0,
-      "roi": -0.1256
+      "n": 35,
+      "hit": 21,
+      "staked": 3500.0,
+      "returned": 3109.0,
+      "profit": -391.0,
+      "roi": -0.1117
      },
      {
       "name": "Model %60 ve üstü dediğinde",
-      "n": 12,
-      "hit": 7,
-      "staked": 1200.0,
-      "returned": 902.0,
-      "profit": -298.0,
-      "roi": -0.2483
+      "n": 13,
+      "hit": 8,
+      "staked": 1300.0,
+      "returned": 1038.0,
+      "profit": -262.0,
+      "roi": -0.2015
      }
     ],
     "rounds": [
@@ -4561,9 +4882,9 @@
      },
      {
       "round": "15. hafta",
-      "n": 7,
-      "hit": 4,
-      "profit": -85.0
+      "n": 8,
+      "hit": 5,
+      "profit": -49.0
      }
     ]
    },
@@ -6979,37 +7300,37 @@
      "home": "Gaziantep",
      "away": "Besiktas",
      "model": {
-      "home": 0.1397,
-      "draw": 0.1867,
-      "away": 0.6736,
-      "over25": 0.6301,
+      "home": 0.1396,
+      "draw": 0.1854,
+      "away": 0.6751,
+      "over25": 0.6294,
       "xg_home": 1.05,
-      "xg_away": 2.2,
+      "xg_away": 2.32,
       "top_scores": [
        [
         "1-2",
-        0.0985
+        0.0971
        ],
        [
         "0-2",
-        0.0938
+        0.0921
        ],
        [
         "1-1",
-        0.0896
+        0.0836
        ]
       ],
       "goals": {
-       "o15": 0.8353,
-       "o25": 0.6306,
-       "o35": 0.4087,
-       "btts": 0.5783
+       "o15": 0.8507,
+       "o25": 0.6561,
+       "o35": 0.4369,
+       "btts": 0.5879
       },
       "raw": {
-       "home": 0.1616,
-       "draw": 0.1971,
-       "away": 0.6413,
-       "over25": 0.6768
+       "home": 0.1506,
+       "draw": 0.1687,
+       "away": 0.6807,
+       "over25": 0.6825
       },
       "blended": true
      },
@@ -7031,14 +7352,14 @@
        "key": "o25",
        "market": "2,5",
        "side": "Üst",
-       "p": 0.6306,
-       "base": 0.537,
-       "gap": 0.0936
+       "p": 0.6561,
+       "base": 0.5374,
+       "gap": 0.1187
       }
      ],
      "home_tr": "Gaziantep",
      "away_tr": "Besiktas",
-     "result": null
+     "result": "1-3"
     }
    ]
   }

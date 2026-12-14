@@ -1,44 +1,44 @@
 {
- "generated": "2026-12-14 16:05 UTC",
+ "generated": "2026-12-14 20:35 UTC",
  "clv": {
   "all": {
-   "n": 236,
-   "clv": 0.011,
-   "beat": 0.534,
-   "worse": 0.297
+   "n": 242,
+   "clv": 0.0109,
+   "beat": 0.529,
+   "worse": 0.293
   },
   "pools": {
    "Türkiye": {
-    "n": 72,
-    "clv": 0.0073,
-    "beat": 0.431,
-    "worse": 0.306
+    "n": 74,
+    "clv": 0.0076,
+    "beat": 0.432,
+    "worse": 0.297
    },
    "Avrupa ligleri": {
-    "n": 164,
-    "clv": 0.0126,
-    "beat": 0.579,
-    "worse": 0.293
+    "n": 168,
+    "clv": 0.0123,
+    "beat": 0.571,
+    "worse": 0.292
    }
   },
   "plans": {
    "ihtimal": {
-    "n": 87,
-    "clv": 0.0097,
-    "beat": 0.506,
-    "worse": 0.299
+    "n": 89,
+    "clv": 0.0094,
+    "beat": 0.494,
+    "worse": 0.303
    },
    "kazanc": {
-    "n": 79,
-    "clv": 0.0122,
-    "beat": 0.544,
-    "worse": 0.241
+    "n": 80,
+    "clv": 0.012,
+    "beat": 0.537,
+    "worse": 0.237
    },
    "surpriz": {
-    "n": 41,
-    "clv": -0.0016,
-    "beat": 0.463,
-    "worse": 0.463
+    "n": 44,
+    "clv": -0.0003,
+    "beat": 0.477,
+    "worse": 0.432
    },
    "cilgin": {
     "n": 29,
@@ -55,28 +55,28 @@
     "worse": 0.303
    },
    "Alt/Üst": {
-    "n": 63,
-    "clv": 0.0146,
-    "beat": 0.508,
-    "worse": 0.286
+    "n": 65,
+    "clv": 0.0141,
+    "beat": 0.492,
+    "worse": 0.277
    },
    "Çifte şans": {
-    "n": 41,
-    "clv": 0.0065,
-    "beat": 0.439,
-    "worse": 0.293
+    "n": 42,
+    "clv": 0.0062,
+    "beat": 0.429,
+    "worse": 0.31
    },
    "Karşılıklı gol": {
-    "n": 31,
-    "clv": 0.0114,
-    "beat": 0.548,
-    "worse": 0.258
+    "n": 32,
+    "clv": 0.0111,
+    "beat": 0.531,
+    "worse": 0.25
    },
    "Alt/Üst 2,5 ve karşılıklı gol": {
-    "n": 6,
-    "clv": -0.0012,
-    "beat": 0.667,
-    "worse": 0.167
+    "n": 7,
+    "clv": 0.0038,
+    "beat": 0.714,
+    "worse": 0.143
    },
    "Maç sonucu ve karşılıklı gol": {
     "n": 4,
@@ -85,10 +85,10 @@
     "worse": 0.75
    },
    "Maç sonucu ve Alt/Üst": {
-    "n": 2,
-    "clv": -0.0714,
-    "beat": 0.5,
-    "worse": 0.5
+    "n": 3,
+    "clv": -0.0424,
+    "beat": 0.667,
+    "worse": 0.333
    }
   }
  },
@@ -109,9 +109,9 @@
   },
   "pending": 0,
   "kontrol": {
-   "n": 161,
+   "n": 166,
    "deger": 6,
-   "best_ev": -0.1016,
+   "best_ev": -0.1017,
    "max_ev": 0.7511
   },
   "by": {
@@ -217,32 +217,32 @@
  },
  "erken": {
   "all": {
-   "n": 338,
-   "early_better": 0.396,
-   "early_worse": 0.417,
+   "n": 340,
+   "early_better": 0.397,
+   "early_worse": 0.418,
    "odds_gain": -0.0012,
-   "profit_close": -5480.0,
-   "profit_early": -5469.0,
+   "profit_close": -5369.0,
+   "profit_early": -5358.0,
    "lead_days": 2.5
   },
   "by": {
    "Avrupa ligleri · 2,5 gol": {
-    "n": 136,
-    "early_better": 0.419,
-    "early_worse": 0.426,
+    "n": 137,
+    "early_better": 0.423,
+    "early_worse": 0.423,
     "odds_gain": 0.002,
-    "profit_close": -1180.0,
-    "profit_early": -1151.0,
+    "profit_close": -1131.0,
+    "profit_early": -1101.0,
     "lead_days": 2.4
    },
    "Avrupa ligleri · Maç sonucu": {
-    "n": 107,
-    "early_better": 0.364,
-    "early_worse": 0.533,
-    "odds_gain": -0.0106,
-    "profit_close": -3380.0,
-    "profit_early": -3431.0,
-    "lead_days": 2.3
+    "n": 108,
+    "early_better": 0.361,
+    "early_worse": 0.537,
+    "odds_gain": -0.0105,
+    "profit_close": -3318.0,
+    "profit_early": -3370.0,
+    "lead_days": 2.4
    },
    "Avrupa ligleri · Çifte şans": {
     "n": 27,
@@ -283,19 +283,19 @@
   }
  },
  "lig2": {
-  "n": 37,
-  "ll_market": 0.9332,
+  "n": 38,
+  "ll_market": 0.9297,
   "model": {
-   "n": 37,
-   "ll": 0.9293,
-   "net": -162.0,
-   "roi": -0.0438
+   "n": 38,
+   "ll": 0.9252,
+   "net": -79.0,
+   "roi": -0.0208
   },
   "ham": {
-   "n": 37,
-   "ll": 0.9782,
-   "net": -72.0,
-   "roi": -0.0195
+   "n": 38,
+   "ll": 0.9682,
+   "net": 11.0,
+   "roi": 0.0029
   }
  }
 }

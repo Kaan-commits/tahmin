@@ -6049,16 +6049,16 @@
    "p": 0.4955,
    "odds": 1.62,
    "written": "2026-12-14 16:02 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "3-0",
+   "hit": true,
+   "profit": 62.0,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
     "p": 0.5779,
     "odds": 1.49,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 49.0
    }
   },
   {
@@ -6230,14 +6230,14 @@
    "ll_market": 0.9717
   },
   "seriea": {
-   "matches": 18,
-   "n": 36,
-   "won": 20,
-   "staked": 3600.0,
-   "profit": -886.0,
-   "roi": -0.2461,
-   "ll_model": 1.2401,
-   "ll_market": 1.2154
+   "matches": 19,
+   "n": 38,
+   "won": 22,
+   "staked": 3800.0,
+   "profit": -775.0,
+   "roi": -0.2039,
+   "ll_model": 1.2064,
+   "ll_market": 1.185
   },
   "ligue1": {
    "matches": 18,
@@ -6260,14 +6260,14 @@
    "ll_market": 1.1201
   },
   "total": {
-   "matches": 136,
-   "n": 270,
-   "won": 148,
-   "staked": 27000.0,
-   "profit": -5293.0,
-   "roi": -0.196,
-   "ll_model": 1.1083,
-   "ll_market": 1.0788
+   "matches": 137,
+   "n": 272,
+   "won": 150,
+   "staked": 27200.0,
+   "profit": -5182.0,
+   "roi": -0.1905,
+   "ll_model": 1.1045,
+   "ll_market": 1.0755
   }
  },
  "kuponlar": [
@@ -12262,9 +12262,9 @@
    "odds": 8.1,
    "p": 0.0882,
    "ev": -0.2849,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
+   "status": "Kazandı",
+   "payout": 810.0,
+   "profit": 710.0,
    "legs": [
     {
      "comp": "Serie A",
@@ -12318,7 +12318,11 @@
      "p_model": 0.3189,
      "p_market": 0.3119,
      "p_src": "iddaa",
-     "won": null
+     "won": true,
+     "score": [
+      3,
+      0
+     ]
     }
    ],
    "group": "seriea"
