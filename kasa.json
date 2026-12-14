@@ -1258,25 +1258,25 @@
    "away": "Besiktas",
    "label": "Gaziantep – Besiktas",
    "pick": "2",
-   "p": 0.6484,
-   "odds": 1.43,
-   "ev": -0.0728,
+   "p": 0.6593,
+   "odds": 1.4,
+   "ev": -0.077,
    "best": {
     "market": "MS",
     "selection": "2",
-    "odds": 1.43,
-    "ev": -0.0728
+    "odds": 1.4,
+    "ev": -0.077
    },
    "bets": [],
-   "over25": 0.6286,
+   "over25": 0.6298,
    "goal_opinions": [
     {
      "key": "o25",
      "market": "2,5",
      "side": "Üst",
-     "p": 0.6369,
+     "p": 0.6326,
      "base": 0.537,
-     "gap": 0.0999,
+     "gap": 0.0956,
      "hit": null
     }
    ],
@@ -1286,7 +1286,7 @@
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.36,
-    "p": 0.6286,
+    "p": 0.6298,
     "profit": null
    }
   }
@@ -1398,7 +1398,7 @@
   "legs": 2.1,
   "odds": 2.35,
   "hit": 0.4154,
-  "roi": -0.1457,
+  "roi": -0.1459,
   "with_combo": 119,
   "combo_margin": 0.2091,
   "min_p": 0.6,
@@ -4574,7 +4574,7 @@
   ],
   "backtest": {
    "matches": 2158,
-   "margin_ms": 0.1614,
+   "margin_ms": 0.1616,
    "margin_ou": 0.164,
    "margin_n": 36,
    "markets": {
@@ -4584,21 +4584,21 @@
       "n": 2158,
       "hit": 0.5348,
       "roi_bet365": -0.0008,
-      "roi_iddaa": -0.0834
+      "roi_iddaa": -0.0835
      },
      {
       "name": "Olasılık %50 ve üstü",
       "n": 933,
       "hit": 0.6667,
       "roi_bet365": 0.0409,
-      "roi_iddaa": -0.0442
+      "roi_iddaa": -0.0443
      },
      {
       "name": "Olasılık %65 ve üstü",
       "n": 313,
       "hit": 0.7668,
       "roi_bet365": 0.0229,
-      "roi_iddaa": -0.06
+      "roi_iddaa": -0.0601
      }
     ],
     "Toplam gol (2,5 alt/üst)": [
@@ -6979,48 +6979,48 @@
      "home": "Gaziantep",
      "away": "Besiktas",
      "model": {
-      "home": 0.1552,
-      "draw": 0.1964,
-      "away": 0.6484,
-      "over25": 0.6286,
-      "xg_home": 1.06,
-      "xg_away": 2.23,
+      "home": 0.1479,
+      "draw": 0.1928,
+      "away": 0.6593,
+      "over25": 0.6298,
+      "xg_home": 1.05,
+      "xg_away": 2.21,
       "top_scores": [
        [
         "1-2",
-        0.0982
+        0.0984
        ],
        [
         "0-2",
-        0.0931
+        0.0939
        ],
        [
         "1-1",
-        0.0882
+        0.089
        ]
       ],
       "goals": {
-       "o15": 0.8391,
-       "o25": 0.6369,
-       "o35": 0.4156,
-       "btts": 0.5815
+       "o15": 0.8365,
+       "o25": 0.6326,
+       "o35": 0.411,
+       "btts": 0.5784
       },
       "raw": {
-       "home": 0.1555,
-       "draw": 0.1943,
-       "away": 0.6502,
-       "over25": 0.6793
+       "home": 0.1539,
+       "draw": 0.1955,
+       "away": 0.6506,
+       "over25": 0.6708
       },
       "blended": true
      },
      "odds": {
-      "home": 5.09,
-      "draw": 4.28,
-      "away": 1.43,
+      "home": 5.28,
+      "draw": 4.33,
+      "away": 1.4,
       "implied": [
-       0.174,
-       0.2069,
-       0.6192
+       0.1669,
+       0.2035,
+       0.6295
       ],
       "over25": 1.36,
       "under25": 2.28,
@@ -7031,9 +7031,9 @@
        "key": "o25",
        "market": "2,5",
        "side": "Üst",
-       "p": 0.6369,
+       "p": 0.6326,
        "base": 0.537,
-       "gap": 0.0999
+       "gap": 0.0956
       }
      ],
      "home_tr": "Gaziantep",
