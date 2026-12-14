@@ -6027,28 +6027,28 @@
    "home": "Atalanta",
    "away": "Genoa",
    "model": {
-    "home": 0.5444,
-    "draw": 0.2609,
-    "away": 0.1947,
-    "over25": 0.6015
+    "home": 0.5494,
+    "draw": 0.2551,
+    "away": 0.1955,
+    "over25": 0.5913
    },
    "market": {
     "home": 0.518,
     "draw": 0.2492,
     "away": 0.2329,
-    "over25": 0.562
+    "over25": 0.5648
    },
    "blend": {
-    "home": 0.4865,
-    "draw": 0.2839,
+    "home": 0.4891,
+    "draw": 0.2813,
     "away": 0.2296,
-    "over25": 0.5647,
+    "over25": 0.5674,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.4865,
+   "p": 0.4891,
    "odds": 1.65,
-   "written": "2026-12-14 05:10 UTC",
+   "written": "2026-12-14 06:04 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -6062,8 +6062,8 @@
    },
    "goal": {
     "selection": "Üst",
-    "p": 0.5647,
-    "odds": 1.52,
+    "p": 0.5674,
+    "odds": 1.51,
     "won": null,
     "profit": null
    }
@@ -6077,28 +6077,28 @@
    "home": "Juventus",
    "away": "Monza",
    "model": {
-    "home": 0.7686,
-    "draw": 0.1618,
-    "away": 0.0696,
-    "over25": 0.6323
+    "home": 0.7746,
+    "draw": 0.1573,
+    "away": 0.0682,
+    "over25": 0.6297
    },
    "market": {
-    "home": 0.6844,
-    "draw": 0.1905,
-    "away": 0.1251,
+    "home": 0.6945,
+    "draw": 0.1865,
+    "away": 0.119,
     "over25": 0.5549
    },
    "blend": {
-    "home": 0.6646,
-    "draw": 0.2237,
-    "away": 0.1116,
+    "home": 0.6797,
+    "draw": 0.2153,
+    "away": 0.105,
     "over25": 0.5579,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.6646,
-   "odds": 1.25,
-   "written": "2026-12-14 05:10 UTC",
+   "p": 0.6797,
+   "odds": 1.23,
+   "written": "2026-12-14 06:04 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -6120,10 +6120,10 @@
    "home": "Espanol",
    "away": "Celta",
    "model": {
-    "home": 0.3673,
-    "draw": 0.2997,
-    "away": 0.3329,
-    "over25": 0.4704
+    "home": 0.3629,
+    "draw": 0.2941,
+    "away": 0.343,
+    "over25": 0.4692
    },
    "market": {
     "home": 0.3679,
@@ -6132,16 +6132,16 @@
     "over25": 0.4451
    },
    "blend": {
-    "home": 0.36,
-    "draw": 0.3035,
-    "away": 0.3365,
+    "home": 0.3624,
+    "draw": 0.303,
+    "away": 0.3346,
     "over25": 0.4375,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.36,
+   "p": 0.3624,
    "odds": 2.32,
-   "written": "2026-12-14 05:10 UTC",
+   "written": "2026-12-14 06:04 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -6149,7 +6149,7 @@
    "cs": {
     "sel": "1X",
     "odds": 1.28,
-    "p": 0.6635,
+    "p": 0.6654,
     "won": null,
     "profit": null
    },
@@ -6170,28 +6170,28 @@
    "home": "Hull",
    "away": "Tottenham",
    "model": {
-    "home": 0.2153,
-    "draw": 0.2614,
-    "away": 0.5233,
-    "over25": 0.4708
+    "home": 0.218,
+    "draw": 0.2598,
+    "away": 0.5222,
+    "over25": 0.4839
    },
    "market": {
-    "home": 0.2315,
-    "draw": 0.2661,
-    "away": 0.5024,
+    "home": 0.2336,
+    "draw": 0.2664,
+    "away": 0.5,
     "over25": 0.4942
    },
    "blend": {
-    "home": 0.2315,
-    "draw": 0.2661,
-    "away": 0.5024,
+    "home": 0.2336,
+    "draw": 0.2664,
+    "away": 0.5,
     "over25": 0.4942,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.5024,
-   "odds": 1.7,
-   "written": "2026-12-14 05:10 UTC",
+   "p": 0.5,
+   "odds": 1.71,
+   "written": "2026-12-14 06:04 UTC",
    "result": null,
    "hit": null,
    "profit": null,
