@@ -230,6 +230,11 @@ section[hidden],[hidden]{display:none!important}
 .live.on{background:var(--miss);color:#fff;animation:blink 2s infinite} .live.ms{background:var(--ink);color:var(--bg)} .live.iy{background:var(--market);color:#fff}
 @keyframes blink{50%{opacity:.65}}
 @media (prefers-reduced-motion:reduce){.live.on{animation:none}}
+.cp.canli{border-color:var(--miss);box-shadow:0 0 0 1px var(--miss)}
+@media (prefers-reduced-motion:no-preference){.cp.canli{animation:kartNabiz 2s ease-in-out infinite}}
+@keyframes kartNabiz{50%{box-shadow:0 0 0 3px color-mix(in srgb,var(--miss) 35%,transparent)}}
+.davet{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:var(--model-soft);border:1px solid var(--model);border-radius:8px;padding:10px 14px;font-size:14px}
+.davet .x{border:0;background:none;cursor:pointer;color:var(--muted);font-size:18px;padding:0 4px}
 .cl .r.lt{background:var(--hit-soft);color:var(--hit)} .cl .r.ly{background:var(--miss-soft);color:var(--miss)}
 .prob{font-size:12.5px;color:var(--muted)} .prob b{font-family:var(--f-num);font-weight:500;color:var(--ink)}
 .rz{font-size:13px;margin-left:4px;letter-spacing:1px;cursor:help}
@@ -256,6 +261,8 @@ footer p{margin:0}
   </header>
 
   <div class="acct" id="acct"></div>
+  <div class="davet" id="davet" hidden><span>🔔 <b>Kuponun tutunca haber verelim mi?</b> Tutunca, yatınca ya da biri kuponunu oynayınca bildirim gelir.</span>
+    <span class="row"><button class="btn pri sm" id="davet-ac">Bildirimleri aç</button><button class="x" id="davet-x" aria-label="Kapat">×</button></span></div>
   <div class="card" id="auth" hidden></div>
 
   <nav class="tabs" aria-label="Kupon Ligi">
@@ -420,7 +427,7 @@ const lgTag = l => `<span class="lgtag" style="--lc:${ligCol(l)}">${esc(l)}</spa
 
 // ---- canlı skor: iddaa'nın sonuç servisi doğrudan tarayıcıdan (CORS açık); sunucu yükü yok ----
 const LIVE = new Map();          // "iddaa ev|iddaa dep" → {h, a, s, min}
-const MS_S = new Set([5,6,10,12]), IY_S = new Set([4,49]);
+const MS_S = new Set([5,6,10,12]), IY_S = new Set([4]);       // 49 gibi diğer ara kodlar canlı sayılır
 let liveAt = 0;
 async function loadLive(force){
   if (!S.bulten || document.hidden || (!force && Date.now() - liveAt < 60e3)) return;
@@ -487,6 +494,7 @@ function renderAcct(){
   const a = $("#acct");
   $("#t-ben").hidden = !S.ad;
   if (!S.ad){
+    $("#davet").hidden = true;
     a.innerHTML = `<span>Kupon yapmak, emoji atmak ve sıralamaya girmek için bir kullanıcı adı al. E-posta istemiyoruz.</span>
       <span class="row"><button class="btn sm" data-auth="giris">Giriş yap</button><button class="btn pri sm" data-auth="kayit">Kayıt ol</button></span>`;
     return;
@@ -538,9 +546,10 @@ async function pushUi(){
   const b = $("#bildirim"); if (!b || !S.ad) return;
   if (!PUSH_OK && !IOS) return;
   b.hidden = false;
-  if (!PUSH_OK) { b.textContent = "🔔 Bildirim"; b.dataset.st = "ios"; return; }
+  if (!PUSH_OK) { b.textContent = "🔔 Bildirim"; b.dataset.st = "ios"; $("#davet").hidden = localStorage.getItem("kl_davet") === "kapali"; return; }
   const sub = await pushSub().catch(()=>null), on = sub && Notification.permission === "granted";
   b.textContent = on ? "🔔 Bildirimler açık" : "🔕 Bildirimleri aç"; b.dataset.st = on ? "on" : "off";
+  $("#davet").hidden = on || Notification.permission === "denied" || localStorage.getItem("kl_davet") === "kapali";
   b.title = on ? "Kapatmak için tıkla" : "Kuponun tutunca, yatınca ya da biri kuponunu oynayınca haber verelim";
 }
 const u8 = s => { s = s.replace(/-/g,"+").replace(/_/g,"/"); const b = atob(s + "===".slice((s.length + 3) % 4)); return Uint8Array.from(b, c => c.charCodeAt(0)); };
@@ -566,7 +575,10 @@ async function pushToggle(){
   } catch (e) { toast(e.message || "Bildirim açılamadı."); }
   finally { b.disabled = false; pushUi(); }
 }
-document.addEventListener("click", e => { if (e.target.id === "bildirim") pushToggle(); });
+document.addEventListener("click", e => {
+  if (e.target.id === "bildirim" || e.target.id === "davet-ac") pushToggle();
+  if (e.target.id === "davet-x") { localStorage.setItem("kl_davet", "kapali"); $("#davet").hidden = true; }
+});
 
 // ---- bülten ----
 async function loadBulten(){
@@ -703,7 +715,8 @@ function couponCard(c, mini){
   const canCopy = c.status === "bekliyor" && c.legs.every(l => S.byId.has(l.m) && Date.parse(l.ko) > now + 60e3);
   const reacts = S.rules.emojiler.map(em => `<button class="re" data-re="${em}" data-c="${c.id}" aria-pressed="${c.benim===em}" ${c.sahibi ? "disabled title=\"Kendi kuponuna emoji atamazsın\"" : ""}>${em}${c.tepki[em] ? `<b>${c.tepki[em]}</b>` : ""}</button>`).join("");
   const legs = mini ? c.legs.slice(0, MAXL) : c.legs;
-  return `<article class="cp ${c.status}${mini ? " mini" : ""}" data-k="${c.id}">
+  const canli = c.status === "bekliyor" && c.legs.some(l => { const v = !l.result && Date.parse(l.ko) <= now ? liveOf(l.m) : null; return v && !MS_S.has(v.s); });
+  return `<article class="cp ${c.status}${mini ? " mini" : ""}${canli ? " canli" : ""}" data-k="${c.id}">
     <div class="ch"><div class="who"><span class="av" style="background:${avColor(c.ad)}">${esc([...c.ad][0].toLocaleUpperCase("tr"))}</span>
       <span><a href="#oyuncu/${encodeURIComponent(c.ad)}">${esc(c.ad)}</a>${c.bot ? `<span class="botb" title="Tahmin Masası modelinin her gün kendi yaptığı kuponlar">BOT</span>` : ""}<small>${ago(c.created)} · ${c.n} maç${c.copy_of ? ` · 🔁 <a href="#kupon/${c.copy_of}" style="font-weight:400;color:inherit">kopya</a>` : ""}</small></span></div>
       <div class="codds"><b class="num">${f2(c.odds)}</b><span class="badge ${c.status}">${ST[c.status]}${c.status==="tuttu" ? ` · +${f2(c.points)} puan` : ""}</span></div></div>

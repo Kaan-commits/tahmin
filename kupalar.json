@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 13:33 UTC",
+ "generated": "2026-12-14 14:17 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -4593,12 +4593,12 @@
      "iddaa": "Monaco – Lincoln Red",
      "odds": [
       null,
-      15.65,
+      14.65,
       17.6
      ],
      "probs": [
-      0.8957,
-      0.0552,
+      0.8919,
+      0.059,
       0.0491
      ],
      "closed": 0,
@@ -4828,10 +4828,10 @@
       0.3403
      ],
      "ou": [
-      1.85,
-      1.59
+      1.82,
+      1.61
      ],
-     "p_over": 0.4622
+     "p_over": 0.4694
     },
     {
      "date": "2026-12-17",
@@ -6209,6 +6209,567 @@
    "flat": {
     "n": 70,
     "profit": -755.0
+   },
+   "unmatched": 0
+  },
+  {
+   "key": "fifa",
+   "name": "FIFA Kıtalararası Kupa",
+   "yerli": true,
+   "tr": false,
+   "col": "#0e7490",
+   "ci": 46701,
+   "direct": 0,
+   "playoff": 0,
+   "table": [],
+   "last_md": null,
+   "next_md": null,
+   "upcoming": [
+    {
+     "date": "2026-12-16",
+     "time": "19:00",
+     "home": "Paris Saint Germain",
+     "away": "Mamel Sundow",
+     "iddaa": "Paris Saint Germain – Mamel Sundow",
+     "eid": 3381919,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-16T16:00Z",
+     "odds": [
+      null,
+      9.06,
+      17.6
+     ],
+     "probs": [
+      0.8555,
+      0.0954,
+      0.0491
+     ],
+     "closed": 0,
+     "ou": [
+      1.28,
+      2.6
+     ],
+     "p_over": 0.6701
+    }
+   ],
+   "results": [],
+   "turkish": [],
+   "flat": {
+    "n": 0,
+    "profit": 0
+   },
+   "unmatched": 0
+  },
+  {
+   "key": "efl",
+   "name": "İngiltere EFL Kupası",
+   "yerli": true,
+   "tr": false,
+   "col": "#7c3aed",
+   "ci": 151,
+   "direct": 0,
+   "playoff": 0,
+   "table": [],
+   "last_md": null,
+   "next_md": null,
+   "upcoming": [
+    {
+     "date": "2026-12-15",
+     "time": "23:00",
+     "home": "Manchester City",
+     "away": "Bradford",
+     "iddaa": "Manchester City – Bradford",
+     "eid": 3382127,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-15T20:00Z",
+     "odds": [
+      null,
+      9.5,
+      17.0
+     ],
+     "probs": [
+      0.8582,
+      0.091,
+      0.0508
+     ],
+     "closed": 0,
+     "ou": [
+      1.12,
+      3.58
+     ],
+     "p_over": 0.7617
+    },
+    {
+     "date": "2026-12-16",
+     "time": "22:30",
+     "home": "Crystal Palace",
+     "away": "Sunderland",
+     "iddaa": "Crystal Palace – Sunderland",
+     "eid": 3382125,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-16T19:30Z",
+     "odds": [
+      1.86,
+      3.15,
+      3.19
+     ],
+     "probs": [
+      0.4601,
+      0.2717,
+      0.2683
+     ],
+     "ou": [
+      1.74,
+      1.68
+     ],
+     "p_over": 0.4912
+    },
+    {
+     "date": "2026-12-16",
+     "time": "23:00",
+     "home": "Liverpool",
+     "away": "Bournemouth",
+     "iddaa": "Liverpool – Bournemouth",
+     "eid": 3382126,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-16T20:00Z",
+     "odds": [
+      1.68,
+      3.45,
+      3.49
+     ],
+     "probs": [
+      0.508,
+      0.2474,
+      0.2446
+     ],
+     "ou": [
+      1.51,
+      1.97
+     ],
+     "p_over": 0.5661
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "home": "Fleetwood",
+     "away": "Everton",
+     "iddaa": "Fleetwood – Everton",
+     "eid": 3385136,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-17T20:00Z",
+     "odds": [
+      10.3,
+      5.69,
+      1.12
+     ],
+     "probs": [
+      0.0833,
+      0.1508,
+      0.7659
+     ],
+     "ou": [
+      1.45,
+      2.08
+     ],
+     "p_over": 0.5892
+    }
+   ],
+   "results": [],
+   "turkish": [],
+   "flat": {
+    "n": 0,
+    "profit": 0
+   },
+   "unmatched": 0
+  },
+  {
+   "key": "kral",
+   "name": "İspanya Kral Kupası",
+   "yerli": true,
+   "tr": false,
+   "col": "#d97706",
+   "ci": 622,
+   "direct": 0,
+   "playoff": 0,
+   "table": [],
+   "last_md": null,
+   "next_md": null,
+   "upcoming": [
+    {
+     "date": "2026-12-15",
+     "time": "21:00",
+     "home": "CE Europa",
+     "away": "Malaga CF",
+     "iddaa": "CE Europa – Malaga CF",
+     "eid": 3425435,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-15T18:00Z",
+     "odds": [
+      2.82,
+      3.1,
+      1.86
+     ],
+     "probs": [
+      0.2919,
+      0.2655,
+      0.4426
+     ],
+     "ou": [
+      1.5,
+      1.82
+     ],
+     "p_over": 0.5482
+    },
+    {
+     "date": "2026-12-15",
+     "time": "21:00",
+     "home": "Zamora CF",
+     "away": "Real Betis",
+     "iddaa": "Zamora CF – Real Betis",
+     "eid": 3425440,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-15T18:00Z",
+     "odds": [
+      5.91,
+      4.16,
+      1.24
+     ],
+     "probs": [
+      0.1391,
+      0.1977,
+      0.6632
+     ],
+     "ou": [
+      1.4,
+      2.01
+     ],
+     "p_over": 0.5894
+    },
+    {
+     "date": "2026-12-15",
+     "time": "23:00",
+     "home": "Antequera CF",
+     "away": "Villarreal",
+     "iddaa": "Antequera CF – Villarreal",
+     "eid": 3425439,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-15T20:00Z",
+     "odds": [
+      5.68,
+      4.22,
+      1.25
+     ],
+     "probs": [
+      0.1451,
+      0.1954,
+      0.6595
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "time": "23:00",
+     "home": "Cartagena",
+     "away": "Sevilla",
+     "iddaa": "Cartagena – Sevilla",
+     "eid": 3425438,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-15T20:00Z",
+     "odds": [
+      5.31,
+      4.06,
+      1.28
+     ],
+     "probs": [
+      0.1549,
+      0.2026,
+      0.6425
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "time": "23:00",
+     "home": "Zaragoza",
+     "away": "Barcelona",
+     "iddaa": "Zaragoza – Barcelona",
+     "eid": 3425429,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-15T20:00Z",
+     "odds": [
+      13.05,
+      8.54,
+      null
+     ],
+     "probs": [
+      0.0662,
+      0.1012,
+      0.8326
+     ],
+     "closed": 2
+    },
+    {
+     "date": "2026-12-16",
+     "time": "21:00",
+     "home": "Castellon",
+     "away": "Albacete",
+     "iddaa": "Castellon – Albacete",
+     "eid": 3425427,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-16T18:00Z",
+     "odds": [
+      1.35,
+      3.8,
+      4.79
+     ],
+     "probs": [
+      0.6108,
+      0.217,
+      0.1722
+     ],
+     "ou": [
+      1.45,
+      1.89
+     ],
+     "p_over": 0.5659
+    },
+    {
+     "date": "2026-12-16",
+     "time": "21:00",
+     "home": "Girona",
+     "away": "Alaves",
+     "iddaa": "Girona – Alaves",
+     "eid": 3425437,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-16T18:00Z",
+     "odds": [
+      2.4,
+      3.11,
+      2.09
+     ],
+     "probs": [
+      0.3425,
+      0.2643,
+      0.3933
+     ],
+     "ou": [
+      1.68,
+      1.61
+     ],
+     "p_over": 0.4894
+    },
+    {
+     "date": "2026-12-16",
+     "time": "21:00",
+     "home": "Reus FC Reddis",
+     "away": "Real Sociedad",
+     "iddaa": "Reus FC Reddis – Real Sociedad",
+     "eid": 3425441,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-16T18:00Z",
+     "odds": [
+      7.0,
+      5.81,
+      1.11
+     ],
+     "probs": [
+      0.1175,
+      0.1416,
+      0.7409
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "time": "23:00",
+     "home": "Arosa SC",
+     "away": "Atletico Madrid",
+     "iddaa": "Arosa SC – Atletico Madrid",
+     "eid": 3425428,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-16T20:00Z",
+     "odds": [
+      10.25,
+      6.36,
+      null
+     ],
+     "probs": [
+      0.0843,
+      0.1359,
+      0.7798
+     ],
+     "closed": 2
+    },
+    {
+     "date": "2026-12-16",
+     "time": "23:00",
+     "home": "Mirandes",
+     "away": "Deportivo La Coruna",
+     "iddaa": "Mirandes – Deportivo La Coruna",
+     "eid": 3425433,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-16T20:00Z",
+     "odds": [
+      3.91,
+      3.48,
+      1.49
+     ],
+     "probs": [
+      0.2106,
+      0.2367,
+      0.5527
+     ],
+     "ou": [
+      1.43,
+      1.94
+     ],
+     "p_over": 0.5757
+    },
+    {
+     "date": "2026-12-16",
+     "time": "23:00",
+     "home": "Rayo Majadah",
+     "away": "Osasuna",
+     "iddaa": "Rayo Majadah – Osasuna",
+     "eid": 3425431,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-16T20:00Z",
+     "odds": [
+      4.18,
+      3.7,
+      1.42
+     ],
+     "probs": [
+      0.1971,
+      0.2227,
+      0.5802
+     ],
+     "ou": [
+      1.41,
+      1.97
+     ],
+     "p_over": 0.5828
+    },
+    {
+     "date": "2026-12-16",
+     "time": "23:00",
+     "home": "UE Sant Andreu",
+     "away": "Valencia",
+     "iddaa": "UE Sant Andreu – Valencia",
+     "eid": 3425434,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-16T20:00Z",
+     "odds": [
+      3.61,
+      3.41,
+      1.55
+     ],
+     "probs": [
+      0.2279,
+      0.2413,
+      0.5308
+     ],
+     "ou": [
+      1.49,
+      1.84
+     ],
+     "p_over": 0.5526
+    }
+   ],
+   "results": [],
+   "turkish": [],
+   "flat": {
+    "n": 0,
+    "profit": 0
+   },
+   "unmatched": 0
+  },
+  {
+   "key": "ita",
+   "name": "İtalya Kupası",
+   "yerli": true,
+   "tr": false,
+   "col": "#0d9488",
+   "ci": 605,
+   "direct": 0,
+   "playoff": 0,
+   "table": [],
+   "last_md": null,
+   "next_md": null,
+   "upcoming": [
+    {
+     "date": "2026-12-15",
+     "time": "23:00",
+     "home": "Bologna",
+     "away": "US Palermo",
+     "iddaa": "Bologna – US Palermo",
+     "eid": 3381965,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-15T20:00Z",
+     "odds": [
+      1.39,
+      3.93,
+      5.1
+     ],
+     "probs": [
+      0.6149,
+      0.2175,
+      0.1676
+     ],
+     "ou": [
+      1.64,
+      1.79
+     ],
+     "p_over": 0.5219
+    },
+    {
+     "date": "2026-12-16",
+     "time": "23:00",
+     "home": "Napoli",
+     "away": "Fiorentina",
+     "iddaa": "Napoli – Fiorentina",
+     "eid": 3381966,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-16T20:00Z",
+     "odds": [
+      1.58,
+      3.58,
+      3.83
+     ],
+     "probs": [
+      0.5394,
+      0.2381,
+      0.2225
+     ],
+     "ou": [
+      1.49,
+      2.0
+     ],
+     "p_over": 0.5731
+    }
+   ],
+   "results": [],
+   "turkish": [],
+   "flat": {
+    "n": 0,
+    "profit": 0
    },
    "unmatched": 0
   }
