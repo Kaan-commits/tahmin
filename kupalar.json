@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 06:04 UTC",
+ "generated": "2026-12-14 07:39 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -4514,7 +4514,23 @@
      "home": "Atalanta",
      "away": "Mjällby",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Atalanta – Mjallby",
+     "odds": [
+      1.06,
+      6.85,
+      11.5
+     ],
+     "probs": [
+      0.802,
+      0.1241,
+      0.0739
+     ],
+     "ou": [
+      1.21,
+      2.86
+     ],
+     "p_over": 0.7027
     },
     {
      "date": "2026-12-17",
@@ -4523,7 +4539,23 @@
      "home": "Braga",
      "away": "Egnatia",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Braga – KF Egnatia Rrogozhine",
+     "odds": [
+      1.08,
+      6.23,
+      11.25
+     ],
+     "probs": [
+      0.7878,
+      0.1366,
+      0.0756
+     ],
+     "ou": [
+      1.34,
+      2.36
+     ],
+     "p_over": 0.6378
     },
     {
      "date": "2026-12-17",
@@ -4532,7 +4564,23 @@
      "home": "Ajax",
      "away": "Getafe",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Ajax – Getafe",
+     "odds": [
+      1.45,
+      3.85,
+      4.51
+     ],
+     "probs": [
+      0.5889,
+      0.2218,
+      0.1893
+     ],
+     "ou": [
+      1.46,
+      2.05
+     ],
+     "p_over": 0.584
     },
     {
      "date": "2026-12-17",
@@ -4541,7 +4589,24 @@
      "home": "Monaco",
      "away": "L. Red Imps",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Monaco – Lincoln Red",
+     "odds": [
+      null,
+      15.4,
+      17.6
+     ],
+     "probs": [
+      0.8948,
+      0.0561,
+      0.0491
+     ],
+     "closed": 0,
+     "ou": [
+      1.09,
+      3.96
+     ],
+     "p_over": 0.7842
     },
     {
      "date": "2026-12-17",
@@ -4550,7 +4615,23 @@
      "home": "Midtjylland",
      "away": "Hajduk Split",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Midtjylland – Hajduk Split",
+     "odds": [
+      1.45,
+      3.84,
+      4.54
+     ],
+     "probs": [
+      0.5893,
+      0.2225,
+      0.1882
+     ],
+     "ou": [
+      1.51,
+      1.97
+     ],
+     "p_over": 0.5661
     },
     {
      "date": "2026-12-17",
@@ -4559,7 +4640,23 @@
      "home": "Crvena Zvezda",
      "away": "Trabzonspor",
      "tr": true,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Kızıl Yıldız – Trabzonspor",
+     "odds": [
+      2.05,
+      3.22,
+      2.69
+     ],
+     "probs": [
+      0.4169,
+      0.2654,
+      0.3177
+     ],
+     "ou": [
+      1.45,
+      2.08
+     ],
+     "p_over": 0.5892
     },
     {
      "date": "2026-12-17",
@@ -4568,7 +4665,23 @@
      "home": "Gent",
      "away": "Brann",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "KAA Gent – Brann",
+     "odds": [
+      1.48,
+      3.92,
+      4.21
+     ],
+     "probs": [
+      0.5783,
+      0.2184,
+      0.2033
+     ],
+     "ou": [
+      1.36,
+      2.29
+     ],
+     "p_over": 0.6274
     },
     {
      "date": "2026-12-17",
@@ -4577,7 +4690,23 @@
      "home": "Panathinaikos",
      "away": "Brighton",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Panathinaikos – Brighton",
+     "odds": [
+      3.63,
+      3.33,
+      1.68
+     ],
+     "probs": [
+      0.2352,
+      0.2564,
+      0.5083
+     ],
+     "ou": [
+      1.6,
+      1.83
+     ],
+     "p_over": 0.5335
     },
     {
      "date": "2026-12-17",
@@ -4586,7 +4715,23 @@
      "home": "Pafos",
      "away": "Hearts",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Pafos FC – Hearts",
+     "odds": [
+      1.95,
+      3.38,
+      2.75
+     ],
+     "probs": [
+      0.4374,
+      0.2524,
+      0.3102
+     ],
+     "ou": [
+      1.45,
+      2.07
+     ],
+     "p_over": 0.5881
     },
     {
      "date": "2026-12-17",
@@ -4595,7 +4740,23 @@
      "home": "Lugano",
      "away": "Sint-Truidense",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Lugano – St. Truidense",
+     "odds": [
+      1.89,
+      3.39,
+      2.88
+     ],
+     "probs": [
+      0.4517,
+      0.2518,
+      0.2964
+     ],
+     "ou": [
+      1.37,
+      2.26
+     ],
+     "p_over": 0.6226
     },
     {
      "date": "2026-12-17",
@@ -4604,7 +4765,23 @@
      "home": "Twente",
      "away": "Kairat Almaty",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Twente – K Almaty",
+     "odds": [
+      1.06,
+      7.06,
+      12.3
+     ],
+     "probs": [
+      0.8089,
+      0.1214,
+      0.0697
+     ],
+     "ou": [
+      1.22,
+      2.84
+     ],
+     "p_over": 0.6995
     },
     {
      "date": "2026-12-17",
@@ -4613,7 +4790,23 @@
      "home": "Borac",
      "away": "Riga",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Banja Luka – Riga FC",
+     "odds": [
+      1.87,
+      3.27,
+      3.04
+     ],
+     "probs": [
+      0.4572,
+      0.2615,
+      0.2813
+     ],
+     "ou": [
+      1.46,
+      2.05
+     ],
+     "p_over": 0.584
     },
     {
      "date": "2026-12-17",
@@ -4622,7 +4815,23 @@
      "home": "Univ. Craiova",
      "away": "Copenhagen",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Un. Craiova – Kopenhag",
+     "odds": [
+      2.26,
+      3.03,
+      2.51
+     ],
+     "probs": [
+      0.3779,
+      0.2819,
+      0.3403
+     ],
+     "ou": [
+      1.85,
+      1.59
+     ],
+     "p_over": 0.4622
     },
     {
      "date": "2026-12-17",
@@ -4631,7 +4840,23 @@
      "home": "Jablonec",
      "away": "Iberia Tbilisi",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Jablonec – FC Iberia 1999",
+     "odds": [
+      1.24,
+      4.64,
+      6.6
+     ],
+     "probs": [
+      0.6872,
+      0.1837,
+      0.1291
+     ],
+     "ou": [
+      1.43,
+      2.12
+     ],
+     "p_over": 0.5972
     },
     {
      "date": "2026-12-17",
@@ -4640,7 +4865,24 @@
      "home": "Nordsjælland",
      "away": "KuPS Kuopio",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Nordsjælland – Kuopion",
+     "odds": [
+      null,
+      8.04,
+      15.25
+     ],
+     "probs": [
+      0.8358,
+      0.1075,
+      0.0567
+     ],
+     "closed": 0,
+     "ou": [
+      1.21,
+      2.91
+     ],
+     "p_over": 0.7063
     },
     {
      "date": "2026-12-17",
@@ -4649,7 +4891,23 @@
      "home": "Inter Escaldes",
      "away": "Aarhus",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Inter Club De Escaldes – AGF Aarhus",
+     "odds": [
+      4.95,
+      4.01,
+      1.39
+     ],
+     "probs": [
+      0.1725,
+      0.213,
+      0.6145
+     ],
+     "ou": [
+      1.41,
+      2.17
+     ],
+     "p_over": 0.6061
     },
     {
      "date": "2026-12-17",
@@ -4658,7 +4916,23 @@
      "home": "CSKA Sofia",
      "away": "Thun",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "CSKA Sofya – Thun",
+     "odds": [
+      1.55,
+      3.66,
+      3.98
+     ],
+     "probs": [
+      0.5516,
+      0.2336,
+      0.2148
+     ],
+     "ou": [
+      1.41,
+      2.16
+     ],
+     "p_over": 0.605
     },
     {
      "date": "2026-12-17",
@@ -4667,7 +4941,23 @@
      "home": "Kauno Žalgiris",
      "away": "Freiburg",
      "tr": false,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Zalgiris Kaunas – Freiburg",
+     "odds": [
+      9.2,
+      5.39,
+      1.14
+     ],
+     "probs": [
+      0.0928,
+      0.1584,
+      0.7488
+     ],
+     "ou": [
+      1.41,
+      2.17
+     ],
+     "p_over": 0.6061
     }
    ],
    "results": [
@@ -5897,14 +6187,30 @@
      "home": "Crvena Zvezda",
      "away": "Trabzonspor",
      "tr": true,
-     "status": "UPCOMING"
+     "status": "UPCOMING",
+     "iddaa": "Kızıl Yıldız – Trabzonspor",
+     "odds": [
+      2.05,
+      3.22,
+      2.69
+     ],
+     "probs": [
+      0.4169,
+      0.2654,
+      0.3177
+     ],
+     "ou": [
+      1.45,
+      2.08
+     ],
+     "p_over": 0.5892
     }
    ],
    "flat": {
     "n": 70,
     "profit": -755.0
    },
-   "unmatched": 18
+   "unmatched": 0
   }
  ]
 }

@@ -1,0 +1,600 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Ligi · Tahmin Masası</title>
+<meta name="description" content="Kendi kuponunu yap, oranları site belirlesin. Kupon tutarsa toplam oran kadar puan. Herkesin kuponları, emojiler ve dünya sıralaması.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tahmin.kaankara.com.tr/oyun/kuponligi/">
+<meta property="og:title" content="Kupon Ligi · Tahmin Masası">
+<meta property="og:description" content="Kendi kuponunu yap; tutarsa oran kadar puan. Dünya sıralamasında yerini al.">
+<meta property="og:image" content="https://tahmin.kaankara.com.tr/og.png">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎟️%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f2f5f3; --surface:#ffffff; --ink:#15211b; --muted:#5d6b64; --line:#d9e1dc;
+  --model:#0f6b5c; --model-soft:#e1f0ec; --market:#a8641a; --market-soft:#f1dfc8;
+  --hit:#1f7a3f; --hit-soft:#dcefe2; --miss:#b4442f; --miss-soft:#f6e1dc; --cell:#eef2ef; --draw:#8a8f8c;
+  --f-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-num:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0f1613; --surface:#16201b; --ink:#e6eee9; --muted:#97a69e; --line:#26332c;
+  --model:#4fc1a9; --model-soft:#1a302a; --market:#e0a25a; --market-soft:#3b2c19;
+  --hit:#5cc483; --hit-soft:#1c3826; --miss:#e07a64; --miss-soft:#3a201a; --cell:#1c2822; --draw:#7d8781; color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
+.wrap{max-width:880px;margin:0 auto;padding-block:28px 160px;padding-inline:max(16px,env(safe-area-inset-left,0px));display:grid;gap:20px}
+header{display:grid;gap:10px}
+.eyebrow{font-family:var(--f-num);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 14px}
+.eyebrow a{color:inherit}
+h1{font-family:var(--f-display);font-weight:700;font-size:clamp(34px,6vw,52px);line-height:1;margin:0;letter-spacing:.01em}
+h2{font-family:var(--f-display);font-size:28px;font-weight:700;margin:0;letter-spacing:.01em;line-height:1.1}
+h3{font-family:var(--f-display);font-size:21px;font-weight:700;margin:0;line-height:1.1}
+.lede{margin:0;color:var(--muted);max-width:66ch}
+a{color:var(--model)}
+button{font:inherit;color:inherit}
+input{font:inherit}
+.muted{color:var(--muted)} .num{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs a{font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 16px}
+.tabs a:hover{border-color:var(--model);color:var(--model)}
+.tabs a[aria-current="page"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--model);outline-offset:2px}
+section[hidden],[hidden]{display:none!important}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:8px 14px;font-weight:600;font-size:14px;cursor:pointer}
+.btn:hover{border-color:var(--model);color:var(--model)}
+.btn.pri{background:var(--model);border-color:var(--model);color:#fff}
+.btn.pri:hover{filter:brightness(1.08);color:#fff}
+.btn:disabled{opacity:.55;cursor:default;filter:none}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0f1613}}
+.btn.sm{padding:5px 10px;font-size:13px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;max-width:100%;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface)}
+.seg button{border:0;background:transparent;padding:7px 14px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.seg button+button{border-left:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--model-soft);border-color:var(--model);color:var(--model);font-weight:600}
+
+/* hesap çubuğu */
+.acct{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.acct b{font-weight:600}
+.pips{display:inline-flex;gap:3px;vertical-align:-1px;margin-left:6px}
+.pips i{width:14px;height:6px;border-radius:3px;background:var(--line)} .pips i.on{background:var(--model)}
+.auth{display:grid;gap:12px;max-width:420px}
+.auth label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
+.auth input{width:100%;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+.err{color:var(--miss);font-size:13.5px;margin:0}
+.rules{font-size:14px}
+.rules summary{cursor:pointer;font-weight:600}
+.rules ul{margin:8px 0 0;padding-left:20px;display:grid;gap:3px;color:var(--muted)}
+
+/* bülten */
+.day{font-family:var(--f-num);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:10px 0 -4px}
+.match{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px;display:grid;gap:10px}
+.match.sel{border-color:var(--model);box-shadow:0 0 0 1px var(--model)}
+.mh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.mh .teams{font-weight:600}
+.mh small{font-family:var(--f-num);font-size:12px;color:var(--muted);white-space:nowrap}
+.mkt{display:grid;gap:4px}
+.mkt>small{font-size:11.5px;color:var(--muted)}
+.opts{display:flex;flex-wrap:wrap;gap:5px}
+.opt{border:1px solid var(--line);background:var(--cell);border-radius:6px;padding:5px 8px;cursor:pointer;display:inline-flex;gap:8px;align-items:baseline;min-width:76px;justify-content:space-between}
+.opt span{font-size:12.5px;color:var(--muted)}
+.opt b{font-family:var(--f-num);font-weight:500;font-size:14px}
+.opt:hover{border-color:var(--model)}
+.opt[aria-pressed="true"]{background:var(--model);border-color:var(--model)}
+.opt[aria-pressed="true"] span,.opt[aria-pressed="true"] b{color:var(--bg)}
+.more{background:none;border:0;color:var(--model);font-size:13px;font-weight:600;cursor:pointer;padding:0;justify-self:start}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+
+/* kupon kağıdı (altta) */
+.slip{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -8px 30px rgb(0 0 0 / .12)}
+.slip .in{max-width:880px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));display:grid;gap:8px}
+.sbar{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.sbar .tot{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+#stot{font-family:var(--f-display);font-size:28px;line-height:1}
+.slegs{display:grid;gap:4px;max-height:38vh;overflow:auto}
+.sleg{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;font-size:14px;padding:4px 0;border-bottom:1px solid var(--line)}
+.sleg small{display:block;color:var(--muted);font-size:12px}
+.sleg .x{border:0;background:none;cursor:pointer;color:var(--muted);font-size:18px;line-height:1;padding:2px 6px}
+.sleg.chg b{color:var(--market)}
+
+/* kupon kartı */
+.feed{display:grid;gap:12px}
+.cp{background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.cp.tuttu{border-color:var(--hit)} .cp.yatti{opacity:.92}
+.ch{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.who{display:flex;align-items:center;gap:10px;min-width:0}
+.av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;flex:none;font-size:14px}
+.who a{font-weight:600;color:var(--ink);text-decoration:none}
+.who a:hover{color:var(--model)}
+.who small{display:block;color:var(--muted);font-size:12px}
+.codds{text-align:right}
+.codds b{font-family:var(--f-display);font-size:26px;line-height:1;display:block}
+.badge{font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap;display:inline-block}
+.badge.bekliyor{background:var(--cell);color:var(--muted)} .badge.tuttu{background:var(--hit-soft);color:var(--hit)}
+.badge.yatti{background:var(--miss-soft);color:var(--miss)} .badge.iade{background:var(--market-soft);color:var(--market)}
+.cl{list-style:none;margin:0;padding:4px 14px}
+.cl li{display:grid;grid-template-columns:22px 1fr auto;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);align-items:center;font-size:14px}
+.cl li:last-child{border-bottom:0}
+.cl li small{display:block;color:var(--muted);font-size:12px}
+.cl .r{width:20px;height:20px;border-radius:5px;display:grid;place-items:center;font-size:12px;font-weight:700;background:var(--cell);color:var(--muted)}
+.cl .r.tuttu{background:var(--hit);color:var(--surface)} .cl .r.yatti{background:var(--miss);color:var(--surface)} .cl .r.iptal{background:var(--market-soft);color:var(--market)}
+.cl .o{font-family:var(--f-num);font-size:13.5px;text-align:right}
+.cl .o small{font-family:var(--f-body)}
+.cf{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:8px 14px 12px}
+.reacts{display:flex;flex-wrap:wrap;gap:5px}
+.re{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 9px;cursor:pointer;font-size:14px;display:inline-flex;gap:5px;align-items:center}
+.re b{font-family:var(--f-num);font-weight:500;font-size:12.5px}
+.re:hover{border-color:var(--model)}
+.re[aria-pressed="true"]{background:var(--model-soft);border-color:var(--model)}
+.re:disabled{cursor:default;opacity:.8}
+.re:disabled:hover{border-color:var(--line)}
+
+/* form şeridi: takım formu gibi, en sağdaki en yeni */
+.fm{display:inline-flex;gap:3px;align-items:center}
+.fm i{width:16px;height:16px;border-radius:3px;font:600 10px/16px var(--f-num);font-style:normal;text-align:center;color:var(--surface);background:var(--line)}
+.fm i:last-child{box-shadow:0 4px 0 -1px var(--ink)}
+.fm .tuttu{background:var(--hit)} .fm .yatti{background:var(--miss)} .fm .iade{background:var(--market)} .fm .bekliyor{background:var(--draw);opacity:.55}
+.fm.big i{width:22px;height:22px;font-size:12px;line-height:22px}
+
+/* sıralama */
+.rank{width:100%;border-collapse:collapse;font-size:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.rank th{font-size:12px;font-weight:500;color:var(--muted);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+.rank td{padding:8px 10px;border-bottom:1px solid var(--line)}
+.rank tr:last-child td{border-bottom:0}
+.rank .n{text-align:right;font-family:var(--f-num);font-variant-numeric:tabular-nums}
+.rank .pos{font-family:var(--f-display);font-size:20px;font-weight:700;width:44px;text-align:center}
+.rank tr.me td{background:var(--model-soft)}
+.rank a{color:var(--ink);font-weight:600;text-decoration:none} .rank a:hover{color:var(--model)}
+.medal{font-size:18px}
+@media (max-width:620px){.rank .hide-s{display:none}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.stats div{background:var(--surface);padding:10px 12px;display:grid}
+.stats b{font-family:var(--f-num);font-weight:500;font-size:20px}
+.stats small{color:var(--muted);font-size:12px}
+.load{color:var(--muted)}
+.empty{color:var(--muted);text-align:center;padding:24px;border:1px dashed var(--line);border-radius:8px}
+.toast{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:50;max-width:90vw}
+.toast.on{opacity:1}
+footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
+footer p{margin:0}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow"><a href="../">← Oyunlar</a><a href="../../">Tahmin Masası</a><span id="stamp"></span></div>
+    <h1>Kupon Ligi</h1>
+    <p class="lede">Kendi kuponunu yap. Oranları site belirler. Kupon tutarsa <b>toplam oran kadar puan</b> alırsın. Herkesin kuponunu gör, emoji at, beğendiğin kuponu aynen oyna ve dünya sıralamasında yüksel.</p>
+  </header>
+
+  <div class="acct" id="acct"></div>
+  <div class="card" id="auth" hidden></div>
+
+  <nav class="tabs" aria-label="Kupon Ligi">
+    <a href="#yap" data-tab="yap">Kupon yap</a>
+    <a href="#akis" data-tab="akis">Son kuponlar</a>
+    <a href="#siralama" data-tab="siralama">Sıralama</a>
+    <a href="#ben" data-tab="oyuncu" id="t-ben">Kuponlarım</a>
+  </nav>
+
+  <!-- KUPON YAP -->
+  <section id="yap" hidden>
+    <details class="rules card"><summary>Kurallar</summary><ul id="rules"></ul></details>
+    <div class="chips" id="lig" style="margin-top:14px"></div>
+    <div id="bulten" class="feed" style="margin-top:4px"><p class="load">Bülten yükleniyor…</p></div>
+  </section>
+
+  <!-- SON KUPONLAR -->
+  <section id="akis" hidden>
+    <div class="row" style="justify-content:space-between;margin-bottom:12px"><h2>Son kuponlar</h2>
+      <div class="seg" id="akis-f"><button data-d="" aria-pressed="true">Hepsi</button><button data-d="bekliyor">Bekleyen</button><button data-d="tuttu">Tutan</button></div></div>
+    <div class="feed" id="akis-list"></div>
+  </section>
+
+  <!-- SIRALAMA -->
+  <section id="siralama" hidden>
+    <div class="row" style="justify-content:space-between;margin-bottom:12px"><h2>Dünya sıralaması</h2>
+      <div class="seg" id="rank-f"><button data-d="hafta">Bu hafta</button><button data-d="ay">Bu ay</button><button data-d="tum" aria-pressed="true">Tüm zamanlar</button></div></div>
+    <div id="rank"></div>
+  </section>
+
+  <!-- OYUNCU -->
+  <section id="oyuncu" hidden>
+    <div id="pl-head"></div>
+    <div class="row" style="justify-content:space-between;margin:16px 0 12px"><h3>Kuponlar</h3>
+      <div class="seg" id="pl-f"><button data-d="" aria-pressed="true">Hepsi</button><button data-d="bekliyor">Bekleyen</button><button data-d="tuttu">Tutan</button><button data-d="yatti">Yatan</button></div></div>
+    <div class="feed" id="pl-list"></div>
+  </section>
+
+  <footer>
+    <p>Oranlar Tahmin Masası'nın her güncellemede iddaa bülteninden aldığı oranlar. Kupona girdiği anda sabitlenir. Sonuçlar normal süre skoruyla, maçlar bittikten sonraki ilk güncellemede işlenir. Ertelenen ya da iptal edilen maç 1,00 sayılır.</p>
+    <p>Gerçek para yok; bu bir puan oyunu. Bahis tavsiyesi değildir. 18 yaşından küçükler bahis oynayamaz.</p>
+    <p><a href="../../">Haftanın maç tahminleri</a> · <a href="../">Diğer oyunlar</a></p>
+  </footer>
+</div>
+
+<div class="slip" id="slip" hidden><div class="in">
+  <div class="slegs" id="slegs" hidden></div>
+  <p class="err" id="serr" hidden></p>
+  <div class="sbar">
+    <div class="tot"><span><small class="muted">Toplam oran</small><br><b class="num" id="stot">1,00</b></span><span class="muted" id="sinfo"></span></div>
+    <div class="row"><button class="btn sm" id="sshow">Kuponu gör</button><button class="btn sm" id="sclear">Temizle</button><button class="btn pri" id="ssend">Kuponu yap</button></div>
+  </div>
+</div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+const API = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? "http://127.0.0.1:8787" : "https://kuponligi-api.kaankara.com.tr";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const f2 = x => Number(x).toLocaleString("tr-TR", {minimumFractionDigits:2, maximumFractionDigits:2});
+const DAYS = ["Paz","Pzt","Sal","Çar","Per","Cum","Cmt"], MON = ["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"];
+const trDate = iso => new Date(Date.parse(iso) + 3*3600e3);                 // Türkiye saati (UTC+3)
+const hm = iso => trDate(iso).toISOString().slice(11,16);
+const dayLabel = iso => { const d = trDate(iso); return `${DAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MON[d.getUTCMonth()]}`; };
+const when = iso => `${dayLabel(iso)} ${hm(iso)}`;
+function ago(iso){ const s = (Date.now() - Date.parse(iso))/1000;
+  if (s < 60) return "az önce"; if (s < 3600) return `${Math.floor(s/60)} dk önce`; if (s < 86400) return `${Math.floor(s/3600)} sa önce`;
+  return when(iso); }
+function toast(msg, ms=2600){ const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(()=>t.classList.remove("on"), ms); }
+const avColor = s => `hsl(${[...s].reduce((h,c)=>(h*31 + c.charCodeAt(0))>>>0, 7) % 360} 45% 42%)`;
+
+// ---- pazar metinleri (combo.text ile aynı) ----
+const RX = {"1":"1","0":"X","2":"2"};
+function selText(l, ev, dep){
+  const r = {"1":`${ev} kazanır`, "0":"Beraberlik", "2":`${dep} kazanır`};
+  const ln = (l.line || "2.5").replace(".", ","); const [a,b] = l.outcome.split(" ve ");
+  switch (l.code){
+    case "1_1": return r[l.outcome];
+    case "2_92": return {"10":`${ev} kaybetmez`, "02":`${dep} kaybetmez`, "12":"Beraberlik olmaz"}[a+b];
+    case "2_101": return `${ln} ${l.outcome}`;
+    case "2_89": return `KG ${l.outcome}`;
+    case "2_7": return `${r[a]} ve ${ln} ${b}`;
+    case "2_698": return `${r[a]} ve KG ${b}`;
+    case "2_700": return `2,5 ${a} ve KG ${b}`;
+  }
+  return l.outcome;
+}
+function shortText(code, line, o){
+  const ln = (line || "2.5").replace(".", ","); const [a,b] = o.split(" ve ");
+  switch (code){
+    case "1_1": return RX[o];
+    case "2_92": return `${RX[a]}-${RX[b]}`;
+    case "2_101": case "2_89": return o;
+    case "2_7": case "2_698": return `${RX[a]} + ${b}`;
+    case "2_700": return `${a} + KG ${b}`;
+  }
+  return o;
+}
+const MKT = [["1_1","","Maç sonucu"],["2_92","","Çifte şans"],["2_101","2.5","2,5 Alt/Üst"],["2_89","","Karşılıklı gol"],
+  ["2_101","1.5","1,5 Alt/Üst"],["2_101","3.5","3,5 Alt/Üst"],["2_7","1.5","Maç sonucu + 1,5 Alt/Üst"],["2_7","2.5","Maç sonucu + 2,5 Alt/Üst"],
+  ["2_7","3.5","Maç sonucu + 3,5 Alt/Üst"],["2_698","","Maç sonucu + karşılıklı gol"],["2_700","2.5","2,5 Alt/Üst + karşılıklı gol"]];
+const MAIN = 4;   // ilk 4 pazar hep açık
+const ORDER = {"1":0,"0":1,"2":2,"1 ve 0":0,"1 ve 2":1,"0 ve 2":2,"Alt":0,"Üst":1,"Var":0,"Yok":1};
+const oOrd = o => o.split(" ve ").reduce((s,x,i)=>s + (ORDER[x] ?? 0) * (i ? 1 : 10), 0);
+
+// ---- durum ----
+const S = { token: localStorage.getItem("kl_token"), ad: localStorage.getItem("kl_ad"), bugun: 0, gunluk: 3,
+  bulten: null, byId: new Map(), lig: "", slip: JSON.parse(localStorage.getItem("kl_slip") || "[]"), kopya: null, open: new Set(), showSlip: false,
+  rules: {min:3, max:10, gunluk:3, emojiler:["👍","🔥","😮","😂","👎"]} };
+async function api(path, body){
+  const r = await fetch(API + path, { method: body ? "POST" : "GET", headers: { ...(body ? {"Content-Type":"application/json"} : {}),
+    ...(S.token ? {Authorization: "Bearer " + S.token} : {}) }, body: body ? JSON.stringify(body) : undefined });
+  const d = await r.json().catch(()=>({hata:"Sunucuya ulaşılamadı."}));
+  if (r.status === 401 && S.token && path !== "/giris") { setAuth(null); }
+  if (!r.ok) { const e = new Error(d.hata || "Hata"); e.status = r.status; e.data = d; throw e; }
+  return d;
+}
+
+// ---- hesap ----
+function setAuth(d){
+  if (d){ S.token = d.token; S.ad = d.ad; localStorage.setItem("kl_token", d.token); localStorage.setItem("kl_ad", d.ad); }
+  else { S.token = S.ad = null; localStorage.removeItem("kl_token"); localStorage.removeItem("kl_ad"); }
+  renderAcct();
+}
+function renderAcct(){
+  const a = $("#acct");
+  $("#t-ben").hidden = !S.ad;
+  if (!S.ad){
+    a.innerHTML = `<span>Kupon yapmak, emoji atmak ve sıralamaya girmek için bir kullanıcı adı al. E-posta istemiyoruz.</span>
+      <span class="row"><button class="btn sm" data-auth="giris">Giriş yap</button><button class="btn pri sm" data-auth="kayit">Kayıt ol</button></span>`;
+    return;
+  }
+  const left = Math.max(0, S.gunluk - S.bugun);
+  a.innerHTML = `<span><a href="#oyuncu/${encodeURIComponent(S.ad)}"><b>${esc(S.ad)}</b></a> · bugün <b class="num">${S.bugun}/${S.gunluk}</b> kupon
+      <span class="pips" aria-hidden="true">${Array.from({length:S.gunluk},(_,i)=>`<i class="${i<S.bugun?"on":""}"></i>`).join("")}</span>
+      <span class="muted">${left ? `· ${left} hakkın kaldı` : "· yarın yeni hak"}</span></span>
+    <button class="btn sm" id="logout">Çıkış</button>`;
+}
+function showAuth(mode){
+  const box = $("#auth"); box.hidden = false;
+  box.innerHTML = `<form class="auth" id="authf">
+    <div class="seg"><button type="button" data-m="giris" aria-pressed="${mode==="giris"}">Giriş</button><button type="button" data-m="kayit" aria-pressed="${mode==="kayit"}">Kayıt ol</button></div>
+    <label>Kullanıcı adı<input name="ad" autocomplete="username" required minlength="3" maxlength="20" autocapitalize="off" spellcheck="false"></label>
+    <label>Şifre<input name="sifre" type="password" autocomplete="${mode==="kayit"?"new-password":"current-password"}" required minlength="6"></label>
+    ${mode==="kayit" ? `<small class="muted">Kullanıcı adın sıralamada ve kuponlarında herkese görünür. E-posta istemiyoruz; şifreni unutursan hesabı geri alamazsın.</small>` : ""}
+    <p class="err" id="aerr" hidden></p>
+    <div class="row"><button class="btn pri" type="submit">${mode==="kayit"?"Kayıt ol":"Giriş yap"}</button><button class="btn" type="button" id="acancel">Vazgeç</button></div>
+  </form>`;
+  box.querySelectorAll("[data-m]").forEach(b=>b.onclick = ()=>showAuth(b.dataset.m));
+  $("#acancel").onclick = ()=>{ box.hidden = true; };
+  box.querySelector("input").focus();
+  $("#authf").onsubmit = async e => {
+    e.preventDefault(); const fd = new FormData(e.target); const btn = e.target.querySelector("[type=submit]"); btn.disabled = true;
+    try {
+      setAuth(await api(mode==="kayit" ? "/kayit" : "/giris", {ad: fd.get("ad"), sifre: fd.get("sifre")}));
+      box.hidden = true; await refreshMe(); toast(mode==="kayit" ? `Hoş geldin, ${S.ad}!` : `Tekrar hoş geldin, ${S.ad}`); route();
+    } catch (err) { const p = $("#aerr"); p.hidden = false; p.textContent = err.message; }
+    btn.disabled = false;
+  };
+}
+async function refreshMe(){
+  if (!S.token) return renderAcct();
+  try { const d = await api("/ben"); S.bugun = d.bugun; S.gunluk = d.gunluk; S.ad = d.ad; } catch(e) {}
+  renderAcct(); renderSlip();
+}
+document.addEventListener("click", async e => {
+  const t = e.target.closest("[data-auth]"); if (t) { showAuth(t.dataset.auth); return; }
+  if (e.target.id === "logout") { try { await api("/cikis", {}); } catch(_) {} setAuth(null); toast("Çıkış yapıldı"); route(); }
+});
+
+// ---- bülten ----
+async function loadBulten(){
+  const d = await api("/bulten");
+  S.bulten = d; S.rules = d.kurallar; S.byId = new Map(d.maclar.map(m=>[m.id,m]));
+  $("#stamp").textContent = `Oranlar: ${when(d.olusturma)}`;
+  $("#rules").innerHTML = `<li>Kuponda en az <b>${d.kurallar.min}</b>, en çok ${d.kurallar.max} maç olur; bir maçtan yalnız bir seçim yapılır.</li>
+    <li>Günde en çok <b>${d.kurallar.gunluk} kupon</b> yapabilirsin (Türkiye saatiyle gece 00:00'da yenilenir).</li>
+    <li>Oranları site belirler, kupona girdiği anda sabitlenir. Başlamış maç kupona eklenemez.</li>
+    <li>Kupon tutarsa <b>toplam oran kadar puan</b> alırsın (oran 4,52 → 4,52 puan). Yatan kupon 0 puan. Ertelenen ya da iptal edilen maç 1,00 sayılır.</li>
+    <li>Sıralama toplam puana göre; eşitlikte daha çok kupon tutturan öne geçer.</li>
+    <li>Gerçek para yok, yalnız puan.</li>`;
+  // kupon kağıdındaki başlamış/kalkmış maçları ayıkla, oranları tazele
+  const before = S.slip.length;
+  S.slip = S.slip.filter(x => S.byId.has(x.m)).map(x => { const o = S.byId.get(x.m).o.find(o=>o[0]===x.code&&o[1]===x.line&&o[2]===x.outcome); return o ? {...x, oran:o[3]} : null; }).filter(Boolean);
+  if (S.slip.length < before) toast("Kupon kağıdındaki bazı maçlar başladı, çıkarıldı.");
+  renderBulten(); renderSlip();
+}
+function renderBulten(){
+  const B = S.bulten; if (!B) return;
+  const LORD = ["Süper Lig","1. Lig","Şampiyonlar Ligi","Avrupa Ligi","Konferans Ligi","Premier Lig","La Liga","Serie A","Bundesliga","Ligue 1","Championship"];
+  const ligs = [...new Set(B.maclar.map(m=>m.lig))].sort((x,y)=>((LORD.indexOf(x)+99)%99)-((LORD.indexOf(y)+99)%99));
+  $("#lig").innerHTML = [["", "Hepsi"], ...ligs.map(l=>[l,l])].map(([k,n])=>`<button class="chip" data-lig="${esc(k)}" aria-pressed="${S.lig===k}">${esc(n)}</button>`).join("");
+  const ms = B.maclar.filter(m => !S.lig || m.lig === S.lig);
+  if (!ms.length) { $("#bulten").innerHTML = `<p class="empty">Şu an bültende oynanabilir maç yok. Yeni maçlar sitenin bir sonraki güncellemesiyle gelir.</p>`; return; }
+  const sel = new Map(S.slip.map(x=>[x.m, x]));
+  let html = "", lastDay = "";
+  for (const m of ms){
+    const d = dayLabel(m.ko); if (d !== lastDay) { html += `<div class="day">${d}</div>`; lastDay = d; }
+    const mine = sel.get(m.id), open = S.open.has(m.id);
+    const groups = MKT.map(([c,l,name],i)=>({i, name, os: m.o.filter(o=>o[0]===c && o[1]===l).sort((a,b)=>oOrd(a[2])-oOrd(b[2]))})).filter(g=>g.os.length);
+    const shown = groups.filter(g => g.i < MAIN || open);
+    const extra = groups.filter(g => g.i >= MAIN).reduce((s,g)=>s+g.os.length, 0);
+    html += `<div class="match${mine?" sel":""}" data-m="${m.id}">
+      <div class="mh"><span class="teams">${esc(m.ev)} – ${esc(m.dep)}</span><small>${esc(m.lig)} · ${hm(m.ko)}</small></div>
+      <div class="mgrid">${shown.map(g=>`<div class="mkt"><small>${g.name}</small><div class="opts">${g.os.map(o=>{
+        const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
+        return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${esc(shortText(o[0],o[1],o[2]))}</span><b>${f2(o[3])}</b></button>`;
+      }).join("")}</div></div>`).join("")}</div>
+      ${extra ? `<button class="more" data-more="${m.id}">${open ? "Daha az pazar" : `+${extra} seçenek daha (gol, birleşik pazarlar)`}</button>` : ""}
+    </div>`;
+  }
+  $("#bulten").innerHTML = html;
+}
+$("#lig").addEventListener("click", e => { const b = e.target.closest("[data-lig]"); if (b) { S.lig = b.dataset.lig; renderBulten(); } });
+$("#bulten").addEventListener("click", e => {
+  const more = e.target.closest("[data-more]");
+  if (more) { const id = more.dataset.more; S.open.has(id) ? S.open.delete(id) : S.open.add(id); renderBulten(); return; }
+  const b = e.target.closest(".opt"); if (!b) return;
+  const id = b.closest(".match").dataset.m, o = JSON.parse(b.dataset.o);
+  const cur = S.slip.find(x=>x.m===id);
+  const same = cur && cur.code===o[0] && cur.line===o[1] && cur.outcome===o[2];
+  S.slip = S.slip.filter(x=>x.m!==id);
+  if (!same) {
+    if (S.slip.length >= S.rules.max) { toast(`Kuponda en çok ${S.rules.max} maç olabilir.`); renderBulten(); return; }
+    S.slip.push({m:id, code:o[0], line:o[1], outcome:o[2], oran:o[3]});
+  }
+  S.kopya = null; saveSlip(); renderBulten(); renderSlip();
+});
+
+// ---- kupon kağıdı ----
+function saveSlip(){ localStorage.setItem("kl_slip", JSON.stringify(S.slip)); }
+function renderSlip(chg){
+  const n = S.slip.length, slip = $("#slip");
+  slip.hidden = !n || !location.hash.match(/^#?(yap)?$/) && !S.showSlip;
+  if (!n) { S.showSlip = false; return; }
+  const tot = S.slip.reduce((p,x)=>p*x.oran, 1);
+  $("#stot").textContent = f2(Math.round(tot*100+1e-9)/100);
+  const need = Math.max(0, S.rules.min - n);
+  $("#sinfo").innerHTML = `${n} maç` + (need ? ` · <b>${need} maç daha</b> ekle` : ` · tutarsa <b>${f2(Math.round(tot*100+1e-9)/100)} puan</b>`) + (S.kopya ? " · 🔁 kopya" : "");
+  const sl = $("#slegs"); sl.hidden = !S.showSlip;
+  $("#sshow").textContent = S.showSlip ? "Gizle" : "Kuponu gör";
+  sl.innerHTML = S.slip.map(x=>{ const m = S.byId.get(x.m); if (!m) return "";
+    return `<div class="sleg${chg && chg.has(x.m) ? " chg" : ""}"><span>${esc(selText(x, m.ev, m.dep))}<small>${esc(m.ev)} – ${esc(m.dep)} · ${esc(m.lig)} · ${when(m.ko)}</small></span>
+      <b class="num">${f2(x.oran)}</b><button class="x" data-rm="${x.m}" aria-label="Çıkar">×</button></div>`; }).join("");
+  const btn = $("#ssend");
+  btn.disabled = !!need || (S.ad && S.bugun >= S.gunluk);
+  btn.textContent = !S.ad ? "Giriş yap ve gönder" : S.bugun >= S.gunluk ? "Bugünkü hakkın bitti" : "Kuponu yap";
+}
+$("#sshow").onclick = ()=>{ S.showSlip = !S.showSlip; renderSlip(); };
+$("#sclear").onclick = ()=>{ S.slip = []; S.kopya = null; saveSlip(); renderSlip(); renderBulten(); $("#serr").hidden = true; };
+$("#slegs").addEventListener("click", e => { const b = e.target.closest("[data-rm]"); if (!b) return;
+  S.slip = S.slip.filter(x=>x.m!==b.dataset.rm); saveSlip(); renderSlip(); renderBulten(); });
+$("#ssend").onclick = async ()=>{
+  const err = $("#serr"); err.hidden = true;
+  if (!S.ad) { showAuth("kayit"); window.scrollTo({top:0, behavior:"smooth"}); return; }
+  const btn = $("#ssend"); btn.disabled = true;
+  try {
+    const d = await api("/kupon", { secimler: S.slip, kopya: S.kopya });
+    S.bugun = d.bugun; S.slip = []; S.kopya = null; S.showSlip = false; saveSlip(); renderAcct(); renderBulten(); renderSlip();
+    toast(`Kupon yapıldı! Oran ${f2(d.kupon.odds)} · tutarsa ${f2(d.kupon.odds)} puan`, 3500);
+    location.hash = "#oyuncu/" + encodeURIComponent(S.ad);
+  } catch (e) {
+    if (e.status === 409 && e.data.degisen) {
+      const chg = new Set();
+      for (const c of e.data.degisen) { const x = S.slip.find(x=>x.m===c.m); if (x) { x.oran = c.yeni; chg.add(c.m); } }
+      saveSlip(); loadBulten().catch(()=>{}); S.showSlip = true; renderSlip(chg);
+    }
+    if (e.status === 429) await refreshMe();
+    err.hidden = false; err.textContent = e.message;
+  }
+  renderSlip(); if (!err.hidden) $("#serr").hidden = false;
+};
+
+// ---- kupon kartı ----
+const ST = {bekliyor:"Bekliyor", tuttu:"Tuttu", yatti:"Yattı", iade:"İade"};
+function couponCard(c){
+  const now = Date.now();
+  const canCopy = c.status === "bekliyor" && c.legs.every(l => S.byId.has(l.m) && Date.parse(l.ko) > now + 60e3);
+  const reacts = S.rules.emojiler.map(em => `<button class="re" data-re="${em}" data-c="${c.id}" aria-pressed="${c.benim===em}" ${c.sahibi ? "disabled title=\"Kendi kuponuna emoji atamazsın\"" : ""}>${em}${c.tepki[em] ? `<b>${c.tepki[em]}</b>` : ""}</button>`).join("");
+  return `<article class="cp ${c.status}" id="k${c.id}">
+    <div class="ch"><div class="who"><span class="av" style="background:${avColor(c.ad)}">${esc([...c.ad][0].toLocaleUpperCase("tr"))}</span>
+      <span><a href="#oyuncu/${encodeURIComponent(c.ad)}">${esc(c.ad)}</a><small>${ago(c.created)} · ${c.n} maç${c.copy_of ? ` · 🔁 <a href="#kupon/${c.copy_of}" style="font-weight:400;color:inherit">kopya</a>` : ""}</small></span></div>
+      <div class="codds"><b class="num">${f2(c.odds)}</b><span class="badge ${c.status}">${ST[c.status]}${c.status==="tuttu" ? ` · +${f2(c.points)} puan` : ""}</span></div></div>
+    <ul class="cl">${c.legs.map(l=>{
+      const started = Date.parse(l.ko) <= now;
+      const ic = l.result==="tuttu" ? "✓" : l.result==="yatti" ? "✗" : l.result==="iptal" ? "–" : started ? "•" : "";
+      return `<li><span class="r ${l.result||""}" title="${l.result ? {tuttu:"Tuttu",yatti:"Yattı",iptal:"İptal (1,00)"}[l.result] : started ? "Oynanıyor / sonuç bekleniyor" : "Başlamadı"}">${ic}</span>
+        <span>${esc(selText(l, l.ev, l.dep))}<small>${esc(l.ev)} – ${esc(l.dep)}${l.score ? ` <b>${esc(l.score)}</b>` : ""} · ${esc(l.lig)} · ${when(l.ko)}</small></span>
+        <span class="o">${f2(l.odds)}${l.result==="iptal" ? "<small><br>1,00 sayıldı</small>" : ""}</span></li>`; }).join("")}</ul>
+    <div class="cf"><div class="reacts">${reacts}</div>
+      <div class="row">${c.kopya ? `<small class="muted">🔁 ${c.kopya} kişi oynadı</small>` : ""}
+      ${canCopy && !c.sahibi ? `<button class="btn sm" data-copy="${c.id}">Aynı kuponu oyna</button>` : ""}</div></div>
+  </article>`;
+}
+const CACHE = new Map();
+function renderFeed(el, list, more, append){
+  list.forEach(c=>CACHE.set(c.id, c));
+  const html = list.map(couponCard).join("");
+  if (append) { el.querySelector(".loadmore")?.remove(); el.insertAdjacentHTML("beforeend", html); }
+  else el.innerHTML = html || `<p class="empty">Henüz kupon yok.</p>`;
+  if (more) el.insertAdjacentHTML("beforeend", `<button class="btn loadmore" style="justify-self:center">Daha eski kuponlar</button>`);
+}
+document.addEventListener("click", async e => {
+  const r = e.target.closest("[data-re]");
+  if (r && !r.disabled) {
+    if (!S.ad) { showAuth("kayit"); window.scrollTo({top:0, behavior:"smooth"}); return; }
+    const id = Number(r.dataset.c), cur = CACHE.get(id);
+    try { const c = await api("/tepki", {kupon:id, emoji: cur && cur.benim===r.dataset.re ? null : r.dataset.re});
+      CACHE.set(id, c); document.querySelectorAll(`#k${id}`).forEach(el=>el.outerHTML = couponCard(c));
+    } catch (err) { toast(err.message); }
+    return;
+  }
+  const cp = e.target.closest("[data-copy]");
+  if (cp) {
+    const c = CACHE.get(Number(cp.dataset.copy)); if (!c) return;
+    const legs = c.legs.map(l=>{ const m = S.byId.get(l.m); const o = m && m.o.find(o=>o[0]===l.code&&o[1]===l.line&&o[2]===l.outcome);
+      return o && Date.parse(m.ko) > Date.now() + 60e3 ? {m:l.m, code:o[0], line:o[1], outcome:o[2], oran:o[3]} : null; });
+    if (legs.some(x=>!x)) { toast("Bu kupondaki bazı maçlar başladı; aynısı oynanamaz."); return; }
+    S.slip = legs; S.kopya = c.id; S.showSlip = true; saveSlip();
+    const diff = legs.some((x,i)=>Math.abs(x.oran - c.legs[i].odds) > 1e-6);
+    location.hash = "#yap"; renderBulten(); renderSlip();
+    toast(diff ? "Kupon kağıdına eklendi. Bazı oranlar o zamandan beri değişti." : "Kupon kağıdına eklendi. Göndermek için “Kuponu yap”a bas.", 3500);
+  }
+});
+
+// ---- akış ----
+let akisD = "", akisLast = null;
+async function loadAkis(append){
+  const el = $("#akis-list"); if (!append) { el.innerHTML = `<p class="load">Yükleniyor…</p>`; akisLast = null; }
+  try { const d = await api(`/akis?n=15${akisD ? "&durum="+akisD : ""}${append && akisLast ? "&once="+akisLast : ""}`);
+    akisLast = d.kuponlar.length ? d.kuponlar[d.kuponlar.length-1].id : akisLast; renderFeed(el, d.kuponlar, d.devam, append);
+  } catch (e) { el.innerHTML = `<p class="empty">${esc(e.message)}</p>`; }
+}
+$("#akis-f").onclick = e => { const b = e.target.closest("button"); if (!b) return; akisD = b.dataset.d;
+  $("#akis-f").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", x===b)); loadAkis(); };
+$("#akis-list").addEventListener("click", e => { if (e.target.closest(".loadmore")) loadAkis(true); });
+
+// ---- sıralama ----
+let rankD = "tum";
+const formStrip = (f, big) => `<span class="fm${big ? " big" : ""}">${f.map(x=>`<i class="${x.s}" title="Oran ${f2(x.o)} · ${ST[x.s]}">${{tuttu:"✓",yatti:"✗",iade:"–",bekliyor:"·"}[x.s]}</i>`).join("")}</span>`;
+async function loadRank(){
+  const el = $("#rank"); el.innerHTML = `<p class="load">Yükleniyor…</p>`;
+  try {
+    const d = await api("/siralama?donem=" + rankD);
+    if (!d.liste.length) { el.innerHTML = `<p class="empty">Bu dönemde henüz kupon yapılmadı. İlk sen ol!</p>`; return; }
+    const row = r => `<tr class="${r.ben?"me":""}"><td class="pos">${r.sira<=3 ? `<span class="medal">${["🥇","🥈","🥉"][r.sira-1]}</span>` : r.sira}</td>
+      <td><a href="#oyuncu/${encodeURIComponent(r.ad)}">${esc(r.ad)}</a></td>
+      <td class="n"><b>${f2(r.puan)}</b></td><td class="n">${r.tutan}/${r.biten}<span class="muted" title="bekleyen">${r.kupon>r.biten ? ` +${r.kupon-r.biten}` : ""}</span></td>
+      <td class="n hide-s">${r.enb ? f2(r.enb) : "–"}</td><td>${formStrip(r.form)}</td></tr>`;
+    el.innerHTML = `<p class="muted" style="margin:0 0 10px;font-size:13.5px">${d.oyuncu} oyuncu${d.donem!=="tum" ? ` · ${dayLabel(d.baslangic+"T00:00:00+03:00")} başından beri yapılan kuponlar` : ""}. Form: son 10 kupon, en sağdaki en yeni.</p>
+      <div style="overflow-x:auto"><table class="rank"><thead><tr><th></th><th>Oyuncu</th><th class="n">Puan</th><th class="n" title="tutan / sonuçlanan">Tutan</th><th class="n hide-s">En yüksek</th><th>Form</th></tr></thead>
+      <tbody>${d.liste.map(row).join("")}${d.ben ? `<tr><td colspan="6" class="muted" style="text-align:center">…</td></tr>${row(d.ben)}` : ""}</tbody></table></div>`;
+  } catch (e) { el.innerHTML = `<p class="empty">${esc(e.message)}</p>`; }
+}
+$("#rank-f").onclick = e => { const b = e.target.closest("button"); if (!b) return; rankD = b.dataset.d;
+  $("#rank-f").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", x===b)); loadRank(); };
+
+// ---- oyuncu ----
+let plAd = null, plD = "", plLast = null;
+async function loadPlayer(ad){
+  plAd = ad; const h = $("#pl-head"); h.innerHTML = `<p class="load">Yükleniyor…</p>`; $("#pl-list").innerHTML = "";
+  try {
+    const p = await api("/oyuncu?ad=" + encodeURIComponent(ad)); plAd = p.ad;
+    const t = p.donem.tum, w = p.donem.hafta;
+    h.innerHTML = `<div class="who" style="gap:14px"><span class="av" style="width:52px;height:52px;font-size:22px;background:${avColor(p.ad)}">${esc([...p.ad][0].toLocaleUpperCase("tr"))}</span>
+        <span><h2>${esc(p.ad)}</h2><small class="muted">Üye: ${dayLabel(p.uye+"T12:00:00Z")} ${p.uye.slice(0,4)}${p.ad===S.ad ? " · bu sensin" : ""}</small></span></div>
+      <div class="stats" style="margin-top:14px">
+        <div><small>Toplam puan</small><b>${f2(t.puan)}</b></div>
+        <div><small>Dünya sırası</small><b>${t.sira ? "#"+t.sira : "–"}</b></div>
+        <div><small>Bu hafta</small><b>${f2(w.puan)}${w.sira ? ` <small>#${w.sira}</small>` : ""}</b></div>
+        <div><small>Tutan / sonuçlanan</small><b>${t.tutan}/${t.biten}</b></div>
+        <div><small>Ortalama oran</small><b>${p.ort_oran ? f2(p.ort_oran) : "–"}</b></div>
+        <div><small>En yüksek tutan</small><b>${t.enb ? f2(t.enb) : "–"}</b></div>
+      </div>
+      <div style="margin-top:14px;display:grid;gap:6px"><small class="muted">Son ${p.form.length} kupon (en sağdaki en yeni)</small>${p.form.length ? formStrip(p.form, true) : `<span class="muted">Henüz kupon yok.</span>`}</div>`;
+    loadPlList();
+  } catch (e) { h.innerHTML = `<p class="empty">${esc(e.message)}</p>`; }
+}
+async function loadPlList(append){
+  const el = $("#pl-list"); if (!append) { el.innerHTML = `<p class="load">Yükleniyor…</p>`; plLast = null; }
+  try { const d = await api(`/akis?n=10&ad=${encodeURIComponent(plAd)}${plD ? "&durum="+plD : ""}${append && plLast ? "&once="+plLast : ""}`);
+    plLast = d.kuponlar.length ? d.kuponlar[d.kuponlar.length-1].id : plLast; renderFeed(el, d.kuponlar, d.devam, append);
+  } catch (e) { el.innerHTML = `<p class="empty">${esc(e.message)}</p>`; }
+}
+$("#pl-f").onclick = e => { const b = e.target.closest("button"); if (!b) return; plD = b.dataset.d;
+  $("#pl-f").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", x===b)); loadPlList(); };
+$("#pl-list").addEventListener("click", e => { if (e.target.closest(".loadmore")) loadPlList(true); });
+
+// ---- tek kupon (paylaşılan bağlantı / kopya kaynağı) ----
+async function loadOne(id){
+  plAd = null; $("#pl-head").innerHTML = ""; const el = $("#pl-list"); el.innerHTML = `<p class="load">Yükleniyor…</p>`;
+  try { const d = await api("/kupon?id=" + id); renderFeed(el, [d.kupon], false); $("#pl-head").innerHTML = `<h2>Kupon</h2>`; }
+  catch (e) { el.innerHTML = `<p class="empty">${esc(e.message)}</p>`; }
+}
+
+// ---- yönlendirme ----
+function route(){
+  const h = decodeURIComponent(location.hash.slice(1));
+  let tab = "yap";
+  if (h === "akis") { tab = "akis"; loadAkis(); }
+  else if (h === "siralama") { tab = "siralama"; loadRank(); }
+  else if (h === "ben" && S.ad) { location.replace("#oyuncu/" + encodeURIComponent(S.ad)); return; }
+  else if (h.startsWith("oyuncu/")) { tab = "oyuncu"; loadPlayer(h.slice(7)); }
+  else if (h.startsWith("kupon/")) { tab = "oyuncu"; loadOne(Number(h.slice(6))); }
+  ["yap","akis","siralama","oyuncu"].forEach(id => $("#"+id).hidden = id !== tab);
+  const self = tab === "oyuncu" && S.ad && h === "oyuncu/" + S.ad;
+  document.querySelectorAll(".tabs a").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === tab && (tab !== "oyuncu" || self)));
+  document.querySelectorAll(".tabs a[aria-current]").forEach(a => a.setAttribute("aria-current", "page"));
+  $("#pl-f").parentElement.hidden = h.startsWith("kupon/");
+  renderSlip();
+}
+window.addEventListener("hashchange", () => { if (!location.hash.match(/^#?(yap)?$/)) S.showSlip = false; route(); });
+
+(async () => {
+  renderAcct(); route();
+  try { await loadBulten(); } catch (e) { $("#bulten").innerHTML = `<p class="empty">Bülten yüklenemedi: ${esc(e.message)}</p>`; }
+  await refreshMe();
+  if (!location.hash.match(/^#?(yap)?$/)) route();      // kopya düğmeleri bültene bakar
+  setInterval(() => loadBulten().catch(()=>{}), 5 * 60e3);
+})();
+</script>
