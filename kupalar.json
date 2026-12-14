@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 14:17 UTC",
+ "generated": "2026-12-14 16:03 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -4517,14 +4517,14 @@
      "status": "UPCOMING",
      "iddaa": "Atalanta – Mjallby",
      "odds": [
-      1.06,
-      6.85,
-      11.5
+      1.07,
+      6.71,
+      11.1
      ],
      "probs": [
-      0.802,
-      0.1241,
-      0.0739
+      0.7963,
+      0.127,
+      0.0768
      ],
      "ou": [
       1.21,
@@ -6235,14 +6235,18 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-16T16:00Z",
+     "th": [
+      "ligue1",
+      "Paris SG"
+     ],
      "odds": [
       null,
-      9.06,
+      8.84,
       17.6
      ],
      "probs": [
-      0.8555,
-      0.0954,
+      0.8531,
+      0.0978,
       0.0491
      ],
      "closed": 0,
@@ -6284,6 +6288,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-15T20:00Z",
+     "th": [
+      "pl",
+      "Man City"
+     ],
      "odds": [
       null,
       9.5,
@@ -6311,6 +6319,14 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-16T19:30Z",
+     "th": [
+      "pl",
+      "Crystal Palace"
+     ],
+     "ta": [
+      "pl",
+      "Sunderland"
+     ],
      "odds": [
       1.86,
       3.15,
@@ -6337,6 +6353,14 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-16T20:00Z",
+     "th": [
+      "pl",
+      "Liverpool"
+     ],
+     "ta": [
+      "pl",
+      "Bournemouth"
+     ],
      "odds": [
       1.68,
       3.45,
@@ -6363,6 +6387,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-17T20:00Z",
+     "ta": [
+      "pl",
+      "Everton"
+     ],
      "odds": [
       10.3,
       5.69,
@@ -6411,6 +6439,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-15T18:00Z",
+     "ta": [
+      "laliga",
+      "Malaga"
+     ],
      "odds": [
       2.82,
       3.1,
@@ -6437,6 +6469,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-15T18:00Z",
+     "ta": [
+      "laliga",
+      "Betis"
+     ],
      "odds": [
       5.91,
       4.16,
@@ -6463,6 +6499,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-15T20:00Z",
+     "ta": [
+      "laliga",
+      "Villarreal"
+     ],
      "odds": [
       5.68,
       4.22,
@@ -6484,6 +6524,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-15T20:00Z",
+     "ta": [
+      "laliga",
+      "Sevilla"
+     ],
      "odds": [
       5.31,
       4.06,
@@ -6505,6 +6549,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-15T20:00Z",
+     "ta": [
+      "laliga",
+      "Barcelona"
+     ],
      "odds": [
       13.05,
       8.54,
@@ -6553,6 +6601,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-16T18:00Z",
+     "ta": [
+      "laliga",
+      "Alaves"
+     ],
      "odds": [
       2.4,
       3.11,
@@ -6579,15 +6631,19 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-16T18:00Z",
+     "ta": [
+      "laliga",
+      "Sociedad"
+     ],
      "odds": [
-      7.0,
-      5.81,
-      1.11
+      7.25,
+      5.85,
+      1.1
      ],
      "probs": [
-      0.1175,
-      0.1416,
-      0.7409
+      0.1132,
+      0.1403,
+      0.7464
      ]
     },
     {
@@ -6600,6 +6656,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-16T20:00Z",
+     "ta": [
+      "laliga",
+      "Ath Madrid"
+     ],
      "odds": [
       10.25,
       6.36,
@@ -6622,15 +6682,19 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-16T20:00Z",
+     "ta": [
+      "laliga",
+      "La Coruna"
+     ],
      "odds": [
-      3.91,
-      3.48,
-      1.49
+      3.78,
+      3.44,
+      1.51
      ],
      "probs": [
-      0.2106,
-      0.2367,
-      0.5527
+      0.2173,
+      0.2388,
+      0.5439
      ],
      "ou": [
       1.43,
@@ -6648,6 +6712,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-16T20:00Z",
+     "ta": [
+      "laliga",
+      "Osasuna"
+     ],
      "odds": [
       4.18,
       3.7,
@@ -6674,6 +6742,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-16T20:00Z",
+     "ta": [
+      "laliga",
+      "Valencia"
+     ],
      "odds": [
       3.61,
       3.41,
@@ -6722,6 +6794,10 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-15T20:00Z",
+     "th": [
+      "seriea",
+      "Bologna"
+     ],
      "odds": [
       1.39,
       3.93,
@@ -6748,6 +6824,14 @@
      "tr": false,
      "status": "SCHEDULED",
      "ko": "2026-12-16T20:00Z",
+     "th": [
+      "seriea",
+      "Napoli"
+     ],
+     "ta": [
+      "seriea",
+      "Fiorentina"
+     ],
      "odds": [
       1.58,
       3.58,
