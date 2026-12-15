@@ -12720,8 +12720,12 @@
      "p_model": null,
      "p_market": 0.3841,
      "p_src": "iddaa",
-     "won": null,
-     "tpl": "§1 kaybetmez"
+     "won": false,
+     "tpl": "§1 kaybetmez",
+     "score": [
+      0,
+      3
+     ]
     },
     {
      "comp": "İtalya Kupası",
@@ -13006,7 +13010,11 @@
      "p_model": null,
      "p_market": 0.7238,
      "p_src": "iddaa",
-     "won": null
+     "won": true,
+     "score": [
+      1,
+      0
+     ]
     },
     {
      "comp": "İspanya Kral Kupası",
@@ -13075,9 +13083,9 @@
    "odds": 8.06,
    "p": 0.0785,
    "ev": -0.3676,
-   "status": "Bekliyor",
+   "status": "Kaybetti",
    "payout": 0.0,
-   "profit": 0.0,
+   "profit": -100.0,
    "legs": [
     {
      "comp": "İspanya Kral Kupası",
@@ -13102,7 +13110,11 @@
      "p_model": null,
      "p_market": 0.3647,
      "p_src": "iddaa",
-     "won": null
+     "won": false,
+     "score": [
+      0,
+      3
+     ]
     },
     {
      "comp": "İngiltere EFL Kupası",
@@ -13151,6 +13163,101 @@
      "p": 0.4286,
      "p_model": null,
      "p_market": 0.4286,
+     "p_src": "iddaa",
+     "won": null
+    }
+   ],
+   "group": "karma"
+  },
+  {
+   "id": "lig-karma-kazanc-202612152036",
+   "plan": "kazanc",
+   "name": "En yüksek kazanç",
+   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-15 20:36 UTC",
+   "days": [
+    "2026-12-16"
+   ],
+   "stake": 100.0,
+   "odds": 8.24,
+   "p": 0.0763,
+   "ev": -0.3718,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "İspanya Kral Kupası",
+     "home": "Reus FC Reddis",
+     "away": "Real Sociedad",
+     "names": "düz",
+     "lk": "Reus FC Reddis|Real Sociedad",
+     "settle": {
+      "kind": "iddaa",
+      "id": 3425441
+     },
+     "ko": "2026-12-16T18:00Z",
+     "date": "2026-12-16",
+     "time": "21:00",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 0",
+     "market": "Çifte şans",
+     "tpl": "§1 kaybetmez",
+     "odds": 2.81,
+     "p": 0.3076,
+     "p_model": null,
+     "p_market": 0.3076,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "İngiltere EFL Kupası",
+     "home": "Liverpool",
+     "away": "Bournemouth",
+     "names": "düz",
+     "lk": "Liverpool|Bournemouth",
+     "settle": {
+      "kind": "iddaa",
+      "id": 3382126
+     },
+     "ko": "2026-12-16T20:00Z",
+     "date": "2026-12-16",
+     "time": "23:00",
+     "code": "2_101",
+     "line": "2.5",
+     "outcome": "Alt",
+     "market": "Alt/Üst",
+     "tpl": "2,5 Alt",
+     "odds": 2.05,
+     "p": 0.416,
+     "p_model": null,
+     "p_market": 0.416,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "İtalya Kupası",
+     "home": "Napoli",
+     "away": "Fiorentina",
+     "names": "düz",
+     "lk": "Napoli|Fiorentina",
+     "settle": {
+      "kind": "iddaa",
+      "id": 3381966
+     },
+     "ko": "2026-12-16T20:00Z",
+     "date": "2026-12-16",
+     "time": "23:00",
+     "code": "2_101",
+     "line": "2.5",
+     "outcome": "Üst",
+     "market": "Alt/Üst",
+     "tpl": "2,5 Üst",
+     "odds": 1.43,
+     "p": 0.596,
+     "p_model": null,
+     "p_market": 0.596,
      "p_src": "iddaa",
      "won": null
     }
