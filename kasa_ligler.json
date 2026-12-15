@@ -6092,16 +6092,16 @@
    "p": 0.6762,
    "odds": 1.22,
    "written": "2026-12-14 16:02 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "1-2",
+   "hit": false,
+   "profit": -100.0,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
     "p": 0.5825,
     "odds": 1.47,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 47.0
    }
   },
   {
@@ -6135,23 +6135,23 @@
    "p": 0.3509,
    "odds": 2.38,
    "written": "2026-12-14 16:02 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "1-1",
+   "hit": false,
+   "profit": 30.0,
    "basis": "harman",
    "cs": {
     "sel": "1X",
     "odds": 1.3,
     "p": 0.6546,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 30.0
    },
    "goal": {
     "selection": "Alt",
     "p": 0.5544,
     "odds": 1.56,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 56.0
    }
   },
   {
@@ -6185,39 +6185,39 @@
    "p": 0.5056,
    "odds": 1.69,
    "written": "2026-12-14 16:02 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "2-0",
+   "hit": false,
+   "profit": -100.0,
    "basis": "harman",
    "goal": {
     "selection": "Alt",
     "p": 0.5117,
     "odds": 1.67,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 67.0
    }
   }
  ],
  "summary": {
   "pl": {
-   "matches": 29,
-   "n": 58,
-   "won": 33,
-   "staked": 5800.0,
-   "profit": -759.0,
-   "roi": -0.1309,
-   "ll_model": 1.0997,
-   "ll_market": 1.0592
+   "matches": 30,
+   "n": 60,
+   "won": 34,
+   "staked": 6000.0,
+   "profit": -792.0,
+   "roi": -0.132,
+   "ll_model": 1.1136,
+   "ll_market": 1.073
   },
   "laliga": {
-   "matches": 21,
-   "n": 40,
-   "won": 24,
-   "staked": 4000.0,
-   "profit": -655.0,
-   "roi": -0.1638,
-   "ll_model": 1.0048,
-   "ll_market": 0.9851
+   "matches": 22,
+   "n": 42,
+   "won": 26,
+   "staked": 4200.0,
+   "profit": -569.0,
+   "roi": -0.1355,
+   "ll_model": 1.0152,
+   "ll_market": 0.9964
   },
   "bl": {
    "matches": 17,
@@ -6230,14 +6230,14 @@
    "ll_market": 0.9717
   },
   "seriea": {
-   "matches": 19,
-   "n": 38,
-   "won": 22,
-   "staked": 3800.0,
-   "profit": -775.0,
-   "roi": -0.2039,
-   "ll_model": 1.2064,
-   "ll_market": 1.185
+   "matches": 20,
+   "n": 40,
+   "won": 23,
+   "staked": 4000.0,
+   "profit": -828.0,
+   "roi": -0.207,
+   "ll_model": 1.2804,
+   "ll_market": 1.2322
   },
   "ligue1": {
    "matches": 18,
@@ -6260,14 +6260,14 @@
    "ll_market": 1.1201
   },
   "total": {
-   "matches": 137,
-   "n": 272,
-   "won": 150,
-   "staked": 27200.0,
+   "matches": 140,
+   "n": 278,
+   "won": 154,
+   "staked": 27800.0,
    "profit": -5182.0,
-   "roi": -0.1905,
-   "ll_model": 1.1045,
-   "ll_market": 1.0755
+   "roi": -0.1864,
+   "ll_model": 1.1198,
+   "ll_market": 1.087
   }
  },
  "kuponlar": [
@@ -12449,9 +12449,9 @@
    "odds": 2.05,
    "p": 0.3146,
    "ev": -0.3545,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
+   "status": "Kazandı",
+   "payout": 205.0,
+   "profit": 105.0,
    "legs": [
     {
      "comp": "Premier Lig",
@@ -12534,7 +12534,11 @@
      "p_model": 0.7555,
      "p_market": 0.7408,
      "p_src": "borsa",
-     "won": null
+     "won": true,
+     "score": [
+      2,
+      0
+     ]
     }
    ],
    "group": "pl"
@@ -12553,9 +12557,9 @@
    "odds": 2.12,
    "p": 0.3176,
    "ev": -0.3265,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
+   "status": "Kazandı",
+   "payout": 212.0,
+   "profit": 112.0,
    "legs": [
     {
      "comp": "Championship",
@@ -12638,7 +12642,11 @@
      "p_model": 0.7733,
      "p_market": 0.7483,
      "p_src": "iddaa",
-     "won": null
+     "won": true,
+     "score": [
+      1,
+      1
+     ]
     }
    ],
    "group": "karma"
@@ -12657,9 +12665,9 @@
    "odds": 8.02,
    "p": 0.0795,
    "ev": -0.3623,
-   "status": "Bekliyor",
+   "status": "Kaybetti",
    "payout": 0.0,
-   "profit": 0.0,
+   "profit": -100.0,
    "legs": [
     {
      "comp": "Serie A",
@@ -12684,7 +12692,11 @@
      "p_model": 0.518,
      "p_market": 0.5175,
      "p_src": "borsa",
-     "won": null
+     "won": false,
+     "score": [
+      1,
+      2
+     ]
     },
     {
      "comp": "İspanya Kral Kupası",
@@ -12950,6 +12962,197 @@
      "p_src": "iddaa",
      "won": null,
      "tpl": "§1 kaybetmez"
+    }
+   ],
+   "group": "karma"
+  },
+  {
+   "id": "lig-karma-ihtimal-202612150703",
+   "plan": "ihtimal",
+   "name": "En yüksek ihtimal",
+   "note": "3–4 maç, toplam oran en az 2,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-15 07:03 UTC",
+   "days": [
+    "2026-12-15"
+   ],
+   "stake": 100.0,
+   "odds": 2.04,
+   "p": 0.2844,
+   "ev": -0.4198,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "İspanya Kral Kupası",
+     "home": "CE Europa",
+     "away": "Malaga CF",
+     "names": "düz",
+     "lk": "CE Europa|Malaga CF",
+     "settle": {
+      "kind": "iddaa",
+      "id": 3425435
+     },
+     "ko": "2026-12-15T18:00Z",
+     "date": "2026-12-15",
+     "time": "21:00",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 2",
+     "market": "Çifte şans",
+     "tpl": "Beraberlik olmaz",
+     "odds": 1.14,
+     "p": 0.7238,
+     "p_model": null,
+     "p_market": 0.7238,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "İspanya Kral Kupası",
+     "home": "Zaragoza",
+     "away": "Barcelona",
+     "names": "düz",
+     "lk": "Zaragoza|Barcelona",
+     "settle": {
+      "kind": "iddaa",
+      "id": 3425429
+     },
+     "ko": "2026-12-15T20:00Z",
+     "date": "2026-12-15",
+     "time": "23:00",
+     "code": "2_89",
+     "line": "",
+     "outcome": "Var",
+     "market": "Karşılıklı gol",
+     "tpl": "KG Var",
+     "odds": 1.57,
+     "p": 0.5242,
+     "p_model": null,
+     "p_market": 0.5242,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "İtalya Kupası",
+     "home": "Bologna",
+     "away": "US Palermo",
+     "names": "düz",
+     "lk": "Bologna|US Palermo",
+     "settle": {
+      "kind": "iddaa",
+      "id": 3381965
+     },
+     "ko": "2026-12-15T20:00Z",
+     "date": "2026-12-15",
+     "time": "23:00",
+     "code": "2_101",
+     "line": "1.5",
+     "outcome": "Üst",
+     "market": "Alt/Üst",
+     "tpl": "1,5 Üst",
+     "odds": 1.14,
+     "p": 0.7495,
+     "p_model": null,
+     "p_market": 0.7495,
+     "p_src": "iddaa",
+     "won": null
+    }
+   ],
+   "group": "karma"
+  },
+  {
+   "id": "lig-karma-kazanc-202612150703",
+   "plan": "kazanc",
+   "name": "En yüksek kazanç",
+   "note": "3–5 maç, toplam oran en az 8,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-15 07:03 UTC",
+   "days": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "stake": 100.0,
+   "odds": 8.06,
+   "p": 0.0785,
+   "ev": -0.3676,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "İspanya Kral Kupası",
+     "home": "Zamora CF",
+     "away": "Real Betis",
+     "names": "düz",
+     "lk": "Zamora CF|Real Betis",
+     "settle": {
+      "kind": "iddaa",
+      "id": 3425440
+     },
+     "ko": "2026-12-15T18:00Z",
+     "date": "2026-12-15",
+     "time": "21:00",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 0",
+     "market": "Çifte şans",
+     "tpl": "§1 kaybetmez",
+     "odds": 2.37,
+     "p": 0.3647,
+     "p_model": null,
+     "p_market": 0.3647,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "İngiltere EFL Kupası",
+     "home": "Liverpool",
+     "away": "Bournemouth",
+     "names": "düz",
+     "lk": "Liverpool|Bournemouth",
+     "settle": {
+      "kind": "iddaa",
+      "id": 3382126
+     },
+     "ko": "2026-12-16T20:00Z",
+     "date": "2026-12-16",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 1.7,
+     "p": 0.5021,
+     "p_model": null,
+     "p_market": 0.5021,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "İtalya Kupası",
+     "home": "Napoli",
+     "away": "Fiorentina",
+     "names": "düz",
+     "lk": "Napoli|Fiorentina",
+     "settle": {
+      "kind": "iddaa",
+      "id": 3381966
+     },
+     "ko": "2026-12-16T20:00Z",
+     "date": "2026-12-16",
+     "time": "23:00",
+     "code": "2_101",
+     "line": "2.5",
+     "outcome": "Alt",
+     "market": "Alt/Üst",
+     "tpl": "2,5 Alt",
+     "odds": 2.0,
+     "p": 0.4286,
+     "p_model": null,
+     "p_market": 0.4286,
+     "p_src": "iddaa",
+     "won": null
     }
    ],
    "group": "karma"
