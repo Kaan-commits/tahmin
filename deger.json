@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-16 20:38 UTC",
+ "generated": "2026-12-16 21:35 UTC",
  "since": "2026-12-07T07:17+00:00",
- "runs": 59,
+ "runs": 60,
  "total": {
   "1_1": {
    "name": "Maç sonucu",
-   "n": 12495,
-   "ev": -0.1772,
+   "n": 12564,
+   "ev": -0.1774,
    "pos": 2,
    "val": 0,
    "best": 0.0106
   },
   "2_92": {
    "name": "Çifte şans",
-   "n": 9245,
-   "ev": -0.1761,
+   "n": 9291,
+   "ev": -0.1763,
    "pos": 0,
    "val": 0,
    "best": -0.1011
   },
   "2_101": {
    "name": "Alt/Üst",
-   "n": 13178,
+   "n": 13242,
    "ev": -0.168,
    "pos": 0,
    "val": 0,
@@ -29,7 +29,7 @@
   },
   "2_89": {
    "name": "Karşılıklı gol",
-   "n": 4432,
+   "n": 4466,
    "ev": -0.1545,
    "pos": 0,
    "val": 0,
@@ -37,59 +37,59 @@
   }
  },
  "now": {
-  "iddaa": 73,
-  "matched": 30,
-  "n": 315,
+  "iddaa": 72,
+  "matched": 29,
+  "n": 308,
   "markets": {
    "1_1": {
     "name": "Maç sonucu",
-    "n": 66,
-    "ev": -0.2187,
+    "n": 69,
+    "ev": -0.2134,
     "pos": 0,
     "val": 0,
-    "best": -0.1001
+    "best": -0.1087
    },
    "2_92": {
     "name": "Çifte şans",
-    "n": 44,
-    "ev": -0.2136,
+    "n": 46,
+    "ev": -0.2158,
     "pos": 0,
     "val": 0,
-    "best": -0.1238
+    "best": -0.1215
    },
    "2_101": {
     "name": "Alt/Üst",
-    "n": 63,
-    "ev": -0.1659,
+    "n": 64,
+    "ev": -0.1676,
     "pos": 0,
     "val": 0,
-    "best": -0.1199
+    "best": -0.1223
    },
    "2_89": {
     "name": "Karşılıklı gol",
-    "n": 33,
-    "ev": -0.156,
+    "n": 34,
+    "ev": -0.1566,
     "pos": 0,
     "val": 0,
-    "best": -0.1234
+    "best": -0.1242
    }
   },
   "best": [
    {
-    "i": 3478683,
-    "ko": 1797462000,
-    "h": "CD Mineros Potosi",
-    "a": "Academia del Balompie",
-    "comp": "bolivia-primera-division-promotion-relegation",
+    "i": 3385086,
+    "ko": 1797537600,
+    "h": "Banja Luka",
+    "a": "Riga FC",
+    "comp": "uefa-europa-conference-league",
     "m": "1_1",
     "l": "",
-    "o": "2",
-    "odd": 2.39,
-    "wodd": 2.33,
-    "p": 0.3765,
-    "sp": 0.02,
-    "ev": -0.1001,
-    "mbc": 3
+    "o": "1",
+    "odd": 1.73,
+    "wodd": 1.69,
+    "p": 0.5152,
+    "sp": 0.0106,
+    "ev": -0.1087,
+    "mbc": 1
    },
    {
     "i": 3385096,
@@ -118,105 +118,9 @@
     "o": "1",
     "odd": 1.53,
     "wodd": 1.49,
-    "p": 0.5765,
-    "sp": 0.0166,
-    "ev": -0.118,
-    "mbc": 1
-   },
-   {
-    "i": 3385086,
-    "ko": 1797537600,
-    "h": "Banja Luka",
-    "a": "Riga FC",
-    "comp": "uefa-europa-conference-league",
-    "m": "1_1",
-    "l": "",
-    "o": "1",
-    "odd": 1.73,
-    "wodd": 1.69,
-    "p": 0.5089,
-    "sp": 0.0026,
-    "ev": -0.1196,
-    "mbc": 1
-   },
-   {
-    "i": 3385097,
-    "ko": 1797537600,
-    "h": "Monaco",
-    "a": "Lincoln Red",
-    "comp": "uefa-europa-conference-league",
-    "m": "2_101",
-    "l": "3.5",
-    "o": "Alt",
-    "odd": 2.42,
-    "wodd": 2.36,
-    "p": 0.3637,
-    "sp": 0.0283,
-    "ev": -0.1199,
-    "mbc": 1
-   },
-   {
-    "i": 3385083,
-    "ko": 1797537600,
-    "h": "CSKA Sofya",
-    "a": "Thun",
-    "comp": "uefa-europa-conference-league",
-    "m": "2_101",
-    "l": "2.5",
-    "o": "Üst",
-    "odd": 1.41,
-    "wodd": 1.37,
-    "p": 0.624,
-    "sp": 0.0039,
-    "ev": -0.1202,
-    "mbc": 1
-   },
-   {
-    "i": 3385090,
-    "ko": 1797537600,
-    "h": "Pafos FC",
-    "a": "Hearts",
-    "comp": "uefa-europa-conference-league",
-    "m": "2_101",
-    "l": "2.5",
-    "o": "Üst",
-    "odd": 1.42,
-    "wodd": 1.38,
-    "p": 0.6183,
-    "sp": 0.0345,
-    "ev": -0.122,
-    "mbc": 1
-   },
-   {
-    "i": 3385136,
-    "ko": 1797537600,
-    "h": "Fleetwood",
-    "a": "Everton",
-    "comp": "england-league-cup",
-    "m": "2_101",
-    "l": "3.5",
-    "o": "Alt",
-    "odd": 1.34,
-    "wodd": 1.3,
-    "p": 0.6546,
-    "sp": 0.0305,
-    "ev": -0.1229,
-    "mbc": 1
-   },
-   {
-    "i": 3385092,
-    "ko": 1797537600,
-    "h": "Ajax",
-    "a": "Getafe",
-    "comp": "uefa-europa-conference-league",
-    "m": "2_89",
-    "l": "",
-    "o": "Var",
-    "odd": 1.58,
-    "wodd": 1.54,
-    "p": 0.5548,
-    "sp": 0.0277,
-    "ev": -0.1234,
+    "p": 0.5789,
+    "sp": 0.0168,
+    "ev": -0.1143,
     "mbc": 1
    },
    {
@@ -230,9 +134,105 @@
     "o": "1 ve 0",
     "odd": 1.09,
     "wodd": 1.06,
-    "p": 0.8039,
-    "sp": 0.0166,
-    "ev": -0.1238,
+    "p": 0.806,
+    "sp": 0.0168,
+    "ev": -0.1215,
+    "mbc": 1
+   },
+   {
+    "i": 3385093,
+    "ko": 1797537600,
+    "h": "Panathinaikos",
+    "a": "Brighton",
+    "comp": "uefa-europa-conference-league",
+    "m": "2_92",
+    "l": "",
+    "o": "0 ve 2",
+    "odd": 1.13,
+    "wodd": 1.1,
+    "p": 0.777,
+    "sp": 0.0065,
+    "ev": -0.122,
+    "mbc": 1
+   },
+   {
+    "i": 3385090,
+    "ko": 1797537600,
+    "h": "Pafos FC",
+    "a": "Hearts",
+    "comp": "uefa-europa-conference-league",
+    "m": "2_101",
+    "l": "1.5",
+    "o": "Üst",
+    "odd": 1.06,
+    "wodd": 1.0,
+    "p": 0.828,
+    "sp": 0.0345,
+    "ev": -0.1223,
+    "mbc": 1
+   },
+   {
+    "i": 3385086,
+    "ko": 1797537600,
+    "h": "Banja Luka",
+    "a": "Riga FC",
+    "comp": "uefa-europa-conference-league",
+    "m": "2_92",
+    "l": "",
+    "o": "1 ve 0",
+    "odd": 1.16,
+    "wodd": 1.13,
+    "p": 0.7561,
+    "sp": 0.0106,
+    "ev": -0.1229,
+    "mbc": 1
+   },
+   {
+    "i": 3385095,
+    "ko": 1797537600,
+    "h": "Midtjylland",
+    "a": "Hajduk Split",
+    "comp": "uefa-europa-conference-league",
+    "m": "1_1",
+    "l": "",
+    "o": "1",
+    "odd": 1.39,
+    "wodd": 1.35,
+    "p": 0.6301,
+    "sp": 0.0079,
+    "ev": -0.1241,
+    "mbc": 1
+   },
+   {
+    "i": 3385092,
+    "ko": 1797537600,
+    "h": "Ajax",
+    "a": "Getafe",
+    "comp": "uefa-europa-conference-league",
+    "m": "2_89",
+    "l": "",
+    "o": "Var",
+    "odd": 1.58,
+    "wodd": 1.54,
+    "p": 0.5543,
+    "sp": 0.0309,
+    "ev": -0.1242,
+    "mbc": 1
+   },
+   {
+    "i": 3385083,
+    "ko": 1797537600,
+    "h": "CSKA Sofya",
+    "a": "Thun",
+    "comp": "uefa-europa-conference-league",
+    "m": "2_101",
+    "l": "2.5",
+    "o": "Üst",
+    "odd": 1.41,
+    "wodd": 1.37,
+    "p": 0.6203,
+    "sp": 0.0039,
+    "ev": -0.1254,
     "mbc": 1
    }
   ]
@@ -2603,6 +2603,46 @@
      "pos": 0,
      "val": 0,
      "best": -0.1234
+    }
+   }
+  },
+  {
+   "t": "2026-12-16T21:35+00:00",
+   "iddaa": 72,
+   "matched": 29,
+   "n": 308,
+   "markets": {
+    "1_1": {
+     "name": "Maç sonucu",
+     "n": 69,
+     "ev": -0.2134,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1087
+    },
+    "2_92": {
+     "name": "Çifte şans",
+     "n": 46,
+     "ev": -0.2158,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1215
+    },
+    "2_101": {
+     "name": "Alt/Üst",
+     "n": 64,
+     "ev": -0.1676,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1223
+    },
+    "2_89": {
+     "name": "Karşılıklı gol",
+     "n": 34,
+     "ev": -0.1566,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1242
     }
    }
   }

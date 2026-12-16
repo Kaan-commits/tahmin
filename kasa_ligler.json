@@ -12963,8 +12963,12 @@
      "p_model": null,
      "p_market": 0.2683,
      "p_src": "iddaa",
-     "won": null,
-     "tpl": "§2 kazanır"
+     "won": false,
+     "tpl": "§2 kazanır",
+     "score": [
+      1,
+      0
+     ]
     },
     {
      "comp": "İspanya Kral Kupası",
