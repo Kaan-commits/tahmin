@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16 11:54 UTC",
+ "generated": "2026-12-16 20:37 UTC",
  "clv": {
   "all": {
-   "n": 251,
-   "clv": 0.0112,
-   "beat": 0.534,
-   "worse": 0.291
+   "n": 263,
+   "clv": 0.0094,
+   "beat": 0.529,
+   "worse": 0.3
   },
   "pools": {
    "Türkiye": {
@@ -15,24 +15,24 @@
     "worse": 0.297
    },
    "Avrupa ligleri": {
-    "n": 177,
-    "clv": 0.0128,
-    "beat": 0.576,
-    "worse": 0.288
+    "n": 189,
+    "clv": 0.0101,
+    "beat": 0.566,
+    "worse": 0.302
    }
   },
   "plans": {
    "ihtimal": {
-    "n": 92,
-    "clv": 0.0105,
-    "beat": 0.5,
-    "worse": 0.293
+    "n": 95,
+    "clv": 0.0102,
+    "beat": 0.495,
+    "worse": 0.295
    },
    "kazanc": {
-    "n": 83,
-    "clv": 0.0118,
-    "beat": 0.542,
-    "worse": 0.241
+    "n": 88,
+    "clv": 0.0087,
+    "beat": 0.523,
+    "worse": 0.273
    },
    "surpriz": {
     "n": 47,
@@ -41,36 +41,36 @@
     "worse": 0.426
    },
    "cilgin": {
-    "n": 29,
-    "clv": 0.0293,
-    "beat": 0.69,
-    "worse": 0.207
+    "n": 33,
+    "clv": 0.0216,
+    "beat": 0.697,
+    "worse": 0.212
    }
   },
   "markets": {
    "Maç sonucu": {
-    "n": 89,
-    "clv": 0.0141,
-    "beat": 0.596,
-    "worse": 0.303
+    "n": 91,
+    "clv": 0.0138,
+    "beat": 0.593,
+    "worse": 0.308
    },
    "Alt/Üst": {
-    "n": 67,
-    "clv": 0.0151,
-    "beat": 0.507,
-    "worse": 0.269
+    "n": 71,
+    "clv": 0.009,
+    "beat": 0.493,
+    "worse": 0.296
    },
    "Çifte şans": {
-    "n": 48,
+    "n": 53,
     "clv": 0.0054,
-    "beat": 0.438,
-    "worse": 0.312
+    "beat": 0.453,
+    "worse": 0.302
    },
    "Karşılıklı gol": {
-    "n": 33,
-    "clv": 0.0137,
-    "beat": 0.545,
-    "worse": 0.242
+    "n": 34,
+    "clv": 0.0131,
+    "beat": 0.529,
+    "worse": 0.265
    },
    "Alt/Üst 2,5 ve karşılıklı gol": {
     "n": 7,

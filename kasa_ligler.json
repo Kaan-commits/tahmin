@@ -12879,9 +12879,9 @@
    "odds": 30.86,
    "p": 0.0178,
    "ev": -0.4516,
-   "status": "Bekliyor",
+   "status": "Kaybetti",
    "payout": 0.0,
-   "profit": 0.0,
+   "profit": -100.0,
    "legs": [
     {
      "comp": "FIFA Kıtalararası Kupa",
@@ -12905,8 +12905,12 @@
      "p_model": null,
      "p_market": 0.3299,
      "p_src": "iddaa",
-     "won": null,
-     "tpl": "2,5 Alt"
+     "won": true,
+     "tpl": "2,5 Alt",
+     "score": [
+      2,
+      0
+     ]
     },
     {
      "comp": "İspanya Kral Kupası",
@@ -12930,8 +12934,12 @@
      "p_model": null,
      "p_market": 0.4343,
      "p_src": "iddaa",
-     "won": null,
-     "tpl": "§2 kaybetmez"
+     "won": false,
+     "tpl": "§2 kaybetmez",
+     "score": [
+      3,
+      1
+     ]
     },
     {
      "comp": "İngiltere EFL Kupası",
@@ -13206,9 +13214,9 @@
    "odds": 8.24,
    "p": 0.0763,
    "ev": -0.3718,
-   "status": "Bekliyor",
+   "status": "Kaybetti",
    "payout": 0.0,
-   "profit": 0.0,
+   "profit": -100.0,
    "legs": [
     {
      "comp": "İspanya Kral Kupası",
@@ -13233,7 +13241,11 @@
      "p_model": null,
      "p_market": 0.3076,
      "p_src": "iddaa",
-     "won": null
+     "won": false,
+     "score": [
+      1,
+      2
+     ]
     },
     {
      "comp": "İngiltere EFL Kupası",
@@ -13328,7 +13340,11 @@
      "p_model": null,
      "p_market": 0.7233,
      "p_src": "iddaa",
-     "won": null
+     "won": true,
+     "score": [
+      0,
+      3
+     ]
     },
     {
      "comp": "İspanya Kral Kupası",
@@ -13448,6 +13464,134 @@
      "p_model": null,
      "p_market": 0.2572,
      "p_src": "iddaa",
+     "won": null
+    }
+   ],
+   "group": "karma"
+  },
+  {
+   "id": "lig-karma-cilgin-202612162037",
+   "plan": "cilgin",
+   "name": "Çılgın",
+   "note": "4–6 maç, bütün liglerden, toplam oran en az 30,00; bu şartla tutma olasılığı en yüksek kupon",
+   "created": "2026-12-16 20:37 UTC",
+   "days": [
+    "2026-12-17"
+   ],
+   "stake": 100.0,
+   "odds": 30.58,
+   "p": 0.0188,
+   "ev": -0.4261,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "Konferans Ligi",
+     "home": "Crvena Zvezda",
+     "away": "Trabzonspor",
+     "names": "düz",
+     "lk": "Kızıl Yıldız|Trabzonspor",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Crvena Zvezda",
+      "away": "Trabzonspor"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "0",
+     "market": "Maç sonucu",
+     "tpl": "Beraberlik",
+     "odds": 3.23,
+     "p": 0.2648,
+     "p_model": null,
+     "p_market": 0.2648,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "Konferans Ligi",
+     "home": "Lugano",
+     "away": "Sint-Truidense",
+     "names": "düz",
+     "lk": "Lugano|St. Truidense",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Lugano",
+      "away": "Sint-Truidense"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 1.94,
+     "p": 0.4544,
+     "p_model": null,
+     "p_market": 0.4544,
+     "p_src": "borsa",
+     "won": null
+    },
+    {
+     "comp": "Konferans Ligi",
+     "home": "Univ. Craiova",
+     "away": "Copenhagen",
+     "names": "düz",
+     "lk": "Un. Craiova|Kopenhag",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "Univ. Craiova",
+      "away": "Copenhagen"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "2_101",
+     "line": "1.5",
+     "outcome": "Alt",
+     "market": "Alt/Üst",
+     "tpl": "1,5 Alt",
+     "odds": 3.19,
+     "p": 0.2683,
+     "p_model": null,
+     "p_market": 0.2683,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "Konferans Ligi",
+     "home": "CSKA Sofia",
+     "away": "Thun",
+     "names": "düz",
+     "lk": "CSKA Sofya|Thun",
+     "settle": {
+      "kind": "cup",
+      "comp": "kl",
+      "home": "CSKA Sofia",
+      "away": "Thun"
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "1",
+     "market": "Maç sonucu",
+     "tpl": "§1 kazanır",
+     "odds": 1.53,
+     "p": 0.5813,
+     "p_model": null,
+     "p_market": 0.5813,
+     "p_src": "borsa",
      "won": null
     }
    ],
