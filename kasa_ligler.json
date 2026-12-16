@@ -13382,6 +13382,76 @@
     }
    ],
    "group": "karma"
+  },
+  {
+   "id": "lig-karma-surpriz-202612161154",
+   "plan": "surpriz",
+   "name": "Sürpriz",
+   "note": "2–3 maç, yalnız favori olmayan seçimler, toplam oran en az 8,00; beklenen getirisi en iyi kupon",
+   "created": "2026-12-16 11:54 UTC",
+   "days": [
+    "2026-12-17"
+   ],
+   "stake": 100.0,
+   "odds": 10.38,
+   "p": 0.0685,
+   "ev": -0.2884,
+   "status": "Bekliyor",
+   "payout": 0.0,
+   "profit": 0.0,
+   "legs": [
+    {
+     "comp": "İspanya Kral Kupası",
+     "home": "Granada",
+     "away": "Athletic Bilbao",
+     "names": "düz",
+     "lk": "Granada|Athletic Bilbao",
+     "settle": {
+      "kind": "iddaa",
+      "id": 3425442
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "1_1",
+     "line": "",
+     "outcome": "0",
+     "market": "Maç sonucu",
+     "tpl": "Beraberlik",
+     "odds": 3.09,
+     "p": 0.2665,
+     "p_model": null,
+     "p_market": 0.2665,
+     "p_src": "iddaa",
+     "won": null
+    },
+    {
+     "comp": "İngiltere EFL Kupası",
+     "home": "Fleetwood",
+     "away": "Everton",
+     "names": "düz",
+     "lk": "Fleetwood|Everton",
+     "settle": {
+      "kind": "iddaa",
+      "id": 3385136
+     },
+     "ko": "2026-12-17T20:00Z",
+     "date": "2026-12-17",
+     "time": "23:00",
+     "code": "2_92",
+     "line": "",
+     "outcome": "1 ve 0",
+     "market": "Çifte şans",
+     "tpl": "§1 kaybetmez",
+     "odds": 3.36,
+     "p": 0.2572,
+     "p_model": null,
+     "p_market": 0.2572,
+     "p_src": "iddaa",
+     "won": null
+    }
+   ],
+   "group": "karma"
   }
  ]
 }

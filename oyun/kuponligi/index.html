@@ -237,6 +237,8 @@ section[hidden],[hidden]{display:none!important}
 .davet .x{border:0;background:none;cursor:pointer;color:var(--muted);font-size:18px;padding:0 4px}
 .cl .r.lt{background:var(--hit-soft);color:var(--hit)} .cl .r.ly{background:var(--miss-soft);color:var(--miss)}
 .prob{font-size:12.5px;color:var(--muted)} .prob b{font-family:var(--f-num);font-weight:500;color:var(--ink)}
+.cprob{display:block;margin-top:5px;font-size:12px;white-space:nowrap}
+.codds .cprob b{display:inline;font:500 12.5px var(--f-num);line-height:inherit;color:var(--ink)}
 .rz{font-size:13px;margin-left:4px;letter-spacing:1px;cursor:help}
 .botb{font:600 10.5px/1 var(--f-body);background:var(--ink);color:var(--bg);border-radius:4px;padding:2px 5px;margin-left:5px;vertical-align:2px}
 .rozetler{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:14px}
@@ -288,7 +290,7 @@ footer p{margin:0}
   </header>
 
   <div class="acct" id="acct"></div>
-  <div class="davet" id="davet" hidden><span>🔔 <b>Kuponun tutunca haber verelim mi?</b> Kuponundaki maçlarda gol olunca, kupon tutunca ya da yatınca, takip ettiğin oyuncu kupon yapınca bildirim gelir.</span>
+  <div class="davet" id="davet" hidden><span>🔔 <b>Kuponun tutunca haber verelim mi?</b> Kuponundaki maçlarda gol olunca, kupon tutunca ya da yatınca, takip ettiğin oyuncu kupon yapınca bildirim gelir. Kupon hakkın kaldıysa ya da günün maçına tahmin yapmadıysan maçlardan önce hatırlatırız.</span>
     <span class="row"><button class="btn pri sm" id="davet-ac">Bildirimleri aç</button><button class="x" id="davet-x" aria-label="Kapat">×</button></span></div>
   <div class="card" id="auth" hidden></div>
 
@@ -621,7 +623,7 @@ async function loadBulten(){
     <li>Günde en çok <b>${d.kurallar.gunluk} kupon</b> yapabilirsin (Türkiye saatiyle gece 00:00'da yenilenir).</li>
     <li>Oranları site belirler, kupona girdiği anda sabitlenir. Başlamış maç kupona eklenemez.</li>
     <li>Kupon tutarsa <b>toplam oran kadar puan</b> alırsın (oran 4,52 → 4,52 puan). Yatan kupon 0 puan. Ertelenen ya da iptal edilen maç 1,00 sayılır.</li>
-    <li><b>Günün maçı:</b> her gün bir maçın skorunu tahmin et. Tam skor <b>5 puan</b>, yalnız sonuç (1/X/2) 1 puan. Tahminini maç başlayana kadar değiştirebilirsin.</li>
+    <li><b>Günün maçı:</b> her gün bir maçın skorunu tahmin et (normal süre skoru, uzatma ve penaltılar sayılmaz). Tam skor <b>5 puan</b>; skor tutmazsa ama kazananı ya da beraberliği bildiysen (1/X/2) 1 puan; ikisi de tutmazsa 0. Tahminini maç başlayana kadar değiştirebilirsin. Maç iptal olursa puan yok. Maç her gün kendiliğinden seçilir: Avrupa kupasında Türk takımı oynuyorsa o maç; yoksa lig önceliğine göre (Süper Lig, Şampiyonlar / Avrupa / Konferans Ligi, Premier Lig, La Liga…) iki takımın sıralaması en iyi, güçleri en yakın maç.</li>
     <li>Sıralama toplam puana göre (kupon puanı + günün maçı puanı). Puan yoksa ya da eşitse bekleyen kuponlarının toplam oranı yüksek olan öne geçer.</li>
     <li>Gerçek para yok, yalnız puan.</li>`;
   // kupon kağıdındaki başlamış/kalkmış maçları ayıkla, oranları tazele
@@ -703,7 +705,7 @@ function renderSlip(chg){
   // tutma ihtimali: seçimlerin olasılıkları çarpılır (maçlar birbirinden bağımsız sayılır). p: Tahmin Masası olasılığı, yoksa marjı ayıklanmış piyasa
   const ps = S.slip.map(x => x.p ?? (S.byId.get(x.m)?.o.find(o=>o[0]===x.code&&o[1]===x.line&&o[2]===x.outcome) || [])[4]);
   const prob = ps.every(p => p > 0) ? ps.reduce((a,b)=>a*b, 1) : null;
-  const pTxt = prob == null ? "" : prob >= .1 ? "%" + Math.round(prob*100) : prob >= .01 ? "%" + (prob*100).toLocaleString("tr-TR", {maximumFractionDigits:1}) : "1/" + Math.round(1/prob).toLocaleString("tr-TR");
+  const pTxt = prob == null ? "" : probTxt(prob);
   $("#sinfo").innerHTML = `${n} maç` + (need ? ` · <b>${need} maç daha</b> ekle` : ` · tutarsa <b>${f2(Math.round(tot*100+1e-9)/100)} puan</b>`) + (S.kopya ? " · 🔁 kopya" : "")
     + (prob != null ? `<br><span class="prob" title="Her seçimin Tahmin Masası olasılığı (modeli olmayan maçlarda iddaa marjı ayıklanmış piyasa olasılığı) çarpılarak bulunur; maçlar birbirinden bağımsız sayılır.">Tutma ihtimali <b>${pTxt}</b>${prob*tot > 1.02 ? " · değerli kupon 👀" : ""}</span>` : "");
   const sl = $("#slegs"); sl.hidden = !docked && !S.showSlip;
@@ -743,6 +745,17 @@ $("#ssend").onclick = async ()=>{
 
 // ---- kupon kartı ----
 const ST = {bekliyor:"Bekliyor", tuttu:"Tuttu", yatti:"Yattı", iade:"İade"};
+const probTxt = p => p >= .1 ? "%" + Math.round(p*100) : p >= .01 ? "%" + (p*100).toLocaleString("tr-TR", {maximumFractionDigits:1}) : p > 0 ? "1/" + Math.round(1/p).toLocaleString("tr-TR") : "%0";
+// Kuponun tutma ihtimali (16 Ara 2026): seçimlerin olasılıkları (legs.p, kupon yapıldığı an) çarpılır; iptal maç 1 sayılır.
+// "Şimdi": bekleyen kuponda sonuçlanmamış seçimlerin çarpımı (tutan seçimler artık kesin). Olasılığı olmayan seçim varsa gösterilmez.
+function couponProb(c){
+  if (!c.legs.length || c.legs.some(l => l.result !== "iptal" && l.p == null)) return null;
+  const p0 = c.legs.reduce((a, l) => a * (l.result === "iptal" ? 1 : l.p), 1);
+  const settled = c.legs.some(l => l.result === "tuttu");
+  const now = c.status === "bekliyor" && settled && !c.legs.some(l => l.result === "yatti") ? c.legs.reduce((a, l) => a * (l.result ? 1 : l.p), 1) : null;
+  return { p0, now };
+}
+const PROB_TIP = "Kupon yapıldığında her seçimin Tahmin Masası olasılığı (modeli olmayan maçlarda iddaa marjı ayıklanmış piyasa olasılığı) çarpılarak bulunur; maçlar birbirinden bağımsız sayılır.";
 function couponCard(c, mini){
   const now = Date.now(), MAXL = 4;
   const canCopy = c.status === "bekliyor" && c.legs.every(l => S.byId.has(l.m) && Date.parse(l.ko) > now + 60e3);
@@ -752,7 +765,7 @@ function couponCard(c, mini){
   return `<article class="cp ${c.status}${mini ? " mini" : ""}${canli ? " canli" : ""}" data-k="${c.id}">
     <div class="ch"><div class="who"><span class="av" style="background:${avColor(c.ad)}">${esc([...c.ad][0].toLocaleUpperCase("tr"))}</span>
       <span><a href="#oyuncu/${encodeURIComponent(c.ad)}">${esc(c.ad)}</a>${c.bot ? `<span class="botb" title="Tahmin Masası modelinin her gün kendi yaptığı kuponlar">BOT</span>` : ""}<small>${ago(c.created)} · ${c.n} maç${c.copy_of ? ` · 🔁 <a href="#kupon/${c.copy_of}" style="font-weight:400;color:inherit">kopya</a>` : ""}</small></span></div>
-      <div class="codds"><b class="num">${f2(c.odds)}</b><span class="badge ${c.status}">${ST[c.status]}${c.status==="tuttu" ? ` · +${f2(c.points)} puan` : ""}</span></div></div>
+      <div class="codds"><b class="num">${f2(c.odds)}</b><span class="badge ${c.status}">${ST[c.status]}${c.status==="tuttu" ? ` · +${f2(c.points)} puan` : ""}</span>${(pr => pr ? `<span class="prob cprob" title="${PROB_TIP}">ihtimal <b>${probTxt(pr.p0)}</b>${pr.now != null ? ` · şimdi <b>${probTxt(pr.now)}</b>` : ""}</span>` : "")(couponProb(c))}</div></div>
     <ul class="cl">${legs.map(l=>{
       const started = Date.parse(l.ko) <= now, lv = !l.result && started ? liveOf(l.m) : null, nowWon = lv ? legNow(l, lv.h, lv.a) : null;
       const ic = l.result==="tuttu" ? "✓" : l.result==="yatti" ? "✗" : l.result==="iptal" ? "–" : nowWon === true ? "✓" : nowWon === false ? "✗" : started ? "•" : "";
@@ -760,7 +773,7 @@ function couponCard(c, mini){
       const tip = l.result ? {tuttu:"Tuttu",yatti:"Yattı",iptal:"İptal (1,00)"}[l.result] : lv ? (nowWon ? "Şu anki skorla tutuyor" : "Şu anki skorla tutmuyor") + (MS_S.has(lv.s) ? " · maç bitti, puan bir sonraki işlemede" : "") : started ? "Oynanıyor / sonuç bekleniyor" : "Başlamadı";
       return `<li><span class="r ${cls}" title="${tip}">${ic}</span>
         <span>${esc(selText(l, l.ev, l.dep))}<small>${esc(l.ev)} – ${esc(l.dep)}${l.score ? ` <b>${esc(l.score)}</b>` : liveTag(lv)} · ${esc(l.lig)} · ${when(l.ko)}</small></span>
-        <span class="o">${f2(l.odds)}${l.result==="iptal" ? "<small><br>1,00 sayıldı</small>" : ""}</span></li>`; }).join("")}</ul>
+        <span class="o">${f2(l.odds)}${l.result==="iptal" ? "<small><br>1,00 sayıldı</small>" : l.p != null ? `<small title="Bu seçimin olasılığı">${probTxt(l.p)}</small>` : ""}</span></li>`; }).join("")}</ul>
     ${mini && c.legs.length > MAXL ? `<a class="morelegs" href="#kupon/${c.id}">+${c.legs.length - MAXL} maç daha →</a>` : ""}
     <div class="cf"><div class="reacts">${reacts}</div>
       <div class="row"><button class="shr" data-share="${c.id}" title="Kuponu resim olarak paylaş" aria-label="Kuponu resim olarak paylaş">📷</button>${c.kopya ? `<small class="muted">🔁 ${c.kopya} kişi oynadı</small>` : ""}
@@ -903,7 +916,8 @@ async function couponImage(c){
     if (i < n - 1) { x.strokeStyle = C.line; x.lineWidth = 1; x.beginPath(); x.moveTo(P + 60, y + RH); x.lineTo(W - P, y + RH); x.stroke(); }
   });
   x.fillStyle = C.mut; x.font = F(400, 24);
-  x.fillText(c.status === "bekliyor" ? `Tutarsa ${f2(c.odds)} puan` : "Kendi kuponunu yap, sıralamaya gir", P, H - 52);
+  const pr = couponProb(c);
+  x.fillText((c.status === "bekliyor" ? `Tutarsa ${f2(c.odds)} puan` : "Kendi kuponunu yap, sıralamaya gir") + (pr ? ` · ihtimal ${probTxt(pr.p0)}` : ""), P, H - 52);
   x.fillStyle = C.model; x.font = F(600, 24); x.textAlign = "right"; x.fillText("tahmin.kaankara.com.tr/oyun/kuponligi", W - P, H - 52); x.textAlign = "left";
   return new Promise(r => cv.toBlob(r, "image/png"));
 }
