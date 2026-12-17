@@ -1,76 +1,76 @@
 {
- "generated": "2026-12-17 17:09 UTC",
+ "generated": "2026-12-17 20:38 UTC",
  "clv": {
   "all": {
-   "n": 263,
-   "clv": 0.0094,
-   "beat": 0.529,
-   "worse": 0.3
+   "n": 280,
+   "clv": 0.0067,
+   "beat": 0.514,
+   "worse": 0.314
   },
   "pools": {
    "Türkiye": {
-    "n": 74,
-    "clv": 0.0076,
-    "beat": 0.432,
-    "worse": 0.297
+    "n": 82,
+    "clv": -0.0005,
+    "beat": 0.427,
+    "worse": 0.329
    },
    "Avrupa ligleri": {
-    "n": 189,
-    "clv": 0.0101,
-    "beat": 0.566,
-    "worse": 0.302
+    "n": 198,
+    "clv": 0.0096,
+    "beat": 0.551,
+    "worse": 0.308
    }
   },
   "plans": {
    "ihtimal": {
-    "n": 95,
-    "clv": 0.0102,
-    "beat": 0.495,
-    "worse": 0.295
+    "n": 101,
+    "clv": 0.0097,
+    "beat": 0.485,
+    "worse": 0.287
    },
    "kazanc": {
-    "n": 88,
-    "clv": 0.0087,
-    "beat": 0.523,
-    "worse": 0.273
+    "n": 91,
+    "clv": 0.0061,
+    "beat": 0.516,
+    "worse": 0.286
    },
    "surpriz": {
-    "n": 47,
-    "clv": 0.0004,
-    "beat": 0.489,
-    "worse": 0.426
+    "n": 51,
+    "clv": -0.0069,
+    "beat": 0.471,
+    "worse": 0.451
    },
    "cilgin": {
-    "n": 33,
-    "clv": 0.0216,
-    "beat": 0.697,
-    "worse": 0.212
+    "n": 37,
+    "clv": 0.0187,
+    "beat": 0.649,
+    "worse": 0.27
    }
   },
   "markets": {
    "Maç sonucu": {
-    "n": 91,
-    "clv": 0.0138,
-    "beat": 0.593,
-    "worse": 0.308
+    "n": 99,
+    "clv": 0.0105,
+    "beat": 0.576,
+    "worse": 0.333
    },
    "Alt/Üst": {
-    "n": 71,
-    "clv": 0.009,
-    "beat": 0.493,
-    "worse": 0.296
+    "n": 74,
+    "clv": 0.0068,
+    "beat": 0.473,
+    "worse": 0.311
    },
    "Çifte şans": {
-    "n": 53,
-    "clv": 0.0054,
-    "beat": 0.453,
-    "worse": 0.302
+    "n": 58,
+    "clv": 0.0007,
+    "beat": 0.448,
+    "worse": 0.31
    },
    "Karşılıklı gol": {
-    "n": 34,
-    "clv": 0.0131,
-    "beat": 0.529,
-    "worse": 0.265
+    "n": 35,
+    "clv": 0.0127,
+    "beat": 0.514,
+    "worse": 0.257
    },
    "Alt/Üst 2,5 ve karşılıklı gol": {
     "n": 7,
