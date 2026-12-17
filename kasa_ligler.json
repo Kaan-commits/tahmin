@@ -12992,8 +12992,12 @@
      "p_model": null,
      "p_market": 0.4622,
      "p_src": "iddaa",
-     "won": null,
-     "tpl": "§1 kaybetmez"
+     "won": true,
+     "tpl": "§1 kaybetmez",
+     "score": [
+      2,
+      1
+     ]
     }
    ],
    "group": "karma"
@@ -13175,7 +13179,11 @@
      "p_model": null,
      "p_market": 0.5021,
      "p_src": "iddaa",
-     "won": null
+     "won": true,
+     "score": [
+      4,
+      2
+     ]
     },
     {
      "comp": "İtalya Kupası",
@@ -13200,7 +13208,11 @@
      "p_model": null,
      "p_market": 0.4286,
      "p_src": "iddaa",
-     "won": null
+     "won": true,
+     "score": [
+      1,
+      1
+     ]
     }
    ],
    "group": "karma"
@@ -13274,7 +13286,11 @@
      "p_model": null,
      "p_market": 0.416,
      "p_src": "iddaa",
-     "won": null
+     "won": false,
+     "score": [
+      4,
+      2
+     ]
     },
     {
      "comp": "İtalya Kupası",
@@ -13299,7 +13315,11 @@
      "p_model": null,
      "p_market": 0.596,
      "p_src": "iddaa",
-     "won": null
+     "won": false,
+     "score": [
+      1,
+      1
+     ]
     }
    ],
    "group": "karma"
@@ -13317,9 +13337,9 @@
    "odds": 2.02,
    "p": 0.2769,
    "ev": -0.44,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
+   "status": "Kazandı",
+   "payout": 202.0,
+   "profit": 102.0,
    "legs": [
     {
      "comp": "İspanya Kral Kupası",
@@ -13373,7 +13393,11 @@
      "p_model": null,
      "p_market": 0.7303,
      "p_src": "iddaa",
-     "won": null
+     "won": true,
+     "score": [
+      1,
+      2
+     ]
     },
     {
      "comp": "İspanya Kral Kupası",
@@ -13398,7 +13422,11 @@
      "p_model": null,
      "p_market": 0.5242,
      "p_src": "iddaa",
-     "won": null
+     "won": true,
+     "score": [
+      1,
+      2
+     ]
     }
    ],
    "group": "karma"
