@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17 05:11 UTC",
+ "generated": "2026-12-17 17:09 UTC",
  "since": "2026-12-07T07:17+00:00",
- "runs": 61,
+ "runs": 64,
  "total": {
   "1_1": {
    "name": "Maç sonucu",
-   "n": 12642,
+   "n": 13435,
    "ev": -0.1777,
    "pos": 2,
    "val": 0,
@@ -13,7 +13,7 @@
   },
   "2_92": {
    "name": "Çifte şans",
-   "n": 9342,
+   "n": 9864,
    "ev": -0.1765,
    "pos": 0,
    "val": 0,
@@ -21,75 +21,171 @@
   },
   "2_101": {
    "name": "Alt/Üst",
-   "n": 13337,
-   "ev": -0.168,
+   "n": 14266,
+   "ev": -0.1678,
    "pos": 0,
    "val": 0,
    "best": -0.0812
   },
   "2_89": {
    "name": "Karşılıklı gol",
-   "n": 4506,
-   "ev": -0.1546,
+   "n": 4855,
+   "ev": -0.1544,
    "pos": 0,
    "val": 0,
    "best": -0.0395
   }
  },
  "now": {
-  "iddaa": 69,
-  "matched": 33,
-  "n": 344,
+  "iddaa": 734,
+  "matched": 300,
+  "n": 3802,
   "markets": {
    "1_1": {
     "name": "Maç sonucu",
-    "n": 78,
-    "ev": -0.2212,
+    "n": 265,
+    "ev": -0.1776,
     "pos": 0,
     "val": 0,
-    "best": -0.115
+    "best": -0.078
    },
    "2_92": {
     "name": "Çifte şans",
-    "n": 51,
-    "ev": -0.2152,
+    "n": 178,
+    "ev": -0.1747,
     "pos": 0,
     "val": 0,
-    "best": -0.1201
+    "best": -0.1145
    },
    "2_101": {
     "name": "Alt/Üst",
-    "n": 95,
-    "ev": -0.1664,
+    "n": 320,
+    "ev": -0.163,
     "pos": 0,
     "val": 0,
-    "best": -0.1181
+    "best": -0.0951
    },
    "2_89": {
     "name": "Karşılıklı gol",
-    "n": 40,
-    "ev": -0.1583,
+    "n": 124,
+    "ev": -0.1521,
     "pos": 0,
     "val": 0,
-    "best": -0.1108
+    "best": -0.0955
    }
   },
   "best": [
    {
-    "i": 3392094,
-    "ko": 1797523200,
-    "h": "Al Hilal",
-    "a": "Abha Club",
-    "comp": "saudi-arabia-pro-league",
+    "i": 3392026,
+    "ko": 1797798600,
+    "h": "Santa Clara",
+    "a": "Vitoria Guimaraes",
+    "comp": "portugal-primeira-liga",
+    "m": "1_1",
+    "l": "",
+    "o": "0",
+    "odd": 2.99,
+    "wodd": 2.92,
+    "p": 0.3084,
+    "sp": 0.019,
+    "ev": -0.078,
+    "mbc": 1
+   },
+   {
+    "i": 3422901,
+    "ko": 1797540300,
+    "h": "Benfica",
+    "a": "CD Tondela",
+    "comp": "portugal-cup",
+    "m": "2_101",
+    "l": "3.5",
+    "o": "Üst",
+    "odd": 1.72,
+    "wodd": 1.68,
+    "p": 0.5261,
+    "sp": 0.0167,
+    "ev": -0.0951,
+    "mbc": 2
+   },
+   {
+    "i": 3385097,
+    "ko": 1797537600,
+    "h": "Monaco",
+    "a": "Lincoln Red",
+    "comp": "uefa-europa-conference-league",
     "m": "2_89",
     "l": "",
     "o": "Yok",
-    "odd": 1.36,
-    "wodd": 1.33,
-    "p": 0.6538,
-    "sp": 0.0298,
-    "ev": -0.1108,
+    "odd": 1.55,
+    "wodd": 1.51,
+    "p": 0.5836,
+    "sp": 0.0172,
+    "ev": -0.0955,
+    "mbc": 1
+   },
+   {
+    "i": 3386922,
+    "ko": 1797615000,
+    "h": "E. Cottbus",
+    "a": "Holstein Kiel",
+    "comp": "germany-2-bundesliga",
+    "m": "1_1",
+    "l": "",
+    "o": "2",
+    "odd": 1.79,
+    "wodd": 1.74,
+    "p": 0.5038,
+    "sp": 0.0155,
+    "ev": -0.0983,
+    "mbc": 1
+   },
+   {
+    "i": 3422901,
+    "ko": 1797540300,
+    "h": "Benfica",
+    "a": "CD Tondela",
+    "comp": "portugal-cup",
+    "m": "2_89",
+    "l": "",
+    "o": "Var",
+    "odd": 2.18,
+    "wodd": 2.13,
+    "p": 0.4127,
+    "sp": 0.0137,
+    "ev": -0.1004,
     "mbc": 2
+   },
+   {
+    "i": 3385094,
+    "ko": 1797537600,
+    "h": "Twente",
+    "a": "K Almaty",
+    "comp": "uefa-europa-conference-league",
+    "m": "2_89",
+    "l": "",
+    "o": "Yok",
+    "odd": 1.7,
+    "wodd": 1.65,
+    "p": 0.5287,
+    "sp": 0.0224,
+    "ev": -0.1013,
+    "mbc": 1
+   },
+   {
+    "i": 3391693,
+    "ko": 1797701400,
+    "h": "Leipzig",
+    "a": "B. Dortmund",
+    "comp": "germany-bundesliga",
+    "m": "1_1",
+    "l": "",
+    "o": "1",
+    "odd": 1.95,
+    "wodd": 1.9,
+    "p": 0.457,
+    "sp": 0.0123,
+    "ev": -0.1088,
+    "mbc": 1
    },
    {
     "i": 3385093,
@@ -100,140 +196,44 @@
     "m": "1_1",
     "l": "",
     "o": "2",
-    "odd": 1.72,
-    "wodd": 1.67,
-    "p": 0.5145,
-    "sp": 0.0053,
-    "ev": -0.115,
+    "odd": 1.76,
+    "wodd": 1.72,
+    "p": 0.5054,
+    "sp": 0.0025,
+    "ev": -0.1105,
     "mbc": 1
    },
    {
-    "i": 3385092,
-    "ko": 1797537600,
-    "h": "Ajax",
-    "a": "Getafe",
-    "comp": "uefa-europa-conference-league",
+    "i": 3387115,
+    "ko": 1797613200,
+    "h": "Amed Sportif Faaliyetler",
+    "a": "Göztepe",
+    "comp": "turkey-super-lig",
     "m": "1_1",
     "l": "",
     "o": "0",
-    "odd": 4.52,
-    "wodd": 4.41,
-    "p": 0.1958,
-    "sp": 0.0077,
-    "ev": -0.115,
+    "odd": 3.26,
+    "wodd": 3.17,
+    "p": 0.2727,
+    "sp": 0.015,
+    "ev": -0.1109,
     "mbc": 1
    },
    {
-    "i": 3385096,
-    "ko": 1797537600,
-    "h": "KAA Gent",
-    "a": "Brann",
-    "comp": "uefa-europa-conference-league",
+    "i": 3454614,
+    "ko": 1797534000,
+    "h": "Wisla Plock",
+    "a": "Lech Poznan",
+    "comp": "poland-ekstraklasa",
     "m": "1_1",
     "l": "",
-    "o": "0",
-    "odd": 3.7,
-    "wodd": 3.61,
-    "p": 0.2384,
-    "sp": 0.0113,
-    "ev": -0.1178,
-    "mbc": 1
-   },
-   {
-    "i": 3385097,
-    "ko": 1797537600,
-    "h": "Monaco",
-    "a": "Lincoln Red",
-    "comp": "uefa-europa-conference-league",
-    "m": "2_101",
-    "l": "2.5",
-    "o": "Üst",
-    "odd": 1.06,
-    "wodd": 1.0,
-    "p": 0.832,
-    "sp": 0.0278,
-    "ev": -0.1181,
-    "mbc": 1
-   },
-   {
-    "i": 3385099,
-    "ko": 1797537600,
-    "h": "Lugano",
-    "a": "St. Truidense",
-    "comp": "uefa-europa-conference-league",
-    "m": "1_1",
-    "l": "",
-    "o": "1",
-    "odd": 1.98,
-    "wodd": 1.93,
-    "p": 0.4453,
-    "sp": 0.008,
-    "ev": -0.1184,
-    "mbc": 1
-   },
-   {
-    "i": 3385093,
-    "ko": 1797537600,
-    "h": "Panathinaikos",
-    "a": "Brighton",
-    "comp": "uefa-europa-conference-league",
-    "m": "2_92",
-    "l": "",
-    "o": "0 ve 2",
-    "odd": 1.14,
-    "wodd": 1.11,
-    "p": 0.7718,
-    "sp": 0.0065,
-    "ev": -0.1201,
-    "mbc": 1
-   },
-   {
-    "i": 3385092,
-    "ko": 1797537600,
-    "h": "Ajax",
-    "a": "Getafe",
-    "comp": "uefa-europa-conference-league",
-    "m": "2_89",
-    "l": "",
-    "o": "Var",
-    "odd": 1.57,
-    "wodd": 1.53,
-    "p": 0.5591,
-    "sp": 0.0187,
-    "ev": -0.1223,
-    "mbc": 1
-   },
-   {
-    "i": 3385096,
-    "ko": 1797537600,
-    "h": "KAA Gent",
-    "a": "Brann",
-    "comp": "uefa-europa-conference-league",
-    "m": "2_101",
-    "l": "3.5",
-    "o": "Alt",
-    "odd": 1.46,
-    "wodd": 1.42,
-    "p": 0.601,
-    "sp": 0.0253,
-    "ev": -0.1225,
-    "mbc": 1
-   },
-   {
-    "i": 3385091,
-    "ko": 1797537600,
-    "h": "Atalanta",
-    "a": "Mjallby",
-    "comp": "uefa-europa-conference-league",
-    "m": "1_1",
-    "l": "",
-    "o": "1",
-    "odd": 1.06,
-    "wodd": 1.0,
-    "p": 0.8265,
-    "sp": 0.0136,
-    "ev": -0.1239,
-    "mbc": 1
+    "o": "2",
+    "odd": 1.69,
+    "wodd": 1.65,
+    "p": 0.5256,
+    "sp": 0.0083,
+    "ev": -0.1118,
+    "mbc": 2
    }
   ]
  },
@@ -2683,6 +2683,126 @@
      "pos": 0,
      "val": 0,
      "best": -0.1108
+    }
+   }
+  },
+  {
+   "t": "2026-12-17T07:02+00:00",
+   "iddaa": 666,
+   "matched": 305,
+   "n": 3858,
+   "markets": {
+    "1_1": {
+     "name": "Maç sonucu",
+     "n": 255,
+     "ev": -0.1797,
+     "pos": 0,
+     "val": 0,
+     "best": -0.09
+    },
+    "2_92": {
+     "name": "Çifte şans",
+     "n": 169,
+     "ev": -0.1776,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1174
+    },
+    "2_101": {
+     "name": "Alt/Üst",
+     "n": 293,
+     "ev": -0.1656,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1019
+    },
+    "2_89": {
+     "name": "Karşılıklı gol",
+     "n": 105,
+     "ev": -0.1518,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1079
+    }
+   }
+  },
+  {
+   "t": "2026-12-17T15:33+00:00",
+   "iddaa": 718,
+   "matched": 298,
+   "n": 3789,
+   "markets": {
+    "1_1": {
+     "name": "Maç sonucu",
+     "n": 273,
+     "ev": -0.176,
+     "pos": 0,
+     "val": 0,
+     "best": -0.0879
+    },
+    "2_92": {
+     "name": "Çifte şans",
+     "n": 175,
+     "ev": -0.1755,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1167
+    },
+    "2_101": {
+     "name": "Alt/Üst",
+     "n": 316,
+     "ev": -0.1655,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1058
+    },
+    "2_89": {
+     "name": "Karşılıklı gol",
+     "n": 120,
+     "ev": -0.1513,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1034
+    }
+   }
+  },
+  {
+   "t": "2026-12-17T17:09+00:00",
+   "iddaa": 734,
+   "matched": 300,
+   "n": 3802,
+   "markets": {
+    "1_1": {
+     "name": "Maç sonucu",
+     "n": 265,
+     "ev": -0.1776,
+     "pos": 0,
+     "val": 0,
+     "best": -0.078
+    },
+    "2_92": {
+     "name": "Çifte şans",
+     "n": 178,
+     "ev": -0.1747,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1145
+    },
+    "2_101": {
+     "name": "Alt/Üst",
+     "n": 320,
+     "ev": -0.163,
+     "pos": 0,
+     "val": 0,
+     "best": -0.0951
+    },
+    "2_89": {
+     "name": "Karşılıklı gol",
+     "n": 124,
+     "ev": -0.1521,
+     "pos": 0,
+     "val": 0,
+     "best": -0.0955
     }
    }
   }

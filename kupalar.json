@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 05:10 UTC",
+ "generated": "2026-12-17 17:07 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -4517,20 +4517,21 @@
      "status": "UPCOMING",
      "iddaa": "Atalanta – Mjallby",
      "odds": [
-      1.06,
-      7.05,
-      11.9
+      null,
+      8.18,
+      14.65
      ],
      "probs": [
-      0.8068,
-      0.1213,
-      0.0719
+      0.8353,
+      0.1057,
+      0.059
      ],
+     "closed": 0,
      "ou": [
-      1.21,
-      2.93
+      1.16,
+      3.23
      ],
-     "p_over": 0.7077
+     "p_over": 0.7358
     },
     {
      "date": "2026-12-17",
@@ -4543,19 +4544,19 @@
      "iddaa": "Braga – KF Egnatia Rrogozhine",
      "odds": [
       1.08,
-      6.21,
-      11.35
+      6.27,
+      11.05
      ],
      "probs": [
-      0.788,
-      0.137,
-      0.075
+      0.7874,
+      0.1356,
+      0.077
      ],
      "ou": [
-      1.36,
-      2.31
+      1.28,
+      2.6
      ],
-     "p_over": 0.6294
+     "p_over": 0.6701
     },
     {
      "date": "2026-12-17",
@@ -4567,20 +4568,20 @@
      "status": "UPCOMING",
      "iddaa": "Ajax – Getafe",
      "odds": [
-      1.28,
-      4.52,
-      5.9
+      1.33,
+      4.38,
+      5.21
      ],
      "probs": [
-      0.6666,
-      0.1888,
-      0.1446
+      0.6415,
+      0.1948,
+      0.1638
      ],
      "ou": [
-      1.38,
-      2.24
+      1.33,
+      2.38
      ],
-     "p_over": 0.6188
+     "p_over": 0.6415
     },
     {
      "date": "2026-12-17",
@@ -4593,20 +4594,15 @@
      "iddaa": "Monaco – Lincoln Red",
      "odds": [
       null,
-      15.1,
+      14.6,
       17.6
      ],
      "probs": [
-      0.8937,
-      0.0572,
+      0.8917,
+      0.0592,
       0.0491
      ],
-     "closed": 0,
-     "ou": [
-      1.06,
-      4.54
-     ],
-     "p_over": 0.8107
+     "closed": 0
     },
     {
      "date": "2026-12-17",
@@ -4618,20 +4614,20 @@
      "status": "UPCOMING",
      "iddaa": "Midtjylland – Hajduk Split",
      "odds": [
-      1.4,
-      3.93,
-      5.02
+      1.31,
+      4.29,
+      5.76
      ],
      "probs": [
-      0.6116,
-      0.2179,
-      0.1706
+      0.6524,
+      0.1992,
+      0.1484
      ],
      "ou": [
-      1.51,
-      1.95
+      1.46,
+      2.06
      ],
-     "p_over": 0.5636
+     "p_over": 0.5852
     },
     {
      "date": "2026-12-17",
@@ -4643,20 +4639,20 @@
      "status": "UPCOMING",
      "iddaa": "Kızıl Yıldız – Trabzonspor",
      "odds": [
-      1.98,
+      1.87,
       3.3,
-      2.76
+      3.02
      ],
      "probs": [
-      0.4315,
-      0.2589,
-      0.3096
+      0.4575,
+      0.2592,
+      0.2833
      ],
      "ou": [
-      1.45,
-      2.08
+      1.43,
+      2.11
      ],
-     "p_over": 0.5892
+     "p_over": 0.596
     },
     {
      "date": "2026-12-17",
@@ -4668,20 +4664,20 @@
      "status": "UPCOMING",
      "iddaa": "KAA Gent – Brann",
      "odds": [
-      1.58,
-      3.7,
-      3.76
+      1.88,
+      3.32,
+      2.95
      ],
      "probs": [
-      0.5413,
-      0.2312,
-      0.2275
+      0.4538,
+      0.257,
+      0.2892
      ],
      "ou": [
-      1.36,
-      2.28
+      1.42,
+      2.16
      ],
-     "p_over": 0.6264
+     "p_over": 0.6034
     },
     {
      "date": "2026-12-17",
@@ -4693,20 +4689,20 @@
      "status": "UPCOMING",
      "iddaa": "Panathinaikos – Brighton",
      "odds": [
-      3.5,
-      3.31,
-      1.72
+      3.27,
+      3.36,
+      1.76
      ],
      "probs": [
-      0.2444,
-      0.2584,
-      0.4972
+      0.261,
+      0.254,
+      0.485
      ],
      "ou": [
-      1.61,
-      1.82
+      1.47,
+      2.04
      ],
-     "p_over": 0.5306
+     "p_over": 0.5812
     },
     {
      "date": "2026-12-17",
@@ -4718,20 +4714,20 @@
      "status": "UPCOMING",
      "iddaa": "Pafos FC – Hearts",
      "odds": [
-      2.14,
-      3.37,
-      2.46
+      2.57,
+      3.35,
+      2.07
      ],
      "probs": [
-      0.3992,
-      0.2535,
-      0.3473
+      0.3324,
+      0.255,
+      0.4127
      ],
      "ou": [
-      1.4,
-      2.19
+      1.39,
+      2.22
      ],
-     "p_over": 0.61
+     "p_over": 0.615
     },
     {
      "date": "2026-12-17",
@@ -4743,20 +4739,20 @@
      "status": "UPCOMING",
      "iddaa": "Lugano – St. Truidense",
      "odds": [
-      1.98,
-      3.37,
-      2.72
+      2.03,
+      3.35,
+      2.63
      ],
      "probs": [
-      0.4319,
-      0.2537,
-      0.3144
+      0.4206,
+      0.2548,
+      0.3246
      ],
      "ou": [
-      1.36,
-      2.29
+      1.39,
+      2.22
      ],
-     "p_over": 0.6274
+     "p_over": 0.615
     },
     {
      "date": "2026-12-17",
@@ -4769,13 +4765,13 @@
      "iddaa": "Twente – K Almaty",
      "odds": [
       null,
-      7.65,
-      13.95
+      7.43,
+      12.95
      ],
      "probs": [
-      0.8251,
-      0.113,
-      0.062
+      0.8169,
+      0.1163,
+      0.0667
      ],
      "closed": 0,
      "ou": [
@@ -4794,20 +4790,20 @@
      "status": "UPCOMING",
      "iddaa": "Banja Luka – Riga FC",
      "odds": [
-      1.75,
-      3.45,
-      3.24
+      1.71,
+      3.5,
+      3.34
      ],
      "probs": [
-      0.4884,
-      0.2478,
-      0.2638
+      0.4999,
+      0.2442,
+      0.2559
      ],
      "ou": [
-      1.42,
-      2.16
+      1.4,
+      2.2
      ],
-     "p_over": 0.6034
+     "p_over": 0.6111
     },
     {
      "date": "2026-12-17",
@@ -4829,10 +4825,10 @@
       0.3247
      ],
      "ou": [
-      1.75,
-      1.66
+      1.72,
+      1.69
      ],
-     "p_over": 0.4868
+     "p_over": 0.4956
     },
     {
      "date": "2026-12-17",
@@ -4844,20 +4840,20 @@
      "status": "UPCOMING",
      "iddaa": "Jablonec – FC Iberia 1999",
      "odds": [
-      1.28,
-      4.41,
-      6.3
+      1.18,
+      5.03,
+      8.2
      ],
      "probs": [
-      0.6696,
-      0.1944,
-      0.136
+      0.7254,
+      0.1702,
+      0.1044
      ],
      "ou": [
-      1.49,
-      2.01
+      1.46,
+      2.06
      ],
-     "p_over": 0.5743
+     "p_over": 0.5852
     },
     {
      "date": "2026-12-17",
@@ -4870,20 +4866,20 @@
      "iddaa": "Nordsjælland – Kuopion",
      "odds": [
       null,
-      8.6,
-      16.95
+      11.2,
+      17.6
      ],
      "probs": [
-      0.8485,
-      0.1005,
-      0.051
+      0.8737,
+      0.0772,
+      0.0491
      ],
      "closed": 0,
      "ou": [
-      1.19,
-      3.04
+      1.14,
+      3.48
      ],
-     "p_over": 0.7187
+     "p_over": 0.7532
     },
     {
      "date": "2026-12-17",
@@ -4895,20 +4891,20 @@
      "status": "UPCOMING",
      "iddaa": "Inter Club De Escaldes – AGF Aarhus",
      "odds": [
-      5.23,
-      4.18,
-      1.36
+      7.32,
+      4.95,
+      1.21
      ],
      "probs": [
-      0.164,
-      0.2052,
-      0.6308
+      0.1173,
+      0.1734,
+      0.7093
      ],
      "ou": [
-      1.41,
-      2.17
+      1.38,
+      2.24
      ],
-     "p_over": 0.6061
+     "p_over": 0.6188
     },
     {
      "date": "2026-12-17",
@@ -4920,20 +4916,20 @@
      "status": "UPCOMING",
      "iddaa": "CSKA Sofya – Thun",
      "odds": [
-      1.5,
-      3.8,
-      4.14
+      1.43,
+      4.15,
+      4.38
      ],
      "probs": [
-      0.5691,
-      0.2247,
-      0.2062
+      0.5984,
+      0.2062,
+      0.1954
      ],
      "ou": [
-      1.37,
-      2.25
+      1.27,
+      2.6
      ],
-     "p_over": 0.6215
+     "p_over": 0.6718
     },
     {
      "date": "2026-12-17",
@@ -4945,20 +4941,21 @@
      "status": "UPCOMING",
      "iddaa": "Zalgiris Kaunas – Freiburg",
      "odds": [
-      12.25,
-      6.34,
-      1.07
+      16.15,
+      6.56,
+      null
      ],
      "probs": [
-      0.0695,
-      0.1344,
-      0.7961
+      0.0535,
+      0.1318,
+      0.8147
      ],
+     "closed": 2,
      "ou": [
-      1.37,
-      2.25
+      1.5,
+      1.98
      ],
-     "p_over": 0.6215
+     "p_over": 0.569
     }
    ],
    "results": [
@@ -6191,25 +6188,99 @@
      "status": "UPCOMING",
      "iddaa": "Kızıl Yıldız – Trabzonspor",
      "odds": [
-      1.98,
+      1.87,
       3.3,
-      2.76
+      3.02
      ],
      "probs": [
-      0.4315,
-      0.2589,
-      0.3096
+      0.4575,
+      0.2592,
+      0.2833
      ],
      "ou": [
-      1.45,
-      2.08
+      1.43,
+      2.11
      ],
-     "p_over": 0.5892
+     "p_over": 0.596
     }
    ],
    "flat": {
     "n": 70,
     "profit": -755.0
+   },
+   "unmatched": 0
+  },
+  {
+   "key": "kral",
+   "name": "Bahreyn Kral Kupası",
+   "yerli": true,
+   "tr": false,
+   "col": "#d97706",
+   "ci": 17565,
+   "direct": 0,
+   "playoff": 0,
+   "table": [],
+   "last_md": null,
+   "next_md": null,
+   "upcoming": [
+    {
+     "date": "2026-12-18",
+     "time": "18:00",
+     "home": "Aali",
+     "away": "AL Budaiya",
+     "iddaa": "Aali – AL Budaiya",
+     "eid": 3411779,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-18T15:00Z",
+     "odds": [
+      1.98,
+      3.02,
+      2.64
+     ],
+     "probs": [
+      0.4157,
+      0.2725,
+      0.3118
+     ],
+     "ou": [
+      1.54,
+      1.77
+     ],
+     "p_over": 0.5347
+    },
+    {
+     "date": "2026-12-18",
+     "time": "18:00",
+     "home": "Sitra Club",
+     "away": "AL Bahrain",
+     "iddaa": "Sitra Club – AL Bahrain",
+     "eid": 3411780,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-18T15:00Z",
+     "odds": [
+      1.38,
+      3.55,
+      4.73
+     ],
+     "probs": [
+      0.5951,
+      0.2313,
+      0.1736
+     ],
+     "ou": [
+      1.48,
+      1.85
+     ],
+     "p_over": 0.5556
+    }
+   ],
+   "results": [],
+   "turkish": [],
+   "flat": {
+    "n": 0,
+    "profit": 0
    },
    "unmatched": 0
   },
@@ -6272,6 +6343,877 @@
    "unmatched": 0
   },
   {
+   "key": "fra",
+   "name": "Fransa Kupası",
+   "yerli": true,
+   "tr": false,
+   "col": "#2563eb",
+   "ci": 343,
+   "direct": 0,
+   "playoff": 0,
+   "table": [],
+   "last_md": null,
+   "next_md": null,
+   "upcoming": [
+    {
+     "date": "2026-12-18",
+     "time": "20:00",
+     "home": "Nice",
+     "away": "Toulouse",
+     "iddaa": "Nice – Toulouse",
+     "eid": 3400825,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-18T17:00Z",
+     "th": [
+      "ligue1",
+      "Nice"
+     ],
+     "ta": [
+      "ligue1",
+      "Toulouse"
+     ],
+     "odds": [
+      1.87,
+      3.21,
+      2.7
+     ],
+     "probs": [
+      0.4395,
+      0.2561,
+      0.3044
+     ],
+     "ou": [
+      1.43,
+      1.94
+     ],
+     "p_over": 0.5757
+    },
+    {
+     "date": "2026-12-18",
+     "time": "20:00",
+     "home": "Nimes",
+     "away": "Cannes",
+     "iddaa": "Nimes – Cannes",
+     "eid": 3400818,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-18T17:00Z",
+     "odds": [
+      2.86,
+      2.98,
+      1.88
+     ],
+     "probs": [
+      0.2873,
+      0.2757,
+      0.437
+     ],
+     "ou": [
+      1.67,
+      1.62
+     ],
+     "p_over": 0.4924
+    },
+    {
+     "date": "2026-12-18",
+     "time": "20:00",
+     "home": "Reims",
+     "away": "FC Rouen",
+     "iddaa": "Reims – FC Rouen",
+     "eid": 3400807,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-18T17:00Z",
+     "odds": [
+      1.48,
+      3.15,
+      4.51
+     ],
+     "probs": [
+      0.5562,
+      0.2613,
+      0.1825
+     ],
+     "ou": [
+      1.67,
+      1.62
+     ],
+     "p_over": 0.4924
+    },
+    {
+     "date": "2026-12-18",
+     "time": "22:45",
+     "home": "Aviron Bayonnais FC",
+     "away": "Angers",
+     "iddaa": "Aviron Bayonnais FC – Angers",
+     "eid": 3400803,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-18T19:45Z",
+     "ta": [
+      "ligue1",
+      "Angers"
+     ],
+     "odds": [
+      4.88,
+      3.5,
+      1.38
+     ],
+     "probs": [
+      0.1686,
+      0.2351,
+      0.5963
+     ],
+     "ou": [
+      1.67,
+      1.62
+     ],
+     "p_over": 0.4924
+    },
+    {
+     "date": "2026-12-18",
+     "time": "22:45",
+     "home": "Clermont",
+     "away": "Red Star FC",
+     "iddaa": "Clermont – Red Star FC",
+     "eid": 3400821,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-18T19:45Z",
+     "odds": [
+      2.72,
+      2.97,
+      1.95
+     ],
+     "probs": [
+      0.3021,
+      0.2766,
+      0.4213
+     ],
+     "ou": [
+      1.74,
+      1.56
+     ],
+     "p_over": 0.4727
+    },
+    {
+     "date": "2026-12-18",
+     "time": "22:45",
+     "home": "Stade Bordelais",
+     "away": "Lorient",
+     "iddaa": "Stade Bordelais – Lorient",
+     "eid": 3400810,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-18T19:45Z",
+     "ta": [
+      "ligue1",
+      "Lorient"
+     ],
+     "odds": [
+      17.6,
+      8.68,
+      null
+     ],
+     "probs": [
+      0.0491,
+      0.0996,
+      0.8513
+     ],
+     "closed": 2,
+     "ou": [
+      1.14,
+      2.99
+     ],
+     "p_over": 0.724
+    },
+    {
+     "date": "2026-12-18",
+     "time": "22:45",
+     "home": "US Oberlauterbach",
+     "away": "Strasbourg",
+     "iddaa": "US Oberlauterbach – Strasbourg",
+     "eid": 3400819,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-18T19:45Z",
+     "ta": [
+      "ligue1",
+      "Strasbourg"
+     ],
+     "odds": [
+      17.6,
+      16.3,
+      null
+     ],
+     "probs": [
+      0.0491,
+      0.053,
+      0.8979
+     ],
+     "closed": 2
+    },
+    {
+     "date": "2026-12-18",
+     "time": "22:45",
+     "home": "Versailles 78",
+     "away": "Nantes",
+     "iddaa": "Versailles 78 – Nantes",
+     "eid": 3400809,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-18T19:45Z",
+     "odds": [
+      2.81,
+      2.9,
+      1.94
+     ],
+     "probs": [
+      0.2926,
+      0.2835,
+      0.4238
+     ],
+     "ou": [
+      1.74,
+      1.56
+     ],
+     "p_over": 0.4727
+    },
+    {
+     "date": "2026-12-18",
+     "time": "23:00",
+     "home": "CA Pontarlier",
+     "away": "St Etienne",
+     "iddaa": "CA Pontarlier – St Etienne",
+     "eid": 3400799,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-18T20:00Z",
+     "odds": [
+      9.06,
+      4.71,
+      1.12
+     ],
+     "probs": [
+      0.0908,
+      0.1747,
+      0.7345
+     ],
+     "ou": [
+      1.39,
+      2.01
+     ],
+     "p_over": 0.5912
+    },
+    {
+     "date": "2026-12-19",
+     "time": "15:00",
+     "home": "CO Les Ulis",
+     "away": "St Ouen Aumone",
+     "iddaa": "CO Les Ulis – St Ouen Aumone",
+     "eid": 3400822,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-19T12:00Z",
+     "odds": [
+      2.36,
+      2.81,
+      2.3
+     ],
+     "probs": [
+      0.3489,
+      0.293,
+      0.358
+     ],
+     "ou": [
+      1.8,
+      1.52
+     ],
+     "p_over": 0.4578
+    },
+    {
+     "date": "2026-12-19",
+     "time": "17:30",
+     "home": "Chambly Oise",
+     "away": "Epinal",
+     "iddaa": "Chambly Oise – Epinal",
+     "eid": 3400801,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-19T14:30Z",
+     "odds": [
+      1.67,
+      3.04,
+      3.47
+     ],
+     "probs": [
+      0.4925,
+      0.2705,
+      0.237
+     ],
+     "ou": [
+      1.73,
+      1.56
+     ],
+     "p_over": 0.4742
+    },
+    {
+     "date": "2026-12-19",
+     "time": "17:30",
+     "home": "Limonest FC",
+     "away": "Annecy FC",
+     "iddaa": "Limonest FC – Annecy FC",
+     "eid": 3400827,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-19T14:30Z",
+     "odds": [
+      3.84,
+      3.45,
+      1.5
+     ],
+     "probs": [
+      0.214,
+      0.2382,
+      0.5478
+     ],
+     "ou": [
+      1.5,
+      1.82
+     ],
+     "p_over": 0.5482
+    },
+    {
+     "date": "2026-12-19",
+     "time": "17:30",
+     "home": "Montpellier",
+     "away": "Tamponnaise",
+     "iddaa": "Montpellier – Tamponnaise",
+     "eid": 3400817,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-19T14:30Z",
+     "odds": [
+      null,
+      11.55,
+      17.6
+     ],
+     "probs": [
+      0.8761,
+      0.0748,
+      0.0491
+     ],
+     "closed": 0
+    },
+    {
+     "date": "2026-12-19",
+     "time": "17:30",
+     "home": "ST Pryve ST Hilaire FC",
+     "away": "Orleans",
+     "iddaa": "ST Pryve ST Hilaire FC – Orleans",
+     "eid": 3400826,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-19T14:30Z",
+     "odds": [
+      5.45,
+      3.61,
+      1.32
+     ],
+     "probs": [
+      0.1506,
+      0.2274,
+      0.6219
+     ],
+     "ou": [
+      1.71,
+      1.58
+     ],
+     "p_over": 0.4802
+    },
+    {
+     "date": "2026-12-19",
+     "time": "17:30",
+     "home": "Thaon",
+     "away": "US Quevilly",
+     "iddaa": "Thaon – US Quevilly",
+     "eid": 3400816,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-19T14:30Z",
+     "odds": [
+      4.46,
+      3.96,
+      1.36
+     ],
+     "probs": [
+      0.185,
+      0.2083,
+      0.6067
+     ],
+     "ou": [
+      1.29,
+      2.25
+     ],
+     "p_over": 0.6356
+    },
+    {
+     "date": "2026-12-19",
+     "time": "20:00",
+     "home": "Chateaubriant",
+     "away": "Brest",
+     "iddaa": "Chateaubriant – Brest",
+     "eid": 3400813,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-19T17:00Z",
+     "ta": [
+      "ligue1",
+      "Brest"
+     ],
+     "odds": [
+      8.31,
+      5.44,
+      1.1
+     ],
+     "probs": [
+      0.0992,
+      0.1515,
+      0.7493
+     ],
+     "ou": [
+      1.3,
+      2.23
+     ],
+     "p_over": 0.6317
+    },
+    {
+     "date": "2026-12-19",
+     "time": "20:00",
+     "home": "FC Saint-Paul-En-Jarez",
+     "away": "Troyes",
+     "iddaa": "FC Saint-Paul-En-Jarez – Troyes",
+     "eid": 3400798,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-19T17:00Z",
+     "ta": [
+      "ligue1",
+      "Troyes"
+     ],
+     "odds": [
+      17.6,
+      17.6,
+      null
+     ],
+     "probs": [
+      0.0491,
+      0.0491,
+      0.9018
+     ],
+     "closed": 2
+    },
+    {
+     "date": "2026-12-19",
+     "time": "20:00",
+     "home": "Racing CF",
+     "away": "Le Havre",
+     "iddaa": "Racing CF – Le Havre",
+     "eid": 3400812,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-19T17:00Z",
+     "ta": [
+      "ligue1",
+      "Le Havre"
+     ],
+     "odds": [
+      3.76,
+      3.21,
+      1.57
+     ],
+     "probs": [
+      0.219,
+      0.2565,
+      0.5245
+     ],
+     "ou": [
+      1.5,
+      1.81
+     ],
+     "p_over": 0.5468
+    },
+    {
+     "date": "2026-12-19",
+     "time": "20:00",
+     "home": "Union Cosnoise Sportive",
+     "away": "AJ Auxerre",
+     "iddaa": "Union Cosnoise Sportive – AJ Auxerre",
+     "eid": 3400804,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-19T17:00Z",
+     "ta": [
+      "ligue1",
+      "Auxerre"
+     ],
+     "odds": [
+      17.6,
+      11.8,
+      null
+     ],
+     "probs": [
+      0.0491,
+      0.0732,
+      0.8776
+     ],
+     "closed": 2
+    },
+    {
+     "date": "2026-12-19",
+     "time": "23:00",
+     "home": "La ST Pierre De Milizac",
+     "away": "Paris Saint Germain",
+     "iddaa": "La ST Pierre De Milizac – Paris Saint Germain",
+     "eid": 3400811,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-19T20:00Z",
+     "ta": [
+      "ligue1",
+      "Paris SG"
+     ],
+     "odds": [
+      17.6,
+      15.2,
+      null
+     ],
+     "probs": [
+      0.0491,
+      0.0569,
+      0.894
+     ],
+     "closed": 2
+    },
+    {
+     "date": "2026-12-20",
+     "time": "16:45",
+     "home": "Castanet US",
+     "away": "Marsilya",
+     "iddaa": "Castanet US – Marsilya",
+     "eid": 3400824,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-20T13:45Z",
+     "ta": [
+      "ligue1",
+      "Marseille"
+     ],
+     "odds": [
+      17.6,
+      9.55,
+      null
+     ],
+     "probs": [
+      0.0491,
+      0.0905,
+      0.8604
+     ],
+     "closed": 2,
+     "ou": [
+      1.08,
+      3.41
+     ],
+     "p_over": 0.7595
+    },
+    {
+     "date": "2026-12-20",
+     "time": "16:45",
+     "home": "Lyon",
+     "away": "AS Nancy",
+     "iddaa": "Lyon – AS Nancy",
+     "eid": 3400815,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-20T13:45Z",
+     "th": [
+      "ligue1",
+      "Lyon"
+     ],
+     "odds": [
+      1.19,
+      4.38,
+      6.93
+     ],
+     "probs": [
+      0.6928,
+      0.1882,
+      0.119
+     ],
+     "ou": [
+      1.45,
+      1.89
+     ],
+     "p_over": 0.5659
+    },
+    {
+     "date": "2026-12-20",
+     "time": "16:45",
+     "home": "Paris",
+     "away": "Sochaux",
+     "iddaa": "Paris – Sochaux",
+     "eid": 3400823,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-20T13:45Z",
+     "th": [
+      "ligue1",
+      "Paris FC"
+     ],
+     "odds": [
+      1.06,
+      5.76,
+      10.05
+     ],
+     "probs": [
+      0.7755,
+      0.1427,
+      0.0818
+     ],
+     "ou": [
+      1.26,
+      2.38
+     ],
+     "p_over": 0.6538
+    },
+    {
+     "date": "2026-12-20",
+     "time": "16:45",
+     "home": "Sable Sur Sarthe",
+     "away": "Rennes",
+     "iddaa": "Sable Sur Sarthe – Rennes",
+     "eid": 3400828,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-20T13:45Z",
+     "ta": [
+      "ligue1",
+      "Rennes"
+     ],
+     "odds": [
+      16.4,
+      7.73,
+      null
+     ],
+     "probs": [
+      0.0527,
+      0.1118,
+      0.8355
+     ],
+     "closed": 2,
+     "ou": [
+      1.18,
+      2.73
+     ],
+     "p_over": 0.6982
+    },
+    {
+     "date": "2026-12-20",
+     "time": "16:45",
+     "home": "Valenciennes",
+     "away": "Lille",
+     "iddaa": "Valenciennes – Lille",
+     "eid": 3400802,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-20T13:45Z",
+     "ta": [
+      "ligue1",
+      "Lille"
+     ],
+     "odds": [
+      7.59,
+      4.77,
+      1.14
+     ],
+     "probs": [
+      0.1081,
+      0.172,
+      0.7198
+     ],
+     "ou": [
+      1.4,
+      2.0
+     ],
+     "p_over": 0.5882
+    },
+    {
+     "date": "2026-12-20",
+     "time": "19:30",
+     "home": "FC Bressuire",
+     "away": "Les Genets d`Anglet",
+     "iddaa": "FC Bressuire – Les Genets d`Anglet",
+     "eid": 3400820,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-20T16:30Z",
+     "odds": [
+      3.85,
+      3.45,
+      1.5
+     ],
+     "probs": [
+      0.2136,
+      0.2383,
+      0.5481
+     ],
+     "ou": [
+      1.49,
+      1.84
+     ],
+     "p_over": 0.5526
+    },
+    {
+     "date": "2026-12-20",
+     "time": "19:30",
+     "home": "FC Fleury 91",
+     "away": "US Concarneau",
+     "iddaa": "FC Fleury 91 – US Concarneau",
+     "eid": 3400829,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-20T16:30Z",
+     "odds": [
+      2.07,
+      2.94,
+      2.54
+     ],
+     "probs": [
+      0.397,
+      0.2795,
+      0.3235
+     ],
+     "ou": [
+      1.64,
+      1.65
+     ],
+     "p_over": 0.5015
+    },
+    {
+     "date": "2026-12-20",
+     "time": "19:30",
+     "home": "Riviera FC",
+     "away": "Monaco",
+     "iddaa": "Riviera FC – Monaco",
+     "eid": 3400814,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-20T16:30Z",
+     "ta": [
+      "ligue1",
+      "Monaco"
+     ],
+     "odds": [
+      17.6,
+      16.55,
+      null
+     ],
+     "probs": [
+      0.0491,
+      0.0522,
+      0.8987
+     ],
+     "closed": 2
+    },
+    {
+     "date": "2026-12-20",
+     "time": "19:30",
+     "home": "Saint Omer",
+     "away": "RCF Besancon",
+     "iddaa": "Saint Omer – RCF Besancon",
+     "eid": 3400808,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-20T16:30Z",
+     "odds": [
+      3.31,
+      3.23,
+      1.65
+     ],
+     "probs": [
+      0.2481,
+      0.2542,
+      0.4977
+     ],
+     "ou": [
+      1.54,
+      1.76
+     ],
+     "p_over": 0.5333
+    },
+    {
+     "date": "2026-12-20",
+     "time": "19:30",
+     "home": "US Marsaille Endoume Catalans",
+     "away": "FC Bourg En Bresse ",
+     "iddaa": "US Marsaille Endoume Catalans – FC Bourg En Bresse ",
+     "eid": 3400805,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-20T16:30Z",
+     "odds": [
+      4.15,
+      3.74,
+      1.41
+     ],
+     "probs": [
+      0.1979,
+      0.2196,
+      0.5825
+     ],
+     "ou": [
+      1.47,
+      1.87
+     ],
+     "p_over": 0.5599
+    },
+    {
+     "date": "2026-12-20",
+     "time": "23:00",
+     "home": "RC Lens",
+     "away": "US Reipertswille",
+     "iddaa": "RC Lens – US Reipertswille",
+     "eid": 3482406,
+     "tr": false,
+     "status": "SCHEDULED",
+     "ko": "2026-12-20T20:00Z",
+     "th": [
+      "ligue1",
+      "Lens"
+     ],
+     "odds": [
+      null,
+      12.0,
+      17.6
+     ],
+     "probs": [
+      0.8789,
+      0.072,
+      0.0491
+     ],
+     "closed": 0
+    }
+   ],
+   "results": [],
+   "turkish": [],
+   "flat": {
+    "n": 0,
+    "profit": 0
+   },
+   "unmatched": 0
+  },
+  {
    "key": "efl",
    "name": "İngiltere EFL Kupası",
    "yerli": true,
@@ -6299,20 +7241,20 @@
       "Everton"
      ],
      "odds": [
-      9.2,
-      5.33,
-      1.14
+      8.47,
+      5.08,
+      1.17
      ],
      "probs": [
-      0.0926,
-      0.1599,
-      0.7475
+      0.1009,
+      0.1683,
+      0.7308
      ],
      "ou": [
-      1.47,
-      2.03
+      1.49,
+      2.0
      ],
-     "p_over": 0.58
+     "p_over": 0.5731
     }
    ],
    "results": [
@@ -6464,20 +7406,20 @@
      "status": "SCHEDULED",
      "ko": "2026-12-17T18:00Z",
      "odds": [
-      2.4,
-      2.9,
-      2.2
+      2.31,
+      2.84,
+      2.32
      ],
      "probs": [
-      0.3426,
-      0.2836,
-      0.3738
+      0.356,
+      0.2896,
+      0.3545
      ],
      "ou": [
-      1.69,
-      1.6
+      1.84,
+      1.49
      ],
-     "p_over": 0.4863
+     "p_over": 0.4474
     },
     {
      "date": "2026-12-17",
@@ -6490,20 +7432,20 @@
      "status": "SCHEDULED",
      "ko": "2026-12-17T18:00Z",
      "odds": [
-      1.75,
-      2.97,
-      3.26
+      1.62,
+      3.04,
+      3.7
      ],
      "probs": [
-      0.4704,
-      0.2771,
-      0.2525
+      0.5074,
+      0.2704,
+      0.2222
      ],
      "ou": [
-      1.79,
-      1.52
+      1.81,
+      1.5
      ],
-     "p_over": 0.4592
+     "p_over": 0.4532
     },
     {
      "date": "2026-12-17",
@@ -6520,14 +7462,14 @@
       "Ath Bilbao"
      ],
      "odds": [
-      3.97,
-      3.19,
-      1.54
+      4.24,
+      3.39,
+      1.46
      ],
      "probs": [
-      0.2074,
-      0.2581,
-      0.5346
+      0.194,
+      0.2426,
+      0.5634
      ],
      "ou": [
       1.58,
@@ -6551,13 +7493,13 @@
      ],
      "odds": [
       17.6,
-      11.7,
+      13.1,
       null
      ],
      "probs": [
       0.0491,
-      0.0739,
-      0.877
+      0.066,
+      0.8849
      ],
      "closed": 2
     }
