@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 20:37 UTC",
+ "generated": "2026-12-18 21:36 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -6049,32 +6049,6 @@
     {
      "date": "2026-12-18",
      "time": "22:45",
-     "home": "US Oberlauterbach",
-     "away": "Strasbourg",
-     "iddaa": "US Oberlauterbach – Strasbourg",
-     "eid": 3400819,
-     "tr": false,
-     "status": "LIVE",
-     "ko": "2026-12-18T19:45Z",
-     "ta": [
-      "ligue1",
-      "Strasbourg"
-     ],
-     "odds": [
-      17.6,
-      14.65,
-      null
-     ],
-     "probs": [
-      0.0491,
-      0.059,
-      0.8919
-     ],
-     "closed": 2
-    },
-    {
-     "date": "2026-12-18",
-     "time": "22:45",
      "home": "Versailles 78",
      "away": "Nantes",
      "iddaa": "Versailles 78 – Nantes",
@@ -6145,10 +6119,10 @@
       0.4327
      ],
      "ou": [
-      1.77,
-      1.54
+      1.72,
+      1.58
      ],
-     "p_over": 0.4653
+     "p_over": 0.4788
     },
     {
      "date": "2026-12-19",
@@ -6853,6 +6827,36 @@
      "p_over": 0.4758,
      "flat_ms": -100.0,
      "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-18",
+     "time": "22:45",
+     "home": "US Oberlauterbach",
+     "away": "Strasbourg",
+     "iddaa": "US Oberlauterbach – Strasbourg",
+     "eid": 3400819,
+     "tr": false,
+     "status": "FINISHED",
+     "ko": "2026-12-18T19:45Z",
+     "score": [
+      0,
+      8
+     ],
+     "ta": [
+      "ligue1",
+      "Strasbourg"
+     ],
+     "odds": [
+      17.6,
+      14.65,
+      null
+     ],
+     "probs": [
+      0.0491,
+      0.059,
+      0.8919
+     ],
+     "closed": 2
     }
    ],
    "turkish": [],
