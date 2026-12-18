@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18 05:11 UTC",
+ "generated": "2026-12-18 20:35 UTC",
  "source": "TFF (tff.org)",
- "fetched": "2026-12-18 05:09 UTC",
- "played_weeks": 15,
+ "fetched": "2026-12-18 20:34 UTC",
+ "played_weeks": 16,
  "total_weeks": 34,
  "sims": 10000,
  "sigma": 0.2,
@@ -28,17 +28,17 @@
     "G"
    ],
    "exp_points": 80.0,
-   "p_title": 0.771,
-   "p_top": 0.9987,
+   "p_title": 0.7763,
+   "p_top": 0.9976,
    "p_releg": 0.0,
    "likely_rank": 1,
    "pos": [
-    0.771,
-    0.1593,
-    0.0518,
-    0.0166,
-    0.0011,
-    0.0002,
+    0.7763,
+    0.1566,
+    0.0489,
+    0.0158,
+    0.0019,
+    0.0005,
     0.0,
     0.0,
     0.0,
@@ -71,22 +71,22 @@
     "G",
     "M"
    ],
-   "exp_points": 71.0,
-   "p_title": 0.0963,
-   "p_top": 0.9326,
+   "exp_points": 71.1,
+   "p_title": 0.1039,
+   "p_top": 0.9251,
    "p_releg": 0.0,
    "likely_rank": 2,
    "pos": [
-    0.0963,
-    0.3137,
-    0.3012,
-    0.2214,
-    0.0483,
-    0.0126,
-    0.0043,
-    0.0017,
-    0.0005,
-    0.0,
+    0.1039,
+    0.3309,
+    0.299,
+    0.1913,
+    0.056,
+    0.0132,
+    0.0039,
+    0.0014,
+    0.0002,
+    0.0002,
     0.0,
     0.0,
     0.0,
@@ -99,6 +99,50 @@
   },
   {
    "rank": 3,
+   "team": "Amedspor",
+   "O": 16,
+   "G": 10,
+   "B": 3,
+   "M": 3,
+   "A": 38,
+   "Y": 19,
+   "AV": 19,
+   "P": 33,
+   "form": [
+    "M",
+    "G",
+    "B",
+    "G",
+    "G"
+   ],
+   "exp_points": 60.0,
+   "p_title": 0.001,
+   "p_top": 0.2117,
+   "p_releg": 0.0,
+   "likely_rank": 5,
+   "pos": [
+    0.001,
+    0.014,
+    0.0509,
+    0.1458,
+    0.3625,
+    0.2147,
+    0.111,
+    0.0591,
+    0.0287,
+    0.0106,
+    0.0014,
+    0.0002,
+    0.0001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "rank": 4,
    "team": "Besiktas",
    "O": 15,
    "G": 10,
@@ -115,69 +159,25 @@
     "G",
     "G"
    ],
-   "exp_points": 71.0,
-   "p_title": 0.0951,
-   "p_top": 0.9377,
+   "exp_points": 71.1,
+   "p_title": 0.0946,
+   "p_top": 0.9271,
    "p_releg": 0.0,
    "likely_rank": 2,
    "pos": [
-    0.0951,
-    0.3152,
-    0.3073,
-    0.2201,
-    0.0455,
-    0.0121,
-    0.0036,
-    0.0007,
-    0.0004,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  {
-   "rank": 4,
-   "team": "Amedspor",
-   "O": 15,
-   "G": 9,
-   "B": 3,
-   "M": 3,
-   "A": 35,
-   "Y": 19,
-   "AV": 16,
-   "P": 30,
-   "form": [
-    "M",
-    "M",
-    "G",
-    "B",
-    "G"
-   ],
-   "exp_points": 57.7,
-   "p_title": 0.0007,
-   "p_top": 0.1209,
-   "p_releg": 0.0,
-   "likely_rank": 5,
-   "pos": [
-    0.0007,
-    0.0062,
-    0.0244,
-    0.0896,
-    0.3042,
-    0.2178,
-    0.1495,
-    0.1055,
-    0.0638,
-    0.0336,
-    0.0039,
-    0.0007,
+    0.0946,
+    0.3385,
+    0.3098,
+    0.1842,
+    0.0528,
+    0.0142,
+    0.0043,
+    0.0013,
+    0.0002,
     0.0001,
+    0.0,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -188,37 +188,37 @@
   {
    "rank": 5,
    "team": "Fenerbahce",
-   "O": 15,
+   "O": 16,
    "G": 8,
-   "B": 3,
+   "B": 4,
    "M": 4,
    "A": 39,
    "Y": 15,
    "AV": 24,
-   "P": 27,
+   "P": 28,
    "form": [
-    "G",
     "B",
     "G",
     "B",
-    "G"
+    "G",
+    "B"
    ],
-   "exp_points": 68.5,
-   "p_title": 0.0368,
-   "p_top": 0.8795,
+   "exp_points": 67.4,
+   "p_title": 0.0241,
+   "p_top": 0.8115,
    "p_releg": 0.0,
    "likely_rank": 4,
    "pos": [
-    0.0368,
-    0.2003,
-    0.2931,
-    0.3493,
-    0.0827,
-    0.0252,
-    0.0078,
-    0.0036,
-    0.0012,
-    0.0,
+    0.0241,
+    0.153,
+    0.2658,
+    0.3686,
+    0.1308,
+    0.0396,
+    0.012,
+    0.0051,
+    0.0005,
+    0.0005,
     0.0,
     0.0,
     0.0,
@@ -232,41 +232,41 @@
   {
    "rank": 6,
    "team": "Kasimpasa",
-   "O": 15,
+   "O": 16,
    "G": 7,
-   "B": 6,
+   "B": 7,
    "M": 2,
    "A": 23,
    "Y": 16,
    "AV": 7,
-   "P": 27,
+   "P": 28,
    "form": [
-    "G",
     "G",
     "M",
     "B",
-    "G"
+    "G",
+    "B"
    ],
-   "exp_points": 51.7,
+   "exp_points": 52.2,
    "p_title": 0.0,
-   "p_top": 0.0163,
+   "p_top": 0.0161,
    "p_releg": 0.0,
-   "likely_rank": 9,
+   "likely_rank": 8,
    "pos": [
     0.0,
-    0.0006,
-    0.0019,
-    0.0138,
-    0.0709,
-    0.1283,
-    0.1628,
-    0.1872,
-    0.2027,
-    0.1803,
-    0.04,
-    0.0085,
-    0.0027,
-    0.0002,
+    0.0005,
+    0.0033,
+    0.0123,
+    0.065,
+    0.143,
+    0.1981,
+    0.2042,
+    0.1938,
+    0.1415,
+    0.0305,
+    0.0061,
+    0.0013,
+    0.0003,
     0.0001,
     0.0,
     0.0,
@@ -291,28 +291,28 @@
     "B",
     "G"
    ],
-   "exp_points": 52.3,
+   "exp_points": 52.4,
    "p_title": 0.0,
-   "p_top": 0.0209,
-   "p_releg": 0.0,
-   "likely_rank": 9,
+   "p_top": 0.0228,
+   "p_releg": 0.0001,
+   "likely_rank": 8,
    "pos": [
     0.0,
-    0.0007,
-    0.0036,
-    0.0166,
-    0.091,
-    0.1348,
-    0.1776,
-    0.1813,
-    0.1895,
-    0.1598,
-    0.033,
-    0.0093,
-    0.002,
-    0.0007,
-    0.0001,
+    0.0012,
+    0.0042,
+    0.0174,
+    0.0739,
+    0.1369,
+    0.1943,
+    0.2011,
+    0.1878,
+    0.1426,
+    0.031,
+    0.0064,
+    0.0025,
+    0.0006,
     0.0,
+    0.0001,
     0.0,
     0.0
    ]
@@ -337,23 +337,23 @@
    ],
    "exp_points": 56.2,
    "p_title": 0.0001,
-   "p_top": 0.0692,
+   "p_top": 0.0734,
    "p_releg": 0.0,
    "likely_rank": 6,
    "pos": [
     0.0001,
-    0.0032,
-    0.0124,
-    0.0535,
-    0.2262,
-    0.2391,
-    0.1787,
-    0.1289,
-    0.0928,
-    0.0537,
-    0.0101,
-    0.001,
-    0.0003,
+    0.0047,
+    0.016,
+    0.0526,
+    0.1875,
+    0.2597,
+    0.1946,
+    0.1391,
+    0.0862,
+    0.0484,
+    0.0083,
+    0.0026,
+    0.0002,
     0.0,
     0.0,
     0.0,
@@ -381,26 +381,26 @@
    ],
    "exp_points": 50.9,
    "p_title": 0.0,
-   "p_top": 0.0114,
-   "p_releg": 0.0001,
-   "likely_rank": 10,
+   "p_top": 0.011,
+   "p_releg": 0.0,
+   "likely_rank": 8,
    "pos": [
     0.0,
     0.0005,
-    0.0022,
-    0.0087,
-    0.0658,
-    0.114,
-    0.1603,
-    0.1826,
-    0.1955,
-    0.1973,
-    0.0525,
-    0.0147,
-    0.0043,
-    0.0012,
-    0.0003,
-    0.0001,
+    0.0019,
+    0.0086,
+    0.0515,
+    0.1175,
+    0.1638,
+    0.2072,
+    0.2065,
+    0.1779,
+    0.0441,
+    0.015,
+    0.0035,
+    0.0013,
+    0.0007,
+    0.0,
     0.0,
     0.0
    ]
@@ -408,43 +408,43 @@
   {
    "rank": 10,
    "team": "Goztep",
-   "O": 15,
+   "O": 16,
    "G": 6,
    "B": 4,
-   "M": 5,
+   "M": 6,
    "A": 27,
-   "Y": 22,
-   "AV": 5,
+   "Y": 25,
+   "AV": 2,
    "P": 22,
    "form": [
-    "M",
     "G",
     "M",
     "B",
-    "G"
+    "G",
+    "M"
    ],
-   "exp_points": 50.8,
+   "exp_points": 48.5,
    "p_title": 0.0,
-   "p_top": 0.0128,
-   "p_releg": 0.0001,
-   "likely_rank": 9,
+   "p_top": 0.0037,
+   "p_releg": 0.0002,
+   "likely_rank": 10,
    "pos": [
     0.0,
-    0.0003,
-    0.0021,
-    0.0104,
-    0.0641,
-    0.1143,
-    0.1506,
-    0.1899,
-    0.205,
-    0.1912,
-    0.0528,
-    0.0138,
-    0.004,
-    0.0011,
-    0.0003,
     0.0001,
+    0.0002,
+    0.0034,
+    0.0178,
+    0.0591,
+    0.1117,
+    0.1642,
+    0.2366,
+    0.2765,
+    0.0853,
+    0.0283,
+    0.0119,
+    0.0037,
+    0.001,
+    0.0002,
     0.0,
     0.0
    ]
@@ -467,30 +467,30 @@
     "M",
     "M"
    ],
-   "exp_points": 35.6,
+   "exp_points": 35.7,
    "p_title": 0.0,
    "p_top": 0.0,
-   "p_releg": 0.1024,
+   "p_releg": 0.0969,
    "likely_rank": 12,
    "pos": [
     0.0,
     0.0,
     0.0,
     0.0,
-    0.0,
+    0.0001,
     0.0002,
-    0.0012,
-    0.0039,
-    0.0114,
-    0.0415,
-    0.1858,
-    0.1882,
-    0.1744,
-    0.1603,
-    0.1307,
-    0.0722,
-    0.0282,
-    0.002
+    0.0016,
+    0.0042,
+    0.0123,
+    0.0432,
+    0.1808,
+    0.1939,
+    0.179,
+    0.163,
+    0.1248,
+    0.0683,
+    0.0268,
+    0.0018
    ]
   },
   {
@@ -514,7 +514,7 @@
    "exp_points": 33.8,
    "p_title": 0.0,
    "p_top": 0.0,
-   "p_releg": 0.1698,
+   "p_releg": 0.183,
    "likely_rank": 14,
    "pos": [
     0.0,
@@ -524,16 +524,16 @@
     0.0,
     0.0001,
     0.0005,
-    0.0024,
-    0.0063,
-    0.02,
-    0.1013,
-    0.1529,
-    0.1837,
-    0.1921,
-    0.1709,
-    0.1077,
-    0.0556,
+    0.0017,
+    0.0072,
+    0.0265,
+    0.108,
+    0.1446,
+    0.1802,
+    0.1829,
+    0.1653,
+    0.1189,
+    0.0576,
     0.0065
    ]
   },
@@ -555,10 +555,10 @@
     "B",
     "M"
    ],
-   "exp_points": 27.6,
+   "exp_points": 27.7,
    "p_title": 0.0,
    "p_top": 0.0,
-   "p_releg": 0.654,
+   "p_releg": 0.6442,
    "likely_rank": 17,
    "pos": [
     0.0,
@@ -566,19 +566,19 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0001,
     0.0,
-    0.0,
-    0.0002,
-    0.0017,
-    0.0117,
-    0.0278,
-    0.0494,
-    0.0941,
-    0.161,
-    0.2965,
-    0.3142,
-    0.0433
+    0.0003,
+    0.0014,
+    0.0116,
+    0.0316,
+    0.0538,
+    0.0917,
+    0.1653,
+    0.2953,
+    0.3042,
+    0.0447
    ]
   },
   {
@@ -602,7 +602,7 @@
    "exp_points": 37.0,
    "p_title": 0.0,
    "p_top": 0.0,
-   "p_releg": 0.0638,
+   "p_releg": 0.0633,
    "likely_rank": 11,
    "pos": [
     0.0,
@@ -611,18 +611,18 @@
     0.0,
     0.0002,
     0.0007,
-    0.0018,
-    0.0067,
-    0.0153,
-    0.0593,
-    0.2471,
-    0.2086,
-    0.177,
-    0.1304,
-    0.0891,
-    0.0454,
-    0.0167,
-    0.0017
+    0.0023,
+    0.0048,
+    0.02,
+    0.0648,
+    0.2435,
+    0.2108,
+    0.1728,
+    0.1287,
+    0.0881,
+    0.0457,
+    0.0163,
+    0.0013
    ]
   },
   {
@@ -643,10 +643,10 @@
     "B",
     "M"
    ],
-   "exp_points": 33.7,
+   "exp_points": 33.6,
    "p_title": 0.0,
    "p_top": 0.0,
-   "p_releg": 0.1868,
+   "p_releg": 0.1904,
    "likely_rank": 14,
    "pos": [
     0.0,
@@ -654,19 +654,19 @@
     0.0,
     0.0,
     0.0,
-    0.0001,
-    0.0004,
-    0.0025,
-    0.0059,
-    0.0216,
-    0.1002,
-    0.1544,
-    0.1676,
-    0.1834,
-    0.1771,
-    0.1187,
-    0.0603,
-    0.0078
+    0.0003,
+    0.0005,
+    0.0017,
+    0.0078,
+    0.0254,
+    0.0989,
+    0.1476,
+    0.1705,
+    0.1805,
+    0.1764,
+    0.1197,
+    0.0634,
+    0.0073
    ]
   },
   {
@@ -687,10 +687,10 @@
     "M",
     "G"
    ],
-   "exp_points": 35.1,
+   "exp_points": 35.0,
    "p_title": 0.0,
    "p_top": 0.0,
-   "p_releg": 0.1365,
+   "p_releg": 0.1354,
    "likely_rank": 12,
    "pos": [
     0.0,
@@ -698,19 +698,19 @@
     0.0,
     0.0,
     0.0,
-    0.0004,
-    0.0009,
-    0.0031,
-    0.0095,
-    0.0385,
-    0.1498,
-    0.1925,
-    0.185,
-    0.1538,
-    0.13,
-    0.0868,
-    0.0446,
-    0.0051
+    0.0003,
+    0.0013,
+    0.0049,
+    0.0116,
+    0.0378,
+    0.1451,
+    0.187,
+    0.1792,
+    0.1631,
+    0.1343,
+    0.0852,
+    0.0443,
+    0.0059
    ]
   },
   {
@@ -731,10 +731,10 @@
     "M",
     "M"
    ],
-   "exp_points": 26.7,
+   "exp_points": 26.6,
    "p_title": 0.0,
    "p_top": 0.0,
-   "p_releg": 0.7006,
+   "p_releg": 0.7029,
    "likely_rank": 17,
    "pos": [
     0.0,
@@ -745,16 +745,16 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0015,
-    0.0117,
-    0.0272,
-    0.0481,
-    0.0796,
-    0.1313,
-    0.2412,
-    0.3738,
-    0.0856
+    0.0003,
+    0.0026,
+    0.0115,
+    0.0246,
+    0.0432,
+    0.0805,
+    0.1344,
+    0.2367,
+    0.3832,
+    0.083
    ]
   },
   {
@@ -775,10 +775,10 @@
     "B",
     "M"
    ],
-   "exp_points": 17.3,
+   "exp_points": 17.4,
    "p_title": 0.0,
    "p_top": 0.0,
-   "p_releg": 0.9859,
+   "p_releg": 0.9836,
    "likely_rank": 18,
    "pos": [
     0.0,
@@ -791,14 +791,14 @@
     0.0,
     0.0,
     0.0,
-    0.0001,
-    0.0004,
-    0.0014,
-    0.0031,
-    0.0091,
-    0.0313,
-    0.1066,
-    0.848
+    0.0,
+    0.0013,
+    0.0018,
+    0.0037,
+    0.0096,
+    0.0299,
+    0.1042,
+    0.8495
    ]
   }
  ],
@@ -813,7 +813,7 @@
    "player": "Gift Emmanuel Orban",
    "team": "Amedspor",
    "goals": 14,
-   "share": 0.4
+   "share": 0.368
   },
   {
    "player": "Mohamed Salah Hamed Mahrous Ghaly",
@@ -885,13 +885,13 @@
    "player": "Diaa Sabi'a",
    "team": "Amedspor",
    "goals": 6,
-   "share": 0.171
+   "share": 0.158
   },
   {
    "player": "Samuel Leo Beat Ballet",
    "team": "Amedspor",
    "goals": 6,
-   "share": 0.171
+   "share": 0.158
   },
   {
    "player": "Barış Alper Yılmaz",
@@ -925,7 +925,7 @@
   }
  ],
  "lists": {
-  "matches": 135,
+  "matches": 137,
   "yellow": [
    {
     "player": "Deniz Türüç",
@@ -1090,13 +1090,25 @@
    {
     "player": "Ederson Santana De Moraes",
     "team": "Fenerbahce",
-    "n": 7,
-    "matches": 14
+    "n": 8,
+    "matches": 15
    },
    {
     "player": "Serhat Öztaşdelen",
     "team": "Kocaelispor",
     "n": 6,
+    "matches": 15
+   },
+   {
+    "player": "Alban-Marc Lafont",
+    "team": "Amedspor",
+    "n": 5,
+    "matches": 16
+   },
+   {
+    "player": "Andreas Gianniotis",
+    "team": "Kasimpasa",
+    "n": 5,
     "matches": 15
    },
    {
@@ -1112,22 +1124,10 @@
     "matches": 14
    },
    {
-    "player": "Alban-Marc Lafont",
-    "team": "Amedspor",
-    "n": 4,
-    "matches": 15
-   },
-   {
     "player": "Alexander Nübel",
     "team": "Besiktas",
     "n": 4,
     "matches": 15
-   },
-   {
-    "player": "Andreas Gianniotis",
-    "team": "Kasimpasa",
-    "n": 4,
-    "matches": 14
    },
    {
     "player": "Mahmut Ertuğrul Taşkıran",
@@ -1145,7 +1145,7 @@
     "player": "Arda Özçimen",
     "team": "Goztep",
     "n": 3,
-    "matches": 11
+    "matches": 12
    },
    {
     "player": "Muhammed Şengezer",
@@ -1234,12 +1234,6 @@
     "red": 1.0
    },
    {
-    "referee": "Oğuzhan Çakır",
-    "matches": 8,
-    "yellow": 3.88,
-    "red": 0.25
-   },
-   {
     "referee": "Cihan Aydın",
     "matches": 7,
     "yellow": 3.71,
@@ -1256,6 +1250,12 @@
     "matches": 9,
     "yellow": 3.44,
     "red": 0.11
+   },
+   {
+    "referee": "Oğuzhan Çakır",
+    "matches": 9,
+    "yellow": 3.44,
+    "red": 0.22
    },
    {
     "referee": "Çağdaş Altay",
@@ -1325,8 +1325,8 @@
    },
    {
     "referee": "Ozan Ergün",
-    "matches": 5,
-    "yellow": 1.8,
+    "matches": 6,
+    "yellow": 1.5,
     "red": 0.0
    },
    {
@@ -1339,14 +1339,14 @@
   "team_cards": [
    {
     "team": "Kasimpasa",
-    "matches": 15,
-    "yellow": 2.6,
+    "matches": 16,
+    "yellow": 2.44,
     "red": 0
    },
    {
     "team": "Amedspor",
-    "matches": 15,
-    "yellow": 2.47,
+    "matches": 16,
+    "yellow": 2.31,
     "red": 3
    },
    {
@@ -1362,16 +1362,16 @@
     "red": 0
    },
    {
-    "team": "Goztep",
-    "matches": 15,
-    "yellow": 2.07,
-    "red": 1
-   },
-   {
     "team": "Besiktas",
     "matches": 15,
     "yellow": 2.0,
     "red": 0
+   },
+   {
+    "team": "Goztep",
+    "matches": 16,
+    "yellow": 1.94,
+    "red": 1
    },
    {
     "team": "Konyaspor",
@@ -1410,15 +1410,15 @@
     "red": 1
    },
    {
-    "team": "Fenerbahce",
-    "matches": 15,
-    "yellow": 1.67,
-    "red": 1
-   },
-   {
     "team": "Buyuksehyr",
     "matches": 15,
     "yellow": 1.6,
+    "red": 1
+   },
+   {
+    "team": "Fenerbahce",
+    "matches": 16,
+    "yellow": 1.56,
     "red": 1
    },
    {
@@ -1452,35 +1452,13 @@
    "week": 16,
    "matches": [
     {
-     "home": "Kasimpasa",
-     "away": "Fenerbahce",
-     "model": {
-      "home": 0.139,
-      "draw": 0.1866,
-      "away": 0.6744,
-      "xg_home": 1.06,
-      "xg_away": 2.25
-     }
-    },
-    {
-     "home": "Amedspor",
-     "away": "Goztep",
-     "model": {
-      "home": 0.4244,
-      "draw": 0.2742,
-      "away": 0.3014,
-      "xg_home": 1.62,
-      "xg_away": 1.29
-     }
-    },
-    {
      "home": "Buyuksehyr",
      "away": "Erzurumspor",
      "model": {
-      "home": 0.6175,
-      "draw": 0.225,
-      "away": 0.1576,
-      "xg_home": 2.7,
+      "home": 0.6257,
+      "draw": 0.2166,
+      "away": 0.1578,
+      "xg_home": 2.72,
       "xg_away": 0.85
      }
     },
@@ -1488,10 +1466,10 @@
      "home": "Konyaspor",
      "away": "Eyupspor",
      "model": {
-      "home": 0.7494,
-      "draw": 0.166,
-      "away": 0.0845,
-      "xg_home": 1.88,
+      "home": 0.7621,
+      "draw": 0.1606,
+      "away": 0.0774,
+      "xg_home": 1.9,
       "xg_away": 0.91
      }
     },
@@ -1499,10 +1477,10 @@
      "home": "Galatasaray",
      "away": "Alanyaspor",
      "model": {
-      "home": 0.8285,
-      "draw": 0.1122,
-      "away": 0.0593,
-      "xg_home": 2.82,
+      "home": 0.8283,
+      "draw": 0.1123,
+      "away": 0.0594,
+      "xg_home": 2.85,
       "xg_away": 0.83
      }
     },
@@ -1510,40 +1488,40 @@
      "home": "Genclerbirligi",
      "away": "Corum",
      "model": {
-      "home": 0.3369,
-      "draw": 0.2888,
-      "away": 0.3744,
-      "xg_home": 1.48,
-      "xg_away": 1.19
+      "home": 0.3367,
+      "draw": 0.289,
+      "away": 0.3743,
+      "xg_home": 1.5,
+      "xg_away": 1.2
      }
     },
     {
      "home": "Besiktas",
      "away": "Rizespor",
      "model": {
-      "home": 0.7173,
-      "draw": 0.1626,
+      "home": 0.7169,
+      "draw": 0.1628,
       "away": 0.1202,
       "xg_home": 2.5,
-      "xg_away": 1.02
+      "xg_away": 1.03
      }
     },
     {
      "home": "Samsunspor",
      "away": "Gaziantep",
      "model": {
-      "home": 0.4786,
-      "draw": 0.2598,
+      "home": 0.4784,
+      "draw": 0.26,
       "away": 0.2617,
-      "xg_home": 1.7,
-      "xg_away": 1.17
+      "xg_home": 1.68,
+      "xg_away": 1.18
      }
     },
     {
      "home": "Trabzonspor",
      "away": "Kocaelispor",
      "model": {
-      "home": 0.6826,
+      "home": 0.6825,
       "draw": 0.1894,
       "away": 0.1281,
       "xg_home": 2.21,
@@ -1559,21 +1537,21 @@
      "home": "Gaziantep",
      "away": "Galatasaray",
      "model": {
-      "home": 0.1129,
-      "draw": 0.1369,
-      "away": 0.7503,
-      "xg_home": 0.96,
-      "xg_away": 2.65
+      "home": 0.114,
+      "draw": 0.128,
+      "away": 0.758,
+      "xg_home": 0.94,
+      "xg_away": 2.6
      }
     },
     {
      "home": "Rizespor",
      "away": "Genclerbirligi",
      "model": {
-      "home": 0.6833,
-      "draw": 0.189,
-      "away": 0.1277,
-      "xg_home": 2.24,
+      "home": 0.6845,
+      "draw": 0.1817,
+      "away": 0.1338,
+      "xg_home": 2.23,
       "xg_away": 0.98
      }
     },
@@ -1581,65 +1559,65 @@
      "home": "Fenerbahce",
      "away": "Amedspor",
      "model": {
-      "home": 0.6464,
-      "draw": 0.2027,
-      "away": 0.151,
-      "xg_home": 2.32,
-      "xg_away": 1.07
+      "home": 0.6562,
+      "draw": 0.197,
+      "away": 0.1468,
+      "xg_home": 2.25,
+      "xg_away": 1.06
      }
     },
     {
      "home": "Corum",
      "away": "Konyaspor",
      "model": {
-      "home": 0.3432,
-      "draw": 0.2812,
-      "away": 0.3756,
-      "xg_home": 1.37,
-      "xg_away": 1.35
+      "home": 0.3369,
+      "draw": 0.2747,
+      "away": 0.3884,
+      "xg_home": 1.38,
+      "xg_away": 1.37
      }
     },
     {
      "home": "Erzurumspor",
      "away": "Trabzonspor",
      "model": {
-      "home": 0.1328,
-      "draw": 0.1727,
-      "away": 0.6945,
-      "xg_home": 0.89,
-      "xg_away": 2.26
+      "home": 0.1363,
+      "draw": 0.174,
+      "away": 0.6897,
+      "xg_home": 0.88,
+      "xg_away": 2.23
      }
     },
     {
      "home": "Goztep",
      "away": "Besiktas",
      "model": {
-      "home": 0.2597,
-      "draw": 0.2483,
-      "away": 0.492,
-      "xg_home": 1.35,
-      "xg_away": 1.82
+      "home": 0.2477,
+      "draw": 0.2413,
+      "away": 0.511,
+      "xg_home": 1.26,
+      "xg_away": 1.86
      }
     },
     {
      "home": "Kocaelispor",
      "away": "Kasimpasa",
      "model": {
-      "home": 0.4366,
-      "draw": 0.2921,
-      "away": 0.2714,
-      "xg_home": 1.43,
-      "xg_away": 1.19
+      "home": 0.4326,
+      "draw": 0.2938,
+      "away": 0.2735,
+      "xg_home": 1.42,
+      "xg_away": 1.15
      }
     },
     {
      "home": "Alanyaspor",
      "away": "Buyuksehyr",
      "model": {
-      "home": 0.2596,
-      "draw": 0.2656,
-      "away": 0.4748,
-      "xg_home": 1.14,
+      "home": 0.256,
+      "draw": 0.2665,
+      "away": 0.4775,
+      "xg_home": 1.15,
       "xg_away": 1.73
      }
     },
@@ -1647,11 +1625,11 @@
      "home": "Eyupspor",
      "away": "Samsunspor",
      "model": {
-      "home": 0.2981,
-      "draw": 0.2138,
-      "away": 0.4882,
-      "xg_home": 1.11,
-      "xg_away": 1.58
+      "home": 0.2955,
+      "draw": 0.2069,
+      "away": 0.4975,
+      "xg_home": 1.13,
+      "xg_away": 1.61
      }
     }
    ]
@@ -1663,64 +1641,64 @@
      "home": "Trabzonspor",
      "away": "Kasimpasa",
      "model": {
-      "home": 0.6456,
-      "draw": 0.2059,
-      "away": 0.1485,
-      "xg_home": 2.16,
-      "xg_away": 0.98
+      "home": 0.6512,
+      "draw": 0.2052,
+      "away": 0.1437,
+      "xg_home": 2.13,
+      "xg_away": 0.97
      }
     },
     {
      "home": "Kocaelispor",
      "away": "Buyuksehyr",
      "model": {
-      "home": 0.3445,
-      "draw": 0.2691,
-      "away": 0.3864,
-      "xg_home": 1.36,
-      "xg_away": 1.43
+      "home": 0.3437,
+      "draw": 0.2698,
+      "away": 0.3865,
+      "xg_home": 1.37,
+      "xg_away": 1.44
      }
     },
     {
      "home": "Fenerbahce",
      "away": "Genclerbirligi",
      "model": {
-      "home": 0.8328,
-      "draw": 0.1131,
-      "away": 0.0541,
-      "xg_home": 2.82,
-      "xg_away": 0.86
+      "home": 0.8419,
+      "draw": 0.1054,
+      "away": 0.0527,
+      "xg_home": 2.8,
+      "xg_away": 0.81
      }
     },
     {
      "home": "Corum",
      "away": "Galatasaray",
      "model": {
-      "home": 0.1014,
-      "draw": 0.1426,
-      "away": 0.756,
-      "xg_home": 1.01,
-      "xg_away": 2.9
+      "home": 0.107,
+      "draw": 0.1414,
+      "away": 0.7516,
+      "xg_home": 1.0,
+      "xg_away": 2.85
      }
     },
     {
      "home": "Rizespor",
      "away": "Konyaspor",
      "model": {
-      "home": 0.5646,
-      "draw": 0.2407,
-      "away": 0.1948,
-      "xg_home": 1.98,
-      "xg_away": 1.05
+      "home": 0.5747,
+      "draw": 0.2289,
+      "away": 0.1964,
+      "xg_home": 1.97,
+      "xg_away": 1.06
      }
     },
     {
      "home": "Alanyaspor",
      "away": "Gaziantep",
      "model": {
-      "home": 0.4514,
-      "draw": 0.282,
-      "away": 0.2666,
+      "home": 0.4491,
+      "draw": 0.2855,
+      "away": 0.2654,
       "xg_home": 1.49,
       "xg_away": 1.09
      }
@@ -1729,33 +1707,33 @@
      "home": "Erzurumspor",
      "away": "Amedspor",
      "model": {
-      "home": 0.1586,
-      "draw": 0.2036,
-      "away": 0.6379,
-      "xg_home": 1.01,
-      "xg_away": 2.08
+      "home": 0.1487,
+      "draw": 0.195,
+      "away": 0.6563,
+      "xg_home": 0.98,
+      "xg_away": 2.09
      }
     },
     {
      "home": "Eyupspor",
      "away": "Besiktas",
      "model": {
-      "home": 0.0885,
-      "draw": 0.1275,
-      "away": 0.784,
-      "xg_home": 0.86,
-      "xg_away": 2.9
+      "home": 0.0918,
+      "draw": 0.1306,
+      "away": 0.7776,
+      "xg_home": 0.83,
+      "xg_away": 2.86
      }
     },
     {
      "home": "Goztep",
      "away": "Samsunspor",
      "model": {
-      "home": 0.632,
-      "draw": 0.215,
-      "away": 0.153,
-      "xg_home": 2.33,
-      "xg_away": 1.07
+      "home": 0.6078,
+      "draw": 0.2222,
+      "away": 0.17,
+      "xg_home": 2.15,
+      "xg_away": 1.11
      }
     }
    ]
@@ -1767,21 +1745,21 @@
      "home": "Amedspor",
      "away": "Kocaelispor",
      "model": {
-      "home": 0.5174,
-      "draw": 0.2667,
-      "away": 0.2158,
-      "xg_home": 1.78,
-      "xg_away": 1.05
+      "home": 0.5422,
+      "draw": 0.2529,
+      "away": 0.2049,
+      "xg_home": 1.83,
+      "xg_away": 1.04
      }
     },
     {
      "home": "Buyuksehyr",
      "away": "Trabzonspor",
      "model": {
-      "home": 0.3544,
-      "draw": 0.282,
-      "away": 0.3636,
-      "xg_home": 1.48,
+      "home": 0.356,
+      "draw": 0.288,
+      "away": 0.356,
+      "xg_home": 1.47,
       "xg_away": 1.51
      }
     },
@@ -1789,32 +1767,32 @@
      "home": "Kasimpasa",
      "away": "Corum",
      "model": {
-      "home": 0.5489,
-      "draw": 0.2579,
-      "away": 0.1933,
-      "xg_home": 1.81,
-      "xg_away": 1.03
+      "home": 0.5586,
+      "draw": 0.256,
+      "away": 0.1854,
+      "xg_home": 1.88,
+      "xg_away": 1.02
      }
     },
     {
      "home": "Genclerbirligi",
      "away": "Goztep",
      "model": {
-      "home": 0.2339,
-      "draw": 0.2489,
-      "away": 0.5172,
-      "xg_home": 1.08,
-      "xg_away": 1.73
+      "home": 0.2519,
+      "draw": 0.2484,
+      "away": 0.4997,
+      "xg_home": 1.13,
+      "xg_away": 1.59
      }
     },
     {
      "home": "Gaziantep",
      "away": "Eyupspor",
      "model": {
-      "home": 0.547,
-      "draw": 0.2099,
-      "away": 0.243,
-      "xg_home": 1.61,
+      "home": 0.5702,
+      "draw": 0.1909,
+      "away": 0.2389,
+      "xg_home": 1.65,
       "xg_away": 1.03
      }
     },
@@ -1822,21 +1800,21 @@
      "home": "Samsunspor",
      "away": "Rizespor",
      "model": {
-      "home": 0.3158,
-      "draw": 0.2773,
-      "away": 0.407,
-      "xg_home": 1.45,
-      "xg_away": 1.54
+      "home": 0.3217,
+      "draw": 0.275,
+      "away": 0.4033,
+      "xg_home": 1.48,
+      "xg_away": 1.53
      }
     },
     {
      "home": "Konyaspor",
      "away": "Fenerbahce",
      "model": {
-      "home": 0.1267,
-      "draw": 0.1648,
-      "away": 0.7085,
-      "xg_home": 0.98,
+      "home": 0.1265,
+      "draw": 0.1562,
+      "away": 0.7173,
+      "xg_home": 0.96,
       "xg_away": 2.3
      }
     },
@@ -1844,10 +1822,10 @@
      "home": "Galatasaray",
      "away": "Erzurumspor",
      "model": {
-      "home": 0.8696,
-      "draw": 0.0883,
-      "away": 0.0422,
-      "xg_home": 3.15,
+      "home": 0.8726,
+      "draw": 0.0842,
+      "away": 0.0432,
+      "xg_home": 3.17,
       "xg_away": 0.77
      }
     },
@@ -1855,11 +1833,11 @@
      "home": "Besiktas",
      "away": "Alanyaspor",
      "model": {
-      "home": 0.778,
-      "draw": 0.1434,
-      "away": 0.0786,
+      "home": 0.7865,
+      "draw": 0.1378,
+      "away": 0.0758,
       "xg_home": 2.6,
-      "xg_away": 0.85
+      "xg_away": 0.84
      }
     }
    ]
@@ -1871,87 +1849,87 @@
      "home": "Corum",
      "away": "Besiktas",
      "model": {
-      "home": 0.1218,
-      "draw": 0.1915,
-      "away": 0.6867,
-      "xg_home": 1.07,
-      "xg_away": 2.65
+      "home": 0.1285,
+      "draw": 0.1877,
+      "away": 0.6838,
+      "xg_home": 1.06,
+      "xg_away": 2.62
      }
     },
     {
      "home": "Kocaelispor",
      "away": "Konyaspor",
      "model": {
-      "home": 0.4992,
-      "draw": 0.2779,
-      "away": 0.2229,
+      "home": 0.508,
+      "draw": 0.2677,
+      "away": 0.2243,
       "xg_home": 1.66,
-      "xg_away": 1.01
+      "xg_away": 1.0
      }
     },
     {
      "home": "Fenerbahce",
      "away": "Samsunspor",
      "model": {
-      "home": 0.816,
-      "draw": 0.1117,
-      "away": 0.0723,
-      "xg_home": 2.93,
-      "xg_away": 0.96
+      "home": 0.8196,
+      "draw": 0.1116,
+      "away": 0.0688,
+      "xg_home": 2.83,
+      "xg_away": 0.89
      }
     },
     {
      "home": "Alanyaspor",
      "away": "Eyupspor",
      "model": {
-      "home": 0.6383,
-      "draw": 0.1843,
-      "away": 0.1774,
-      "xg_home": 1.8,
-      "xg_away": 0.94
+      "home": 0.643,
+      "draw": 0.1739,
+      "away": 0.1831,
+      "xg_home": 1.84,
+      "xg_away": 0.93
      }
     },
     {
      "home": "Erzurumspor",
      "away": "Genclerbirligi",
      "model": {
-      "home": 0.2611,
-      "draw": 0.2718,
-      "away": 0.4672,
+      "home": 0.2651,
+      "draw": 0.2681,
+      "away": 0.4668,
       "xg_home": 1.1,
-      "xg_away": 1.52
+      "xg_away": 1.53
      }
     },
     {
      "home": "Goztep",
      "away": "Galatasaray",
      "model": {
-      "home": 0.2161,
-      "draw": 0.2258,
-      "away": 0.5581,
-      "xg_home": 1.22,
-      "xg_away": 1.96
+      "home": 0.1876,
+      "draw": 0.2231,
+      "away": 0.5893,
+      "xg_home": 1.16,
+      "xg_away": 2.06
      }
     },
     {
      "home": "Trabzonspor",
      "away": "Amedspor",
      "model": {
-      "home": 0.6185,
-      "draw": 0.2167,
-      "away": 0.1648,
-      "xg_home": 2.07,
-      "xg_away": 1.05
+      "home": 0.6228,
+      "draw": 0.2108,
+      "away": 0.1664,
+      "xg_home": 2.06,
+      "xg_away": 1.08
      }
     },
     {
      "home": "Rizespor",
      "away": "Gaziantep",
      "model": {
-      "home": 0.6013,
-      "draw": 0.2241,
-      "away": 0.1747,
-      "xg_home": 2.17,
+      "home": 0.6177,
+      "draw": 0.2113,
+      "away": 0.1711,
+      "xg_home": 2.15,
       "xg_away": 0.99
      }
     },
@@ -1959,11 +1937,11 @@
      "home": "Kasimpasa",
      "away": "Buyuksehyr",
      "model": {
-      "home": 0.2972,
-      "draw": 0.2863,
-      "away": 0.4165,
-      "xg_home": 1.3,
-      "xg_away": 1.6
+      "home": 0.3031,
+      "draw": 0.2835,
+      "away": 0.4134,
+      "xg_home": 1.27,
+      "xg_away": 1.53
      }
     }
    ]
@@ -1975,65 +1953,65 @@
      "home": "Galatasaray",
      "away": "Buyuksehyr",
      "model": {
-      "home": 0.6341,
-      "draw": 0.222,
-      "away": 0.1438,
-      "xg_home": 2.34,
-      "xg_away": 1.1
+      "home": 0.6588,
+      "draw": 0.2006,
+      "away": 0.1406,
+      "xg_home": 2.35,
+      "xg_away": 1.11
      }
     },
     {
      "home": "Gaziantep",
      "away": "Goztep",
      "model": {
-      "home": 0.2281,
-      "draw": 0.2324,
-      "away": 0.5395,
-      "xg_home": 1.08,
-      "xg_away": 1.77
+      "home": 0.2363,
+      "draw": 0.2378,
+      "away": 0.5259,
+      "xg_home": 1.11,
+      "xg_away": 1.71
      }
     },
     {
      "home": "Alanyaspor",
      "away": "Rizespor",
      "model": {
-      "home": 0.3,
-      "draw": 0.2993,
-      "away": 0.4007,
+      "home": 0.3098,
+      "draw": 0.2909,
+      "away": 0.3994,
       "xg_home": 1.27,
-      "xg_away": 1.46
+      "xg_away": 1.47
      }
     },
     {
      "home": "Genclerbirligi",
      "away": "Trabzonspor",
      "model": {
-      "home": 0.1728,
-      "draw": 0.2224,
-      "away": 0.6049,
+      "home": 0.1827,
+      "draw": 0.2234,
+      "away": 0.594,
       "xg_home": 1.0,
-      "xg_away": 2.03
+      "xg_away": 2.02
      }
     },
     {
      "home": "Besiktas",
      "away": "Fenerbahce",
      "model": {
-      "home": 0.3712,
-      "draw": 0.2496,
-      "away": 0.3792,
-      "xg_home": 1.5,
-      "xg_away": 1.62
+      "home": 0.3892,
+      "draw": 0.2494,
+      "away": 0.3614,
+      "xg_home": 1.44,
+      "xg_away": 1.55
      }
     },
     {
      "home": "Eyupspor",
      "away": "Corum",
      "model": {
-      "home": 0.2866,
-      "draw": 0.2111,
-      "away": 0.5022,
-      "xg_home": 1.12,
+      "home": 0.3037,
+      "draw": 0.2047,
+      "away": 0.4916,
+      "xg_home": 1.13,
       "xg_away": 1.49
      }
     },
@@ -2041,32 +2019,32 @@
      "home": "Samsunspor",
      "away": "Kocaelispor",
      "model": {
-      "home": 0.3513,
-      "draw": 0.2845,
-      "away": 0.3642,
+      "home": 0.3573,
+      "draw": 0.2751,
+      "away": 0.3676,
       "xg_home": 1.41,
-      "xg_away": 1.33
+      "xg_away": 1.34
      }
     },
     {
      "home": "Amedspor",
      "away": "Kasimpasa",
      "model": {
-      "home": 0.4691,
-      "draw": 0.2895,
-      "away": 0.2414,
-      "xg_home": 1.66,
-      "xg_away": 1.15
+      "home": 0.4955,
+      "draw": 0.2739,
+      "away": 0.2306,
+      "xg_home": 1.69,
+      "xg_away": 1.06
      }
     },
     {
      "home": "Konyaspor",
      "away": "Erzurumspor",
      "model": {
-      "home": 0.6248,
-      "draw": 0.2313,
-      "away": 0.1439,
-      "xg_home": 1.99,
+      "home": 0.6289,
+      "draw": 0.2233,
+      "away": 0.1478,
+      "xg_home": 2.02,
       "xg_away": 0.9
      }
     }
