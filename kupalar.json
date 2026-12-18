@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 21:38 UTC",
+ "generated": "2026-12-18 05:13 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -4008,9 +4008,9 @@
      "won": 5,
      "drawn": 1,
      "lost": 0,
-     "gf": 17,
+     "gf": 18,
      "ga": 5,
-     "gd": 12,
+     "gd": 13,
      "points": 16
     },
     {
@@ -4022,9 +4022,9 @@
      "won": 5,
      "drawn": 0,
      "lost": 1,
-     "gf": 10,
+     "gf": 11,
      "ga": 7,
-     "gd": 3,
+     "gd": 4,
      "points": 15
     },
     {
@@ -4036,9 +4036,9 @@
      "won": 4,
      "drawn": 1,
      "lost": 1,
-     "gf": 16,
+     "gf": 17,
      "ga": 7,
-     "gd": 9,
+     "gd": 10,
      "points": 13
     },
     {
@@ -4057,20 +4057,6 @@
     },
     {
      "rank": 5,
-     "name": "Trabzonspor",
-     "country": "TUR",
-     "tr": true,
-     "played": 6,
-     "won": 4,
-     "drawn": 1,
-     "lost": 1,
-     "gf": 11,
-     "ga": 5,
-     "gd": 6,
-     "points": 13
-    },
-    {
-     "rank": 6,
      "name": "Sint-Truidense",
      "country": "BEL",
      "tr": false,
@@ -4084,21 +4070,7 @@
      "points": 13
     },
     {
-     "rank": 7,
-     "name": "Ajax",
-     "country": "NED",
-     "tr": false,
-     "played": 6,
-     "won": 4,
-     "drawn": 0,
-     "lost": 2,
-     "gf": 14,
-     "ga": 5,
-     "gd": 9,
-     "points": 12
-    },
-    {
-     "rank": 8,
+     "rank": 6,
      "name": "Brighton",
      "country": "ENG",
      "tr": false,
@@ -4112,7 +4084,21 @@
      "points": 12
     },
     {
-     "rank": 9,
+     "rank": 7,
+     "name": "Trabzonspor",
+     "country": "TUR",
+     "tr": true,
+     "played": 6,
+     "won": 4,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 11,
+     "ga": 6,
+     "gd": 5,
+     "points": 12
+    },
+    {
+     "rank": 8,
      "name": "Twente",
      "country": "NED",
      "tr": false,
@@ -4126,7 +4112,7 @@
      "points": 12
     },
     {
-     "rank": 10,
+     "rank": 9,
      "name": "Nordsjælland",
      "country": "DEN",
      "tr": false,
@@ -4135,12 +4121,12 @@
      "drawn": 2,
      "lost": 1,
      "gf": 15,
-     "ga": 7,
-     "gd": 8,
+     "ga": 8,
+     "gd": 7,
      "points": 11
     },
     {
-     "rank": 11,
+     "rank": 10,
      "name": "Copenhagen",
      "country": "DEN",
      "tr": false,
@@ -4151,6 +4137,20 @@
      "gf": 11,
      "ga": 6,
      "gd": 5,
+     "points": 11
+    },
+    {
+     "rank": 11,
+     "name": "Crvena Zvezda",
+     "country": "SRB",
+     "tr": false,
+     "played": 6,
+     "won": 3,
+     "drawn": 2,
+     "lost": 1,
+     "gf": 10,
+     "ga": 8,
+     "gd": 2,
      "points": 11
     },
     {
@@ -4225,6 +4225,20 @@
     },
     {
      "rank": 17,
+     "name": "Ajax",
+     "country": "NED",
+     "tr": false,
+     "played": 6,
+     "won": 3,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 14,
+     "ga": 7,
+     "gd": 7,
+     "points": 9
+    },
+    {
+     "rank": 18,
      "name": "Aarhus",
      "country": "DEN",
      "tr": false,
@@ -4235,20 +4249,6 @@
      "gf": 6,
      "ga": 3,
      "gd": 3,
-     "points": 9
-    },
-    {
-     "rank": 18,
-     "name": "Crvena Zvezda",
-     "country": "SRB",
-     "tr": false,
-     "played": 6,
-     "won": 2,
-     "drawn": 3,
-     "lost": 1,
-     "gf": 9,
-     "ga": 8,
-     "gd": 1,
      "points": 9
     },
     {
@@ -4267,6 +4267,20 @@
     },
     {
      "rank": 20,
+     "name": "Jablonec",
+     "country": "CZE",
+     "tr": false,
+     "played": 6,
+     "won": 2,
+     "drawn": 2,
+     "lost": 2,
+     "gf": 6,
+     "ga": 6,
+     "gd": 0,
+     "points": 8
+    },
+    {
+     "rank": 21,
      "name": "Egnatia",
      "country": "ALB",
      "tr": false,
@@ -4280,7 +4294,7 @@
      "points": 8
     },
     {
-     "rank": 21,
+     "rank": 22,
      "name": "CSKA Sofia",
      "country": "BUL",
      "tr": false,
@@ -4288,13 +4302,41 @@
      "won": 2,
      "drawn": 1,
      "lost": 3,
-     "gf": 9,
+     "gf": 10,
      "ga": 9,
-     "gd": 0,
+     "gd": 1,
      "points": 7
     },
     {
-     "rank": 22,
+     "rank": 23,
+     "name": "Getafe",
+     "country": "ESP",
+     "tr": false,
+     "played": 6,
+     "won": 2,
+     "drawn": 1,
+     "lost": 3,
+     "gf": 9,
+     "ga": 10,
+     "gd": -1,
+     "points": 7
+    },
+    {
+     "rank": 24,
+     "name": "Hearts",
+     "country": "SCO",
+     "tr": false,
+     "played": 6,
+     "won": 2,
+     "drawn": 1,
+     "lost": 3,
+     "gf": 7,
+     "ga": 9,
+     "gd": -2,
+     "points": 7
+    },
+    {
+     "rank": 25,
      "name": "Mjällby",
      "country": "SWE",
      "tr": false,
@@ -4303,26 +4345,12 @@
      "drawn": 1,
      "lost": 3,
      "gf": 5,
-     "ga": 6,
-     "gd": -1,
+     "ga": 7,
+     "gd": -2,
      "points": 7
     },
     {
-     "rank": 23,
-     "name": "Hearts",
-     "country": "SCO",
-     "tr": false,
-     "played": 6,
-     "won": 2,
-     "drawn": 1,
-     "lost": 3,
-     "gf": 6,
-     "ga": 9,
-     "gd": -3,
-     "points": 7
-    },
-    {
-     "rank": 24,
+     "rank": 26,
      "name": "Hajduk Split",
      "country": "CRO",
      "tr": false,
@@ -4336,21 +4364,7 @@
      "points": 7
     },
     {
-     "rank": 25,
-     "name": "Jablonec",
-     "country": "CZE",
-     "tr": false,
-     "played": 6,
-     "won": 1,
-     "drawn": 3,
-     "lost": 2,
-     "gf": 5,
-     "ga": 6,
-     "gd": -1,
-     "points": 6
-    },
-    {
-     "rank": 26,
+     "rank": 27,
      "name": "Riga",
      "country": "LVA",
      "tr": false,
@@ -4358,24 +4372,10 @@
      "won": 1,
      "drawn": 3,
      "lost": 2,
-     "gf": 9,
+     "gf": 10,
      "ga": 11,
-     "gd": -2,
+     "gd": -1,
      "points": 6
-    },
-    {
-     "rank": 27,
-     "name": "Iberia Tbilisi",
-     "country": "GEO",
-     "tr": false,
-     "played": 6,
-     "won": 1,
-     "drawn": 2,
-     "lost": 3,
-     "gf": 3,
-     "ga": 6,
-     "gd": -3,
-     "points": 5
     },
     {
      "rank": 28,
@@ -4393,16 +4393,16 @@
     },
     {
      "rank": 29,
-     "name": "Getafe",
-     "country": "ESP",
+     "name": "Iberia Tbilisi",
+     "country": "GEO",
      "tr": false,
      "played": 6,
      "won": 1,
      "drawn": 1,
      "lost": 4,
-     "gf": 7,
-     "ga": 10,
-     "gd": -3,
+     "gf": 3,
+     "ga": 7,
+     "gd": -4,
      "points": 4
     },
     {
@@ -4429,8 +4429,8 @@
      "drawn": 1,
      "lost": 4,
      "gf": 4,
-     "ga": 10,
-     "gd": -6,
+     "ga": 11,
+     "gd": -7,
      "points": 4
     },
     {
@@ -4443,8 +4443,8 @@
      "drawn": 0,
      "lost": 5,
      "gf": 6,
-     "ga": 13,
-     "gd": -7,
+     "ga": 14,
+     "gd": -8,
      "points": 3
     },
     {
@@ -4457,8 +4457,8 @@
      "drawn": 0,
      "lost": 5,
      "gf": 5,
-     "ga": 13,
-     "gd": -8,
+     "ga": 14,
+     "gd": -9,
      "points": 3
     },
     {
@@ -4471,8 +4471,8 @@
      "drawn": 0,
      "lost": 5,
      "gf": 4,
-     "ga": 16,
-     "gd": -12,
+     "ga": 17,
+     "gd": -13,
      "points": 3
     },
     {
@@ -4485,8 +4485,8 @@
      "drawn": 0,
      "lost": 5,
      "gf": 4,
-     "ga": 17,
-     "gd": -13,
+     "ga": 18,
+     "gd": -14,
      "points": 3
     },
     {
@@ -4498,1025 +4498,16 @@
      "won": 0,
      "drawn": 1,
      "lost": 5,
-     "gf": 2,
+     "gf": 3,
      "ga": 16,
-     "gd": -14,
+     "gd": -13,
      "points": 1
     }
    ],
-   "last_md": 5,
-   "next_md": 6,
-   "upcoming": [
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Atalanta",
-     "away": "Mjällby",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Atalanta – Mjallby",
-     "odds": [
-      null,
-      8.18,
-      14.65
-     ],
-     "probs": [
-      0.8353,
-      0.1057,
-      0.059
-     ],
-     "closed": 0,
-     "ou": [
-      1.16,
-      3.23
-     ],
-     "p_over": 0.7358
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Braga",
-     "away": "Egnatia",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Braga – KF Egnatia Rrogozhine",
-     "odds": [
-      1.08,
-      6.27,
-      11.05
-     ],
-     "probs": [
-      0.7874,
-      0.1356,
-      0.077
-     ],
-     "ou": [
-      1.28,
-      2.6
-     ],
-     "p_over": 0.6701
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Ajax",
-     "away": "Getafe",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Ajax – Getafe",
-     "odds": [
-      1.33,
-      4.38,
-      5.21
-     ],
-     "probs": [
-      0.6415,
-      0.1948,
-      0.1638
-     ],
-     "ou": [
-      1.33,
-      2.38
-     ],
-     "p_over": 0.6415
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Monaco",
-     "away": "L. Red Imps",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Monaco – Lincoln Red",
-     "odds": [
-      null,
-      14.6,
-      17.6
-     ],
-     "probs": [
-      0.8917,
-      0.0592,
-      0.0491
-     ],
-     "closed": 0
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Midtjylland",
-     "away": "Hajduk Split",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Midtjylland – Hajduk Split",
-     "odds": [
-      1.31,
-      4.29,
-      5.76
-     ],
-     "probs": [
-      0.6524,
-      0.1992,
-      0.1484
-     ],
-     "ou": [
-      1.46,
-      2.06
-     ],
-     "p_over": 0.5852
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Crvena Zvezda",
-     "away": "Trabzonspor",
-     "tr": true,
-     "status": "LIVE",
-     "iddaa": "Kızıl Yıldız – Trabzonspor",
-     "odds": [
-      1.87,
-      3.3,
-      3.02
-     ],
-     "probs": [
-      0.4575,
-      0.2592,
-      0.2833
-     ],
-     "ou": [
-      1.43,
-      2.11
-     ],
-     "p_over": 0.596
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Gent",
-     "away": "Brann",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "KAA Gent – Brann",
-     "odds": [
-      1.88,
-      3.32,
-      2.95
-     ],
-     "probs": [
-      0.4538,
-      0.257,
-      0.2892
-     ],
-     "ou": [
-      1.42,
-      2.16
-     ],
-     "p_over": 0.6034
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Panathinaikos",
-     "away": "Brighton",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Panathinaikos – Brighton",
-     "odds": [
-      3.27,
-      3.36,
-      1.76
-     ],
-     "probs": [
-      0.261,
-      0.254,
-      0.485
-     ],
-     "ou": [
-      1.47,
-      2.04
-     ],
-     "p_over": 0.5812
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Pafos",
-     "away": "Hearts",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Pafos FC – Hearts",
-     "odds": [
-      2.57,
-      3.35,
-      2.07
-     ],
-     "probs": [
-      0.3324,
-      0.255,
-      0.4127
-     ],
-     "ou": [
-      1.39,
-      2.22
-     ],
-     "p_over": 0.615
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Lugano",
-     "away": "Sint-Truidense",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Lugano – St. Truidense",
-     "odds": [
-      2.03,
-      3.35,
-      2.63
-     ],
-     "probs": [
-      0.4206,
-      0.2548,
-      0.3246
-     ],
-     "ou": [
-      1.39,
-      2.22
-     ],
-     "p_over": 0.615
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Twente",
-     "away": "Kairat Almaty",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Twente – K Almaty",
-     "odds": [
-      null,
-      7.43,
-      12.95
-     ],
-     "probs": [
-      0.8169,
-      0.1163,
-      0.0667
-     ],
-     "closed": 0,
-     "ou": [
-      1.19,
-      3.03
-     ],
-     "p_over": 0.718
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Borac",
-     "away": "Riga",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Banja Luka – Riga FC",
-     "odds": [
-      1.71,
-      3.5,
-      3.34
-     ],
-     "probs": [
-      0.4999,
-      0.2442,
-      0.2559
-     ],
-     "ou": [
-      1.4,
-      2.2
-     ],
-     "p_over": 0.6111
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Univ. Craiova",
-     "away": "Copenhagen",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Un. Craiova – Kopenhag",
-     "odds": [
-      2.15,
-      3.07,
-      2.63
-     ],
-     "probs": [
-      0.3972,
-      0.2781,
-      0.3247
-     ],
-     "ou": [
-      1.72,
-      1.69
-     ],
-     "p_over": 0.4956
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Jablonec",
-     "away": "Iberia Tbilisi",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Jablonec – FC Iberia 1999",
-     "odds": [
-      1.18,
-      5.03,
-      8.2
-     ],
-     "probs": [
-      0.7254,
-      0.1702,
-      0.1044
-     ],
-     "ou": [
-      1.46,
-      2.06
-     ],
-     "p_over": 0.5852
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Nordsjælland",
-     "away": "KuPS Kuopio",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Nordsjælland – Kuopion",
-     "odds": [
-      null,
-      11.2,
-      17.6
-     ],
-     "probs": [
-      0.8737,
-      0.0772,
-      0.0491
-     ],
-     "closed": 0,
-     "ou": [
-      1.14,
-      3.48
-     ],
-     "p_over": 0.7532
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Inter Escaldes",
-     "away": "Aarhus",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Inter Club De Escaldes – AGF Aarhus",
-     "odds": [
-      7.32,
-      4.95,
-      1.21
-     ],
-     "probs": [
-      0.1173,
-      0.1734,
-      0.7093
-     ],
-     "ou": [
-      1.38,
-      2.24
-     ],
-     "p_over": 0.6188
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "CSKA Sofia",
-     "away": "Thun",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "CSKA Sofya – Thun",
-     "odds": [
-      1.43,
-      4.15,
-      4.38
-     ],
-     "probs": [
-      0.5984,
-      0.2062,
-      0.1954
-     ],
-     "ou": [
-      1.27,
-      2.6
-     ],
-     "p_over": 0.6718
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "md": 6,
-     "home": "Kauno Žalgiris",
-     "away": "Freiburg",
-     "tr": false,
-     "status": "LIVE",
-     "iddaa": "Zalgiris Kaunas – Freiburg",
-     "odds": [
-      16.15,
-      6.56,
-      null
-     ],
-     "probs": [
-      0.0535,
-      0.1318,
-      0.8147
-     ],
-     "closed": 2,
-     "ou": [
-      1.5,
-      1.98
-     ],
-     "p_over": 0.569
-    }
-   ],
+   "last_md": 6,
+   "next_md": null,
+   "upcoming": [],
    "results": [
-    {
-     "date": "2026-11-26",
-     "time": "18:30",
-     "md": 4,
-     "home": "Kairat Almaty",
-     "away": "Mjällby",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      0
-     ],
-     "iddaa": "K Almaty – Mjallby",
-     "odds": [
-      1.96,
-      3.18,
-      3.02
-     ],
-     "probs": [
-      0.4414,
-      0.2721,
-      0.2865
-     ],
-     "ou": [
-      1.76,
-      1.69
-     ],
-     "p_over": 0.4899,
-     "flat_ms": 96.0,
-     "flat_ou": 69.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "20:45",
-     "md": 4,
-     "home": "Ajax",
-     "away": "Thun",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      4,
-      0
-     ],
-     "iddaa": "Ajax – Thun",
-     "odds": [
-      1.09,
-      6.94,
-      9.7
-     ],
-     "probs": [
-      0.7878,
-      0.1237,
-      0.0885
-     ],
-     "ou": [
-      1.12,
-      3.72
-     ],
-     "p_over": 0.7686,
-     "flat_ms": 9.0,
-     "flat_ou": 12.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "20:45",
-     "md": 4,
-     "home": "Pafos",
-     "away": "Midtjylland",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      0,
-      2
-     ],
-     "iddaa": "Pafos FC – Midtjylland",
-     "odds": [
-      2.71,
-      3.36,
-      2.04
-     ],
-     "probs": [
-      0.319,
-      0.2573,
-      0.4237
-     ],
-     "ou": [
-      1.42,
-      2.19
-     ],
-     "p_over": 0.6066,
-     "flat_ms": 104.0,
-     "flat_ou": -100.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "20:45",
-     "md": 4,
-     "home": "Brighton",
-     "away": "Univ. Craiova",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      4,
-      0
-     ],
-     "iddaa": "Brighton – Un. Craiova",
-     "odds": [
-      null,
-      7.98,
-      16.8
-     ],
-     "probs": [
-      0.8402,
-      0.1083,
-      0.0514
-     ],
-     "closed": 0,
-     "ou": [
-      1.28,
-      2.66
-     ],
-     "p_over": 0.6751,
-     "flat_ou": 28.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "20:45",
-     "md": 4,
-     "home": "Brann",
-     "away": "Aarhus",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      4
-     ],
-     "iddaa": "Brann – AGF Aarhus",
-     "odds": [
-      1.86,
-      3.44,
-      3.03
-     ],
-     "probs": [
-      0.4641,
-      0.251,
-      0.2849
-     ],
-     "ou": [
-      1.4,
-      2.27
-     ],
-     "p_over": 0.6185,
-     "flat_ms": -100.0,
-     "flat_ou": 40.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "20:45",
-     "md": 4,
-     "home": "Hearts",
-     "away": "Monaco",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      3
-     ],
-     "iddaa": "Hearts – Monaco",
-     "odds": [
-      5.48,
-      4.26,
-      1.35
-     ],
-     "probs": [
-      0.1576,
-      0.2027,
-      0.6397
-     ],
-     "ou": [
-      1.45,
-      2.14
-     ],
-     "p_over": 0.5961,
-     "flat_ms": 35.0,
-     "flat_ou": 45.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "20:45",
-     "md": 4,
-     "home": "Jablonec",
-     "away": "Lugano",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      0
-     ],
-     "iddaa": "Jablonec – Lugano",
-     "odds": [
-      2.81,
-      3.32,
-      1.99
-     ],
-     "probs": [
-      0.3069,
-      0.2598,
-      0.4334
-     ],
-     "ou": [
-      1.53,
-      1.98
-     ],
-     "p_over": 0.5641,
-     "flat_ms": -100.0,
-     "flat_ou": -100.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "20:45",
-     "md": 4,
-     "home": "Kauno Žalgiris",
-     "away": "Riga",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      0
-     ],
-     "iddaa": "Zalgiris Kaunas – Riga FC",
-     "odds": [
-      3.36,
-      3.13,
-      1.85
-     ],
-     "probs": [
-      0.2571,
-      0.276,
-      0.4669
-     ],
-     "ou": [
-      1.77,
-      1.69
-     ],
-     "p_over": 0.4884,
-     "flat_ms": -100.0,
-     "flat_ou": 69.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "20:45",
-     "md": 4,
-     "home": "Iberia Tbilisi",
-     "away": "Getafe",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      0
-     ],
-     "iddaa": "FC Iberia 1999 – Getafe",
-     "odds": [
-      6.59,
-      3.92,
-      1.34
-     ],
-     "probs": [
-      0.1316,
-      0.2212,
-      0.6472
-     ],
-     "ou": [
-      2.02,
-      1.51
-     ],
-     "p_over": 0.4278,
-     "flat_ms": -100.0,
-     "flat_ou": 51.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "20:45",
-     "md": 4,
-     "home": "Egnatia",
-     "away": "L. Red Imps",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      1
-     ],
-     "iddaa": "KF Egnatia Rrogozhine – Lincoln Red",
-     "odds": [
-      1.45,
-      3.93,
-      4.7
-     ],
-     "probs": [
-      0.5961,
-      0.2199,
-      0.1839
-     ],
-     "ou": [
-      1.49,
-      2.06
-     ],
-     "p_over": 0.5803,
-     "flat_ms": 45.0,
-     "flat_ou": 49.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "23:00",
-     "md": 4,
-     "home": "Braga",
-     "away": "KuPS Kuopio",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      4,
-      0
-     ],
-     "iddaa": "Braga – Kuopion",
-     "odds": [
-      1.05,
-      7.11,
-      15.25
-     ],
-     "probs": [
-      0.822,
-      0.1214,
-      0.0566
-     ],
-     "ou": [
-      1.36,
-      2.37
-     ],
-     "p_over": 0.6354,
-     "flat_ms": 5.0,
-     "flat_ou": 36.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "23:00",
-     "md": 4,
-     "home": "Freiburg",
-     "away": "Twente",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      1
-     ],
-     "iddaa": "Freiburg – Twente",
-     "odds": [
-      1.58,
-      3.67,
-      3.94
-     ],
-     "probs": [
-      0.546,
-      0.2351,
-      0.219
-     ],
-     "ou": [
-      1.5,
-      2.03
-     ],
-     "p_over": 0.5751,
-     "flat_ms": 58.0,
-     "flat_ou": 50.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "23:00",
-     "md": 4,
-     "home": "Gent",
-     "away": "Crvena Zvezda",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      1,
-      1
-     ],
-     "iddaa": "KAA Gent – Kızıl Yıldız",
-     "odds": [
-      2.04,
-      3.19,
-      2.84
-     ],
-     "probs": [
-      0.4241,
-      0.2712,
-      0.3047
-     ],
-     "ou": [
-      1.66,
-      1.8
-     ],
-     "p_over": 0.5202,
-     "flat_ms": -100.0,
-     "flat_ou": -100.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "23:00",
-     "md": 4,
-     "home": "Borac",
-     "away": "Atalanta",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      3
-     ],
-     "iddaa": "Banja Luka – Atalanta",
-     "odds": [
-      6.39,
-      4.78,
-      1.26
-     ],
-     "probs": [
-      0.135,
-      0.1805,
-      0.6846
-     ],
-     "ou": [
-      1.35,
-      2.39
-     ],
-     "p_over": 0.639,
-     "flat_ms": 26.0,
-     "flat_ou": 35.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "23:00",
-     "md": 4,
-     "home": "Hajduk Split",
-     "away": "Sint-Truidense",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      0,
-      2
-     ],
-     "iddaa": "Hajduk Split – St. Truidense",
-     "odds": [
-      1.87,
-      3.31,
-      3.12
-     ],
-     "probs": [
-      0.462,
-      0.261,
-      0.2769
-     ],
-     "ou": [
-      1.57,
-      1.92
-     ],
-     "p_over": 0.5501,
-     "flat_ms": -100.0,
-     "flat_ou": -100.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "23:00",
-     "md": 4,
-     "home": "Nordsjælland",
-     "away": "Panathinaikos",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      3,
-      2
-     ],
-     "iddaa": "Nordsjælland – Panathinaikos",
-     "odds": [
-      2.17,
-      3.28,
-      2.55
-     ],
-     "probs": [
-      0.398,
-      0.2633,
-      0.3387
-     ],
-     "ou": [
-      1.5,
-      2.04
-     ],
-     "p_over": 0.5763,
-     "flat_ms": 117.0,
-     "flat_ou": 50.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "23:00",
-     "md": 4,
-     "home": "Inter Escaldes",
-     "away": "Copenhagen",
-     "tr": false,
-     "status": "FINISHED",
-     "score": [
-      2,
-      0
-     ],
-     "iddaa": "Inter Club De Escaldes – Kopenhag",
-     "odds": [
-      10.8,
-      5.3,
-      1.14
-     ],
-     "probs": [
-      0.0799,
-      0.1629,
-      0.7572
-     ],
-     "ou": [
-      1.6,
-      1.87
-     ],
-     "p_over": 0.5389,
-     "flat_ms": -100.0,
-     "flat_ou": -100.0
-    },
-    {
-     "date": "2026-11-26",
-     "time": "23:00",
-     "md": 4,
-     "home": "CSKA Sofia",
-     "away": "Trabzonspor",
-     "tr": true,
-     "status": "FINISHED",
-     "score": [
-      1,
-      2
-     ],
-     "iddaa": "CSKA Sofya – Trabzonspor",
-     "odds": [
-      4.2,
-      3.68,
-      1.55
-     ],
-     "probs": [
-      0.2061,
-      0.2353,
-      0.5586
-     ],
-     "ou": [
-      1.41,
-      2.25
-     ],
-     "p_over": 0.6148,
-     "flat_ms": 55.0,
-     "flat_ou": 41.0
-    },
     {
      "date": "2026-12-10",
      "time": "18:30",
@@ -6074,6 +5065,558 @@
      "p_over": 0.5349,
      "flat_ms": 49.0,
      "flat_ou": 60.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Atalanta",
+     "away": "Mjällby",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      4,
+      0
+     ],
+     "iddaa": "Atalanta – Mjallby",
+     "odds": [
+      null,
+      8.18,
+      14.65
+     ],
+     "probs": [
+      0.8353,
+      0.1057,
+      0.059
+     ],
+     "closed": 0,
+     "ou": [
+      1.16,
+      3.23
+     ],
+     "p_over": 0.7358,
+     "flat_ou": 16.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Braga",
+     "away": "Egnatia",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      4,
+      2
+     ],
+     "iddaa": "Braga – KF Egnatia Rrogozhine",
+     "odds": [
+      1.08,
+      6.27,
+      11.05
+     ],
+     "probs": [
+      0.7874,
+      0.1356,
+      0.077
+     ],
+     "ou": [
+      1.28,
+      2.6
+     ],
+     "p_over": 0.6701,
+     "flat_ms": 8.0,
+     "flat_ou": 28.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Ajax",
+     "away": "Getafe",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      2
+     ],
+     "iddaa": "Ajax – Getafe",
+     "odds": [
+      1.33,
+      4.38,
+      5.21
+     ],
+     "probs": [
+      0.6415,
+      0.1948,
+      0.1638
+     ],
+     "ou": [
+      1.33,
+      2.38
+     ],
+     "p_over": 0.6415,
+     "flat_ms": -100.0,
+     "flat_ou": 33.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Monaco",
+     "away": "L. Red Imps",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      6,
+      0
+     ],
+     "iddaa": "Monaco – Lincoln Red",
+     "odds": [
+      null,
+      14.6,
+      17.6
+     ],
+     "probs": [
+      0.8917,
+      0.0592,
+      0.0491
+     ],
+     "closed": 0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Midtjylland",
+     "away": "Hajduk Split",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      0,
+      0
+     ],
+     "iddaa": "Midtjylland – Hajduk Split",
+     "odds": [
+      1.31,
+      4.29,
+      5.76
+     ],
+     "probs": [
+      0.6524,
+      0.1992,
+      0.1484
+     ],
+     "ou": [
+      1.46,
+      2.06
+     ],
+     "p_over": 0.5852,
+     "flat_ms": -100.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Crvena Zvezda",
+     "away": "Trabzonspor",
+     "tr": true,
+     "status": "FINISHED",
+     "score": [
+      2,
+      1
+     ],
+     "iddaa": "Kızıl Yıldız – Trabzonspor",
+     "odds": [
+      1.87,
+      3.3,
+      3.02
+     ],
+     "probs": [
+      0.4575,
+      0.2592,
+      0.2833
+     ],
+     "ou": [
+      1.43,
+      2.11
+     ],
+     "p_over": 0.596,
+     "flat_ms": 87.0,
+     "flat_ou": 43.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Gent",
+     "away": "Brann",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      2,
+      0
+     ],
+     "iddaa": "KAA Gent – Brann",
+     "odds": [
+      1.88,
+      3.32,
+      2.95
+     ],
+     "probs": [
+      0.4538,
+      0.257,
+      0.2892
+     ],
+     "ou": [
+      1.42,
+      2.16
+     ],
+     "p_over": 0.6034,
+     "flat_ms": 88.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Panathinaikos",
+     "away": "Brighton",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      1
+     ],
+     "iddaa": "Panathinaikos – Brighton",
+     "odds": [
+      3.27,
+      3.36,
+      1.76
+     ],
+     "probs": [
+      0.261,
+      0.254,
+      0.485
+     ],
+     "ou": [
+      1.47,
+      2.04
+     ],
+     "p_over": 0.5812,
+     "flat_ms": -100.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Pafos",
+     "away": "Hearts",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      0,
+      2
+     ],
+     "iddaa": "Pafos FC – Hearts",
+     "odds": [
+      2.57,
+      3.35,
+      2.07
+     ],
+     "probs": [
+      0.3324,
+      0.255,
+      0.4127
+     ],
+     "ou": [
+      1.39,
+      2.22
+     ],
+     "p_over": 0.615,
+     "flat_ms": 107.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Lugano",
+     "away": "Sint-Truidense",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      2,
+      0
+     ],
+     "iddaa": "Lugano – St. Truidense",
+     "odds": [
+      2.03,
+      3.35,
+      2.63
+     ],
+     "probs": [
+      0.4206,
+      0.2548,
+      0.3246
+     ],
+     "ou": [
+      1.39,
+      2.22
+     ],
+     "p_over": 0.615,
+     "flat_ms": 103.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Twente",
+     "away": "Kairat Almaty",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      0
+     ],
+     "iddaa": "Twente – K Almaty",
+     "odds": [
+      null,
+      7.43,
+      12.95
+     ],
+     "probs": [
+      0.8169,
+      0.1163,
+      0.0667
+     ],
+     "closed": 0,
+     "ou": [
+      1.19,
+      3.03
+     ],
+     "p_over": 0.718,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Borac",
+     "away": "Riga",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      0,
+      6
+     ],
+     "iddaa": "Banja Luka – Riga FC",
+     "odds": [
+      1.71,
+      3.5,
+      3.34
+     ],
+     "probs": [
+      0.4999,
+      0.2442,
+      0.2559
+     ],
+     "ou": [
+      1.4,
+      2.2
+     ],
+     "p_over": 0.6111,
+     "flat_ms": -100.0,
+     "flat_ou": 40.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Univ. Craiova",
+     "away": "Copenhagen",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      0,
+      3
+     ],
+     "iddaa": "Un. Craiova – Kopenhag",
+     "odds": [
+      2.15,
+      3.07,
+      2.63
+     ],
+     "probs": [
+      0.3972,
+      0.2781,
+      0.3247
+     ],
+     "ou": [
+      1.72,
+      1.69
+     ],
+     "p_over": 0.4956,
+     "flat_ms": -100.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Jablonec",
+     "away": "Iberia Tbilisi",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      1,
+      0
+     ],
+     "iddaa": "Jablonec – FC Iberia 1999",
+     "odds": [
+      1.18,
+      5.03,
+      8.2
+     ],
+     "probs": [
+      0.7254,
+      0.1702,
+      0.1044
+     ],
+     "ou": [
+      1.46,
+      2.06
+     ],
+     "p_over": 0.5852,
+     "flat_ms": 18.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Nordsjælland",
+     "away": "KuPS Kuopio",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      5,
+      1
+     ],
+     "iddaa": "Nordsjælland – Kuopion",
+     "odds": [
+      null,
+      11.2,
+      17.6
+     ],
+     "probs": [
+      0.8737,
+      0.0772,
+      0.0491
+     ],
+     "closed": 0,
+     "ou": [
+      1.14,
+      3.48
+     ],
+     "p_over": 0.7532,
+     "flat_ou": 14.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Inter Escaldes",
+     "away": "Aarhus",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      0,
+      0
+     ],
+     "iddaa": "Inter Club De Escaldes – AGF Aarhus",
+     "odds": [
+      7.32,
+      4.95,
+      1.21
+     ],
+     "probs": [
+      0.1173,
+      0.1734,
+      0.7093
+     ],
+     "ou": [
+      1.38,
+      2.24
+     ],
+     "p_over": 0.6188,
+     "flat_ms": -100.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "CSKA Sofia",
+     "away": "Thun",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      4,
+      1
+     ],
+     "iddaa": "CSKA Sofya – Thun",
+     "odds": [
+      1.43,
+      4.15,
+      4.38
+     ],
+     "probs": [
+      0.5984,
+      0.2062,
+      0.1954
+     ],
+     "ou": [
+      1.27,
+      2.6
+     ],
+     "p_over": 0.6718,
+     "flat_ms": 43.0,
+     "flat_ou": 27.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "md": 6,
+     "home": "Kauno Žalgiris",
+     "away": "Freiburg",
+     "tr": false,
+     "status": "FINISHED",
+     "score": [
+      0,
+      3
+     ],
+     "iddaa": "Zalgiris Kaunas – Freiburg",
+     "odds": [
+      16.15,
+      6.56,
+      null
+     ],
+     "probs": [
+      0.0535,
+      0.1318,
+      0.8147
+     ],
+     "closed": 2,
+     "ou": [
+      1.5,
+      1.98
+     ],
+     "p_over": 0.569,
+     "flat_ou": 50.0
     }
    ],
    "turkish": [
@@ -6185,7 +5728,11 @@
      "home": "Crvena Zvezda",
      "away": "Trabzonspor",
      "tr": true,
-     "status": "LIVE",
+     "status": "FINISHED",
+     "score": [
+      2,
+      1
+     ],
      "iddaa": "Kızıl Yıldız – Trabzonspor",
      "odds": [
       1.87,
@@ -6201,12 +5748,14 @@
       1.43,
       2.11
      ],
-     "p_over": 0.596
+     "p_over": 0.596,
+     "flat_ms": 87.0,
+     "flat_ou": 43.0
     }
    ],
    "flat": {
-    "n": 70,
-    "profit": -755.0
+    "n": 100,
+    "profit": -1550.0
    },
    "unmatched": 0
   },
@@ -6234,20 +5783,20 @@
      "status": "SCHEDULED",
      "ko": "2026-12-18T15:00Z",
      "odds": [
-      1.98,
-      3.02,
-      2.64
+      2.03,
+      2.93,
+      2.61
      ],
      "probs": [
-      0.4157,
-      0.2725,
-      0.3118
+      0.4048,
+      0.2804,
+      0.3148
      ],
      "ou": [
-      1.56,
-      1.74
+      1.59,
+      1.7
      ],
-     "p_over": 0.5273
+     "p_over": 0.5167
     },
     {
      "date": "2026-12-18",
@@ -6400,14 +5949,14 @@
      "status": "SCHEDULED",
      "ko": "2026-12-18T17:00Z",
      "odds": [
-      2.34,
-      2.93,
-      2.24
+      2.27,
+      2.94,
+      2.3
      ],
      "probs": [
-      0.3517,
-      0.2809,
-      0.3674
+      0.3624,
+      0.2798,
+      0.3577
      ],
      "ou": [
       1.67,
@@ -6456,20 +6005,20 @@
       "Angers"
      ],
      "odds": [
-      4.88,
-      3.5,
-      1.38
+      4.73,
+      3.46,
+      1.4
      ],
      "probs": [
-      0.1686,
-      0.2351,
-      0.5963
+      0.174,
+      0.2379,
+      0.588
      ],
      "ou": [
-      1.67,
-      1.62
+      1.65,
+      1.65
      ],
-     "p_over": 0.4924
+     "p_over": 0.5
     },
     {
      "date": "2026-12-18",
@@ -6492,10 +6041,10 @@
       0.4213
      ],
      "ou": [
-      1.74,
-      1.56
+      1.78,
+      1.53
      ],
-     "p_over": 0.4727
+     "p_over": 0.4622
     },
     {
      "date": "2026-12-18",
@@ -6512,21 +6061,21 @@
       "Lorient"
      ],
      "odds": [
-      15.65,
-      7.37,
+      16.3,
+      7.29,
       null
      ],
      "probs": [
-      0.0552,
-      0.1173,
-      0.8275
+      0.053,
+      0.1186,
+      0.8284
      ],
      "closed": 2,
      "ou": [
       1.19,
-      2.68
+      2.67
      ],
-     "p_over": 0.6925
+     "p_over": 0.6917
     },
     {
      "date": "2026-12-18",
@@ -6544,13 +6093,13 @@
      ],
      "odds": [
       17.6,
-      13.9,
+      14.4,
       null
      ],
      "probs": [
       0.0491,
-      0.0622,
-      0.8887
+      0.06,
+      0.8909
      ],
      "closed": 2
     },
@@ -6591,20 +6140,20 @@
      "status": "SCHEDULED",
      "ko": "2026-12-18T20:00Z",
      "odds": [
-      8.22,
-      4.35,
-      1.15
+      8.65,
+      4.48,
+      1.14
      ],
      "probs": [
-      0.0996,
-      0.1883,
-      0.7121
+      0.0951,
+      0.1836,
+      0.7214
      ],
      "ou": [
-      1.59,
-      1.7
+      1.55,
+      1.75
      ],
-     "p_over": 0.5167
+     "p_over": 0.5303
     },
     {
      "date": "2026-12-19",
@@ -6717,20 +6266,20 @@
      "status": "SCHEDULED",
      "ko": "2026-12-19T14:30Z",
      "odds": [
-      5.45,
-      3.61,
-      1.32
+      5.01,
+      3.62,
+      1.36
      ],
      "probs": [
-      0.1506,
-      0.2274,
-      0.6219
+      0.1648,
+      0.2281,
+      0.6071
      ],
      "ou": [
-      1.71,
-      1.58
+      1.62,
+      1.67
      ],
-     "p_over": 0.4802
+     "p_over": 0.5076
     },
     {
      "date": "2026-12-19",
@@ -6773,20 +6322,20 @@
       "Brest"
      ],
      "odds": [
-      7.67,
-      5.32,
+      7.81,
+      5.14,
       1.12
      ],
      "probs": [
-      0.1076,
-      0.1552,
-      0.7372
+      0.1053,
+      0.1601,
+      0.7346
      ],
      "ou": [
       1.32,
-      2.19
+      2.18
      ],
-     "p_over": 0.6239
+     "p_over": 0.6229
     },
     {
      "date": "2026-12-19",
@@ -6912,13 +6461,13 @@
      ],
      "odds": [
       17.6,
-      9.33,
+      9.46,
       null
      ],
      "probs": [
       0.0491,
-      0.0926,
-      0.8583
+      0.0914,
+      0.8595
      ],
      "closed": 2,
      "ou": [
@@ -7194,12 +6743,12 @@
      ],
      "odds": [
       null,
-      12.0,
+      12.25,
       17.6
      ],
      "probs": [
-      0.8789,
-      0.072,
+      0.8803,
+      0.0706,
       0.0491
      ],
      "closed": 0
@@ -7225,38 +6774,7 @@
    "table": [],
    "last_md": null,
    "next_md": null,
-   "upcoming": [
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "home": "Fleetwood",
-     "away": "Everton",
-     "iddaa": "Fleetwood – Everton",
-     "eid": 3385136,
-     "tr": false,
-     "status": "LIVE",
-     "ko": "2026-12-17T20:00Z",
-     "ta": [
-      "pl",
-      "Everton"
-     ],
-     "odds": [
-      8.47,
-      5.08,
-      1.17
-     ],
-     "probs": [
-      0.1009,
-      0.1683,
-      0.7308
-     ],
-     "ou": [
-      1.49,
-      2.0
-     ],
-     "p_over": 0.5731
-    }
-   ],
+   "upcoming": [],
    "results": [
     {
      "date": "2026-12-15",
@@ -7373,12 +6891,48 @@
      "p_over": 0.6139,
      "flat_ms": 77.0,
      "flat_ou": 39.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "home": "Fleetwood",
+     "away": "Everton",
+     "iddaa": "Fleetwood – Everton",
+     "eid": 3385136,
+     "tr": false,
+     "status": "FINISHED",
+     "ko": "2026-12-17T20:00Z",
+     "score": [
+      0,
+      4
+     ],
+     "ta": [
+      "pl",
+      "Everton"
+     ],
+     "odds": [
+      8.47,
+      5.08,
+      1.17
+     ],
+     "probs": [
+      0.1009,
+      0.1683,
+      0.7308
+     ],
+     "ou": [
+      1.49,
+      2.0
+     ],
+     "p_over": 0.5731,
+     "flat_ms": 17.0,
+     "flat_ou": 49.0
     }
    ],
    "turkish": [],
    "flat": {
-    "n": 5,
-    "profit": 119.0
+    "n": 7,
+    "profit": 185.0
    },
    "unmatched": 0
   },
@@ -7394,64 +6948,7 @@
    "table": [],
    "last_md": null,
    "next_md": null,
-   "upcoming": [
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "home": "Granada",
-     "away": "Athletic Bilbao",
-     "iddaa": "Granada – Athletic Bilbao",
-     "eid": 3425442,
-     "tr": false,
-     "status": "LIVE",
-     "ko": "2026-12-17T20:00Z",
-     "ta": [
-      "laliga",
-      "Ath Bilbao"
-     ],
-     "odds": [
-      4.24,
-      3.39,
-      1.46
-     ],
-     "probs": [
-      0.194,
-      0.2426,
-      0.5634
-     ],
-     "ou": [
-      1.58,
-      1.72
-     ],
-     "p_over": 0.5212
-    },
-    {
-     "date": "2026-12-17",
-     "time": "23:00",
-     "home": "Real Avila CF",
-     "away": "Real Madrid",
-     "iddaa": "Real Avila CF – Real Madrid",
-     "eid": 3425430,
-     "tr": false,
-     "status": "LIVE",
-     "ko": "2026-12-17T20:00Z",
-     "ta": [
-      "laliga",
-      "Real Madrid"
-     ],
-     "odds": [
-      17.6,
-      13.1,
-      null
-     ],
-     "probs": [
-      0.0491,
-      0.066,
-      0.8849
-     ],
-     "closed": 2
-    }
-   ],
+   "upcoming": [],
    "results": [
     {
      "date": "2026-12-15",
@@ -7920,12 +7417,78 @@
      "p_over": 0.4532,
      "flat_ms": -100.0,
      "flat_ou": 50.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "home": "Granada",
+     "away": "Athletic Bilbao",
+     "iddaa": "Granada – Athletic Bilbao",
+     "eid": 3425442,
+     "tr": false,
+     "status": "FINISHED",
+     "ko": "2026-12-17T20:00Z",
+     "score": [
+      0,
+      6
+     ],
+     "ta": [
+      "laliga",
+      "Ath Bilbao"
+     ],
+     "odds": [
+      4.24,
+      3.39,
+      1.46
+     ],
+     "probs": [
+      0.194,
+      0.2426,
+      0.5634
+     ],
+     "ou": [
+      1.58,
+      1.72
+     ],
+     "p_over": 0.5212,
+     "flat_ms": 46.0,
+     "flat_ou": 58.0
+    },
+    {
+     "date": "2026-12-17",
+     "time": "23:00",
+     "home": "Real Avila CF",
+     "away": "Real Madrid",
+     "iddaa": "Real Avila CF – Real Madrid",
+     "eid": 3425430,
+     "tr": false,
+     "status": "FINISHED",
+     "ko": "2026-12-17T20:00Z",
+     "score": [
+      1,
+      3
+     ],
+     "ta": [
+      "laliga",
+      "Real Madrid"
+     ],
+     "odds": [
+      17.6,
+      13.1,
+      null
+     ],
+     "probs": [
+      0.0491,
+      0.066,
+      0.8849
+     ],
+     "closed": 2
     }
    ],
    "turkish": [],
    "flat": {
-    "n": 22,
-    "profit": -92.0
+    "n": 24,
+    "profit": 12.0
    },
    "unmatched": 0
   },
