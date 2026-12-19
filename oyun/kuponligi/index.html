@@ -1434,12 +1434,12 @@ async function loadOne(id){
 function route(){
   const h = decodeURIComponent(location.hash.slice(1));
   // üst çubuktan ya da başka sayfadan gelen eylemler: #giris, #kayit, #gizlilik, #hesap:sifre|kod|sil
-  const eylem = h === "giris" || h === "kayit" || h === "gizlilik" || h.startsWith("hesap:");
+  const eylem = h === "giris" || h === "kayit" || h === "gizlilik" || h.startsWith("hesap:") || (h === "ben" && !S.ad);   // ben: Kuponlarım kısayolu, giriş yoksa giriş
   if (eylem) {
     history.replaceState(null, "", location.pathname + location.search + (S.lastHash || "#yap"));
     if (h === "gizlilik") $("#gizlilik").showModal();
     else if (h.startsWith("hesap:")) { if (S.ad) showHesap(h.slice(6)); else showAuth("giris"); }
-    else if (!S.ad) { showAuth(h); window.scrollTo({top: 0, behavior: "smooth"}); }
+    else if (!S.ad) { showAuth(h === "ben" ? "giris" : h); window.scrollTo({top: 0, behavior: "smooth"}); }
     return route();
   }
   S.lastHash = location.hash;

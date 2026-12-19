@@ -9,8 +9,75 @@
   "background_color": "#0f1613",
   "theme_color": "#0f1613",
   "icons": [
-    {"src": "/ikon/ikon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "/ikon/ikon-512.png", "sizes": "512x512", "type": "image/png"},
-    {"src": "/ikon/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {
+      "src": "/ikon/ikon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/ikon/ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/ikon/ikon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Kupon yap",
+      "short_name": "Kupon yap",
+      "description": "Kupon Ligi bülteni: bugünün maçlarından kuponunu yap",
+      "url": "/oyun/kuponligi/?kaynak=kisayol#yap",
+      "icons": [
+        {
+          "src": "/ikon/kisayol-kupon.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Kuponlarım",
+      "short_name": "Kuponlarım",
+      "description": "Kupon Ligi'ndeki kuponların ve puanın",
+      "url": "/oyun/kuponligi/?kaynak=kisayol#ben",
+      "icons": [
+        {
+          "src": "/ikon/kisayol-kuponlarim.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Sıralama",
+      "short_name": "Sıralama",
+      "description": "Kupon Ligi dünya sıralaması ve şampiyonlar",
+      "url": "/oyun/kuponligi/?kaynak=kisayol#siralama",
+      "icons": [
+        {
+          "src": "/ikon/kisayol-siralama.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Maç tahminleri",
+      "short_name": "Tahminler",
+      "description": "Modelin ve iddaa'nın maç olasılıkları",
+      "url": "/?kaynak=kisayol#maclar",
+      "icons": [
+        {
+          "src": "/ikon/ikon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }
