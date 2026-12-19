@@ -1246,7 +1246,8 @@ async function couponImage(c){
   x.fillStyle = avColor(c.ad); x.beginPath(); x.arc(P + 40, 214, 32, 0, 7); x.fill();
   x.fillStyle = "#fff"; x.font = F(600, 32); x.textAlign = "center"; x.fillText([...c.ad][0].toLocaleUpperCase("tr"), P + 40, 216); x.textAlign = "left";
   x.fillStyle = C.ink; x.font = F(600, 36); x.fillText(fit(x, c.ad + (c.bot ? " (BOT)" : ""), 470), P + 90, 200);
-  x.fillStyle = C.mut; x.font = F(400, 24); x.fillText(`${c.n} maç · ${when(c.created)}`, P + 90, 238);
+  const pr = couponProb(c);                 // ihtimal başlık satırında (19 Ara 2026: alt satırda adresin üstüne biniyordu)
+  x.fillStyle = C.mut; x.font = F(400, 24); x.fillText(fit(x, `${c.n} maç · ${when(c.created)}${pr ? ` · ihtimal ${probTxt(pr.p0)}` : ""}`, 470), P + 90, 238);
   const stc = {bekliyor:[C.cell, C.mut], tuttu:[C.hitS, C.hit], yatti:[C.missS, C.miss], iade:[C.cell, C.mut]}[c.status] || [C.cell, C.mut];
   x.textAlign = "right"; x.fillStyle = C.ink; x.font = F(500, 64, "n"); x.fillText(f2(c.odds), W - P - 8, 196);
   const bt = ST[c.status] + (c.status === "tuttu" ? ` · +${f2(c.points)} puan` : ""); x.font = F(600, 22);
@@ -1263,10 +1264,11 @@ async function couponImage(c){
     x.fillStyle = C.ink; x.font = F(500, 34, "n"); x.textAlign = "right"; x.fillText(f2(l.odds), W - P - 8, cy); x.textAlign = "left";
     if (i < n - 1) { x.strokeStyle = C.line; x.lineWidth = 1; x.beginPath(); x.moveTo(P + 60, y + RH); x.lineTo(W - P, y + RH); x.stroke(); }
   });
+  const url = "tahmin.kaankara.com.tr/oyun/kuponligi";
+  x.font = F(600, 24); const uw = x.measureText(url).width;
   x.fillStyle = C.mut; x.font = F(400, 24);
-  const pr = couponProb(c);
-  x.fillText((c.status === "bekliyor" ? `Tutarsa ${f2(c.odds)} puan` : "Kendi kuponunu yap, sıralamaya gir") + (pr ? ` · ihtimal ${probTxt(pr.p0)}` : ""), P, H - 52);
-  x.fillStyle = C.model; x.font = F(600, 24); x.textAlign = "right"; x.fillText("tahmin.kaankara.com.tr/oyun/kuponligi", W - P, H - 52); x.textAlign = "left";
+  x.fillText(fit(x, c.status === "bekliyor" ? `Tutarsa ${f2(c.odds)} puan` : "Kendi kuponunu yap, sıralamaya gir", W - 2 * P - uw - 28), P, H - 52);
+  x.fillStyle = C.model; x.font = F(600, 24); x.textAlign = "right"; x.fillText(url, W - P, H - 52); x.textAlign = "left";
   return new Promise(r => cv.toBlob(r, "image/png"));
 }
 document.addEventListener("click", async e => {
