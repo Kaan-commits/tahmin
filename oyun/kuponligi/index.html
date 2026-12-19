@@ -71,6 +71,23 @@ section[hidden],[hidden]{display:none!important}
 .auth label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
 .auth input{width:100%;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
 .err{color:var(--miss);font-size:13.5px;margin:0}
+/* hesap, gizlilik, kurtarma kodu (19 Ara 2026) */
+.chk{display:flex !important;gap:8px;align-items:flex-start;font-size:13px;color:var(--muted)}
+.chk input{width:auto !important;margin-top:3px}
+.linkb{background:none;border:0;padding:0;color:var(--model);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline;justify-self:start}
+dialog.dlg{border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);padding:20px;max-width:min(620px,92vw);max-height:85vh;overflow:auto}
+dialog.dlg::backdrop{background:rgb(0 0 0 / .55)}
+dialog.dlg h2{margin:0 0 10px;font-size:20px}
+dialog.dlg h3{margin:14px 0 4px;font-size:15px}
+dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
+.kod{font-family:var(--f-num);font-size:22px;letter-spacing:.06em;background:var(--cell);border:1px dashed var(--model);border-radius:8px;padding:12px;text-align:center;user-select:all;margin:10px 0}
+.hesap{display:grid;gap:16px}
+.hesap form{display:grid;gap:8px;max-width:420px}
+.hesap h3{margin:0;font-size:15px}
+.hesap input{font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px 11px}
+.uyari{border:1px solid var(--model);background:var(--model-soft);border-radius:8px;padding:10px 12px;font-size:14px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.flag{background:none;border:0;color:var(--muted);cursor:pointer;font-size:13px;padding:2px 4px}
+.flag:hover{color:var(--miss)}
 .rules{font-size:14px}
 .rules summary{cursor:pointer;font-weight:600}
 .rules ul{margin:8px 0 0;padding-left:20px;display:grid;gap:3px;color:var(--muted)}
@@ -321,6 +338,8 @@ footer p{margin:0}
   <div class="davet" id="davet" hidden><span>🔔 <b>Kuponun tutunca haber verelim mi?</b> Kuponundaki maçlarda gol olunca, kupon tutunca ya da yatınca, takip ettiğin oyuncu kupon yapınca bildirim gelir. Kupon hakkın kaldıysa ya da günün maçına tahmin yapmadıysan maçlardan önce hatırlatırız.</span>
     <span class="row"><button class="btn pri sm" id="davet-ac">Bildirimleri aç</button><button class="x" id="davet-x" aria-label="Kapat">×</button></span></div>
   <div class="card" id="auth" hidden></div>
+  <div class="uyari" id="uyari" hidden></div>
+  <div class="card hesap" id="hesap" hidden></div>
 
   <nav class="tabs" aria-label="Kupon Ligi">
     <a href="#yap" data-tab="yap">Kupon yap</a>
@@ -367,8 +386,37 @@ footer p{margin:0}
   <footer>
     <p>Oranlar Tahmin Masası'nın her güncellemede iddaa bülteninden aldığı oranlar. Kupona girdiği anda sabitlenir. Sonuçlar normal süre skoruyla, maçlar bittikten sonraki ilk güncellemede işlenir. Ertelenen ya da iptal edilen maç 1,00 sayılır.</p>
     <p>Gerçek para yok; bu bir puan oyunu. Bahis tavsiyesi değildir. 18 yaşından küçükler bahis oynayamaz.</p>
-    <p><a href="../../">Haftanın maç tahminleri</a> · <a href="../">Diğer oyunlar</a></p>
+    <p><a href="../../">Haftanın maç tahminleri</a> · <a href="../">Diğer oyunlar</a> · <button class="linkb" data-gizlilik>Gizlilik</button></p>
+    <p>Tahmin Masası tek kişinin, para harcanmadan, keyif için yürüttüğü kişisel bir proje.</p>
   </footer>
+  <dialog class="dlg" id="gizlilik"><h2>Gizlilik ve kişisel veriler</h2>
+    <p>Kupon Ligi, Tahmin Masası'nın ticari olmayan, tek kişinin yürüttüğü bir puan oyunu. Veri sorumlusu siteyi yürüten kişidir; soruların ve taleplerin için: <a href="mailto:kaan@kaankara.com.tr">kaan@kaankara.com.tr</a>. Bu metin 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında seni bilgilendirmek için yazıldı.</p>
+    <h3>Hangi verileri tutuyoruz</h3>
+    <ul>
+      <li><b>Kullanıcı adın:</b> sıralamada, kuponlarında ve oyuncu sayfanda herkese görünür.</li>
+      <li><b>Şifren:</b> kendisi değil, geri çevrilemeyen özeti (PBKDF2). Kurtarma kodunun da yalnız özeti.</li>
+      <li><b>Oyun verilerin:</b> kuponların, seçimlerin, puanların, attığın emojiler, takip ettiklerin, günün maçı tahminlerin, yaptığın bildirimler. Kuponların ve puanların herkese görünür.</li>
+      <li><b>Bildirim açarsan:</b> tarayıcının bildirim adresi ve şifreleme anahtarları.</li>
+      <li><b>Güvenlik için:</b> oturum anahtarının özeti ve çok sayıda hatalı girişi engellemek için IP adresinin geri çevrilemeyen özeti (en çok 1 gün).</li>
+    </ul>
+    <p>E-posta, gerçek ad, telefon ya da konum istemiyoruz. Çerez kullanmıyoruz; giriş bilgin ve kupon kağıdın yalnız kendi tarayıcının deposunda durur.</p>
+    <h3>Ne için kullanıyoruz</h3>
+    <p>Yalnız oyunu oynatmak (kupon, puan, sıralama, takip), istersen bildirim göndermek ve kötüye kullanımı engellemek için. Verilerin satılmaz, kimseyle paylaşılmaz, reklam yok.</p>
+    <h3>Nerede saklanıyor</h3>
+    <p>Veriler Cloudflare'in (Workers, D1) sunucularında, yurt dışında saklanabilir. Bildirimler tarayıcının üreticisinin bildirim servisi (Google, Apple, Mozilla) üzerinden gider. Canlı skor için tarayıcın doğrudan iddaa'nın sonuç servisine bağlanır.</p>
+    <h3>Ne kadar süre</h3>
+    <p>Hesabın durdukça. "Hesabımı sil" dediğinde hesabın, kuponların, puanların, tahminlerin, takiplerin ve emojilerin hemen ve geri dönüşsüz silinir. Oturumlar en çok 180 gün sürer.</p>
+    <h3>Hakların</h3>
+    <p>KVKK'nın 11. maddesindeki haklara sahipsin: verilerinin işlenip işlenmediğini öğrenme, düzeltilmesini ya da silinmesini isteme ve diğerleri. Silme hakkını "Hesap" menüsündeki "Hesabımı sil" ile kendin, hemen kullanabilirsin; diğer talepler için yukarıdaki adrese yazabilirsin.</p>
+    <p>Kupon Ligi gerçek parayla oynanmaz, ödül yoktur, bahis tavsiyesi değildir. 18 yaşından büyükler içindir.</p>
+    <p class="muted" style="font-size:12.5px">Son güncelleme: 19 Aralık 2026</p>
+    <form method="dialog"><button class="btn">Kapat</button></form>
+  </dialog>
+  <dialog class="dlg" id="kodd"><h2>Kurtarma kodun</h2>
+    <p>E-posta tutmuyoruz. Şifreni unutursan hesabına <b>yalnız bu kodla</b> girebilirsin. Bir yere kaydet (not, ekran görüntüsü, şifre yöneticisi). Bu kodu bir daha gösteremeyiz; kaybedersen "Hesap" menüsünden yenisini alabilirsin.</p>
+    <div class="kod" id="kod-v"></div>
+    <div class="row"><button class="btn pri" id="kod-copy">Kopyala</button><form method="dialog"><button class="btn">Kaydettim</button></form></div>
+  </dialog>
 </div>
 <aside class="rail" id="rail-r" aria-label="Kupon kağıdı">
   <div class="blk" id="slip-dock"></div>
@@ -641,18 +689,25 @@ function renderAcct(){
   a.innerHTML = `<span><a href="#oyuncu/${encodeURIComponent(S.ad)}"><b>${esc(S.ad)}</b></a> · bugün <b class="num">${S.bugun}/${S.gunluk}</b> kupon
       <span class="pips" aria-hidden="true">${Array.from({length:S.gunluk},(_,i)=>`<i class="${i<S.bugun?"on":""}"></i>`).join("")}</span>
       <span class="muted">${left ? `· ${left} hakkın kaldı` : "· yarın yeni hak"}</span></span>
-    <span class="row"><button class="btn sm" id="bildirim" hidden></button><button class="btn sm" id="logout">Çıkış</button></span>`;
+    <span class="row"><button class="btn sm" id="bildirim" hidden></button><button class="btn sm" id="hesapb">Hesap</button><button class="btn sm" id="logout">Çıkış</button></span>`;
   pushUi();
 }
+function showKod(k){ if (!k) return; $("#kod-v").textContent = k; $("#kodd").showModal(); }
 function showAuth(mode){
-  const box = $("#auth"); box.hidden = false;
+  const box = $("#auth"); box.hidden = false; $("#hesap").hidden = true;
+  const reset = mode === "sifirla";
   box.innerHTML = `<form class="auth" id="authf">
-    <div class="seg"><button type="button" data-m="giris" aria-pressed="${mode==="giris"}">Giriş</button><button type="button" data-m="kayit" aria-pressed="${mode==="kayit"}">Kayıt ol</button></div>
+    ${reset ? `<h3 style="margin:0">Şifremi unuttum</h3><small class="muted">Kayıt olurken verilen kurtarma koduyla yeni şifre belirle.</small>`
+      : `<div class="seg"><button type="button" data-m="giris" aria-pressed="${mode==="giris"}">Giriş</button><button type="button" data-m="kayit" aria-pressed="${mode==="kayit"}">Kayıt ol</button></div>`}
     <label>Kullanıcı adı<input name="ad" autocomplete="username" required minlength="3" maxlength="20" autocapitalize="off" spellcheck="false"></label>
-    <label>Şifre<input name="sifre" type="password" autocomplete="${mode==="kayit"?"new-password":"current-password"}" required minlength="6"></label>
-    ${mode==="kayit" ? `<small class="muted">Kullanıcı adın sıralamada ve kuponlarında herkese görünür. E-posta istemiyoruz; şifreni unutursan hesabı geri alamazsın.</small>` : ""}
+    ${reset ? `<label>Kurtarma kodu<input name="kod" required autocapitalize="characters" spellcheck="false" placeholder="ABCD-EFGH-JKLM-NPQR"></label>
+      <label>Yeni şifre<input name="sifre" type="password" autocomplete="new-password" required minlength="6"></label>`
+      : `<label>Şifre<input name="sifre" type="password" autocomplete="${mode==="kayit"?"new-password":"current-password"}" required minlength="6"></label>`}
+    ${mode==="kayit" ? `<small class="muted">Kullanıcı adın sıralamada ve kuponlarında herkese görünür. E-posta istemiyoruz; kayıttan sonra sana bir kurtarma kodu vereceğiz, şifreni unutursan onunla girersin.</small>
+      <label class="chk"><input type="checkbox" name="onay" required><span>18 yaşından büyüğüm. <button type="button" class="linkb" data-gizlilik>Gizlilik metnini</button> okudum; verilerimin bu metne göre işlenmesini ve yurt dışındaki sunucularda saklanmasını kabul ediyorum.</span></label>` : ""}
+    ${mode==="giris" ? `<button type="button" class="linkb" data-auth="sifirla">Şifremi unuttum</button>` : ""}
     <p class="err" id="aerr" hidden></p>
-    <div class="row"><button class="btn pri" type="submit">${mode==="kayit"?"Kayıt ol":"Giriş yap"}</button><button class="btn" type="button" id="acancel">Vazgeç</button></div>
+    <div class="row"><button class="btn pri" type="submit">${reset ? "Şifreyi sıfırla" : mode==="kayit"?"Kayıt ol":"Giriş yap"}</button><button class="btn" type="button" id="acancel">Vazgeç</button></div>
   </form>`;
   box.querySelectorAll("[data-m]").forEach(b=>b.onclick = ()=>showAuth(b.dataset.m));
   $("#acancel").onclick = ()=>{ box.hidden = true; };
@@ -660,20 +715,73 @@ function showAuth(mode){
   $("#authf").onsubmit = async e => {
     e.preventDefault(); const fd = new FormData(e.target); const btn = e.target.querySelector("[type=submit]"); btn.disabled = true;
     try {
-      setAuth(await api(mode==="kayit" ? "/kayit" : "/giris", {ad: fd.get("ad"), sifre: fd.get("sifre")}));
-      box.hidden = true; await refreshMe(); loadGunun(); toast(mode==="kayit" ? `Hoş geldin, ${S.ad}!` : `Tekrar hoş geldin, ${S.ad}`); route();
+      const d = reset ? await api("/sifre/sifirla", {ad: fd.get("ad"), kod: fd.get("kod"), yeni: fd.get("sifre")})
+        : await api(mode==="kayit" ? "/kayit" : "/giris", {ad: fd.get("ad"), sifre: fd.get("sifre"), ...(mode==="kayit" ? {onay: fd.get("onay") === "on"} : {})});
+      setAuth(d);
+      box.hidden = true; await refreshMe(); loadGunun();
+      toast(reset ? "Şifren değişti. Eski kurtarma kodun artık geçersiz." : mode==="kayit" ? `Hoş geldin, ${S.ad}!` : `Tekrar hoş geldin, ${S.ad}`); route();
+      showKod(d.kurtarma);
     } catch (err) { const p = $("#aerr"); p.hidden = false; p.textContent = err.message; }
     btn.disabled = false;
   };
 }
+// Hesap ayarları (19 Ara 2026): şifre değiştir, yeni kurtarma kodu, hesabı sil
+function showHesap(){
+  const h = $("#hesap");
+  if (!h.hidden) { h.hidden = true; return; }
+  $("#auth").hidden = true; h.hidden = false;
+  const pw = (n, l, ac) => `<input name="${n}" type="password" autocomplete="${ac}" required minlength="6" placeholder="${l}" aria-label="${l}">`;
+  h.innerHTML = `<form data-h="sifre"><h3>Şifreyi değiştir</h3>${pw("eski","Şu anki şifre","current-password")}${pw("yeni","Yeni şifre","new-password")}
+      <button class="btn sm" type="submit">Değiştir</button><small class="muted">Diğer cihazlardaki oturumların kapanır.</small></form>
+    <form data-h="kod"><h3>Kurtarma kodu</h3><small class="muted">${S.kurtarma ? "Eski kodun geçersiz olur, yenisi bir kez gösterilir." : "Henüz kurtarma kodun yok. Şifreni unutursan hesabına dönebilmek için bir tane al."}</small>
+      ${pw("sifre","Şifren","current-password")}<button class="btn sm" type="submit">Yeni kurtarma kodu al</button></form>
+    <form data-h="sil"><h3>Hesabımı sil</h3><small class="muted">Hesabın, bütün kuponların, puanların, günün maçı tahminlerin, takiplerin ve emojilerin geri dönüşsüz silinir.</small>
+      ${pw("sifre","Şifren","current-password")}<button class="btn sm" type="submit" style="border-color:var(--miss);color:var(--miss)">Hesabımı sil</button></form>
+    <p class="err" id="herr" hidden></p>
+    <div class="row"><button class="linkb" data-gizlilik>Gizlilik metni</button><button class="btn sm" type="button" id="hkapat">Kapat</button></div>`;
+  $("#hkapat").onclick = () => { h.hidden = true; };
+  h.querySelectorAll("form").forEach(f => f.onsubmit = async e => {
+    e.preventDefault(); const fd = new FormData(f), k = f.dataset.h, err = $("#herr"); err.hidden = true;
+    try {
+      if (k === "sifre") { await api("/sifre/degistir", {eski: fd.get("eski"), yeni: fd.get("yeni")}); f.reset(); toast("Şifren değişti."); }
+      if (k === "kod") { const d = await api("/kurtarma", {sifre: fd.get("sifre")}); f.reset(); S.kurtarma = true; renderUyari(); showKod(d.kurtarma); }
+      if (k === "sil") {
+        if (!confirm(`${S.ad} hesabı ve bütün kuponları kalıcı olarak silinecek. Emin misin?`)) return;
+        await api("/hesap/sil", {sifre: fd.get("sifre")}); h.hidden = true; setAuth(null); toast("Hesabın silindi.", 3500); route(); loadRails(); loadGunun();
+      }
+    } catch (x) { err.hidden = false; err.textContent = x.message; }
+  });
+}
+// Eski üyeler: gizlilik onayı yoksa ya da kurtarma kodu yoksa üstte uyarı
+function renderUyari(){
+  const u = $("#uyari");
+  if (!S.ad || (S.onay !== false && S.kurtarma !== false)) { u.hidden = true; return; }
+  u.hidden = false;
+  u.innerHTML = S.onay === false
+    ? `<span><b>Gizlilik metnimiz var.</b> Oynamaya devam etmeden önce oku ve onayla.</span><span class="row"><button class="btn sm" data-gizlilik>Oku</button><button class="btn pri sm" id="onayla">Okudum, onaylıyorum</button></span>`
+    : `<span><b>Kurtarma kodun yok.</b> E-posta tutmadığımız için şifreni unutursan hesabına yalnız bununla dönebilirsin.</span><button class="btn pri sm" id="kodal">Kod al</button>`;
+  const o = $("#onayla"); if (o) o.onclick = async () => { try { await api("/onay", {}); S.onay = true; renderUyari(); } catch (x) { toast(x.message); } };
+  const k = $("#kodal"); if (k) k.onclick = () => { $("#hesap").hidden = true; showHesap(); };
+}
 async function refreshMe(){
   if (!S.token) return renderAcct();
-  try { const d = await api("/ben"); S.bugun = d.bugun; S.gunluk = d.gunluk; S.ad = d.ad; } catch(e) {}
-  renderAcct(); renderSlip(); loadRails();
+  try { const d = await api("/ben"); S.bugun = d.bugun; S.gunluk = d.gunluk; S.ad = d.ad; S.onay = d.onay; S.kurtarma = d.kurtarma; } catch(e) {}
+  renderAcct(); renderUyari(); renderSlip(); loadRails();
 }
 document.addEventListener("click", async e => {
   const t = e.target.closest("[data-auth]"); if (t) { e.preventDefault(); showAuth(t.dataset.auth); window.scrollTo({top:0, behavior:"smooth"}); return; }
-  if (e.target.id === "logout") { try { await api("/cikis", {}); } catch(_) {} setAuth(null); toast("Çıkış yapıldı"); route(); loadRails(); loadGunun(); }
+  if (e.target.closest("[data-gizlilik]")) { e.preventDefault(); $("#gizlilik").showModal(); return; }
+  if (e.target.id === "hesapb") { showHesap(); return; }
+  const fl = e.target.closest("[data-flag]");
+  if (fl) {
+    if (!S.token) { toast("Bildirmek için giriş yap."); return; }
+    const [tur, hedef] = fl.dataset.flag.split("|");
+    const neden = prompt(tur === "oyuncu" ? `${hedef} adını neden uygunsuz buluyorsun? (isteğe bağlı)` : "Bu kuponda uygunsuz olan ne? (isteğe bağlı)");
+    if (neden === null) return;
+    try { await api("/bildir", {tur, hedef, neden}); toast("Bildirimin alındı, teşekkürler."); } catch (x) { toast(x.message); }
+    return;
+  }
+  if (e.target.id === "logout") { try { await api("/cikis", {}); } catch(_) {} setAuth(null); $("#hesap").hidden = true; renderUyari(); toast("Çıkış yapıldı"); route(); loadRails(); loadGunun(); }
 });
 
 // ---- bildirimler (Web Push): kupon tutunca/yatınca, kuponun kopyalanınca. Uygulamayı kurmak gerekmez (iPhone hariç) ----
@@ -925,7 +1033,7 @@ function couponCard(c, mini){
         <span class="o">${f2(l.odds)}${l.result==="iptal" ? "<small><br>1,00 sayıldı</small>" : l.p != null ? `<small title="Bu seçimin olasılığı">${probTxt(l.p)}</small>` : ""}</span></li>`; }).join("")}</ul>
     ${mini && c.legs.length > MAXL ? `<a class="morelegs" href="#kupon/${c.id}">+${c.legs.length - MAXL} maç daha →</a>` : ""}
     <div class="cf"><div class="reacts">${reacts}</div>
-      <div class="row"><button class="shr" data-share="${c.id}" title="Kuponu resim olarak paylaş" aria-label="Kuponu resim olarak paylaş">📷</button>${c.kopya ? `<small class="muted">🔁 ${c.kopya} kişi oynadı</small>` : ""}
+      <div class="row"><button class="shr" data-share="${c.id}" title="Kuponu resim olarak paylaş" aria-label="Kuponu resim olarak paylaş">📷</button>${!c.sahibi && !c.bot ? `<button class="flag" data-flag="oyuncu|${esc(c.ad)}" title="Uygunsuz kullanıcı adını bildir" aria-label="Uygunsuz kullanıcı adını bildir">⚑</button>` : ""}${c.kopya ? `<small class="muted">🔁 ${c.kopya} kişi oynadı</small>` : ""}
       ${canCopy && !c.sahibi ? `<button class="btn sm" data-copy="${c.id}">Aynı kuponu oyna</button>` : ""}</div></div>
   </article>`;
 }
@@ -1170,7 +1278,7 @@ async function loadPlayer(ad){
     const t = p.donem.tum, w = p.donem.hafta;
     h.innerHTML = `<div class="who" style="gap:14px"><span class="av" style="width:52px;height:52px;font-size:22px;background:${avColor(p.ad)}">${esc([...p.ad][0].toLocaleUpperCase("tr"))}</span>
         <span><h2>${esc(p.ad)}${p.bot ? `<span class="botb" style="font-size:12px">BOT</span>` : ""}</h2><small class="muted">${p.bot ? "Tahmin Masası modelinin her gün yaptığı 3 kupon: en olası, en kazançlı, çılgın. Geçebilir misin? · " : ""}Üye: ${dayLabel(p.uye+"T12:00:00Z")} ${p.uye.slice(0,4)}${p.ad===S.ad ? " · bu sensin" : ""}</small>
-          <span class="fl"><span><b id="pl-tc">${p.takipci}</b> takipçi · <b>${p.takip_ettigi}</b> takip</span>${p.ad!==S.ad ? `<button class="btn sm${p.ben_takip ? " on" : ""}" data-follow="${esc(p.ad)}" data-on="${p.ben_takip ? 1 : ""}">${p.ben_takip ? "✓ Takip ediliyor" : "+ Takip et"}</button>` : ""}</span></span></div>
+          <span class="fl"><span><b id="pl-tc">${p.takipci}</b> takipçi · <b>${p.takip_ettigi}</b> takip</span>${p.ad!==S.ad ? `<button class="btn sm${p.ben_takip ? " on" : ""}" data-follow="${esc(p.ad)}" data-on="${p.ben_takip ? 1 : ""}">${p.ben_takip ? "✓ Takip ediliyor" : "+ Takip et"}</button>` : ""}${p.ad!==S.ad && !p.bot ? `<button class="flag" data-flag="oyuncu|${esc(p.ad)}" title="Uygunsuz kullanıcı adını bildir">⚑ Bildir</button>` : ""}</span></span></div>
       <div class="stats" style="margin-top:14px">
         <div><small>Toplam puan</small><b>${f2(t.puan)}</b></div>
         <div><small>Dünya sırası</small><b>${t.sira ? "#"+t.sira : "–"}</b></div>
