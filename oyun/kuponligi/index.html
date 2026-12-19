@@ -115,7 +115,6 @@ dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .frow{display:flex;gap:10px;align-items:center}
 .frow input{flex:1;max-width:320px;font:inherit;font-size:14px;padding:7px 11px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
 .frow span{font-size:13px;white-space:nowrap}
-@media (max-width:640px){ .filt .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px} .filt .chips::-webkit-scrollbar{display:none} .filt .chip{flex:none} }
 .mtabs{display:flex;gap:4px;flex-wrap:wrap}
 .mtabs button{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:4px 10px;font-size:12.5px;font-weight:600;color:var(--muted);cursor:pointer}
 .mtabs button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
@@ -320,9 +319,29 @@ dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .ov .row{justify-content:flex-end} .ov a.btn{text-decoration:none}
 footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
 footer p{margin:0}
-/* üst çubuk ortak: /ust.js (19 Ara 2026). Geniş ekranda sayfadaki sekmeler çubukta */
+/* üst çubuk ortak: /ust.js (19 Ara 2026); sayfa sekmeleri çubukta */
 .toast{top:calc(var(--tbh,0px) + 14px)}
-@media (min-width:1101px){ .wrap>.tabs{display:none} }
+/* gün çubuğu (ana sitedeki gibi): bir gün, oklarla gezilir; kaydırırken üstte kalır */
+.daybar{position:sticky;top:var(--tbh,0px);transition:top .22s ease;z-index:14;display:flex;align-items:center;gap:8px;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line)}
+.daybar button{font:600 20px/1 var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;min-width:44px;height:44px;cursor:pointer}
+.daybar button:disabled{opacity:.3;cursor:default}
+.daybar button:not(:disabled):hover{border-color:var(--model);color:var(--model)}
+.daybar .dlab{flex:1;text-align:center;font-family:var(--f-display);font-size:22px;font-weight:700;line-height:1.1}
+.daybar .dlab small{display:block;font-family:var(--f-body);font-size:12.5px;font-weight:500;color:var(--muted)}
+.daybar .dtoday{font-size:13px;padding:0 12px;min-width:0}
+/* filtre satırı: arama, lig paneli, küçük kart pazarı */
+.frow{flex-wrap:wrap}
+.ligb{font:600 14px var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 12px;cursor:pointer;display:inline-flex;gap:8px;align-items:center;white-space:nowrap;max-width:100%}
+.ligb:hover,.ligb[aria-expanded="true"]{border-color:var(--model)}
+.ligb.on{border-color:var(--model);color:var(--model);background:var(--model-soft)}
+.ligb i{display:inline-flex;gap:2px} .ligb i b{width:8px;height:8px;border-radius:2px;background:var(--lc)}
+.seg.gor button{padding:7px 11px;font-size:13px}
+.ligp{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;gap:12px}
+.ligp[hidden]{display:none}
+.ligp .lg-g{display:grid;gap:6px}
+.ligp .lg-g>small{font:600 11.5px var(--f-num);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ligp .row{justify-content:space-between}
+@media (max-width:640px){ .frow input{max-width:none;flex-basis:100%} .frow #say{margin-left:auto} .ligp .chips{flex-wrap:wrap} }
 /* şampiyonlar duvarı */
 .sw{display:grid;gap:8px}
 .sw h3{margin:14px 0 2px}
@@ -342,7 +361,7 @@ footer p{margin:0}
 .sw-u a small{font-family:var(--f-num);color:var(--muted)}
 </style>
 
-<script>window.UST_AYAR = {sayfa: "kuponligi", kendi: true, aktif: "yap", bolumler: [["#yap", "Kupon yap", "yap"], ["#akis", "Son kuponlar", "akis"], ["#siralama", "Sıralama", "siralama"]]};</script>
+<script>window.UST_AYAR = {sayfa: "kuponligi", marka: "Kupon <i>Ligi</i>", markaHref: "#yap", kendi: true, aktif: "yap", bolumler: [["#yap", "Kupon yap", "yap"], ["#akis", "Son kuponlar", "akis"], ["#siralama", "Sıralama", "siralama"]]};</script>
 <script src="/ust.js"></script>
 <div class="shell">
 <aside class="rail" id="rail-l" aria-label="Öne çıkanlar">
@@ -362,23 +381,18 @@ footer p{margin:0}
   <div class="card" id="auth" hidden></div>
   <div class="uyari" id="uyari" hidden></div>
   
-  <nav class="tabs" aria-label="Kupon Ligi">
-    <a href="#yap" data-tab="yap">Kupon yap</a>
-    <a href="#akis" data-tab="akis">Son kuponlar</a>
-    <a href="#siralama" data-tab="siralama">Sıralama</a>
-    <a href="#ben" data-tab="oyuncu" id="t-ben">Kuponlarım</a>
-  </nav>
-
   <!-- KUPON YAP -->
   <section id="yap" hidden>
     <div id="gunun" style="margin-bottom:16px"></div>
-    <details class="rules card"><summary>Kurallar</summary><ul id="rules"></ul></details>
+    <nav class="daybar" id="gun" aria-label="Gün seçimi"></nav>
     <div class="filt">
-      <div class="frow"><input id="ara" type="search" placeholder="Takım ara" autocomplete="off" aria-label="Takım ya da lig ara"><span id="say" class="muted"></span></div>
-      <div class="chips" id="gun" aria-label="Gün"></div>
-      <div class="chips" id="lig" aria-label="Lig"></div>
+      <div class="frow"><input id="ara" type="search" placeholder="Takım ara (bütün günler)" autocomplete="off" aria-label="Takım ya da lig ara">
+        <button class="ligb" id="ligb" type="button" aria-expanded="false" aria-controls="lig"></button>
+        <div class="seg gor" id="gor" role="group" aria-label="Küçük kartlarda gösterilen pazar"><button type="button" data-g="ms">1 · X · 2</button><button type="button" data-g="au">2,5 Alt/Üst</button></div></div>
+      <div class="ligp" id="lig" hidden></div>
     </div>
     <div id="bulten" class="feed" style="margin-top:4px"><p class="load">Bülten yükleniyor…</p></div>
+    <details class="rules card" style="margin-top:22px"><summary>Kurallar</summary><ul id="rules"></ul></details>
   </section>
 
   <!-- SON KUPONLAR -->
@@ -681,7 +695,7 @@ function legNow(l, h, a, ih, ia){
 
 // ---- durum ----
 const S = { token: localStorage.getItem("kl_token"), ad: localStorage.getItem("kl_ad"), bugun: 0, gunluk: 3,
-  bulten: null, byId: new Map(), lig: "", gun: "", q: "", cat: new Map(), big: new Set(), istOpen: new Set(), slip: JSON.parse(localStorage.getItem("kl_slip") || "[]"), kopya: null, open: new Set(), showSlip: false,
+  bulten: null, byId: new Map(), ligs: new Set(JSON.parse(localStorage.getItem("kl_ligler") || "[]")), ligOpen: false, gor: localStorage.getItem("kl_gor") === "au" ? "au" : "ms", gun: "", q: "", cat: new Map(), big: new Set(), istOpen: new Set(), slip: JSON.parse(localStorage.getItem("kl_slip") || "[]"), kopya: null, open: new Set(), showSlip: false,
   rules: {min:3, max:10, gunluk:3, emojiler:["👍","🔥","😮","😂","👎"]} };
 async function api(path, body){
   const r = await fetch(API + path, { method: body ? "POST" : "GET", headers: { ...(body ? {"Content-Type":"application/json"} : {}),
@@ -700,12 +714,11 @@ function setAuth(d){
 }
 function renderAcct(){
   const a = $("#acct");
-  $("#t-ben").hidden = !S.ad;
+  a.hidden = !S.ad;                          // giriş yoksa kart yok: Giriş / Kayıt üst çubukta
   if (!S.ad){
     renderTb();
     $("#davet").hidden = true;
-    a.innerHTML = `<span>Kupon yapmak, emoji atmak ve sıralamaya girmek için bir kullanıcı adı al. E-posta istemiyoruz.</span>
-      <span class="row"><button class="btn sm" data-auth="giris">Giriş yap</button><button class="btn pri sm" data-auth="kayit">Kayıt ol</button></span>`;
+    a.innerHTML = "";
     return;
   }
   const left = Math.max(0, S.gunluk - S.bugun);
@@ -877,31 +890,62 @@ async function loadBulten(){
   if (S.slip.length < before) toast("Kupon kağıdındaki bazı maçlar başladı, çıkarıldı.");
   renderBulten(); renderSlip();
 }
+// gün anahtarı (TR tarihi) ve tam tarih; lig grupları (filtre paneli)
+const dk = iso => trDate(iso).toISOString().slice(0, 10);
+const GUN_TAM = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+const AY_TAM = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+const tamTarih = g => { const d = new Date(g + "T12:00:00Z"); return `${d.getUTCDate()} ${AY_TAM[d.getUTCMonth()]} ${GUN_TAM[d.getUTCDay()]}`; };
+const AVL = ["Premier Lig","La Liga","Serie A","Bundesliga","Ligue 1","Championship","Eredivisie","Portekiz Ligi","Belçika Ligi","2. Bundesliga"];
+const LGRUP = [
+  ["Türkiye", l => /^(Süper Lig|1\. Lig)$|Türkiye/.test(l)],
+  ["Avrupa kupaları", l => /^(Şampiyonlar|Avrupa|Konferans) Ligi$|UEFA/.test(l)],
+  ["Avrupa ligleri", l => AVL.includes(l)],
+  ["Kupalar ve diğer ligler", () => true],
+];
 const norm = t => String(t || "").toLocaleLowerCase("tr").replace(/[ıi̇]/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 function renderBulten(){
   const B = S.bulten; if (!B) return;
   const q = norm(S.q.trim());
   const hit = m => !q || norm(m.ev).includes(q) || norm(m.dep).includes(q) || norm(m.lig).includes(q);
-  const gunler = [...new Set(B.maclar.map(m=>dayLabel(m.ko)))];
-  if (S.gun && !gunler.includes(S.gun)) S.gun = "";
-  const today = dayLabel(new Date().toISOString()), tom = dayLabel(new Date(Date.now() + 864e5).toISOString());
-  const gname = g => g === today ? "Bugün" : g === tom ? "Yarın" : g;
-  const byDay = B.maclar.filter(m => (!S.gun || dayLabel(m.ko) === S.gun) && hit(m));
+  // gün: TR tarih anahtarı; açılışta bugün (bugün maç yoksa ilk gün). Aramada bütün günler.
+  const gunler = [...new Set(B.maclar.map(m=>dk(m.ko)))].sort();
+  const today = dk(new Date().toISOString()), tom = dk(new Date(Date.now() + 864e5).toISOString());
+  if (!gunler.includes(S.gun)) S.gun = gunler.includes(today) ? today : gunler.find(g => g > today) || gunler[0] || "";
+  const arama = !!q, gi = gunler.indexOf(S.gun);
+  const byDay = B.maclar.filter(m => (arama || dk(m.ko) === S.gun) && hit(m));
+  const ms = byDay.filter(m => !S.ligs.size || S.ligs.has(m.lig));
+  const gbaslik = g => g === today ? "Bugün" : g === tom ? "Yarın" : GUN_TAM[new Date(g + "T12:00:00Z").getUTCDay()];
+  $("#gun").innerHTML = arama
+    ? `<button type="button" disabled aria-label="Önceki gün">‹</button><div class="dlab">Arama<small>bütün günler · ${ms.length} maç</small></div><button type="button" disabled aria-label="Sonraki gün">›</button>`
+    : `<button type="button" data-gd="-1" aria-label="Önceki gün"${gi <= 0 ? " disabled" : ""}>‹</button>
+      <div class="dlab">${gbaslik(S.gun)}<small>${tamTarih(S.gun)} · ${ms.length} maç</small></div>
+      ${S.gun !== today && gunler.includes(today) ? `<button type="button" class="dtoday" data-gt="${today}">Bugün</button>` : ""}
+      <button type="button" data-gd="1" aria-label="Sonraki gün"${gi >= gunler.length - 1 ? " disabled" : ""}>›</button>`;
+  // ligler: tek düğme + gruplu panel (çoklu seçim, sayılar o günün maçları)
   const ligs = [...new Set(B.maclar.map(m=>m.lig))].sort((x,y)=>ligRank(x)-ligRank(y) || x.localeCompare(y, "tr"));
   const nLig = l => byDay.filter(m => m.lig === l).length;
-  $("#gun").innerHTML = [["", "Bütün günler"], ...gunler.map(g=>[g, gname(g)])].map(([k,n])=>`<button class="chip" data-gun="${esc(k)}" aria-pressed="${S.gun===k}">${esc(n)}</button>`).join("");
-  $("#lig").innerHTML = [["", "Bütün ligler"], ...ligs.map(l=>[l,l])].map(([k,n])=>{ const c = k ? nLig(k) : byDay.length;
-    return `<button class="chip" data-lig="${esc(k)}" aria-pressed="${S.lig===k}"${k ? ` style="--lc:${ligCol(k)}"` : ""}${k && !c && S.lig !== k ? " hidden" : ""}>${k ? "<i></i>" : ""}${esc(n)} <span class="muted">${c}</span></button>`; }).join("");
-  const ms = byDay.filter(m => !S.lig || m.lig === S.lig);
-  $("#say").textContent = `${ms.length} maç`;
-  if (!ms.length) { $("#bulten").innerHTML = `<p class="empty">${B.maclar.length ? "Bu filtrelere uyan maç yok." : "Şu an bültende oynanabilir maç yok. Yeni maçlar sitenin bir sonraki güncellemesiyle gelir."}</p>`; return; }
+  const secili = [...S.ligs].filter(l => ligs.includes(l));
+  const lb = $("#ligb");
+  lb.classList.toggle("on", secili.length > 0);
+  lb.innerHTML = secili.length ? `<i>${secili.slice(0, 4).map(l => `<b style="--lc:${ligCol(l)}"></b>`).join("")}</i>${secili.length === 1 ? esc(secili[0]) : `${secili.length} lig`} ▾` : `Bütün ligler ▾`;
+  lb.setAttribute("aria-expanded", S.ligOpen);
+  const lp = $("#lig"); lp.hidden = !S.ligOpen;
+  if (S.ligOpen) {
+    const grp = LGRUP.map(([ad, f]) => [ad, ligs.filter(l => LGRUP.find(x => x[1](l)) === LGRUP.find(x => x[0] === ad))]);
+    lp.innerHTML = grp.map(([ad, ls]) => { const vis = ls.filter(l => nLig(l) || S.ligs.has(l)); return vis.length ? `<div class="lg-g"><small>${ad}</small><div class="chips">${vis.map(l =>
+        `<button type="button" class="chip" data-lig="${esc(l)}" aria-pressed="${S.ligs.has(l)}" style="--lc:${ligCol(l)}"><i></i>${esc(l)} <span class="muted">${nLig(l)}</span></button>`).join("")}</div></div>` : ""; }).join("")
+      + `<div class="row"><button type="button" class="linkb" data-lig-tumu ${secili.length ? "" : "disabled"}>Bütün ligler</button><button type="button" class="btn sm pri" data-lig-kapat>Tamam</button></div>`;
+  }
+  $("#gor").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.g === S.gor));
+  if (!ms.length) { $("#bulten").innerHTML = `<p class="empty">${!B.maclar.length ? "Şu an bültende oynanabilir maç yok. Yeni maçlar sitenin bir sonraki güncellemesiyle gelir."
+      : arama ? "Aramana uyan maç yok." : S.ligs.size ? "Bu günde seçtiğin liglerde maç yok. Başka bir güne bak ya da lig seçimini değiştir." : "Bu günde maç yok."}</p>`; return; }
   const sel = new Map(S.slip.map(x=>[x.m, x]));
   const optBtn = (m, mine) => o => { const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
     return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${esc(shortText(o[0],o[1],o[2]))}</span><b>${f2(o[3])}</b></button>`; };
   const mkt = (m, mine) => g => `<div class="mkt${g.os.length > 9 ? " wide" : ""}"><small>${esc(g.name)}</small><div class="opts">${g.os.map(optBtn(m, mine)).join("")}</div></div>`;
   let html = "", lastDay = "";
   for (const m of ms){
-    const d = dayLabel(m.ko); if (d !== lastDay) { html += `<div class="day">${gname(d) === d ? d : `${gname(d)} · ${d}`}</div>`; lastDay = d; }
+    const d = dk(m.ko); if (arama && d !== lastDay) { html += `<div class="day">${gbaslik(d)} · ${tamTarih(d)}</div>`; lastDay = d; }
     const mine = sel.get(m.id), open = S.open.has(m.id);
     const groups = marketGroups(m), main = groups.filter(g => g.cat === "ana"), rest = groups.filter(g => g.cat !== "ana");
     const cats = CATS.filter(([k]) => rest.some(g => g.cat === k));
@@ -911,14 +955,14 @@ function renderBulten(){
     let cat = S.cat.get(m.id) || (mineCat && mineCat !== "ana" ? mineCat : cats.length ? cats[0][0] : null);
     if (!cats.some(([k]) => k === cat) && cats.length) cat = cats[0][0];
     if (!S.big.has(m.id)) {                    // küçük kart: maç sonucu (yoksa ilk ana pazar) + olasılık; basınca büyür
-      const g0 = main.find(g => g.c === "1_1") || main[0];
+      const g0 = (S.gor === "au" && main.find(g => g.c === "2_101" && g.l === "2.5")) || main.find(g => g.c === "1_1") || main[0];
       const n = groups.reduce((t,g)=>t+g.os.length, 0) - (g0 ? g0.os.length : 0);
       const other = mine && !(g0 && mine.code === g0.c && mine.line === g0.l);
       html += `<div class="match mini${mine?" sel":""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}" title="Bütün pazarlar için bas">
         <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}</small>${n ? `<button class="grow" data-grow="${m.id}">+${n} ›</button>` : ""}</div>
         <div class="tms"><span title="${esc(m.ev)}">${esc(m.ev)}</span><em>–</em><span title="${esc(m.dep)}">${esc(m.dep)}</span></div>
         ${g0 ? `<div class="o3${g0.os.length === 2 ? " two" : ""}">${g0.os.map(o=>{ const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
-          return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${g0.c === "1_1" ? RX[o[2]] : esc(g0.name + " " + o[2])}</span><b>${f2(o[3])}</b>${o[4] != null ? `<i>%${Math.round(o[4]*100)}</i>` : ""}</button>`; }).join("")}</div>` : ""}
+          return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${g0.c === "1_1" ? RX[o[2]] : g0.c === "2_101" ? `${LN(g0.l)} ${esc(o[2])}` : esc(g0.name + " " + o[2])}</span><b>${f2(o[3])}</b>${o[4] != null ? `<i>%${Math.round(o[4]*100)}</i>` : ""}</button>`; }).join("")}</div>` : ""}
         ${other ? `<div class="mysel">Seçimin: ${esc(selText(mine, m.ev, m.dep))} · <b>${f2(mine.oran)}</b></div>` : ""}
       </div>`;
       continue;
@@ -934,8 +978,23 @@ function renderBulten(){
   }
   $("#bulten").innerHTML = html;
 }
-$("#lig").addEventListener("click", e => { const b = e.target.closest("[data-lig]"); if (b) { S.lig = b.dataset.lig; renderBulten(); } });
-$("#gun").addEventListener("click", e => { const b = e.target.closest("[data-gun]"); if (b) { S.gun = b.dataset.gun; renderBulten(); } });
+$("#lig").addEventListener("click", e => {
+  const b = e.target.closest("[data-lig]");
+  if (b) { const l = b.dataset.lig; S.ligs.has(l) ? S.ligs.delete(l) : S.ligs.add(l); }
+  else if (e.target.closest("[data-lig-tumu]")) S.ligs.clear();
+  else if (e.target.closest("[data-lig-kapat]")) S.ligOpen = false;
+  else return;
+  localStorage.setItem("kl_ligler", JSON.stringify([...S.ligs])); renderBulten();
+});
+$("#ligb").onclick = () => { S.ligOpen = !S.ligOpen; renderBulten(); };
+$("#gor").onclick = e => { const b = e.target.closest("[data-g]"); if (!b) return; S.gor = b.dataset.g; localStorage.setItem("kl_gor", S.gor); renderBulten(); };
+$("#gun").addEventListener("click", e => {
+  const b = e.target.closest("[data-gd],[data-gt]"); if (!b || !S.bulten) return;
+  const gunler = [...new Set(S.bulten.maclar.map(m=>dk(m.ko)))].sort();
+  S.gun = b.dataset.gt || gunler[Math.max(0, Math.min(gunler.length - 1, gunler.indexOf(S.gun) + Number(b.dataset.gd)))];
+  renderBulten();
+  const y = $("#gun").getBoundingClientRect().top + scrollY - 70; if (scrollY > y) scrollTo(0, y);   // yeni günün başına
+});
 $("#ara").addEventListener("input", e => { S.q = e.target.value; clearTimeout(S.qh); S.qh = setTimeout(renderBulten, 150); });
 $("#bulten").addEventListener("click", e => {
   const ist = e.target.closest("[data-ist]");

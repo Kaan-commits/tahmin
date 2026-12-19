@@ -3,6 +3,7 @@
 // Kullanım: <script>window.UST_AYAR = {sayfa: "tahmin", bolumler: [["#maclar", "Maçlar", "maclar"], …]}</script><script src="/ust.js"></script>
 //   sayfa: tahmin | oyun | kupa | kuponligi (kendi bağlantısı site listesinde gösterilmez)
 //   kendi: true → hesap bilgisini sayfa verir (UST.set), çubuk /ben çağırmaz (Kupon Ligi)
+//   marka / markaHref: soldaki ad ve bağlantısı (varsayılan "Tahmin Masası", ana sayfa)
 // Sayfaya açılan API: UST.aktif(anahtar) geçerli bölüm · UST.set(veri | null) hesap · UST.kapat() menüleri kapat.
 // Çubuğun görünen yüksekliği CSS'te --tbh (0px ya da 56px): yapışkan öğeler top:var(--tbh,0px) kullanır.
 (() => {
@@ -106,7 +107,7 @@ body{padding-top:var(--tb)}
     if (!root) {
       document.body.insertAdjacentHTML("afterbegin", `<div class="tb" id="tb"><div class="tb-in">
         <button class="tb-ham" id="tb-ham" type="button" aria-label="Menü" aria-expanded="false" aria-controls="tb-nav"><i></i></button>
-        <a class="tb-brand" href="${HOME}">Tahmin <i>Masası</i></a>
+        <a class="tb-brand" href="${cfg.markaHref || HOME}">${cfg.marka || "Tahmin <i>Masası</i>"}</a>
         <nav class="tb-nav" id="tb-nav" aria-label="Site menüsü">${navHtml()}</nav>
         <div class="tb-me" id="tb-me"></div></div></div>`);
       root = document.getElementById("tb");
