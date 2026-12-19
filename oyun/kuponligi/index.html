@@ -103,6 +103,24 @@ section[hidden],[hidden]{display:none!important}
 .mtabs button{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:4px 10px;font-size:12.5px;font-weight:600;color:var(--muted);cursor:pointer}
 .mtabs button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .mkt.wide{grid-column:1/-1}
+/* küçük maç kartları (18 Ara 2026, kullanıcı: "çok yukarı aşağı yapmak gerekiyor"): masaüstünde 2 sütun, basınca büyür */
+#bulten{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;align-items:start}
+#bulten>.day,#bulten>.empty,#bulten>.load,.match.big{grid-column:1/-1}
+.match.mini{gap:8px;padding:10px 10px 10px;cursor:pointer}
+.match.mini .mh{margin:-10px -10px 0;padding:6px 10px}
+.match.mini .tms{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;font-weight:600;font-size:14.5px;line-height:1.25}
+.match.mini .tms span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
+.match.mini .tms span:last-child{text-align:right}
+.match.mini .tms em{font-style:normal;color:var(--muted);font-weight:400}
+.grow{background:none;border:0;padding:0;font:600 12.5px var(--f-body);color:var(--model);cursor:pointer;white-space:nowrap}
+.o3{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.o3 .opt{min-width:0;flex-direction:column;align-items:center;gap:1px;padding:5px 4px;justify-content:center}
+.o3 .opt span{font-size:11.5px}
+.o3 .opt i{font-style:normal;font-family:var(--f-num);font-size:11px;color:var(--muted)}
+.o3 .opt[aria-pressed="true"] i{color:var(--bg)}
+.o3.two{grid-template-columns:repeat(2,1fr)}
+.mysel{font-size:12.5px;color:var(--model);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mysel b{font-family:var(--f-num)}
 
 /* kupon kağıdı (altta) */
 .slip{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -8px 30px rgb(0 0 0 / .12)}
@@ -593,7 +611,7 @@ function legNow(l, h, a, ih, ia){
 
 // ---- durum ----
 const S = { token: localStorage.getItem("kl_token"), ad: localStorage.getItem("kl_ad"), bugun: 0, gunluk: 3,
-  bulten: null, byId: new Map(), lig: "", gun: "", q: "", cat: new Map(), istOpen: new Set(), slip: JSON.parse(localStorage.getItem("kl_slip") || "[]"), kopya: null, open: new Set(), showSlip: false,
+  bulten: null, byId: new Map(), lig: "", gun: "", q: "", cat: new Map(), big: new Set(), istOpen: new Set(), slip: JSON.parse(localStorage.getItem("kl_slip") || "[]"), kopya: null, open: new Set(), showSlip: false,
   rules: {min:3, max:10, gunluk:3, emojiler:["👍","🔥","😮","😂","👎"]} };
 async function api(path, body){
   const r = await fetch(API + path, { method: body ? "POST" : "GET", headers: { ...(body ? {"Content-Type":"application/json"} : {}),
@@ -752,8 +770,21 @@ function renderBulten(){
     const mineCat = mine && MDEF[mine.code] ? catOf(mine.code, mine.line) : null;
     let cat = S.cat.get(m.id) || (mineCat && mineCat !== "ana" ? mineCat : cats.length ? cats[0][0] : null);
     if (!cats.some(([k]) => k === cat) && cats.length) cat = cats[0][0];
-    html += `<div class="match${mine?" sel":""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}">
-      <div class="mh"><span class="teams">${esc(m.ev)} – ${esc(m.dep)}</span><small>${lgTag(m.lig)}${hm(m.ko)}</small></div>
+    if (!S.big.has(m.id)) {                    // küçük kart: maç sonucu (yoksa ilk ana pazar) + olasılık; basınca büyür
+      const g0 = main.find(g => g.c === "1_1") || main[0];
+      const n = groups.reduce((t,g)=>t+g.os.length, 0) - (g0 ? g0.os.length : 0);
+      const other = mine && !(g0 && mine.code === g0.c && mine.line === g0.l);
+      html += `<div class="match mini${mine?" sel":""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}" title="Bütün pazarlar için bas">
+        <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}</small>${n ? `<button class="grow" data-grow="${m.id}">+${n} ›</button>` : ""}</div>
+        <div class="tms"><span title="${esc(m.ev)}">${esc(m.ev)}</span><em>–</em><span title="${esc(m.dep)}">${esc(m.dep)}</span></div>
+        ${g0 ? `<div class="o3${g0.os.length === 2 ? " two" : ""}">${g0.os.map(o=>{ const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
+          return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${g0.c === "1_1" ? RX[o[2]] : esc(g0.name + " " + o[2])}</span><b>${f2(o[3])}</b>${o[4] != null ? `<i>%${Math.round(o[4]*100)}</i>` : ""}</button>`; }).join("")}</div>` : ""}
+        ${other ? `<div class="mysel">Seçimin: ${esc(selText(mine, m.ev, m.dep))} · <b>${f2(mine.oran)}</b></div>` : ""}
+      </div>`;
+      continue;
+    }
+    html += `<div class="match big${mine?" sel":""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}">
+      <div class="mh"><span class="teams">${esc(m.ev)} – ${esc(m.dep)}</span><small>${lgTag(m.lig)}${hm(m.ko)} <button class="grow" data-grow="${m.id}" style="margin-left:8px">Küçült ‹</button></small></div>
       ${statsHtml(m)}
       <div class="mgrid">${main.map(mkt(m, mine)).join("")}</div>
       ${open && cats.length ? `<div class="mtabs">${cats.map(([k,n])=>`<button data-cat="${k}" aria-pressed="${k===cat}">${n}${mineCat===k ? " •" : ""}</button>`).join("")}</div>
@@ -771,6 +802,15 @@ $("#bulten").addEventListener("click", e => {
   if (ist) { const id = ist.dataset.ist; S.istOpen.has(id) ? S.istOpen.delete(id) : S.istOpen.add(id); renderBulten(); return; }
   const ct = e.target.closest("[data-cat]");
   if (ct) { S.cat.set(ct.closest(".match").dataset.m, ct.dataset.cat); renderBulten(); return; }
+  const gr = e.target.closest("[data-grow]") || (!e.target.closest("button") && e.target.closest(".match.mini"));
+  if (gr) {
+    const id = gr.dataset.grow || gr.dataset.m;
+    if (S.big.has(id)) S.big.delete(id); else S.big.add(id);
+    renderBulten();
+    const el = document.querySelector(`#bulten .match[data-m="${id}"]`);
+    if (el && el.getBoundingClientRect().top < 0) el.scrollIntoView({block:"start"});
+    return;
+  }
   const more = e.target.closest("[data-more]");
   if (more) { const id = more.dataset.more; S.open.has(id) ? S.open.delete(id) : S.open.add(id); renderBulten(); return; }
   const b = e.target.closest(".opt"); if (!b) return;
