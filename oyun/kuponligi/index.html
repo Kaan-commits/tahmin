@@ -320,56 +320,9 @@ dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .ov .row{justify-content:flex-end} .ov a.btn{text-decoration:none}
 footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
 footer p{margin:0}
-/* üst çubuk (19 Ara 2026): aşağı kaydırınca gizlenir, yukarı kaydırınca hemen gelir */
-:root{--tb:56px}
-body{padding-top:var(--tb)}
-.tb{position:fixed;top:0;left:0;right:0;z-index:40;background:var(--surface);border-bottom:1px solid var(--line);transition:transform .22s ease,box-shadow .22s}
-.tb.off{transform:translateY(-100%)}
-.tb.sh{box-shadow:0 4px 18px rgb(0 0 0 / .08)}
-.tb-in{max-width:1500px;margin:0 auto;height:var(--tb);display:flex;align-items:center;gap:10px;padding:0 max(14px,env(safe-area-inset-left,0px))}
-.tb-brand{font-family:var(--f-display);font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;white-space:nowrap;margin-right:8px}
-.tb-brand i{font-style:normal;color:var(--model)}
-.tb-nav{display:flex;align-items:center;gap:2px;flex:1;min-width:0}
-.tb-nav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:7px 11px;border-radius:7px;white-space:nowrap}
-.tb-nav a:hover{background:var(--cell)}
-.tb-nav a[aria-current]{color:var(--model);background:var(--model-soft)}
-.tb-sep{width:1px;height:20px;background:var(--line);margin:0 6px;flex:none}
-.tb-ham{display:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;width:40px;height:38px;cursor:pointer;place-items:center;flex:none;padding:0}
-.tb-ham i,.tb-ham i::before,.tb-ham i::after{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:transform .2s}
-.tb-ham i::before,.tb-ham i::after{content:"";position:absolute;left:0}
-.tb-ham i::before{top:-6px} .tb-ham i::after{top:6px}
-.tb-ham[aria-expanded="true"] i{background:transparent}
-.tb-ham[aria-expanded="true"] i::before{transform:translateY(6px) rotate(45deg)}
-.tb-ham[aria-expanded="true"] i::after{transform:translateY(-6px) rotate(-45deg)}
-.tb-me{position:relative;margin-left:auto;display:flex;gap:6px;align-items:center;flex:none}
-.tb-pb{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 12px 3px 3px;cursor:pointer;color:var(--ink);font:inherit;max-width:230px}
-.tb-pb:hover,.tb-pb[aria-expanded="true"]{border-color:var(--model)}
-.tb-pt{display:grid;line-height:1.15;text-align:left;min-width:0}
-.tb-pt b{font-size:13.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tb-pt small{font-size:11.5px;color:var(--muted);font-family:var(--f-num);white-space:nowrap}
-.tb-pb .car{font-size:10px;color:var(--muted)}
-.tb-menu{position:absolute;right:0;top:calc(100% + 8px);width:260px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 36px rgb(0 0 0 / .2);padding:6px;display:grid}
-.tb-menu[hidden]{display:none}
-.tb-menu a,.tb-menu button{border:0;background:none;font:inherit;text-align:left;cursor:pointer;padding:9px 12px;border-radius:7px;font-size:14.5px;color:var(--ink);text-decoration:none}
-.tb-menu a:hover,.tb-menu button:hover{background:var(--cell)}
-.tb-menu .sil{color:var(--miss)}
-.tb-menu hr{border:0;border-top:1px solid var(--line);margin:4px 6px}
-.tb-mh{padding:8px 12px 10px;display:grid;gap:6px}
-.tb-mh .who{display:flex;gap:10px;align-items:center}
-.tb-mh .who b{font-size:15px}
-.tb-mh dl{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0}
-.tb-mh dl div{background:var(--cell);border-radius:6px;padding:5px 8px;display:grid}
-.tb-mh dt{font-size:11px;color:var(--muted)} .tb-mh dd{margin:0;font-family:var(--f-num);font-weight:600;font-size:14px}
+/* üst çubuk ortak: /ust.js (19 Ara 2026). Geniş ekranda sayfadaki sekmeler çubukta */
 .toast{top:calc(var(--tbh,0px) + 14px)}
-@media (max-width:1000px){
-  .tb-ham{display:grid}
-  .tb-nav{display:none;position:absolute;top:var(--tb);left:0;right:0;flex-direction:column;align-items:stretch;background:var(--surface);border-bottom:1px solid var(--line);padding:8px max(12px,env(safe-area-inset-left,0px)) 12px;box-shadow:0 14px 30px rgb(0 0 0 / .16);max-height:calc(100vh - var(--tb));overflow:auto}
-  .tb-nav.open{display:flex}
-  .tb-nav a{padding:12px;font-size:16px}
-  .tb-sep{width:auto;height:1px;margin:6px 4px}
-}
-@media (max-width:480px){ .tb-brand{font-size:18px;margin-right:0} .tb-pt b{max-width:90px} .tb-pb{padding-right:8px} .tb-pb .car{display:none} }
-@media (min-width:1001px){ .wrap>.tabs{display:none} }
+@media (min-width:1101px){ .wrap>.tabs{display:none} }
 /* şampiyonlar duvarı */
 .sw{display:grid;gap:8px}
 .sw h3{margin:14px 0 2px}
@@ -389,22 +342,8 @@ body{padding-top:var(--tb)}
 .sw-u a small{font-family:var(--f-num);color:var(--muted)}
 </style>
 
-<div class="tb" id="tb">
-  <div class="tb-in">
-    <button class="tb-ham" id="tb-ham" aria-label="Menü" aria-expanded="false" aria-controls="tb-nav"><i></i></button>
-    <a class="tb-brand" href="#yap">Kupon <i>Ligi</i></a>
-    <nav class="tb-nav" id="tb-nav" aria-label="Menü">
-      <a href="#yap" data-tab="yap">Kupon yap</a>
-      <a href="#akis" data-tab="akis">Son kuponlar</a>
-      <a href="#siralama" data-tab="siralama">Sıralama</a>
-      <span class="tb-sep" aria-hidden="true"></span>
-      <a href="../">Oyunlar</a>
-      <a href="../../">Tahmin</a>
-      <a href="#oyuncu/Tahmin%20Masas%C4%B1" data-tab="bot" title="Tahmin Masası modelinin kuponları">Bot</a>
-    </nav>
-    <div class="tb-me" id="tb-me"></div>
-  </div>
-</div>
+<script>window.UST_AYAR = {sayfa: "kuponligi", kendi: true, aktif: "yap", bolumler: [["#yap", "Kupon yap", "yap"], ["#akis", "Son kuponlar", "akis"], ["#siralama", "Sıralama", "siralama"]]};</script>
+<script src="/ust.js"></script>
 <div class="shell">
 <aside class="rail" id="rail-l" aria-label="Öne çıkanlar">
   <section><h3>Günün öne çıkanları</h3><div class="feed" id="vitrin-l"><p class="load">Yükleniyor…</p></div></section>
@@ -816,7 +755,7 @@ function showHesap(sec){
   const HS = {
     sifre: () => `<form data-h="sifre"><h3>Şifreyi değiştir</h3>${pw("eski","Şu anki şifre","current-password")}${pw("yeni","Yeni şifre","new-password")}
       <button class="btn sm pri" type="submit">Değiştir</button><small class="muted">Diğer cihazlardaki oturumların kapanır.</small></form>`,
-    kod: () => `<form data-h="kod"><h3>Kurtarma kodu</h3><small class="muted">${S.kurtarma ? "Eski kodun geçersiz olur, yenisi bir kez gösterilir." : "Henüz kurtarma kodun yok. Şifreni unutursan hesabına dönebilmek için bir tane al."}</small>
+    kod: () => `<form data-h="kod"><h3>Kurtarma kodu</h3><small class="muted">${S.kurtarma !== false ? "Eski kodun geçersiz olur, yenisi bir kez gösterilir." : "Henüz kurtarma kodun yok. Şifreni unutursan hesabına dönebilmek için bir tane al."}</small>
       ${pw("sifre","Şifren","current-password")}<button class="btn sm pri" type="submit">Yeni kurtarma kodu al</button></form>`,
     sil: () => `<form data-h="sil"><h3>Hesabımı sil</h3><small class="muted">Hesabın, bütün kuponların, puanların, günün maçı tahminlerin, takiplerin ve emojilerin geri dönüşsüz silinir.</small>
       ${pw("sifre","Şifren","current-password")}<button class="btn sm" type="submit" style="border-color:var(--miss);color:var(--miss)">Hesabımı sil</button></form>`,
@@ -866,61 +805,16 @@ document.addEventListener("click", async e => {
     try { await api("/bildir", {tur, hedef, neden}); toast("Bildirimin alındı, teşekkürler."); } catch (x) { toast(x.message); }
     return;
   }
-  if (e.target.id === "logout") { try { await api("/cikis", {}); } catch(_) {} setAuth(null); renderUyari(); toast("Çıkış yapıldı"); route(); loadRails(); loadGunun(); }
 });
 
 
-// ---- üst çubuk (19 Ara 2026): profil düğmesi + menü, telefonda hamburger, aşağı kaydırınca gizlenir ----
+// ---- üst çubuk: /ust.js. Hesap bilgisini bu sayfa verir; çıkış çubuktan gelir ----
 const BOT_AD = "Tahmin Masası";
 function renderTb(){
-  const m = $("#tb-me");
-  if (!S.ad) { m.innerHTML = `<button class="btn sm" data-auth="giris">Giriş</button><button class="btn pri sm" data-auth="kayit">Kayıt ol</button>`; return; }
-  const ilk = esc([...S.ad][0].toLocaleUpperCase("tr")), prof = "#oyuncu/" + encodeURIComponent(S.ad);
-  const sira = S.sira ? `#${S.sira} · ${f2(S.puan || 0)} puan` : "henüz sıralamada değil";
-  m.innerHTML = `<button class="tb-pb" id="tb-pb" aria-haspopup="true" aria-expanded="false" aria-controls="tb-menu">
-      <span class="av" style="background:${avColor(S.ad)}">${ilk}</span><span class="tb-pt"><b>${esc(S.ad)}</b><small>${sira}</small></span><span class="car" aria-hidden="true">▼</span></button>
-    <div class="tb-menu" id="tb-menu" hidden>
-      <div class="tb-mh"><div class="who"><span class="av" style="background:${avColor(S.ad)}">${ilk}</span><b>${esc(S.ad)}</b></div>
-        <dl><div><dt>Genel</dt><dd>${S.sira ? "#" + S.sira : "–"}</dd></div><div><dt>Bu hafta</dt><dd>${S.hsira ? "#" + S.hsira : "–"}</dd></div><div><dt>Bugün</dt><dd>${S.bugun ?? 0}/${S.gunluk ?? 3}</dd></div></dl>
-        <small class="muted">${f2(S.puan || 0)} puan${S.oyuncu ? ` · ${S.oyuncu} oyuncu arasında` : ""}</small></div>
-      <hr><a href="${prof}" data-tbm>👤 Profilim ve kuponlarım</a>
-      <button type="button" data-hs="sifre">🔑 Şifremi değiştir</button>
-      <button type="button" data-hs="kod">🧾 Kurtarma kodu</button>
-      <button type="button" data-gizlilik>📄 Gizlilik</button>
-      <hr><button type="button" id="logout">↩ Çıkış yap</button>
-      <button type="button" data-hs="sil" class="sil">Hesabı sil</button>
-    </div>`;
+  if (!window.UST) return;
+  UST.set(S.ad ? {ad: S.ad, sira: S.sira, puan: S.puan, oyuncu: S.oyuncu, hsira: S.hsira, hpuan: S.hpuan, bugun: S.bugun, gunluk: S.gunluk} : null);
 }
-function tbClose(){
-  const mn = $("#tb-menu"), pb = $("#tb-pb"), nav = $("#tb-nav"), hm = $("#tb-ham");
-  if (mn) mn.hidden = true; if (pb) pb.setAttribute("aria-expanded", "false");
-  nav.classList.remove("open"); hm.setAttribute("aria-expanded", "false");
-}
-document.addEventListener("click", e => {
-  const pb = e.target.closest("#tb-pb"), hm = e.target.closest("#tb-ham");
-  if (pb) { const mn = $("#tb-menu"), open = mn.hidden; tbClose(); mn.hidden = !open; pb.setAttribute("aria-expanded", open); return; }
-  if (hm) { const open = !$("#tb-nav").classList.contains("open"); tbClose(); $("#tb-nav").classList.toggle("open", open); hm.setAttribute("aria-expanded", open); return; }
-  const hs = e.target.closest("[data-hs]"); if (hs) { tbClose(); showHesap(hs.dataset.hs); return; }
-  if (!e.target.closest(".tb-menu") || e.target.closest("a,button")) tbClose();
-});
-document.addEventListener("keydown", e => { if (e.key === "Escape") tbClose(); });
-{
-  let lastY = scrollY;
-  const tb = $("#tb"), set = off => {
-    if (tb.classList.contains("off") === off) return;
-    tb.classList.toggle("off", off);
-    document.documentElement.style.setProperty("--tbh", off ? "0px" : "var(--tb)");
-    if (off) tbClose();
-  };
-  document.documentElement.style.setProperty("--tbh", "var(--tb)");
-  addEventListener("scroll", () => {
-    const y = Math.max(0, scrollY);
-    if (y < lastY || y < 40) set(false);                 // nereden olursa olsun yukarı kaydırınca hemen gelir
-    else if (y > lastY + 3) set(true);
-    tb.classList.toggle("sh", y > 4);
-    lastY = y;
-  }, {passive: true});
-}
+window.addEventListener("ust:cikis", () => { S.token = S.ad = null; renderAcct(); renderUyari(); toast("Çıkış yapıldı"); route(); loadRails(); loadGunun(); });
 
 // ---- bildirimler (Web Push): kupon tutunca/yatınca, kuponun kopyalanınca. Uygulamayı kurmak gerekmez (iPhone hariç) ----
 const PUSH_OK = "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
@@ -1480,6 +1374,16 @@ async function loadOne(id){
 // ---- yönlendirme ----
 function route(){
   const h = decodeURIComponent(location.hash.slice(1));
+  // üst çubuktan ya da başka sayfadan gelen eylemler: #giris, #kayit, #gizlilik, #hesap:sifre|kod|sil
+  const eylem = h === "giris" || h === "kayit" || h === "gizlilik" || h.startsWith("hesap:");
+  if (eylem) {
+    history.replaceState(null, "", location.pathname + location.search + (S.lastHash || "#yap"));
+    if (h === "gizlilik") $("#gizlilik").showModal();
+    else if (h.startsWith("hesap:")) { if (S.ad) showHesap(h.slice(6)); else showAuth("giris"); }
+    else if (!S.ad) { showAuth(h); window.scrollTo({top: 0, behavior: "smooth"}); }
+    return route();
+  }
+  S.lastHash = location.hash;
   let tab = "yap";
   if (h === "akis") { tab = "akis"; loadAkis(); if (!WIDE.matches) loadVitrin(); }
   else if (h === "siralama") { tab = "siralama"; loadRank(); }
@@ -1490,8 +1394,7 @@ function route(){
   const self = tab === "oyuncu" && S.ad && h === "oyuncu/" + S.ad;
   document.querySelectorAll(".tabs a").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === tab && (tab !== "oyuncu" || self)));
   document.querySelectorAll(".tabs a[aria-current]").forEach(a => a.setAttribute("aria-current", "page"));
-  document.querySelectorAll(".tb-nav a[data-tab]").forEach(a => a.toggleAttribute("aria-current",
-    a.dataset.tab === "bot" ? h === "oyuncu/" + BOT_AD : a.dataset.tab === tab && tab !== "oyuncu"));
+  if (window.UST) UST.aktif(tab === "oyuncu" ? null : tab);
   $("#pl-f").parentElement.hidden = h.startsWith("kupon/");
   renderSlip();
 }

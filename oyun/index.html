@@ -141,11 +141,14 @@ section[hidden]{display:none}
 footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
 footer p{margin:0}
 .load{color:var(--muted)}
+.tabs{top:var(--tbh,0px);transition:top .22s ease}   /* ortak üst çubuğun altında */
 </style>
+<script>window.UST_AYAR = {sayfa: "oyun"};</script>
+<script src="/ust.js"></script>
 
 <div class="wrap">
   <header>
-    <div class="eyebrow"><a href="../">← Tahmin Masası</a><span id="stamp"></span></div>
+    <div class="eyebrow"><span id="stamp"></span></div>
     <h1>Süper Lig oyunları</h1>
     <p class="lede" id="lede">Her gün yeni sorular, yeni bir oyuncu ve yeni bir sıralama. Veri TFF maç raporlarından geliyor.</p>
   </header>
