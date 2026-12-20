@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 20:38 UTC",
+ "generated": "2026-12-20 05:13 UTC",
  "clv": {
   "all": {
    "n": 340,
@@ -249,22 +249,22 @@
  },
  "erken": {
   "all": {
-   "n": 412,
-   "early_better": 0.403,
+   "n": 420,
+   "early_better": 0.407,
    "early_worse": 0.41,
    "odds_gain": 0.0002,
-   "profit_close": -5263.0,
-   "profit_early": -5174.0,
+   "profit_close": -5798.0,
+   "profit_early": -5701.0,
    "lead_days": 2.5
   },
   "by": {
    "Avrupa ligleri · 2,5 gol": {
-    "n": 169,
-    "early_better": 0.444,
-    "early_worse": 0.385,
-    "odds_gain": 0.0035,
-    "profit_close": -1159.0,
-    "profit_early": -1089.0,
+    "n": 170,
+    "early_better": 0.447,
+    "early_worse": 0.382,
+    "odds_gain": 0.0036,
+    "profit_close": -1108.0,
+    "profit_early": -1035.0,
     "lead_days": 2.4
    },
    "Avrupa ligleri · Maç sonucu": {
@@ -277,30 +277,30 @@
     "lead_days": 2.4
    },
    "Avrupa ligleri · Çifte şans": {
-    "n": 32,
-    "early_better": 0.5,
-    "early_worse": 0.344,
-    "odds_gain": 0.005,
-    "profit_close": -727.0,
-    "profit_early": -701.0,
+    "n": 33,
+    "early_better": 0.485,
+    "early_worse": 0.364,
+    "odds_gain": 0.0035,
+    "profit_close": -827.0,
+    "profit_early": -801.0,
     "lead_days": 2.5
    },
    "Türkiye · 2,5 gol": {
-    "n": 38,
-    "early_better": 0.342,
-    "early_worse": 0.342,
-    "odds_gain": 0.0008,
-    "profit_close": -390.0,
-    "profit_early": -394.0,
+    "n": 41,
+    "early_better": 0.341,
+    "early_worse": 0.366,
+    "odds_gain": 0.0004,
+    "profit_close": -690.0,
+    "profit_early": -694.0,
     "lead_days": 2.9
    },
    "Türkiye · Maç sonucu": {
-    "n": 33,
-    "early_better": 0.273,
-    "early_worse": 0.364,
-    "odds_gain": 0.0008,
-    "profit_close": 422.0,
-    "profit_early": 402.0,
+    "n": 36,
+    "early_better": 0.333,
+    "early_worse": 0.333,
+    "odds_gain": 0.0026,
+    "profit_close": 236.0,
+    "profit_early": 221.0,
     "lead_days": 2.9
    },
    "Türkiye · Çifte şans": {
