@@ -8318,36 +8318,36 @@
    "home": "Ath Bilbao",
    "away": "Betis",
    "model": {
-    "home": 0.5223,
-    "draw": 0.2354,
-    "away": 0.2423,
-    "over25": 0.6388
+    "home": 0.5094,
+    "draw": 0.248,
+    "away": 0.2426,
+    "over25": 0.6269
    },
    "market": {
     "home": 0.4967,
-    "draw": 0.2505,
-    "away": 0.2528,
-    "over25": 0.5771
+    "draw": 0.2483,
+    "away": 0.255,
+    "over25": 0.5852
    },
    "blend": {
-    "home": 0.506,
-    "draw": 0.2548,
-    "away": 0.2392,
-    "over25": 0.5804,
+    "home": 0.5004,
+    "draw": 0.2536,
+    "away": 0.246,
+    "over25": 0.5906,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.506,
+   "p": 0.5004,
    "odds": 1.72,
-   "written": "2026-12-21 05:09 UTC",
+   "written": "2026-12-21 06:05 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5804,
-    "odds": 1.48,
+    "p": 0.5906,
+    "odds": 1.46,
     "won": null,
     "profit": null
    }
@@ -8361,36 +8361,36 @@
    "home": "Chelsea",
    "away": "Aston Villa",
    "model": {
-    "home": 0.4225,
-    "draw": 0.2809,
-    "away": 0.2966,
-    "over25": 0.6324
+    "home": 0.4252,
+    "draw": 0.2711,
+    "away": 0.3037,
+    "over25": 0.6159
    },
    "market": {
-    "home": 0.4572,
-    "draw": 0.253,
-    "away": 0.2898,
-    "over25": 0.616
+    "home": 0.4559,
+    "draw": 0.2522,
+    "away": 0.2919,
+    "over25": 0.6215
    },
    "blend": {
-    "home": 0.4572,
-    "draw": 0.253,
-    "away": 0.2898,
-    "over25": 0.616,
+    "home": 0.4559,
+    "draw": 0.2522,
+    "away": 0.2919,
+    "over25": 0.6215,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.4572,
+   "p": 0.4559,
    "odds": 1.87,
-   "written": "2026-12-21 05:09 UTC",
+   "written": "2026-12-21 06:05 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.616,
-    "odds": 1.39,
+    "p": 0.6215,
+    "odds": 1.37,
     "won": null,
     "profit": null
    }
