@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 14:44 UTC",
+ "generated": "2026-12-21 20:36 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -5771,60 +5771,7 @@
    "table": [],
    "last_md": null,
    "next_md": null,
-   "upcoming": [
-    {
-     "date": "2026-12-21",
-     "time": "19:00",
-     "home": "AL Ittifaq",
-     "away": "AL Khalidiyah",
-     "iddaa": "AL Ittifaq – AL Khalidiyah",
-     "eid": 3411888,
-     "tr": false,
-     "status": "SCHEDULED",
-     "ko": "2026-12-21T16:00Z",
-     "odds": [
-      4.62,
-      3.59,
-      1.39
-     ],
-     "probs": [
-      0.1782,
-      0.2294,
-      0.5924
-     ],
-     "ou": [
-      1.54,
-      1.77
-     ],
-     "p_over": 0.5347
-    },
-    {
-     "date": "2026-12-21",
-     "time": "19:00",
-     "home": "Al-Muharraq SC",
-     "away": "Al-Ahli SC Manama",
-     "iddaa": "Al-Muharraq SC – Al-Ahli SC Manama",
-     "eid": 3411887,
-     "tr": false,
-     "status": "SCHEDULED",
-     "ko": "2026-12-21T16:00Z",
-     "odds": [
-      1.32,
-      3.8,
-      5.11
-     ],
-     "probs": [
-      0.6228,
-      0.2163,
-      0.1609
-     ],
-     "ou": [
-      1.53,
-      1.78
-     ],
-     "p_over": 0.5378
-    }
-   ],
+   "upcoming": [],
    "results": [
     {
      "date": "2026-12-18",
@@ -6011,12 +5958,76 @@
      "p_over": 0.4727,
      "flat_ms": -100.0,
      "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-21",
+     "time": "19:00",
+     "home": "AL Ittifaq",
+     "away": "AL Khalidiyah",
+     "iddaa": "AL Ittifaq – AL Khalidiyah",
+     "eid": 3411888,
+     "tr": false,
+     "status": "FINISHED",
+     "ko": "2026-12-21T16:00Z",
+     "score": [
+      0,
+      1
+     ],
+     "odds": [
+      4.62,
+      3.59,
+      1.39
+     ],
+     "probs": [
+      0.1782,
+      0.2294,
+      0.5924
+     ],
+     "ou": [
+      1.54,
+      1.77
+     ],
+     "p_over": 0.5347,
+     "flat_ms": 39.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-21",
+     "time": "19:00",
+     "home": "Al-Muharraq SC",
+     "away": "Al-Ahli SC Manama",
+     "iddaa": "Al-Muharraq SC – Al-Ahli SC Manama",
+     "eid": 3411887,
+     "tr": false,
+     "status": "FINISHED",
+     "ko": "2026-12-21T16:00Z",
+     "score": [
+      3,
+      0
+     ],
+     "odds": [
+      1.32,
+      3.8,
+      5.11
+     ],
+     "probs": [
+      0.6228,
+      0.2163,
+      0.1609
+     ],
+     "ou": [
+      1.55,
+      1.75
+     ],
+     "p_over": 0.5303,
+     "flat_ms": 32.0,
+     "flat_ou": 55.0
     }
    ],
    "turkish": [],
    "flat": {
-    "n": 11,
-    "profit": 141.0
+    "n": 15,
+    "profit": 167.0
    },
    "unmatched": 0
   },
@@ -8014,14 +8025,14 @@
       "Lazio"
      ],
      "odds": [
-      1.58,
-      3.58,
-      3.89
+      1.55,
+      3.63,
+      4.01
      ],
      "probs": [
-      0.5413,
-      0.2389,
-      0.2198
+      0.5514,
+      0.2355,
+      0.2131
      ],
      "ou": [
       1.42,

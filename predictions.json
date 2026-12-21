@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-21 14:42 UTC",
+ "generated": "2026-12-21 20:35 UTC",
  "league": "T1",
- "data_until": "2026-12-20",
+ "data_until": "2026-12-21",
  "demo": false,
  "odds_source": "iddaa bülteni (arşiv, son kayıt 2026-12-21 14:39 UTC)",
  "notes": [],
  "results_source": "TFF maç raporları",
  "model_info": "şutlu model (bu sezon Süper Lig şut verisi %94)",
  "league_base": {
-  "o15": 0.7725,
-  "o25": 0.5363,
-  "o35": 0.308,
-  "btts": 0.5451,
+  "o15": 0.7719,
+  "o25": 0.5358,
+  "o35": 0.3077,
+  "btts": 0.5446,
   "goals": 2.82,
   "corners": 9.5,
   "cards": 4.7,
-  "matches": 1143,
+  "matches": 1144,
   "seasons": "2023/24–2026/27"
  },
  "opinion_gap": 0.08,
@@ -1195,37 +1195,37 @@
    "home": "Trabzonspor",
    "away": "Kocaelispor",
    "model": {
-    "home": 0.618,
-    "draw": 0.2248,
-    "away": 0.1571,
-    "over25": 0.5249,
-    "xg_home": 2.19,
-    "xg_away": 0.93,
+    "home": 0.6191,
+    "draw": 0.2236,
+    "away": 0.1573,
+    "over25": 0.5308,
+    "xg_home": 2.05,
+    "xg_away": 0.94,
     "top_scores": [
      [
       "2-0",
-      0.1061
-     ],
-     [
-      "2-1",
-      0.0985
+      0.1052
      ],
      [
       "1-0",
-      0.097
+      0.1028
+     ],
+     [
+      "2-1",
+      0.0994
      ]
     ],
     "goals": {
-     "o15": 0.8176,
-     "o25": 0.6024,
-     "o35": 0.3789,
-     "btts": 0.5369
+     "o15": 0.7995,
+     "o25": 0.5748,
+     "o35": 0.3508,
+     "btts": 0.5323
     },
     "raw": {
-     "home": 0.6789,
-     "draw": 0.2004,
-     "away": 0.1207,
-     "over25": 0.6727
+     "home": 0.6517,
+     "draw": 0.2069,
+     "away": 0.1414,
+     "over25": 0.631
     },
     "blended": true
    },
@@ -1244,8 +1244,8 @@
    },
    "goal_opinions": [],
    "live": {
-    "lh": 1.81,
-    "la": 0.782
+    "lh": 1.823,
+    "la": 0.79
    },
    "home_tr": "Trabzonspor",
    "away_tr": "Kocaelispor",
@@ -1255,7 +1255,15 @@
       "id": 2884049,
       "name": "Mahamadou Susoho Sissoho",
       "team": "Kocaelispor",
-      "p": 0.2131,
+      "p": 0.2106,
+      "odds": null,
+      "ev": null
+     },
+     {
+      "id": 649160,
+      "name": "Tayfur Bingöl",
+      "team": "Kocaelispor",
+      "p": 0.1993,
       "odds": null,
       "ev": null
      },
@@ -1263,30 +1271,22 @@
       "id": 2685595,
       "name": "Stefan Savic",
       "team": "Trabzonspor",
-      "p": 0.1999,
+      "p": 0.1965,
       "odds": null,
       "ev": null
      },
      {
-      "id": 2292522,
-      "name": "Berkan İsmail Kutlu",
-      "team": "Kocaelispor",
-      "p": 0.1854,
-      "odds": null,
-      "ev": null
-     },
-     {
-      "id": 2935737,
-      "name": "Fabio Henrique Tavares",
+      "id": 1048516,
+      "name": "Melih Kabasakal",
       "team": "Trabzonspor",
-      "p": 0.1831,
+      "p": 0.1902,
       "odds": null,
       "ev": null
      }
     ],
     "lineup_from": {
-     "home": "2026-12-13",
-     "away": "2026-12-13"
+     "home": "2026-12-21",
+     "away": "2026-12-21"
     },
     "with_odds": 0,
     "unmatched": []
@@ -1323,132 +1323,21 @@
  ],
  "league2": {
   "name": "Trendyol 1. Lig",
-  "week": 19,
-  "matches": [
-   {
-    "date": "2026-12-21",
-    "time": "17:00",
-    "home": "T2:8758",
-    "away": "Pendikspor",
-    "model": {
-     "home": 0.5059,
-     "draw": 0.2539,
-     "away": 0.2401,
-     "over25": 0.4639,
-     "xg_home": 1.29,
-     "xg_away": 1.2,
-     "top_scores": [
-      [
-       "1-1",
-       0.1282
-      ],
-      [
-       "1-0",
-       0.1066
-      ],
-      [
-       "0-1",
-       0.099
-      ]
-     ],
-     "goals": {
-      "o15": 0.712,
-      "o25": 0.4553,
-      "o35": 0.2417,
-      "btts": 0.5077
-     },
-     "raw": {
-      "home": 0.3858,
-      "draw": 0.2745,
-      "away": 0.3397,
-      "over25": 0.4639
-     },
-     "blended": true
-    },
-    "home_tr": "Mardin 1969 Spor",
-    "away_tr": "Orfa Yapı Pendikspor",
-    "mac_id": 318278,
-    "iddaa": "Mardin 1969 Spor|Pendikspor",
-    "odds": {
-     "home": 1.67,
-     "draw": 3.21,
-     "away": 3.26,
-     "implied": [
-      0.492,
-      0.256,
-      0.252
-     ]
-    }
-   },
-   {
-    "date": "2026-12-21",
-    "time": "20:00",
-    "home": "T2:2861",
-    "away": "T2:3602",
-    "model": {
-     "home": 0.4819,
-     "draw": 0.2701,
-     "away": 0.248,
-     "over25": 0.4915,
-     "xg_home": 1.43,
-     "xg_away": 1.1,
-     "top_scores": [
-      [
-       "1-1",
-       0.1253
-      ],
-      [
-       "1-0",
-       0.1135
-      ],
-      [
-       "2-1",
-       0.0895
-      ]
-     ],
-     "goals": {
-      "o15": 0.7193,
-      "o25": 0.4645,
-      "o35": 0.2494,
-      "btts": 0.5083
-     },
-     "raw": {
-      "home": 0.4383,
-      "draw": 0.2774,
-      "away": 0.2843,
-      "over25": 0.4915
-     },
-     "blended": true
-    },
-    "home_tr": "Manisa Futbol Kulübü",
-    "away_tr": "Sms Grup Sariyer",
-    "mac_id": 318276,
-    "iddaa": "Manisa FK|Sarıyer",
-    "odds": {
-     "home": 1.74,
-     "draw": 3.07,
-     "away": 3.17,
-     "implied": [
-      0.4727,
-      0.2679,
-      0.2594
-     ]
-    }
-   }
-  ],
-  "with_odds": 2
+  "week": 20,
+  "matches": [],
+  "with_odds": 0
  },
  "cards_backtest": {
-  "matches": 2896,
+  "matches": 2897,
   "seasons": "2018/19–2026/27",
   "line": 4.5,
-  "base_over": 0.4648,
+  "base_over": 0.4646,
   "mae_model": 1.813,
-  "mae_avg": 1.867,
+  "mae_avg": 1.866,
   "up_n": 370,
   "up_hit": 0.5514,
   "dn_n": 430,
   "dn_hit": 0.6558
  },
- "cards_league_avg": 3.68
+ "cards_league_avg": 3.69
 }

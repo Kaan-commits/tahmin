@@ -18904,7 +18904,11 @@
      "p_model": null,
      "p_market": 0.6029,
      "p_src": "iddaa",
-     "won": null
+     "won": true,
+     "score": [
+      3,
+      0
+     ]
     },
     {
      "comp": "Premier Lig",

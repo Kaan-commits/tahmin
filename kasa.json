@@ -1663,13 +1663,43 @@
    "bets": [],
    "over25": 0.5249,
    "goal_opinions": [],
+   "result": "0-1",
+   "hit": false,
+   "flat_ms": -100.0,
+   "flat_goal": {
+    "selection": "Üst",
+    "odds": 1.58,
+    "p": 0.5308,
+    "profit": null
+   }
+  },
+  {
+   "round": "16. hafta",
+   "date": "2026-12-21",
+   "time": "20:00",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "label": "Trabzonspor – Kocaelispor",
+   "pick": "1",
+   "p": 0.6191,
+   "odds": 1.43,
+   "ev": -0.1147,
+   "best": {
+    "market": "MS",
+    "selection": "1",
+    "odds": 1.43,
+    "ev": -0.1147
+   },
+   "bets": [],
+   "over25": 0.5308,
+   "goal_opinions": [],
    "result": null,
    "hit": null,
    "flat_ms": null,
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.58,
-    "p": 0.5249,
+    "p": 0.5308,
     "profit": null
    }
   }
@@ -5508,9 +5538,9 @@
    "odds": 8.57,
    "p": 0.0795,
    "ev": -0.3185,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
+   "status": "Kazandı",
+   "payout": 857.0,
+   "profit": 757.0,
    "legs": [
     {
      "comp": "1. Lig",
@@ -5535,7 +5565,11 @@
      "p_model": 0.2524,
      "p_market": 0.256,
      "p_src": "iddaa",
-     "won": null
+     "won": true,
+     "score": [
+      1,
+      1
+     ]
     },
     {
      "comp": "Süper Lig",
@@ -5561,7 +5595,11 @@
      "p_model": 0.3194,
      "p_market": 0.3106,
      "p_src": "iddaa",
-     "won": null
+     "won": true,
+     "score": [
+      0,
+      1
+     ]
     }
    ]
   }
@@ -5610,30 +5648,30 @@
   {
    "group": "tüm seçimler",
    "market": "2,5",
-   "n": 88,
+   "n": 90,
    "mean_clv": 0.0004,
-   "beat": 0.1932
+   "beat": 0.1889
   },
   {
    "group": "tüm seçimler",
    "market": "MS",
-   "n": 132,
+   "n": 135,
    "mean_clv": 0.0023,
-   "beat": 0.2424
+   "beat": 0.237
   }
  ],
  "live_eval": {
   "T1": {
-   "n": 42,
-   "model_raw": 0.8962,
-   "model": 0.9271,
-   "market": 0.9258
+   "n": 43,
+   "model_raw": 0.9208,
+   "model": 0.9485,
+   "market": 0.9448
   },
   "T2": {
-   "n": 46,
-   "model_raw": 0.9429,
-   "model": 0.9043,
-   "market": 0.9118
+   "n": 48,
+   "model_raw": 0.9472,
+   "model": 0.9101,
+   "market": 0.9178
   },
   "cards": {
    "n": 0
@@ -5739,21 +5777,21 @@
     "groups": [
      {
       "name": "Tüm tahminler",
-      "n": 44,
+      "n": 45,
       "hit": 25,
-      "staked": 4400.0,
+      "staked": 4500.0,
       "returned": 3959.0,
-      "profit": -441.0,
-      "roi": -0.1002
+      "profit": -541.0,
+      "roi": -0.1202
      },
      {
       "name": "Olasılık %50 ve üstü",
-      "n": 24,
+      "n": 25,
       "hit": 15,
-      "staked": 2400.0,
+      "staked": 2500.0,
       "returned": 2031.0,
-      "profit": -369.0,
-      "roi": -0.1537
+      "profit": -469.0,
+      "roi": -0.1876
      },
      {
       "name": "Olasılık %65 ve üstü",
@@ -5793,9 +5831,9 @@
      },
      {
       "round": "16. hafta",
-      "n": 8,
+      "n": 9,
       "hit": 3,
-      "profit": -361.0
+      "profit": -461.0
      }
     ]
    },
@@ -5804,12 +5842,12 @@
     "groups": [
      {
       "name": "Her maçta modelin tarafı",
-      "n": 44,
+      "n": 45,
       "hit": 24,
-      "staked": 4400.0,
+      "staked": 4500.0,
       "returned": 3536.0,
-      "profit": -864.0,
-      "roi": -0.1964
+      "profit": -964.0,
+      "roi": -0.2142
      },
      {
       "name": "Model %60 ve üstü dediğinde",
@@ -5848,9 +5886,9 @@
      },
      {
       "round": "16. hafta",
-      "n": 8,
+      "n": 9,
       "hit": 2,
-      "profit": -509.0
+      "profit": -609.0
      }
     ]
    },
@@ -8889,37 +8927,37 @@
      "home": "Trabzonspor",
      "away": "Kocaelispor",
      "model": {
-      "home": 0.618,
-      "draw": 0.2248,
-      "away": 0.1571,
-      "over25": 0.5249,
-      "xg_home": 2.19,
-      "xg_away": 0.93,
+      "home": 0.6191,
+      "draw": 0.2236,
+      "away": 0.1573,
+      "over25": 0.5308,
+      "xg_home": 2.05,
+      "xg_away": 0.94,
       "top_scores": [
        [
         "2-0",
-        0.1061
-       ],
-       [
-        "2-1",
-        0.0985
+        0.1052
        ],
        [
         "1-0",
-        0.097
+        0.1028
+       ],
+       [
+        "2-1",
+        0.0994
        ]
       ],
       "goals": {
-       "o15": 0.8176,
-       "o25": 0.6024,
-       "o35": 0.3789,
-       "btts": 0.5369
+       "o15": 0.7995,
+       "o25": 0.5748,
+       "o35": 0.3508,
+       "btts": 0.5323
       },
       "raw": {
-       "home": 0.6789,
-       "draw": 0.2004,
-       "away": 0.1207,
-       "over25": 0.6727
+       "home": 0.6517,
+       "draw": 0.2069,
+       "away": 0.1414,
+       "over25": 0.631
       },
       "blended": true
      },
@@ -8939,7 +8977,7 @@
      "goal_opinions": [],
      "home_tr": "Trabzonspor",
      "away_tr": "Kocaelispor",
-     "result": null
+     "result": "0-1"
     }
    ]
   }
