@@ -8318,10 +8318,10 @@
    "home": "Ath Bilbao",
    "away": "Betis",
    "model": {
-    "home": 0.5148,
-    "draw": 0.2418,
-    "away": 0.2434,
-    "over25": 0.626
+    "home": 0.51,
+    "draw": 0.2472,
+    "away": 0.2428,
+    "over25": 0.6473
    },
    "market": {
     "home": 0.4969,
@@ -8330,23 +8330,23 @@
     "over25": 0.6022
    },
    "blend": {
-    "home": 0.5016,
-    "draw": 0.2507,
-    "away": 0.2477,
-    "over25": 0.6104,
+    "home": 0.4996,
+    "draw": 0.2511,
+    "away": 0.2494,
+    "over25": 0.609,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5016,
+   "p": 0.4996,
    "odds": 1.72,
-   "written": "2026-12-21 12:51 UTC",
+   "written": "2026-12-21 13:08 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6104,
+    "p": 0.609,
     "odds": 1.42,
     "won": null,
     "profit": null
@@ -8361,10 +8361,10 @@
    "home": "Chelsea",
    "away": "Aston Villa",
    "model": {
-    "home": 0.4283,
-    "draw": 0.274,
+    "home": 0.4296,
+    "draw": 0.2727,
     "away": 0.2977,
-    "over25": 0.6343
+    "over25": 0.6252
    },
    "market": {
     "home": 0.4619,
@@ -8382,7 +8382,7 @@
    "pick": "1",
    "p": 0.4619,
    "odds": 1.85,
-   "written": "2026-12-21 12:51 UTC",
+   "written": "2026-12-21 13:08 UTC",
    "result": null,
    "hit": null,
    "profit": null,

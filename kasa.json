@@ -1651,17 +1651,17 @@
    "away": "Kocaelispor",
    "label": "Trabzonspor – Kocaelispor",
    "pick": "1",
-   "p": 0.645,
+   "p": 0.6448,
    "odds": 1.37,
-   "ev": -0.1163,
+   "ev": -0.1166,
    "best": {
     "market": "MS",
     "selection": "1",
     "odds": 1.37,
-    "ev": -0.1163
+    "ev": -0.1166
    },
    "bets": [],
-   "over25": 0.5334,
+   "over25": 0.5343,
    "goal_opinions": [],
    "result": null,
    "hit": null,
@@ -1669,7 +1669,7 @@
    "flat_goal": {
     "selection": "Üst",
     "odds": 1.57,
-    "p": 0.5334,
+    "p": 0.5343,
     "profit": null
    }
   }
@@ -8889,16 +8889,16 @@
      "home": "Trabzonspor",
      "away": "Kocaelispor",
      "model": {
-      "home": 0.645,
-      "draw": 0.2129,
-      "away": 0.142,
-      "over25": 0.5334,
-      "xg_home": 2.16,
+      "home": 0.6448,
+      "draw": 0.2131,
+      "away": 0.1421,
+      "over25": 0.5343,
+      "xg_home": 2.17,
       "xg_away": 0.93,
       "top_scores": [
        [
         "2-0",
-        0.1057
+        0.1061
        ],
        [
         "2-1",
@@ -8906,20 +8906,20 @@
        ],
        [
         "1-0",
-        0.0977
+        0.098
        ]
       ],
       "goals": {
-       "o15": 0.8149,
-       "o25": 0.5982,
-       "o35": 0.3745,
-       "btts": 0.5372
+       "o15": 0.8147,
+       "o25": 0.598,
+       "o35": 0.3743,
+       "btts": 0.5361
       },
       "raw": {
-       "home": 0.6875,
-       "draw": 0.1964,
-       "away": 0.1162,
-       "over25": 0.6598
+       "home": 0.6958,
+       "draw": 0.1908,
+       "away": 0.1134,
+       "over25": 0.6538
       },
       "blended": true
      },

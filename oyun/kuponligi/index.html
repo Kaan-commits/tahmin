@@ -150,6 +150,13 @@ dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .sleg .x{border:0;background:none;cursor:pointer;color:var(--muted);font-size:18px;line-height:1;padding:2px 6px}
 .sleg.chg b{color:var(--market)}
 .sleg small.dup{color:var(--market)} .sleg small.dup a{color:inherit}
+/* 21 Ara 2026: bekleyen kuponlarındaki maç / seçim sayacı (turuncu yuvarlak) */
+.dupb{display:inline-grid;place-items:center;min-width:17px;height:17px;padding:0 4px;box-sizing:border-box;border-radius:999px;background:var(--market);color:var(--bg);
+  font:700 11px/1 var(--f-num);vertical-align:middle;margin-left:6px;top:0}
+.opt{position:relative}
+.opt .dupb{position:absolute;top:-7px;right:-7px;margin:0;box-shadow:0 0 0 2px var(--surface)}
+.mtabs .dupb{margin-left:5px}
+.mysel.dup,.dupt{color:var(--market)}
 
 /* kupon kartı */
 .feed{display:grid;gap:12px}
@@ -696,7 +703,7 @@ function legNow(l, h, a, ih, ia){
 
 // ---- durum ----
 const S = { token: localStorage.getItem("kl_token"), ad: localStorage.getItem("kl_ad"), bugun: 0, gunluk: 3,
-  bulten: null, byId: new Map(), ligs: new Set(JSON.parse(localStorage.getItem("kl_ligler") || "[]")), ligOpen: false, gor: localStorage.getItem("kl_gor") === "au" ? "au" : "ms", gun: "", q: "", cat: new Map(), big: new Set(), istOpen: new Set(), slip: JSON.parse(localStorage.getItem("kl_slip") || "[]"), kopya: null, bekleyen: {}, open: new Set(), showSlip: false,
+  bulten: null, byId: new Map(), ligs: new Set(JSON.parse(localStorage.getItem("kl_ligler") || "[]")), ligOpen: false, gor: localStorage.getItem("kl_gor") === "au" ? "au" : "ms", gun: "", q: "", cat: new Map(), big: new Set(), istOpen: new Set(), slip: JSON.parse(localStorage.getItem("kl_slip") || "[]"), kopya: null, oynanan: {}, bekleyen: {}, open: new Set(), showSlip: false,
   rules: {min:3, max:10, gunluk:3, emojiler:["👍","🔥","😮","😂","👎"]} };
 async function api(path, body){
   const r = await fetch(API + path, { method: body ? "POST" : "GET", headers: { ...(body ? {"Content-Type":"application/json"} : {}),
@@ -804,8 +811,8 @@ function renderUyari(){
 }
 async function refreshMe(){
   if (!S.token) return renderAcct();
-  try { const d = await api("/ben"); Object.assign(S, {bugun: d.bugun, gunluk: d.gunluk, ad: d.ad, onay: d.onay, kurtarma: d.kurtarma, sira: d.sira, puan: d.puan, oyuncu: d.oyuncu, hsira: d.hsira, hpuan: d.hpuan, bekleyen: d.bekleyen || {}}); } catch(e) {}
-  renderAcct(); renderUyari(); renderSlip(); loadRails();
+  try { const d = await api("/ben"); Object.assign(S, {bugun: d.bugun, gunluk: d.gunluk, ad: d.ad, onay: d.onay, kurtarma: d.kurtarma, sira: d.sira, puan: d.puan, oyuncu: d.oyuncu, hsira: d.hsira, hpuan: d.hpuan, oynanan: d.oynanan || {}, bekleyen: d.bekleyen || {}}); } catch(e) {}
+  renderAcct(); renderUyari(); renderSlip(); renderBulten(); loadRails();
 }
 document.addEventListener("click", async e => {
   const t = e.target.closest("[data-auth]"); if (t) { e.preventDefault(); showAuth(t.dataset.auth); window.scrollTo({top:0, behavior:"smooth"}); return; }
@@ -828,7 +835,7 @@ function renderTb(){
   if (!window.UST) return;
   UST.set(S.ad ? {ad: S.ad, sira: S.sira, puan: S.puan, oyuncu: S.oyuncu, hsira: S.hsira, hpuan: S.hpuan, bugun: S.bugun, gunluk: S.gunluk} : null);
 }
-window.addEventListener("ust:cikis", () => { S.token = S.ad = null; renderAcct(); renderUyari(); toast("Çıkış yapıldı"); route(); loadRails(); loadGunun(); });
+window.addEventListener("ust:cikis", () => { S.token = S.ad = null; renderAcct(); renderUyari(); renderBulten(); toast("Çıkış yapıldı"); route(); loadRails(); loadGunun(); });
 
 // ---- bildirimler (Web Push): kupon tutunca/yatınca, kuponun kopyalanınca. Uygulamayı kurmak gerekmez (iPhone hariç) ----
 const PUSH_OK = "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
@@ -941,13 +948,19 @@ function renderBulten(){
   if (!ms.length) { $("#bulten").innerHTML = `<p class="empty">${!B.maclar.length ? "Şu an bültende oynanabilir maç yok. Yeni maçlar sitenin bir sonraki güncellemesiyle gelir."
       : arama ? "Aramana uyan maç yok." : S.ligs.size ? "Bu günde seçtiğin liglerde maç yok. Başka bir güne bak ya da lig seçimini değiştir." : "Bu günde maç yok."}</p>`; return; }
   const sel = new Map(S.slip.map(x=>[x.m, x]));
-  const optBtn = (m, mine) => o => { const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
-    return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${esc(shortText(o[0],o[1],o[2]))}</span><b>${f2(o[3])}</b></button>`; };
-  const mkt = (m, mine) => g => `<div class="mkt${g.os.length > 9 ? " wide" : ""}"><small>${esc(g.name)}</small><div class="opts">${g.os.map(optBtn(m, mine)).join("")}</div></div>`;
+  const optN = (pl, o) => pl ? pl.filter(x => sameSel(x, o[0], o[1], o[2])).length : 0;
+  const optDup = (pl, o) => { const n = optN(pl, o); return dupB(n, `Bu seçim ${n} bekleyen kuponunda var`); };
+  const optBtn = (m, mine, pl) => o => { const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
+    return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${esc(shortText(o[0],o[1],o[2]))}</span><b>${f2(o[3])}</b>${optDup(pl, o)}</button>`; };
+  const mkt = (m, mine, pl) => g => `<div class="mkt${g.os.length > 9 ? " wide" : ""}"><small>${esc(g.name)}</small><div class="opts">${g.os.map(optBtn(m, mine, pl)).join("")}</div></div>`;
   let html = "", lastDay = "";
   for (const m of ms){
     const d = dk(m.ko); if (arama && d !== lastDay) { html += `<div class="day">${gbaslik(d)} · ${tamTarih(d)}</div>`; lastDay = d; }
     const mine = sel.get(m.id), open = S.open.has(m.id);
+    // 21 Ara 2026: bekleyen kuponlarında bu maç var mı, hangi seçimle (kullanıcı: "git gel yapmak zorunda kalmasın")
+    const pl = played(m.id), pk = pl ? new Set(pl.map(x => x.k)).size : 0;
+    const mBadge = pk ? dupB(pk, `Bu maç ${pk} bekleyen kuponunda var: ` + [...new Set(pl.map(x => selText(x, m.ev, m.dep)))].join(", ")) : "";
+    const plCats = new Set((pl || []).filter(x => MDEF[x.code]).map(x => catOf(x.code, x.line)));
     const groups = marketGroups(m), main = groups.filter(g => g.cat === "ana"), rest = groups.filter(g => g.cat !== "ana");
     const cats = CATS.filter(([k]) => rest.some(g => g.cat === k));
     const extra = rest.reduce((s,g)=>s+g.os.length, 0);
@@ -959,22 +972,24 @@ function renderBulten(){
       const g0 = (S.gor === "au" && main.find(g => g.c === "2_101" && g.l === "2.5")) || main.find(g => g.c === "1_1") || main[0];
       const n = groups.reduce((t,g)=>t+g.os.length, 0) - (g0 ? g0.os.length : 0);
       const other = mine && !(g0 && mine.code === g0.c && mine.line === g0.l);
+      const plOther = pl ? [...new Set(pl.filter(x => !(g0 && x.code === g0.c && x.line === g0.l)).map(x => selText(x, m.ev, m.dep)))] : [];
       html += `<div class="match mini${mine?" sel":""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}" title="Bütün pazarlar için bas">
-        <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}</small>${n ? `<button class="grow" data-grow="${m.id}">+${n} ›</button>` : ""}</div>
+        <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}${mBadge}</small>${n ? `<button class="grow" data-grow="${m.id}">+${n} ›</button>` : ""}</div>
         <div class="tms"><span title="${esc(m.ev)}">${esc(m.ev)}</span><em>–</em><span title="${esc(m.dep)}">${esc(m.dep)}</span></div>
         ${g0 ? `<div class="o3${g0.os.length === 2 ? " two" : ""}">${g0.os.map(o=>{ const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
-          return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${g0.c === "1_1" ? RX[o[2]] : g0.c === "2_101" ? `${LN(g0.l)} ${esc(o[2])}` : esc(g0.name + " " + o[2])}</span><b>${f2(o[3])}</b>${o[4] != null ? `<i>%${Math.round(o[4]*100)}</i>` : ""}</button>`; }).join("")}</div>` : ""}
+          return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${g0.c === "1_1" ? RX[o[2]] : g0.c === "2_101" ? `${LN(g0.l)} ${esc(o[2])}` : esc(g0.name + " " + o[2])}</span><b>${f2(o[3])}</b>${o[4] != null ? `<i>%${Math.round(o[4]*100)}</i>` : ""}${optDup(pl, o)}</button>`; }).join("")}</div>` : ""}
+        ${plOther.length ? `<div class="mysel dup">Kuponunda: ${esc(plOther.join(", "))}</div>` : ""}
         ${other ? `<div class="mysel">Seçimin: ${esc(selText(mine, m.ev, m.dep))} · <b>${f2(mine.oran)}</b></div>` : ""}
       </div>`;
       continue;
     }
     html += `<div class="match big${mine?" sel":""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}">
-      <div class="mh"><span class="teams">${esc(m.ev)} – ${esc(m.dep)}</span><small>${lgTag(m.lig)}${hm(m.ko)} <button class="grow" data-grow="${m.id}" style="margin-left:8px">Küçült ‹</button></small></div>
+      <div class="mh"><span class="teams">${esc(m.ev)} – ${esc(m.dep)}${mBadge}</span><small>${lgTag(m.lig)}${hm(m.ko)} <button class="grow" data-grow="${m.id}" style="margin-left:8px">Küçült ‹</button></small></div>
       ${statsHtml(m)}
-      <div class="mgrid">${main.map(mkt(m, mine)).join("")}</div>
-      ${open && cats.length ? `<div class="mtabs">${cats.map(([k,n])=>`<button data-cat="${k}" aria-pressed="${k===cat}">${n}${mineCat===k ? " •" : ""}</button>`).join("")}</div>
-        <div class="mgrid">${rest.filter(g => g.cat === cat).map(mkt(m, mine)).join("")}</div>` : ""}
-      ${extra ? `<button class="more" data-more="${m.id}">${open ? "Daha az pazar" : `+${extra} seçenek daha (${cats.map(c=>c[1].toLocaleLowerCase("tr")).join(", ")})${mineCat && mineCat !== "ana" ? " · seçimin burada" : ""}`}</button>` : ""}
+      <div class="mgrid">${main.map(mkt(m, mine, pl)).join("")}</div>
+      ${open && cats.length ? `<div class="mtabs">${cats.map(([k,n])=>`<button data-cat="${k}" aria-pressed="${k===cat}">${n}${mineCat===k ? " •" : ""}${plCats.has(k) ? dupB(pl.filter(x => MDEF[x.code] && catOf(x.code, x.line) === k).length, "Kuponundaki seçim bu sekmede") : ""}</button>`).join("")}</div>
+        <div class="mgrid">${rest.filter(g => g.cat === cat).map(mkt(m, mine, pl)).join("")}</div>` : ""}
+      ${extra ? `<button class="more" data-more="${m.id}">${open ? "Daha az pazar" : `+${extra} seçenek daha (${cats.map(c=>c[1].toLocaleLowerCase("tr")).join(", ")})${mineCat && mineCat !== "ana" ? " · seçimin burada" : ""}${[...plCats].some(k => k !== "ana") ? ` · <span class="dupt">kuponundaki seçim burada</span>` : ""}`}</button>` : ""}
     </div>`;
   }
   $("#bulten").innerHTML = html;
@@ -1029,7 +1044,12 @@ $("#bulten").addEventListener("click", e => {
 // ---- kupon kağıdı ----
 function saveSlip(){ localStorage.setItem("kl_slip", JSON.stringify(S.slip)); }
 // 21 Ara 2026: kağıttaki maç oyuncunun bekleyen bir kuponunda da varsa uyarı (engel değil). Düzenlenen kupon sayılmaz (iptal edildi).
-const dupOf = m => S.ad && S.bekleyen[m] && S.bekleyen[m].length ? S.bekleyen[m] : null;
+const played = m => S.ad && S.oynanan[m] && S.oynanan[m].length ? S.oynanan[m] : null;          // [{k, code, line, outcome}]
+const dupOf = m => { const p = played(m), b = S.ad && S.bekleyen[m];                               // kupon id'leri
+  return p ? [...new Set(p.map(x => x.k))] : b && b.length ? b : null; };                         // bekleyen: oynanan'sız eski sunucu
+const sameSel = (x, c, l, o) => x.code === c && x.line === l && x.outcome === o;
+// turuncu sayaç: kaç bekleyen kuponunda (maç başlığında: maç; seçeneğin köşesinde: o seçim)
+const dupB = (n, t) => n ? `<sup class="dupb" title="${esc(t)}">${n}</sup>` : "";
 const WIDE = matchMedia("(min-width:1380px)");
 function placeSlip(){
   const slip = $("#slip");
@@ -1168,11 +1188,12 @@ document.addEventListener("click", async e => {
     try {
       const d = await api("/kupon/iptal", {kupon: id});
       S.bugun = d.bugun; CACHE.delete(id);
-      for (const k in S.bekleyen) S.bekleyen[k] = S.bekleyen[k].filter(x=>x!==id);   // refreshMe gelene kadar yanlış uyarı çıkmasın
+      for (const k in S.oynanan) S.oynanan[k] = S.oynanan[k].filter(x=>x.k!==id);   // refreshMe gelene kadar yanlış uyarı çıkmasın
+      for (const k in S.bekleyen) S.bekleyen[k] = S.bekleyen[k].filter(x=>x!==id);
       document.querySelectorAll(`[data-k="${id}"]`).forEach(el=>el.remove());
-      if (duz) { S.slip = legs; S.kopya = null; S.showSlip = true; saveSlip(); location.hash = "#yap"; renderBulten(); }
+      if (duz) { S.slip = legs; S.kopya = null; S.showSlip = true; saveSlip(); location.hash = "#yap"; }
       else if (location.hash === "#kupon/" + id) location.hash = "#oyuncu/" + encodeURIComponent(S.ad);
-      renderAcct(); renderSlip(); refreshMe();
+      renderAcct(); renderSlip(); renderBulten(); refreshMe();
       toast(duz ? "Kupon iptal edildi, maçları kupon kağıdında. Değiştirip yeniden gönder." : "Kupon iptal edildi. Günlük hakkın geri geldi.", 4000);
     } catch (err) { toast(err.message); ed.disabled = false; }
     return;
