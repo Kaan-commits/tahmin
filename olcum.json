@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-21 13:12 UTC",
+ "generated": "2026-12-21 14:45 UTC",
  "clv": {
   "all": {
-   "n": 374,
+   "n": 375,
    "clv": 0.0069,
-   "beat": 0.497,
-   "worse": 0.318
+   "beat": 0.496,
+   "worse": 0.317
   },
   "pools": {
    "Türkiye": {
-    "n": 96,
+    "n": 97,
     "clv": -0.0007,
-    "beat": 0.417,
-    "worse": 0.323
+    "beat": 0.412,
+    "worse": 0.32
    },
    "Avrupa ligleri": {
     "n": 278,
@@ -35,10 +35,10 @@
     "worse": 0.29
    },
    "surpriz": {
-    "n": 71,
+    "n": 72,
     "clv": -0.0013,
-    "beat": 0.479,
-    "worse": 0.423
+    "beat": 0.472,
+    "worse": 0.417
    },
    "cilgin": {
     "n": 45,
@@ -49,10 +49,10 @@
   },
   "markets": {
    "Maç sonucu": {
-    "n": 126,
-    "clv": 0.0116,
-    "beat": 0.571,
-    "worse": 0.341
+    "n": 127,
+    "clv": 0.0115,
+    "beat": 0.567,
+    "worse": 0.339
    },
    "Alt/Üst": {
     "n": 108,
