@@ -149,6 +149,7 @@ dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .sleg small{display:block;color:var(--muted);font-size:12px}
 .sleg .x{border:0;background:none;cursor:pointer;color:var(--muted);font-size:18px;line-height:1;padding:2px 6px}
 .sleg.chg b{color:var(--market)}
+.sleg small.dup{color:var(--market)} .sleg small.dup a{color:inherit}
 
 /* kupon kartı */
 .feed{display:grid;gap:12px}
@@ -695,7 +696,7 @@ function legNow(l, h, a, ih, ia){
 
 // ---- durum ----
 const S = { token: localStorage.getItem("kl_token"), ad: localStorage.getItem("kl_ad"), bugun: 0, gunluk: 3,
-  bulten: null, byId: new Map(), ligs: new Set(JSON.parse(localStorage.getItem("kl_ligler") || "[]")), ligOpen: false, gor: localStorage.getItem("kl_gor") === "au" ? "au" : "ms", gun: "", q: "", cat: new Map(), big: new Set(), istOpen: new Set(), slip: JSON.parse(localStorage.getItem("kl_slip") || "[]"), kopya: null, open: new Set(), showSlip: false,
+  bulten: null, byId: new Map(), ligs: new Set(JSON.parse(localStorage.getItem("kl_ligler") || "[]")), ligOpen: false, gor: localStorage.getItem("kl_gor") === "au" ? "au" : "ms", gun: "", q: "", cat: new Map(), big: new Set(), istOpen: new Set(), slip: JSON.parse(localStorage.getItem("kl_slip") || "[]"), kopya: null, bekleyen: {}, open: new Set(), showSlip: false,
   rules: {min:3, max:10, gunluk:3, emojiler:["👍","🔥","😮","😂","👎"]} };
 async function api(path, body){
   const r = await fetch(API + path, { method: body ? "POST" : "GET", headers: { ...(body ? {"Content-Type":"application/json"} : {}),
@@ -803,7 +804,7 @@ function renderUyari(){
 }
 async function refreshMe(){
   if (!S.token) return renderAcct();
-  try { const d = await api("/ben"); Object.assign(S, {bugun: d.bugun, gunluk: d.gunluk, ad: d.ad, onay: d.onay, kurtarma: d.kurtarma, sira: d.sira, puan: d.puan, oyuncu: d.oyuncu, hsira: d.hsira, hpuan: d.hpuan}); } catch(e) {}
+  try { const d = await api("/ben"); Object.assign(S, {bugun: d.bugun, gunluk: d.gunluk, ad: d.ad, onay: d.onay, kurtarma: d.kurtarma, sira: d.sira, puan: d.puan, oyuncu: d.oyuncu, hsira: d.hsira, hpuan: d.hpuan, bekleyen: d.bekleyen || {}}); } catch(e) {}
   renderAcct(); renderUyari(); renderSlip(); loadRails();
 }
 document.addEventListener("click", async e => {
@@ -1020,12 +1021,15 @@ $("#bulten").addEventListener("click", e => {
   if (!same) {
     if (S.slip.length >= S.rules.max) { toast(`Kuponda en çok ${S.rules.max} maç olabilir.`); renderBulten(); return; }
     S.slip.push({m:id, code:o[0], line:o[1], outcome:o[2], oran:o[3], p:o[4]});
+    if (!cur && dupOf(id)) toast("Dikkat: bu maç bekleyen kuponlarından birinde zaten var.", 3500);
   }
   S.kopya = null; saveSlip(); renderBulten(); renderSlip();
 });
 
 // ---- kupon kağıdı ----
 function saveSlip(){ localStorage.setItem("kl_slip", JSON.stringify(S.slip)); }
+// 21 Ara 2026: kağıttaki maç oyuncunun bekleyen bir kuponunda da varsa uyarı (engel değil). Düzenlenen kupon sayılmaz (iptal edildi).
+const dupOf = m => S.ad && S.bekleyen[m] && S.bekleyen[m].length ? S.bekleyen[m] : null;
 const WIDE = matchMedia("(min-width:1380px)");
 function placeSlip(){
   const slip = $("#slip");
@@ -1059,7 +1063,8 @@ function renderSlip(chg){
   const sl = $("#slegs"); sl.hidden = !docked && !S.showSlip;
   $("#sshow").textContent = S.showSlip ? "Gizle" : "Kuponu gör";
   sl.innerHTML = S.slip.map(x=>{ const m = S.byId.get(x.m); if (!m) return "";
-    return `<div class="sleg${chg && chg.has(x.m) ? " chg" : ""}"><span>${esc(selText(x, m.ev, m.dep))}<small>${esc(m.ev)} – ${esc(m.dep)} · ${esc(m.lig)} · ${when(m.ko)}</small></span>
+    const dup = dupOf(x.m);
+    return `<div class="sleg${chg && chg.has(x.m) ? " chg" : ""}"><span>${esc(selText(x, m.ev, m.dep))}<small>${esc(m.ev)} – ${esc(m.dep)} · ${esc(m.lig)} · ${when(m.ko)}</small>${dup ? `<small class="dup">⚠ Bu maç bekleyen <a href="#kupon/${dup[0]}">kuponunda</a> da var${dup.length > 1 ? ` (${dup.length} kupon)` : ""}</small>` : ""}</span>
       <b class="num">${f2(x.oran)}</b><button class="x" data-rm="${x.m}" aria-label="Çıkar">×</button></div>`; }).join("");
   const btn = $("#ssend");
   btn.disabled = !!need || (S.ad && S.bugun >= S.gunluk);
@@ -1076,7 +1081,7 @@ $("#ssend").onclick = async ()=>{
   try {
     const d = await api("/kupon", { secimler: S.slip, kopya: S.kopya });
     S.bugun = d.bugun; S.slip = []; S.kopya = null; S.showSlip = false; saveSlip(); renderAcct(); renderBulten(); renderSlip();
-    loadRails();
+    refreshMe();
     toast(`Kupon yapıldı! Oran ${f2(d.kupon.odds)} · tutarsa ${f2(d.kupon.odds)} puan`, 3500);
     location.hash = "#oyuncu/" + encodeURIComponent(S.ad);
   } catch (e) {
@@ -1107,6 +1112,7 @@ const PROB_TIP = "Kupon yapıldığında her seçimin Tahmin Masası olasılığ
 function couponCard(c, mini){
   const now = Date.now(), MAXL = 4;
   const canCopy = c.status === "bekliyor" && c.legs.every(l => S.byId.has(l.m) && Date.parse(l.ko) > now + 60e3);
+  const canEdit = c.sahibi && !c.bot && c.status === "bekliyor" && c.legs.every(l => Date.parse(l.ko) > now + 60e3);   // hiçbir maç başlamadı
   const reacts = S.rules.emojiler.map(em => `<button class="re" data-re="${em}" data-c="${c.id}" aria-pressed="${c.benim===em}" ${c.sahibi ? "disabled title=\"Kendi kuponuna emoji atamazsın\"" : ""}>${em}${c.tepki[em] ? `<b>${c.tepki[em]}</b>` : ""}</button>`).join("");
   const legs = mini ? c.legs.slice(0, MAXL) : c.legs;
   const canli = c.status === "bekliyor" && c.legs.some(l => { const v = !l.result && Date.parse(l.ko) <= now ? liveOf(l.m) : null; return v && !MS_S.has(v.s); });
@@ -1125,7 +1131,7 @@ function couponCard(c, mini){
     ${mini && c.legs.length > MAXL ? `<a class="morelegs" href="#kupon/${c.id}">+${c.legs.length - MAXL} maç daha →</a>` : ""}
     <div class="cf"><div class="reacts">${reacts}</div>
       <div class="row"><button class="shr" data-share="${c.id}" title="Kuponu resim olarak paylaş" aria-label="Kuponu resim olarak paylaş">📷</button>${!c.sahibi && !c.bot ? `<button class="flag" data-flag="oyuncu|${esc(c.ad)}" title="Uygunsuz kullanıcı adını bildir" aria-label="Uygunsuz kullanıcı adını bildir">⚑</button>` : ""}${c.kopya ? `<small class="muted">🔁 ${c.kopya} kişi oynadı</small>` : ""}
-      ${canCopy && !c.sahibi ? `<button class="btn sm" data-copy="${c.id}">Aynı kuponu oyna</button>` : ""}</div></div>
+      ${canCopy && !c.sahibi ? `<button class="btn sm" data-copy="${c.id}">Aynı kuponu oyna</button>` : ""}${canEdit ? `<button class="btn sm" data-duzenle="${c.id}" title="Kuponu iptal eder, maçlarını kupon kağıdına geri koyar">Düzenle</button><button class="btn sm" data-iptal="${c.id}" title="Hiçbir maçı başlamadığı için iptal edebilirsin; günlük hakkın geri gelir">İptal et</button>` : ""}</div></div>
   </article>`;
 }
 const CACHE = new Map();
@@ -1144,6 +1150,31 @@ document.addEventListener("click", async e => {
     try { const c = await api("/tepki", {kupon:id, emoji: cur && cur.benim===r.dataset.re ? null : r.dataset.re});
       CACHE.set(id, c); document.querySelectorAll(`[data-k="${id}"]`).forEach(el=>el.outerHTML = couponCard(c, el.classList.contains("mini")));
     } catch (err) { toast(err.message); }
+    return;
+  }
+  const ed = e.target.closest("[data-iptal],[data-duzenle]");
+  if (ed && !ed.disabled) {
+    const duz = ed.hasAttribute("data-duzenle"), id = Number(ed.dataset.iptal || ed.dataset.duzenle), c = CACHE.get(id); if (!c) return;
+    let legs = null;
+    if (duz) {                                   // kağıda geri konacak seçimler, bugünkü oranlarla (gönderirken oran değiştiyse 409 akışı yakalar)
+      legs = c.legs.map(l=>{ const m = S.byId.get(l.m); const o = m && findOpt(m, l.code, l.line, l.outcome);
+        return o && Date.parse(m.ko) > Date.now() + 60e3 ? {m:l.m, code:o[0], line:o[1], outcome:o[2], oran:o[3], p:o[4]} : null; }).filter(Boolean);
+    }
+    const msg = duz
+      ? `Kupon iptal edilecek ve maçları kupon kağıdına geri konacak${S.slip.length ? " (kağıttaki mevcut seçimlerin yerine)" : ""}. Değiştirip yeniden “Kuponu yap”a basman gerekir.${legs.length < c.legs.length ? `\n\n${c.legs.length - legs.length} seçim artık bültende yok; kağıda gelmeyecek.` : ""}\n\nDevam edilsin mi?`
+      : "Kupon iptal edilsin mi? Günlük hakkın geri gelir; bu geri alınamaz.";
+    if (!confirm(msg)) return;
+    ed.disabled = true;
+    try {
+      const d = await api("/kupon/iptal", {kupon: id});
+      S.bugun = d.bugun; CACHE.delete(id);
+      for (const k in S.bekleyen) S.bekleyen[k] = S.bekleyen[k].filter(x=>x!==id);   // refreshMe gelene kadar yanlış uyarı çıkmasın
+      document.querySelectorAll(`[data-k="${id}"]`).forEach(el=>el.remove());
+      if (duz) { S.slip = legs; S.kopya = null; S.showSlip = true; saveSlip(); location.hash = "#yap"; renderBulten(); }
+      else if (location.hash === "#kupon/" + id) location.hash = "#oyuncu/" + encodeURIComponent(S.ad);
+      renderAcct(); renderSlip(); refreshMe();
+      toast(duz ? "Kupon iptal edildi, maçları kupon kağıdında. Değiştirip yeniden gönder." : "Kupon iptal edildi. Günlük hakkın geri geldi.", 4000);
+    } catch (err) { toast(err.message); ed.disabled = false; }
     return;
   }
   const cp = e.target.closest("[data-copy]");

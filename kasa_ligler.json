@@ -8318,36 +8318,36 @@
    "home": "Ath Bilbao",
    "away": "Betis",
    "model": {
-    "home": 0.5168,
-    "draw": 0.2374,
-    "away": 0.2458,
-    "over25": 0.6465
+    "home": 0.5148,
+    "draw": 0.2418,
+    "away": 0.2434,
+    "over25": 0.626
    },
    "market": {
-    "home": 0.4996,
-    "draw": 0.2469,
-    "away": 0.2535,
-    "over25": 0.5921
+    "home": 0.4969,
+    "draw": 0.2456,
+    "away": 0.2574,
+    "over25": 0.6022
    },
    "blend": {
-    "home": 0.5075,
-    "draw": 0.2512,
-    "away": 0.2413,
-    "over25": 0.5973,
+    "home": 0.5016,
+    "draw": 0.2507,
+    "away": 0.2477,
+    "over25": 0.6104,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5075,
-   "odds": 1.71,
-   "written": "2026-12-21 09:58 UTC",
+   "p": 0.5016,
+   "odds": 1.72,
+   "written": "2026-12-21 12:51 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5973,
-    "odds": 1.44,
+    "p": 0.6104,
+    "odds": 1.42,
     "won": null,
     "profit": null
    }
@@ -8361,36 +8361,36 @@
    "home": "Chelsea",
    "away": "Aston Villa",
    "model": {
-    "home": 0.4212,
-    "draw": 0.2815,
-    "away": 0.2973,
-    "over25": 0.6235
+    "home": 0.4283,
+    "draw": 0.274,
+    "away": 0.2977,
+    "over25": 0.6343
    },
    "market": {
-    "home": 0.4694,
-    "draw": 0.255,
-    "away": 0.2756,
-    "over25": 0.6011
+    "home": 0.4619,
+    "draw": 0.2513,
+    "away": 0.2868,
+    "over25": 0.6111
    },
    "blend": {
-    "home": 0.4694,
-    "draw": 0.255,
-    "away": 0.2756,
-    "over25": 0.6011,
+    "home": 0.4619,
+    "draw": 0.2513,
+    "away": 0.2868,
+    "over25": 0.6111,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.4694,
-   "odds": 1.82,
-   "written": "2026-12-21 09:58 UTC",
+   "p": 0.4619,
+   "odds": 1.85,
+   "written": "2026-12-21 12:51 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6011,
-    "odds": 1.42,
+    "p": 0.6111,
+    "odds": 1.4,
     "won": null,
     "profit": null
    }
