@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 20:35 UTC",
+ "generated": "2026-12-21 05:10 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -5783,14 +5783,14 @@
      "status": "SCHEDULED",
      "ko": "2026-12-21T16:00Z",
      "odds": [
-      2.89,
-      3.19,
-      1.8
+      4.78,
+      3.56,
+      1.38
      ],
      "probs": [
-      0.2848,
-      0.258,
-      0.4572
+      0.1722,
+      0.2312,
+      0.5965
      ],
      "ou": [
       1.5,
@@ -5809,20 +5809,20 @@
      "status": "SCHEDULED",
      "ko": "2026-12-21T16:00Z",
      "odds": [
-      1.36,
-      3.63,
-      4.79
+      1.24,
+      4.17,
+      5.78
      ],
      "probs": [
-      0.6029,
-      0.2259,
-      0.1712
+      0.6614,
+      0.1967,
+      0.1419
      ],
      "ou": [
-      1.58,
-      1.72
+      1.47,
+      1.87
      ],
-     "p_over": 0.5212
+     "p_over": 0.5599
     }
    ],
    "results": [
@@ -6090,34 +6090,7 @@
    "table": [],
    "last_md": null,
    "next_md": null,
-   "upcoming": [
-    {
-     "date": "2026-12-20",
-     "time": "23:00",
-     "home": "RC Lens",
-     "away": "US Reipertswille",
-     "iddaa": "RC Lens – US Reipertswille",
-     "eid": 3482406,
-     "tr": false,
-     "status": "LIVE",
-     "ko": "2026-12-20T20:00Z",
-     "th": [
-      "ligue1",
-      "Lens"
-     ],
-     "odds": [
-      null,
-      11.85,
-      17.6
-     ],
-     "probs": [
-      0.878,
-      0.0729,
-      0.0491
-     ],
-     "closed": 0
-    }
-   ],
+   "upcoming": [],
    "results": [
     {
      "date": "2026-12-18",
@@ -7142,6 +7115,36 @@
      "p_over": 0.5599,
      "flat_ms": -100.0,
      "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-20",
+     "time": "23:00",
+     "home": "RC Lens",
+     "away": "US Reipertswille",
+     "iddaa": "RC Lens – US Reipertswille",
+     "eid": 3482406,
+     "tr": false,
+     "status": "FINISHED",
+     "ko": "2026-12-20T20:00Z",
+     "score": [
+      2,
+      0
+     ],
+     "th": [
+      "ligue1",
+      "Lens"
+     ],
+     "odds": [
+      null,
+      11.85,
+      17.6
+     ],
+     "probs": [
+      0.878,
+      0.0729,
+      0.0491
+     ],
+     "closed": 0
     }
    ],
    "turkish": [],
