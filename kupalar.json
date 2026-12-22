@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 14:23 UTC",
+ "generated": "2026-12-22 20:36 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -5771,114 +5771,7 @@
    "table": [],
    "last_md": null,
    "next_md": null,
-   "upcoming": [
-    {
-     "date": "2026-12-22",
-     "time": "16:30",
-     "home": "Kasımpaşa",
-     "away": "Malatya Yeşilyurt SK",
-     "iddaa": "Kasımpaşa – Malatya Yeşilyurt SK",
-     "eid": 3452282,
-     "tr": true,
-     "status": "LIVE",
-     "ko": "2026-12-22T13:30Z",
-     "th": [
-      "t1",
-      "Kasimpasa"
-     ],
-     "odds": [
-      1.11,
-      5.14,
-      8.32
-     ],
-     "probs": [
-      0.7411,
-      0.16,
-      0.0989
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "time": "18:00",
-     "home": "Adana 01 FK",
-     "away": "Amed Sportif Faaliyetler",
-     "iddaa": "Adana 01 FK – Amed Sportif Faaliyetler",
-     "eid": 3452284,
-     "tr": true,
-     "status": "SCHEDULED",
-     "ko": "2026-12-22T15:00Z",
-     "ta": [
-      "t1",
-      "Amedspor"
-     ],
-     "odds": [
-      8.89,
-      5.28,
-      1.09
-     ],
-     "probs": [
-      0.0923,
-      0.1553,
-      0.7524
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "time": "18:30",
-     "home": "Başakşehir",
-     "away": "Bursaspor",
-     "iddaa": "Başakşehir – Bursaspor",
-     "eid": 3452267,
-     "tr": true,
-     "status": "SCHEDULED",
-     "ko": "2026-12-22T15:30Z",
-     "th": [
-      "t1",
-      "Buyuksehyr"
-     ],
-     "odds": [
-      1.44,
-      3.63,
-      4.04
-     ],
-     "probs": [
-      0.5704,
-      0.2263,
-      0.2033
-     ],
-     "ou": [
-      1.37,
-      2.04
-     ],
-     "p_over": 0.5982
-    },
-    {
-     "date": "2026-12-22",
-     "time": "20:30",
-     "home": "Fenerbahçe",
-     "away": "Erzincan FY",
-     "iddaa": "Fenerbahçe – Erzincan FY",
-     "eid": 3452273,
-     "tr": true,
-     "status": "SCHEDULED",
-     "ko": "2026-12-22T17:30Z",
-     "th": [
-      "t1",
-      "Fenerbahce"
-     ],
-     "odds": [
-      null,
-      12.0,
-      17.6
-     ],
-     "probs": [
-      0.8789,
-      0.072,
-      0.0491
-     ],
-     "closed": 0
-    }
-   ],
+   "upcoming": [],
    "results": [
     {
      "date": "2026-12-22",
@@ -5915,12 +5808,138 @@
      "p_over": 0.5495,
      "flat_ms": 24.0,
      "flat_ou": 50.0
+    },
+    {
+     "date": "2026-12-22",
+     "time": "16:30",
+     "home": "Kasımpaşa",
+     "away": "Malatya Yeşilyurt SK",
+     "iddaa": "Kasımpaşa – Malatya Yeşilyurt SK",
+     "eid": 3452282,
+     "tr": true,
+     "status": "FINISHED",
+     "ko": "2026-12-22T13:30Z",
+     "score": [
+      5,
+      3
+     ],
+     "th": [
+      "t1",
+      "Kasimpasa"
+     ],
+     "odds": [
+      1.11,
+      5.14,
+      8.32
+     ],
+     "probs": [
+      0.7411,
+      0.16,
+      0.0989
+     ],
+     "flat_ms": 11.0
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:00",
+     "home": "Adana 01 FK",
+     "away": "Amed Sportif Faaliyetler",
+     "iddaa": "Adana 01 FK – Amed Sportif Faaliyetler",
+     "eid": 3452284,
+     "tr": true,
+     "status": "FINISHED",
+     "ko": "2026-12-22T15:00Z",
+     "score": [
+      1,
+      3
+     ],
+     "ta": [
+      "t1",
+      "Amedspor"
+     ],
+     "odds": [
+      8.89,
+      5.28,
+      1.09
+     ],
+     "probs": [
+      0.0923,
+      0.1553,
+      0.7524
+     ],
+     "flat_ms": 9.0
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "home": "Başakşehir",
+     "away": "Bursaspor",
+     "iddaa": "Başakşehir – Bursaspor",
+     "eid": 3452267,
+     "tr": true,
+     "status": "FINISHED",
+     "ko": "2026-12-22T15:30Z",
+     "score": [
+      2,
+      0
+     ],
+     "th": [
+      "t1",
+      "Buyuksehyr"
+     ],
+     "odds": [
+      1.44,
+      3.63,
+      4.04
+     ],
+     "probs": [
+      0.5704,
+      0.2263,
+      0.2033
+     ],
+     "ou": [
+      1.37,
+      2.04
+     ],
+     "p_over": 0.5982,
+     "flat_ms": 44.0,
+     "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-22",
+     "time": "20:30",
+     "home": "Fenerbahçe",
+     "away": "Erzincan FY",
+     "iddaa": "Fenerbahçe – Erzincan FY",
+     "eid": 3452273,
+     "tr": true,
+     "status": "FINISHED",
+     "ko": "2026-12-22T17:30Z",
+     "score": [
+      6,
+      1
+     ],
+     "th": [
+      "t1",
+      "Fenerbahce"
+     ],
+     "odds": [
+      null,
+      12.0,
+      17.6
+     ],
+     "probs": [
+      0.8789,
+      0.072,
+      0.0491
+     ],
+     "closed": 0
     }
    ],
    "turkish": [],
    "flat": {
-    "n": 2,
-    "profit": 74.0
+    "n": 6,
+    "profit": 38.0
    },
    "unmatched": 0
   },
@@ -8179,7 +8198,7 @@
      "iddaa": "Inter – Lazio",
      "eid": 3400700,
      "tr": false,
-     "status": "SCHEDULED",
+     "status": "LIVE",
      "ko": "2026-12-22T20:00Z",
      "th": [
       "seriea",
