@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 09:40 UTC",
+ "generated": "2026-12-22 14:23 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -5774,43 +5774,13 @@
    "upcoming": [
     {
      "date": "2026-12-22",
-     "time": "14:30",
-     "home": "Konyaspor",
-     "away": "Ümraniyespor",
-     "iddaa": "Konyaspor – Ümraniyespor",
-     "eid": 3452264,
-     "tr": true,
-     "status": "SCHEDULED",
-     "ko": "2026-12-22T11:30Z",
-     "th": [
-      "t1",
-      "Konyaspor"
-     ],
-     "odds": [
-      1.24,
-      4.09,
-      6.05
-     ],
-     "probs": [
-      0.6631,
-      0.201,
-      0.1359
-     ],
-     "ou": [
-      1.5,
-      1.83
-     ],
-     "p_over": 0.5495
-    },
-    {
-     "date": "2026-12-22",
      "time": "16:30",
      "home": "Kasımpaşa",
      "away": "Malatya Yeşilyurt SK",
      "iddaa": "Kasımpaşa – Malatya Yeşilyurt SK",
      "eid": 3452282,
      "tr": true,
-     "status": "SCHEDULED",
+     "status": "LIVE",
      "ko": "2026-12-22T13:30Z",
      "th": [
       "t1",
@@ -5842,14 +5812,14 @@
       "Amedspor"
      ],
      "odds": [
-      10.75,
-      5.19,
-      1.07
+      8.89,
+      5.28,
+      1.09
      ],
      "probs": [
-      0.0762,
-      0.1579,
-      0.7659
+      0.0923,
+      0.1553,
+      0.7524
      ]
     },
     {
@@ -5867,20 +5837,20 @@
       "Buyuksehyr"
      ],
      "odds": [
-      1.49,
-      3.52,
-      3.86
+      1.44,
+      3.63,
+      4.04
      ],
      "probs": [
-      0.5527,
-      0.234,
-      0.2133
+      0.5704,
+      0.2263,
+      0.2033
      ],
      "ou": [
-      1.42,
-      1.96
+      1.37,
+      2.04
      ],
-     "p_over": 0.5799
+     "p_over": 0.5982
     },
     {
      "date": "2026-12-22",
@@ -5909,11 +5879,48 @@
      "closed": 0
     }
    ],
-   "results": [],
+   "results": [
+    {
+     "date": "2026-12-22",
+     "time": "14:30",
+     "home": "Konyaspor",
+     "away": "Ümraniyespor",
+     "iddaa": "Konyaspor – Ümraniyespor",
+     "eid": 3452264,
+     "tr": true,
+     "status": "FINISHED",
+     "ko": "2026-12-22T11:30Z",
+     "score": [
+      2,
+      1
+     ],
+     "th": [
+      "t1",
+      "Konyaspor"
+     ],
+     "odds": [
+      1.24,
+      4.09,
+      6.05
+     ],
+     "probs": [
+      0.6631,
+      0.201,
+      0.1359
+     ],
+     "ou": [
+      1.5,
+      1.83
+     ],
+     "p_over": 0.5495,
+     "flat_ms": 24.0,
+     "flat_ou": 50.0
+    }
+   ],
    "turkish": [],
    "flat": {
-    "n": 0,
-    "profit": 0
+    "n": 2,
+    "profit": 74.0
    },
    "unmatched": 0
   },
@@ -8183,20 +8190,20 @@
       "Lazio"
      ],
      "odds": [
-      1.67,
-      3.55,
-      3.45
+      1.58,
+      3.75,
+      3.7
      ],
      "probs": [
-      0.5116,
-      0.2407,
-      0.2477
+      0.541,
+      0.2279,
+      0.231
      ],
      "ou": [
-      1.36,
-      2.3
+      1.32,
+      2.41
      ],
-     "p_over": 0.6284
+     "p_over": 0.6461
     }
    ],
    "results": [],
