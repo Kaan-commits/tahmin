@@ -8340,16 +8340,16 @@
    "p": 0.5,
    "odds": 1.72,
    "written": "2026-12-21 14:42 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "2-1",
+   "hit": true,
+   "profit": 72.0,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
     "p": 0.6099,
     "odds": 1.42,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 42.0
    }
   },
   {
@@ -8383,39 +8383,39 @@
    "p": 0.4619,
    "odds": 1.85,
    "written": "2026-12-21 14:42 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "0-2",
+   "hit": false,
+   "profit": -100.0,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
     "p": 0.6111,
     "odds": 1.4,
-    "won": null,
-    "profit": null
+    "won": false,
+    "profit": -100.0
    }
   }
  ],
  "summary": {
   "pl": {
-   "matches": 39,
-   "n": 78,
+   "matches": 40,
+   "n": 80,
    "won": 46,
-   "staked": 7800.0,
-   "profit": -980.0,
-   "roi": -0.1256,
-   "ll_model": 1.0585,
-   "ll_market": 1.0139
+   "staked": 8000.0,
+   "profit": -1180.0,
+   "roi": -0.1475,
+   "ll_model": 1.0626,
+   "ll_market": 1.0198
   },
   "laliga": {
-   "matches": 30,
-   "n": 58,
-   "won": 40,
-   "staked": 5800.0,
-   "profit": -188.0,
-   "roi": -0.0324,
-   "ll_model": 0.9204,
-   "ll_market": 0.9121
+   "matches": 31,
+   "n": 60,
+   "won": 42,
+   "staked": 6000.0,
+   "profit": -74.0,
+   "roi": -0.0123,
+   "ll_model": 0.9124,
+   "ll_market": 0.9047
   },
   "bl": {
    "matches": 26,
@@ -8458,14 +8458,14 @@
    "ll_market": 1.0941
   },
   "total": {
-   "matches": 187,
-   "n": 372,
-   "won": 221,
-   "staked": 37200.0,
-   "profit": -4829.0,
-   "roi": -0.1298,
-   "ll_model": 1.0646,
-   "ll_market": 1.0342
+   "matches": 189,
+   "n": 376,
+   "won": 223,
+   "staked": 37600.0,
+   "profit": -4915.0,
+   "roi": -0.1307,
+   "ll_model": 1.0634,
+   "ll_market": 1.0336
   }
  },
  "kuponlar": [
@@ -18877,9 +18877,9 @@
    "odds": 2.08,
    "p": 0.3019,
    "ev": -0.3721,
-   "status": "Bekliyor",
-   "payout": 0.0,
-   "profit": 0.0,
+   "status": "Kazandı",
+   "payout": 208.0,
+   "profit": 108.0,
    "legs": [
     {
      "comp": "Bahreyn Kral Kupası",
@@ -18933,7 +18933,11 @@
      "p_model": 0.7695,
      "p_market": 0.7486,
      "p_src": "borsa",
-     "won": null
+     "won": true,
+     "score": [
+      0,
+      2
+     ]
     },
     {
      "comp": "La Liga",
@@ -18958,7 +18962,11 @@
      "p_model": 0.6573,
      "p_market": 0.6688,
      "p_src": "borsa",
-     "won": null
+     "won": true,
+     "score": [
+      2,
+      1
+     ]
     }
    ],
    "group": "karma"
