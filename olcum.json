@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 05:13 UTC",
+ "generated": "2026-12-22 09:42 UTC",
  "clv": {
   "all": {
    "n": 379,
@@ -249,12 +249,12 @@
  },
  "erken": {
   "all": {
-   "n": 465,
-   "early_better": 0.404,
-   "early_worse": 0.409,
-   "odds_gain": 0.0002,
-   "profit_close": -5926.0,
-   "profit_early": -5814.0,
+   "n": 468,
+   "early_better": 0.402,
+   "early_worse": 0.412,
+   "odds_gain": -0.0004,
+   "profit_close": -6226.0,
+   "profit_early": -6114.0,
    "lead_days": 2.6
   },
   "by": {
@@ -286,22 +286,22 @@
     "lead_days": 2.7
    },
    "Türkiye · 2,5 gol": {
-    "n": 44,
-    "early_better": 0.318,
-    "early_worse": 0.364,
-    "odds_gain": -0.0003,
-    "profit_close": -864.0,
-    "profit_early": -872.0,
-    "lead_days": 2.9
+    "n": 46,
+    "early_better": 0.304,
+    "early_worse": 0.391,
+    "odds_gain": -0.0045,
+    "profit_close": -1064.0,
+    "profit_early": -1072.0,
+    "lead_days": 3.0
    },
    "Türkiye · Maç sonucu": {
-    "n": 39,
-    "early_better": 0.333,
-    "early_worse": 0.333,
-    "odds_gain": 0.0003,
-    "profit_close": 59.0,
-    "profit_early": 45.0,
-    "lead_days": 2.9
+    "n": 40,
+    "early_better": 0.325,
+    "early_worse": 0.35,
+    "odds_gain": -0.002,
+    "profit_close": -41.0,
+    "profit_early": -55.0,
+    "lead_days": 3.0
    },
    "Türkiye · Çifte şans": {
     "n": 6,
