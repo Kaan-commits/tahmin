@@ -127,6 +127,8 @@ dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .match.mini .tms{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;font-weight:600;font-size:14.5px;line-height:1.25}
 .match.mini .tms span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
 .match.mini .tms span:last-child{text-align:right}
+.match.mini.oransiz{cursor:default;opacity:.72}
+.match.mini .ors{font-size:12.5px;color:var(--muted);text-align:center;padding:7px 4px;border:1px dashed var(--line);border-radius:6px}
 .match.mini .tms em{font-style:normal;color:var(--muted);font-weight:400}
 .grow{background:none;border:0;padding:0;font:600 12.5px var(--f-body);color:var(--model);cursor:pointer;white-space:nowrap}
 .o3{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
@@ -211,9 +213,11 @@ dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .medal{font-size:18px}
 @media (max-width:620px){.rank .hide-s{display:none} .rank .fm i:nth-last-child(n+5){display:none}}
 .rank small{color:var(--muted);font-size:11.5px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.stats div{background:var(--surface);padding:10px 12px;display:grid}
-.stats b{font-family:var(--f-num);font-weight:500;font-size:20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.stats div{background:var(--surface);padding:10px 12px;display:grid;align-content:start;gap:4px;box-shadow:1px 0 0 var(--line),0 1px 0 var(--line)}
+.stats b{font-family:var(--f-num);font-weight:500;font-size:20px;line-height:1.2;overflow-wrap:anywhere}
+.stats b.tx{font-family:var(--f-body);font-size:16px;font-weight:600}
+.stats b small{font-family:var(--f-body);font-size:12px;font-weight:400;display:block;margin-top:2px}
 .stats small{color:var(--muted);font-size:12px}
 .load{color:var(--muted)}
 .empty{color:var(--muted);text-align:center;padding:24px;border:1px dashed var(--line);border-radius:8px}
@@ -911,27 +915,32 @@ const LGRUP = [
   ["Kupalar ve diğer ligler", () => true],
 ];
 const norm = t => String(t || "").toLocaleLowerCase("tr").replace(/[ıi̇]/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+// 23 Ara 2026: programı belli, oranı açılmamış maçlar da gün listesine girer (kullanıcı: "oranlar açıklanmadı yazar")
+const gunList = B => [...new Set([...B.maclar, ...(B.oransiz || [])].map(m=>dk(m.ko)))].sort();
 function renderBulten(){
   const B = S.bulten; if (!B) return;
   const q = norm(S.q.trim());
   const hit = m => !q || norm(m.ev).includes(q) || norm(m.dep).includes(q) || norm(m.lig).includes(q);
   // gün: TR tarih anahtarı; açılışta bugün (bugün maç yoksa ilk gün). Aramada bütün günler.
-  const gunler = [...new Set(B.maclar.map(m=>dk(m.ko)))].sort();
+  const gunler = gunList(B);
   const today = dk(new Date().toISOString()), tom = dk(new Date(Date.now() + 864e5).toISOString());
   if (!gunler.includes(S.gun)) S.gun = gunler.includes(today) ? today : gunler.find(g => g > today) || gunler[0] || "";
   const arama = !!q, gi = gunler.indexOf(S.gun);
   const byDay = B.maclar.filter(m => (arama || dk(m.ko) === S.gun) && hit(m));
   const ms = byDay.filter(m => !S.ligs.size || S.ligs.has(m.lig));
+  const osDay = (B.oransiz || []).filter(m => (arama || dk(m.ko) === S.gun) && hit(m));
+  const os = osDay.filter(m => !S.ligs.size || S.ligs.has(m.lig));
+  const say = `${ms.length} maç${os.length ? ` · ${os.length} oranı bekleniyor` : ""}`;
   const gbaslik = g => g === today ? "Bugün" : g === tom ? "Yarın" : GUN_TAM[new Date(g + "T12:00:00Z").getUTCDay()];
   $("#gun").innerHTML = arama
-    ? `<button type="button" disabled aria-label="Önceki gün">‹</button><div class="dlab">Arama<small>bütün günler · ${ms.length} maç</small></div><button type="button" disabled aria-label="Sonraki gün">›</button>`
+    ? `<button type="button" disabled aria-label="Önceki gün">‹</button><div class="dlab">Arama<small>bütün günler · ${say}</small></div><button type="button" disabled aria-label="Sonraki gün">›</button>`
     : `<button type="button" data-gd="-1" aria-label="Önceki gün"${gi <= 0 ? " disabled" : ""}>‹</button>
-      <div class="dlab">${gbaslik(S.gun)}<small>${tamTarih(S.gun)} · ${ms.length} maç</small></div>
+      <div class="dlab">${gbaslik(S.gun)}<small>${tamTarih(S.gun)} · ${say}</small></div>
       ${S.gun !== today && gunler.includes(today) ? `<button type="button" class="dtoday" data-gt="${today}">Bugün</button>` : ""}
-      <button type="button" data-gd="1" aria-label="Sonraki gün"${gi >= gunler.length - 1 ? " disabled" : ""}>›</button>`;
+      <button type="button" data-gd="1" aria-label="Sonraki gün"${gi >= gunler.length - 1 ? ` disabled title="Sonraki günün maçları henüz bültende yok"` : ""}>›</button>`;
   // ligler: tek düğme + gruplu panel (çoklu seçim, sayılar o günün maçları)
-  const ligs = [...new Set(B.maclar.map(m=>m.lig))].sort((x,y)=>ligRank(x)-ligRank(y) || x.localeCompare(y, "tr"));
-  const nLig = l => byDay.filter(m => m.lig === l).length;
+  const ligs = [...new Set([...B.maclar, ...(B.oransiz || [])].map(m=>m.lig))].sort((x,y)=>ligRank(x)-ligRank(y) || x.localeCompare(y, "tr"));
+  const nLig = l => byDay.filter(m => m.lig === l).length + osDay.filter(m => m.lig === l).length;
   const secili = [...S.ligs].filter(l => ligs.includes(l));
   const lb = $("#ligb");
   lb.classList.toggle("on", secili.length > 0);
@@ -945,7 +954,7 @@ function renderBulten(){
       + `<div class="row"><button type="button" class="linkb" data-lig-tumu ${secili.length ? "" : "disabled"}>Bütün ligler</button><button type="button" class="btn sm pri" data-lig-kapat>Tamam</button></div>`;
   }
   $("#gor").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.g === S.gor));
-  if (!ms.length) { $("#bulten").innerHTML = `<p class="empty">${!B.maclar.length ? "Şu an bültende oynanabilir maç yok. Yeni maçlar sitenin bir sonraki güncellemesiyle gelir."
+  if (!ms.length && !os.length) { $("#bulten").innerHTML = `<p class="empty">${!B.maclar.length ? "Şu an bültende oynanabilir maç yok. Yeni maçlar sitenin bir sonraki güncellemesiyle gelir."
       : arama ? "Aramana uyan maç yok." : S.ligs.size ? "Bu günde seçtiğin liglerde maç yok. Başka bir güne bak ya da lig seçimini değiştir." : "Bu günde maç yok."}</p>`; return; }
   const sel = new Map(S.slip.map(x=>[x.m, x]));
   const optN = (pl, o) => pl ? pl.filter(x => sameSel(x, o[0], o[1], o[2])).length : 0;
@@ -992,6 +1001,16 @@ function renderBulten(){
       ${extra ? `<button class="more" data-more="${m.id}">${open ? "Daha az pazar" : `+${extra} seçenek daha (${cats.map(c=>c[1].toLocaleLowerCase("tr")).join(", ")})${mineCat && mineCat !== "ana" ? " · seçimin burada" : ""}${[...plCats].some(k => k !== "ana") ? ` · <span class="dupt">kuponundaki seçim burada</span>` : ""}`}</button>` : ""}
     </div>`;
   }
+  let od = "";
+  for (const m of os) {                     // oranı açılmamış: oynanamaz, yalnız programda görünür
+    const d = dk(m.ko); if (arama && d !== od) { html += `<div class="day">${gbaslik(d)} · ${tamTarih(d)} · oranı bekleniyor</div>`; od = d; }
+    html += `<div class="match mini oransiz" style="--lc:${ligCol(m.lig)}" title="iddaa bu maçın oranlarını henüz açıklamadı; açıklanınca bültene gelir">
+      <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}</small></div>
+      <div class="tms"><span title="${esc(m.ev)}">${esc(m.ev)}</span><em>–</em><span title="${esc(m.dep)}">${esc(m.dep)}</span></div>
+      <div class="ors">Oranlar henüz açıklanmadı</div></div>`;
+  }
+  // 23 Ara 2026: son günde "yarın maç yok mu?" sorusu: program iddaa'da açılınca gelir
+  if (!arama && gi === gunler.length - 1) html += `<p class="muted" style="grid-column:1/-1;font-size:13px;text-align:center;margin:10px 0 0">Sonraki günlerde sitedeki liglerden maç yok ya da programı henüz açılmadı. iddaa programı genelde 1–2 gün önceden açar; açıldığında kendiliğinden gelir.</p>`;
   $("#bulten").innerHTML = html;
 }
 $("#lig").addEventListener("click", e => {
@@ -1006,7 +1025,7 @@ $("#ligb").onclick = () => { S.ligOpen = !S.ligOpen; renderBulten(); };
 $("#gor").onclick = e => { const b = e.target.closest("[data-g]"); if (!b) return; S.gor = b.dataset.g; localStorage.setItem("kl_gor", S.gor); renderBulten(); };
 $("#gun").addEventListener("click", e => {
   const b = e.target.closest("[data-gd],[data-gt]"); if (!b || !S.bulten) return;
-  const gunler = [...new Set(S.bulten.maclar.map(m=>dk(m.ko)))].sort();
+  const gunler = gunList(S.bulten);
   S.gun = b.dataset.gt || gunler[Math.max(0, Math.min(gunler.length - 1, gunler.indexOf(S.gun) + Number(b.dataset.gd)))];
   renderBulten();
   const y = $("#gun").getBoundingClientRect().top + scrollY - 70; if (scrollY > y) scrollTo(0, y);   // yeni günün başına
@@ -1017,7 +1036,7 @@ $("#bulten").addEventListener("click", e => {
   if (ist) { const id = ist.dataset.ist; S.istOpen.has(id) ? S.istOpen.delete(id) : S.istOpen.add(id); renderBulten(); return; }
   const ct = e.target.closest("[data-cat]");
   if (ct) { S.cat.set(ct.closest(".match").dataset.m, ct.dataset.cat); renderBulten(); return; }
-  const gr = e.target.closest("[data-grow]") || (!e.target.closest("button") && e.target.closest(".match.mini"));
+  const gr = e.target.closest("[data-grow]") || (!e.target.closest("button") && e.target.closest(".match.mini:not(.oransiz)"));
   if (gr) {
     const id = gr.dataset.grow || gr.dataset.m;
     if (S.big.has(id)) S.big.delete(id); else S.big.add(id);
@@ -1298,28 +1317,42 @@ async function couponImage(c){
   x.fillStyle = avColor(c.ad); x.beginPath(); x.arc(P + 40, 214, 32, 0, 7); x.fill();
   x.fillStyle = "#fff"; x.font = F(600, 32); x.textAlign = "center"; x.fillText([...c.ad][0].toLocaleUpperCase("tr"), P + 40, 216); x.textAlign = "left";
   x.fillStyle = C.ink; x.font = F(600, 36); x.fillText(fit(x, c.ad + (c.bot ? " (BOT)" : ""), 470), P + 90, 200);
+  // canlı durum (22 Ara 2026): bekleyen kuponda başlamış maçların skoru, seçim şu an tutuyor mu; görsel o anın fotoğrafı
+  const tnow = Date.now(), LV = c.legs.map(l => !l.result && c.status === "bekliyor" && Date.parse(l.ko) <= tnow ? liveOf(l.m) : null);
+  const canli = LV.some(v => v && !MS_S.has(v.s));
   const pr = couponProb(c);                 // ihtimal başlık satırında (19 Ara 2026: alt satırda adresin üstüne biniyordu)
   x.fillStyle = C.mut; x.font = F(400, 24); x.fillText(fit(x, `${c.n} maç · ${when(c.created)}${pr ? ` · ihtimal ${probTxt(pr.p0)}` : ""}`, 470), P + 90, 238);
   const stc = {bekliyor:[C.cell, C.mut], tuttu:[C.hitS, C.hit], yatti:[C.missS, C.miss], iade:[C.cell, C.mut]}[c.status] || [C.cell, C.mut];
   x.textAlign = "right"; x.fillStyle = C.ink; x.font = F(500, 64, "n"); x.fillText(f2(c.odds), W - P - 8, 196);
-  const bt = ST[c.status] + (c.status === "tuttu" ? ` · +${f2(c.points)} puan` : ""); x.font = F(600, 22);
-  const bw = x.measureText(bt).width + 28; rrect(x, W - P - 8 - bw, 230, bw, 38, 8); x.fillStyle = stc[0]; x.fill(); x.fillStyle = stc[1]; x.fillText(bt, W - P - 22, 250); x.textAlign = "left";
+  const tutan = c.legs.filter((l, i) => l.result === "tuttu" || (LV[i] && legNow(l, LV[i].h, LV[i].a, LV[i].ih, LV[i].ia) === true)).length;
+  const bt = canli ? `● CANLI · ${tutan}/${c.n} tutuyor` : ST[c.status] + (c.status === "tuttu" ? ` · +${f2(c.points)} puan` : ""); x.font = F(600, 22);
+  const bw = x.measureText(bt).width + 28; rrect(x, W - P - 8 - bw, 230, bw, 38, 8); x.fillStyle = canli ? C.miss : stc[0]; x.fill(); x.fillStyle = canli ? "#fff" : stc[1]; x.fillText(bt, W - P - 22, 250); x.textAlign = "left";
   x.strokeStyle = C.line; x.beginPath(); x.moveTo(P, 290); x.lineTo(W - P, 290); x.stroke();
   // seçimler
   c.legs.forEach((l, i) => {
     const y = 300 + i * RH, cy = y + RH / 2;
-    const [ic, bg, fg] = l.result === "tuttu" ? ["✓", C.hitS, C.hit] : l.result === "yatti" ? ["✗", C.missS, C.miss] : l.result === "iptal" ? ["–", C.cell, C.mut] : ["", C.cell, C.mut];
+    const v = LV[i], nw = v ? legNow(l, v.h, v.a, v.ih, v.ia) : null;
+    const [ic, bg, fg] = l.result === "tuttu" ? ["✓", C.hitS, C.hit] : l.result === "yatti" ? ["✗", C.missS, C.miss] : l.result === "iptal" ? ["–", C.cell, C.mut]
+      : nw === true ? ["✓", C.hitS, C.hit] : nw === false ? ["✗", C.missS, C.miss] : ["", C.cell, C.mut];
+    const lt = v ? (MS_S.has(v.s) ? `MS ${v.h}-${v.a}` : IY_S.has(v.s) ? `İY ${v.h}-${v.a}` : `${v.min ? v.min + "' " : "CANLI "}${v.h}-${v.a}`) : "";
     x.fillStyle = bg; x.beginPath(); x.arc(P + 20, cy, 20, 0, 7); x.fill();
     if (ic) { x.fillStyle = fg; x.font = F(700, 24); x.textAlign = "center"; x.fillText(ic, P + 20, cy + 1); x.textAlign = "left"; }
     x.fillStyle = C.ink; x.font = F(600, 32); x.fillText(fit(x, selText(l, l.ev, l.dep), W - 2 * P - 230), P + 60, cy - 18);
-    x.fillStyle = C.mut; x.font = F(400, 23); x.fillText(fit(x, `${l.ev} – ${l.dep}${l.score ? " " + l.score : ""} · ${l.lig} · ${when(l.ko)}`, W - 2 * P - 230), P + 60, cy + 22);
+    let sx = P + 60, sw = W - 2 * P - 230;
+    if (lt) {                                 // canlı skor kutucuğu (MS siyah, devre mor, canlı kırmızı: sayfadaki etiketlerle aynı)
+      x.font = F(600, 22, "n"); const lw = x.measureText(lt).width + 18;
+      rrect(x, sx, cy + 6, lw, 32, 6); x.fillStyle = MS_S.has(v.s) ? C.ink : IY_S.has(v.s) ? "#a8641a" : C.miss; x.fill();
+      x.fillStyle = "#fff"; x.fillText(lt, sx + 9, cy + 23); sx += lw + 12; sw -= lw + 12;
+    }
+    x.fillStyle = C.mut; x.font = F(400, 23); x.fillText(fit(x, `${l.ev} – ${l.dep}${l.score ? " " + l.score : ""} · ${l.lig}${lt ? "" : " · " + when(l.ko)}`, sw), sx, cy + 22);
     x.fillStyle = C.ink; x.font = F(500, 34, "n"); x.textAlign = "right"; x.fillText(f2(l.odds), W - P - 8, cy); x.textAlign = "left";
     if (i < n - 1) { x.strokeStyle = C.line; x.lineWidth = 1; x.beginPath(); x.moveTo(P + 60, y + RH); x.lineTo(W - P, y + RH); x.stroke(); }
   });
   const url = "tahmin.kaankara.com.tr/oyun/kuponligi";
   x.font = F(600, 24); const uw = x.measureText(url).width;
   x.fillStyle = C.mut; x.font = F(400, 24);
-  x.fillText(fit(x, c.status === "bekliyor" ? `Tutarsa ${f2(c.odds)} puan` : "Kendi kuponunu yap, sıralamaya gir", W - 2 * P - uw - 28), P, H - 52);
+  const saat = new Date(tnow).toLocaleTimeString("tr-TR", {hour: "2-digit", minute: "2-digit", timeZone: "Europe/Istanbul"});
+  x.fillText(fit(x, c.status === "bekliyor" ? `Tutarsa ${f2(c.odds)} puan${LV.some(Boolean) ? ` · ${saat} itibarıyla` : ""}` : "Kendi kuponunu yap, sıralamaya gir", W - 2 * P - uw - 28), P, H - 52);
   x.fillStyle = C.model; x.font = F(600, 24); x.textAlign = "right"; x.fillText(url, W - P, H - 52); x.textAlign = "left";
   return new Promise(r => cv.toBlob(r, "image/png"));
 }
@@ -1460,12 +1493,25 @@ async function loadPlayer(ad){
         <div><small>Ortalama oran</small><b>${p.ort_oran ? f2(p.ort_oran) : "–"}</b></div>
         <div><small>En yüksek tutan</small><b>${t.enb ? f2(t.enb) : "–"}</b></div>
         <div><small>Bekleyen (toplam oran)</small><b>${t.bkupon ? f2(t.bekleyen) : "–"}${t.bkupon ? ` <small>${t.bkupon} kupon</small>` : ""}</b></div>
+        <div><small>Bu ay</small><b>${f2(p.donem.ay.puan)}${p.donem.ay.sira ? ` <small>#${p.donem.ay.sira}</small>` : ""}</b></div>
         ${t.gmn ? `<div><small>🎯 Günün maçı</small><b>${f2(t.gm)} <small>${t.gmt} tam skor · ${t.gmn} tahmin</small></b></div>` : ""}
+        ${plEk(p.ek)}
       </div>
       ${p.rozetler && !p.bot ? `<div class="rozetler">${p.rozetler.map(b=>`<div class="${b.var ? "" : "yok"}" title="${b.var ? "Kazanıldı" : "Henüz yok"}"><span>${b.e}</span><b>${esc(b.ad)}</b><small>${esc(b.acik)}</small></div>`).join("")}</div>` : ""}
       <div style="margin-top:14px;display:grid;gap:6px"><small class="muted">Son ${p.form.length} kupon (en sağdaki en yeni)</small>${p.form.length ? formStrip(p.form, true) : `<span class="muted">Henüz kupon yok.</span>`}</div>`;
     loadPlList();
   } catch (e) { h.innerHTML = `<p class="empty">${esc(e.message)}</p>`; }
+}
+// 23 Ara 2026: oyuncu kartının ikinci satırı (kullanıcı: "tek başına tutturduğu en yüksek oran")
+function plEk(e){
+  if (!e) return "";
+  const st = (k, v, alt, tip, tx) => `<div${tip ? ` title="${esc(tip)}"` : ""}><small>${k}</small><b${tx ? ` class="tx"` : ""}>${v}${alt ? ` <small>${alt}</small>` : ""}</b></div>`;
+  const tk = e.tek, sc = e.sec;
+  return st("En yüksek tutan maç", tk ? f2(tk.odds) : "–", tk ? esc(selText(tk, tk.ev, tk.dep)) : "", tk ? `${tk.ev} – ${tk.dep}: ${selText(tk, tk.ev, tk.dep)}` : "")
+    + st("Maç isabeti", e.mac_b ? "%" + Math.round(100 * e.mac_t / e.mac_b) : "–", e.mac_b ? `${e.mac_t}/${e.mac_b} maç` : "", "Kuponlardaki tek tek seçimlerin tutma oranı")
+    + st("Favori lig", e.lig ? esc(e.lig.lig) : "–", e.lig ? `${e.lig.n} seçim` : "", "", 1)
+    + st("En sık seçimi", sc ? esc(selText(sc, "Ev sahibi", "Deplasman")) : "–", sc ? `${sc.n} kez` : "", "", 1)
+    + st("Kopyalanma", String(e.kopya || 0), "kez oynandı", "Başkalarının bu oyuncunun kuponunu aynen oynadığı sayı");
 }
 async function loadPlList(append){
   const el = $("#pl-list"); if (!append) { el.innerHTML = `<p class="load">Yükleniyor…</p>`; plLast = null; }
