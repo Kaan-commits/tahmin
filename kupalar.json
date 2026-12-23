@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 21:36 UTC",
+ "generated": "2026-12-23 05:10 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -8189,7 +8189,8 @@
    "table": [],
    "last_md": null,
    "next_md": null,
-   "upcoming": [
+   "upcoming": [],
+   "results": [
     {
      "date": "2026-12-22",
      "time": "23:00",
@@ -8198,8 +8199,12 @@
      "iddaa": "Inter – Lazio",
      "eid": 3400700,
      "tr": false,
-     "status": "LIVE",
+     "status": "FINISHED",
      "ko": "2026-12-22T20:00Z",
+     "score": [
+      1,
+      2
+     ],
      "th": [
       "seriea",
       "Inter"
@@ -8222,14 +8227,15 @@
       1.32,
       2.41
      ],
-     "p_over": 0.6461
+     "p_over": 0.6461,
+     "flat_ms": -100.0,
+     "flat_ou": 32.0
     }
    ],
-   "results": [],
    "turkish": [],
    "flat": {
-    "n": 0,
-    "profit": 0
+    "n": 2,
+    "profit": -68.0
    },
    "unmatched": 0
   }
