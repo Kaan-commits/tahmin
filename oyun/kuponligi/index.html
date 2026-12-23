@@ -127,8 +127,9 @@ dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .match.mini .tms{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;font-weight:600;font-size:14.5px;line-height:1.25}
 .match.mini .tms span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
 .match.mini .tms span:last-child{text-align:right}
-.match.mini.oransiz{cursor:default;opacity:.72}
-.match.mini .ors{font-size:12.5px;color:var(--muted);text-align:center;padding:7px 4px;border:1px dashed var(--line);border-radius:6px}
+.match.oransiz{opacity:.85}
+.match.oransiz:not(:has(.grow)){cursor:default}
+.match.oransiz .ors{font-size:12.5px;color:var(--muted);text-align:center;padding:7px 4px;border:1px dashed var(--line);border-radius:6px}
 .match.mini .tms em{font-style:normal;color:var(--muted);font-weight:400}
 .grow{background:none;border:0;padding:0;font:600 12.5px var(--f-body);color:var(--model);cursor:pointer;white-space:nowrap}
 .o3{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
@@ -608,7 +609,7 @@ function statsHtml(m){
     `<tr><td class="num">${x[0].split("-").reverse().join(".")}</td><td class="op">${esc(x[1])} <span class="muted">(${x[2]==="E"?"iç saha":"deplasman"})</span></td><td class="num">${x[3]}</td><td>${tform([x[4]])}</td></tr>`).join("")}</table>` : "";
   return `<div class="ist">${teamBox(t.ev)}
       <div class="pwrap">${t.p ? `<div class="pbar">${seg(h,"h","1")}${seg(d,"d","X")}${seg(a,"a","2")}</div>
-      <div class="pcap">${t.kay === "model" ? "Tahmin Masası olasılığı" : "Piyasa olasılığı (bu maçta model yok)"}</div>` : `<div class="pcap">iddaa maç sonucu oranı açmadı (ezici favori)</div>`}</div>
+      <div class="pcap">${t.kay === "model" ? "Tahmin Masası olasılığı" : "Piyasa olasılığı (bu maçta model yok)"}</div>` : `<div class="pcap">${m.oransiz ? "Oranlar henüz açıklanmadı" : "iddaa maç sonucu oranı açmadı (ezici favori)"}</div>`}</div>
       ${teamBox(t.dep, true)}</div>
     <div class="ist2">${t.u25 != null ? `<span>2,5 Üst <b>${pc(t.u25)}</b></span>` : ""}${t.kg != null ? `<span>KG Var <b>${pc(t.kg)}</b></span>` : ""}
       ${t.xg ? `<span>xG <b>${f2(t.xg[0])} – ${f2(t.xg[1])}</b></span>` : ""}${cr}
@@ -1004,8 +1005,16 @@ function renderBulten(){
   let od = "";
   for (const m of os) {                     // oranı açılmamış: oynanamaz, yalnız programda görünür
     const d = dk(m.ko); if (arama && d !== od) { html += `<div class="day">${gbaslik(d)} · ${tamTarih(d)} · oranı bekleniyor</div>`; od = d; }
-    html += `<div class="match mini oransiz" style="--lc:${ligCol(m.lig)}" title="iddaa bu maçın oranlarını henüz açıklamadı; açıklanınca bültene gelir">
-      <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}</small></div>
+    m.oransiz = true;
+    if (S.big.has(m.id)) {                  // büyük kart: takım istatistiği (sıra, form, son maçlar)
+      html += `<div class="match big oransiz" data-m="${m.id}" style="--lc:${ligCol(m.lig)}">
+        <div class="mh"><span class="teams">${esc(m.ev)} – ${esc(m.dep)}</span><small>${lgTag(m.lig)}${hm(m.ko)} <button class="grow" data-grow="${m.id}" style="margin-left:8px">Küçült ‹</button></small></div>
+        ${statsHtml(m) || `<p class="muted" style="margin:0;font-size:13px">Bu takımlar için istatistik yok.</p>`}
+        <div class="ors">Oranlar henüz açıklanmadı · açıklanınca bu maç kupona eklenebilir</div></div>`;
+      continue;
+    }
+    html += `<div class="match mini oransiz" data-m="${m.id}" style="--lc:${ligCol(m.lig)}" title="iddaa bu maçın oranlarını henüz açıklamadı; istatistik için bas">
+      <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}</small>${m.ist ? `<button class="grow" data-grow="${m.id}">İstatistik ›</button>` : ""}</div>
       <div class="tms"><span title="${esc(m.ev)}">${esc(m.ev)}</span><em>–</em><span title="${esc(m.dep)}">${esc(m.dep)}</span></div>
       <div class="ors">Oranlar henüz açıklanmadı</div></div>`;
   }
@@ -1036,8 +1045,8 @@ $("#bulten").addEventListener("click", e => {
   if (ist) { const id = ist.dataset.ist; S.istOpen.has(id) ? S.istOpen.delete(id) : S.istOpen.add(id); renderBulten(); return; }
   const ct = e.target.closest("[data-cat]");
   if (ct) { S.cat.set(ct.closest(".match").dataset.m, ct.dataset.cat); renderBulten(); return; }
-  const gr = e.target.closest("[data-grow]") || (!e.target.closest("button") && e.target.closest(".match.mini:not(.oransiz)"));
-  if (gr) {
+  const gr = e.target.closest("[data-grow]") || (!e.target.closest("button") && e.target.closest(".match.mini"));
+  if (gr && !(gr.classList.contains("oransiz") && !gr.querySelector(".grow"))) {
     const id = gr.dataset.grow || gr.dataset.m;
     if (S.big.has(id)) S.big.delete(id); else S.big.add(id);
     renderBulten();
