@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 05:12 UTC",
+ "generated": "2026-12-24 17:06 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -5774,67 +5774,29 @@
    "upcoming": [
     {
      "date": "2026-12-24",
-     "time": "13:00",
-     "home": "Gaziantep FK",
-     "away": "Balıkesirspor",
-     "iddaa": "Gaziantep FK – Balıkesirspor",
-     "eid": 3452280,
-     "tr": true,
-     "status": "SCHEDULED",
-     "ko": "2026-12-24T10:00Z",
-     "th": [
-      "t1",
-      "Gaziantep"
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "time": "15:00",
-     "home": "Ankara Keçiörengücü",
-     "away": "Kocaelispor",
-     "iddaa": "Ankara Keçiörengücü – Kocaelispor",
-     "eid": 3452265,
-     "tr": true,
-     "status": "SCHEDULED",
-     "ko": "2026-12-24T12:00Z",
-     "ta": [
-      "t1",
-      "Kocaelispor"
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "time": "17:00",
-     "home": "Göztepe",
-     "away": "Çorum FK",
-     "iddaa": "Göztepe – Çorum FK",
-     "eid": 3484268,
-     "tr": true,
-     "status": "SCHEDULED",
-     "ko": "2026-12-24T14:00Z",
-     "th": [
-      "t1",
-      "Goztep"
-     ],
-     "ta": [
-      "t1",
-      "Corum"
-     ]
-    },
-    {
-     "date": "2026-12-24",
      "time": "19:00",
      "home": "Trabzonspor",
      "away": "Sebat Spor Kulübü",
      "iddaa": "Trabzonspor – Sebat Spor Kulübü",
      "eid": 3452289,
      "tr": true,
-     "status": "SCHEDULED",
+     "status": "LIVE",
      "ko": "2026-12-24T16:00Z",
      "th": [
       "t1",
       "Trabzonspor"
-     ]
+     ],
+     "odds": [
+      null,
+      10.45,
+      17.6
+     ],
+     "probs": [
+      0.8682,
+      0.0827,
+      0.0491
+     ],
+     "closed": 0
     },
     {
      "date": "2026-12-24",
@@ -5849,7 +5811,18 @@
      "th": [
       "t1",
       "Besiktas"
-     ]
+     ],
+     "odds": [
+      null,
+      12.85,
+      17.6
+     ],
+     "probs": [
+      0.8836,
+      0.0673,
+      0.0491
+     ],
+     "closed": 0
     }
    ],
    "results": [
@@ -6218,12 +6191,118 @@
       0.0491
      ],
      "closed": 0
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:00",
+     "home": "Gaziantep FK",
+     "away": "Balıkesirspor",
+     "iddaa": "Gaziantep FK – Balıkesirspor",
+     "eid": 3452280,
+     "tr": true,
+     "status": "FINISHED",
+     "ko": "2026-12-24T10:00Z",
+     "score": [
+      5,
+      0
+     ],
+     "th": [
+      "t1",
+      "Gaziantep"
+     ],
+     "odds": [
+      null,
+      6.64,
+      11.1
+     ],
+     "probs": [
+      0.792,
+      0.1302,
+      0.0779
+     ],
+     "closed": 0
+    },
+    {
+     "date": "2026-12-24",
+     "time": "15:00",
+     "home": "Ankara Keçiörengücü",
+     "away": "Kocaelispor",
+     "iddaa": "Ankara Keçiörengücü – Kocaelispor",
+     "eid": 3452265,
+     "tr": true,
+     "status": "FINISHED",
+     "ko": "2026-12-24T12:00Z",
+     "score": [
+      2,
+      4
+     ],
+     "ta": [
+      "t1",
+      "Kocaelispor"
+     ],
+     "odds": [
+      3.66,
+      3.45,
+      1.53
+     ],
+     "probs": [
+      0.2246,
+      0.2382,
+      0.5372
+     ],
+     "ou": [
+      1.42,
+      1.95
+     ],
+     "p_over": 0.5786,
+     "flat_ms": 53.0,
+     "flat_ou": 42.0
+    },
+    {
+     "date": "2026-12-24",
+     "time": "17:00",
+     "home": "Göztepe",
+     "away": "Çorum FK",
+     "iddaa": "Göztepe – Çorum FK",
+     "eid": 3484268,
+     "tr": true,
+     "status": "FINISHED",
+     "ko": "2026-12-24T14:00Z",
+     "score": [
+      0,
+      0
+     ],
+     "th": [
+      "t1",
+      "Goztep"
+     ],
+     "ta": [
+      "t1",
+      "Corum"
+     ],
+     "odds": [
+      1.25,
+      4.13,
+      5.68
+     ],
+     "probs": [
+      0.6567,
+      0.1988,
+      0.1445
+     ],
+     "ou": [
+      1.33,
+      2.15
+     ],
+     "p_over": 0.6178,
+     "flat_ms": -100.0,
+     "flat_ou": -100.0
     }
    ],
    "turkish": [],
    "flat": {
-    "n": 13,
-    "profit": -78.0
+    "n": 17,
+    "profit": -183.0
    },
    "unmatched": 0
   },
