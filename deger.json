@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-23 20:38 UTC",
+ "generated": "2026-12-24 07:01 UTC",
  "since": "2026-12-07T07:17+00:00",
- "runs": 110,
+ "runs": 113,
  "total": {
   "1_1": {
    "name": "Maç sonucu",
-   "n": 23773,
-   "ev": -0.1783,
+   "n": 23834,
+   "ev": -0.1784,
    "pos": 2,
    "val": 0,
    "best": 0.0106
   },
   "2_92": {
    "name": "Çifte şans",
-   "n": 17748,
-   "ev": -0.1759,
+   "n": 17794,
+   "ev": -0.176,
    "pos": 0,
    "val": 0,
    "best": -0.1011
   },
   "2_101": {
    "name": "Alt/Üst",
-   "n": 25908,
+   "n": 25981,
    "ev": -0.1683,
    "pos": 0,
    "val": 0,
@@ -29,83 +29,163 @@
   },
   "2_89": {
    "name": "Karşılıklı gol",
-   "n": 8675,
-   "ev": -0.1552,
+   "n": 8708,
+   "ev": -0.1553,
    "pos": 0,
    "val": 0,
    "best": -0.0395
   }
  },
  "now": {
-  "iddaa": 38,
-  "matched": 4,
-  "n": 42,
+  "iddaa": 41,
+  "matched": 26,
+  "n": 262,
   "markets": {
    "1_1": {
     "name": "Maç sonucu",
-    "n": 8,
-    "ev": -0.3009,
+    "n": 34,
+    "ev": -0.2297,
     "pos": 0,
     "val": 0,
-    "best": -0.1508
+    "best": -0.1232
    },
    "2_92": {
     "name": "Çifte şans",
-    "n": 7,
-    "ev": -0.2536,
+    "n": 25,
+    "ev": -0.2272,
     "pos": 0,
     "val": 0,
-    "best": -0.1579
+    "best": -0.1358
    },
    "2_101": {
     "name": "Alt/Üst",
-    "n": 3,
-    "ev": -0.2152,
+    "n": 45,
+    "ev": -0.1887,
     "pos": 0,
     "val": 0,
-    "best": -0.1698
+    "best": -0.1219
    },
    "2_89": {
     "name": "Karşılıklı gol",
-    "n": 4,
-    "ev": -0.1698,
+    "n": 17,
+    "ev": -0.1734,
     "pos": 0,
     "val": 0,
-    "best": -0.1363
+    "best": -0.1238
    }
   },
   "best": [
    {
-    "i": 3402736,
-    "ko": 1798135200,
-    "h": "Petrojet Fc",
-    "a": "Modern Sport Club",
-    "comp": "egypt-premier-league",
+    "i": 3484268,
+    "ko": 1798120800,
+    "h": "Göztepe",
+    "a": "Çorum FK",
+    "comp": "turkey-cup",
+    "m": "2_101",
+    "l": "3.5",
+    "o": "Alt",
+    "odd": 1.41,
+    "wodd": 1.37,
+    "p": 0.6228,
+    "sp": 0.0271,
+    "ev": -0.1219,
+    "mbc": 1
+   },
+   {
+    "i": 3452265,
+    "ko": 1798113600,
+    "h": "Ankara Keçiörengücü",
+    "a": "Kocaelispor",
+    "comp": "turkey-cup",
+    "m": "1_1",
+    "l": "",
+    "o": "2",
+    "odd": 1.53,
+    "wodd": 1.49,
+    "p": 0.5731,
+    "sp": 0.0162,
+    "ev": -0.1232,
+    "mbc": 1
+   },
+   {
+    "i": 3452280,
+    "ko": 1798106400,
+    "h": "Gaziantep FK",
+    "a": "Balıkesirspor",
+    "comp": "turkey-cup",
     "m": "2_89",
     "l": "",
-    "o": "Var",
-    "odd": 1.79,
-    "wodd": 1.74,
-    "p": 0.4825,
-    "sp": 0.0327,
-    "ev": -0.1363,
+    "o": "Yok",
+    "odd": 1.65,
+    "wodd": 1.6,
+    "p": 0.5311,
+    "sp": 0.0336,
+    "ev": -0.1238,
+    "mbc": 1
+   },
+   {
+    "i": 3402737,
+    "ko": 1798135200,
+    "h": "Ceramica Cleopatra",
+    "a": "El Ahly (MISIR)",
+    "comp": "egypt-premier-league",
+    "m": "1_1",
+    "l": "",
+    "o": "2",
+    "odd": 1.6,
+    "wodd": 1.56,
+    "p": 0.5475,
+    "sp": 0.0121,
+    "ev": -0.124,
     "mbc": 2
    },
    {
-    "i": 3494874,
-    "ko": 1798077600,
-    "h": "Alajuelense",
-    "a": "CS Cartagines",
-    "comp": "costa-rica-primera-division",
+    "i": 3407190,
+    "ko": 1798126500,
+    "h": "Sharjah FC",
+    "a": "AL Ain FC",
+    "comp": "uae-pro-league",
     "m": "1_1",
     "l": "",
-    "o": "0",
-    "odd": 2.8,
-    "wodd": 2.73,
-    "p": 0.3033,
-    "sp": 0.014,
-    "ev": -0.1508,
-    "mbc": 3
+    "o": "2",
+    "odd": 1.67,
+    "wodd": 1.63,
+    "p": 0.5213,
+    "sp": 0.0136,
+    "ev": -0.1294,
+    "mbc": 2
+   },
+   {
+    "i": 3402737,
+    "ko": 1798135200,
+    "h": "Ceramica Cleopatra",
+    "a": "El Ahly (MISIR)",
+    "comp": "egypt-premier-league",
+    "m": "2_92",
+    "l": "",
+    "o": "0 ve 2",
+    "odd": 1.06,
+    "wodd": 1.0,
+    "p": 0.8152,
+    "sp": 0.0181,
+    "ev": -0.1358,
+    "mbc": 2
+   },
+   {
+    "i": 3452265,
+    "ko": 1798113600,
+    "h": "Ankara Keçiörengücü",
+    "a": "Kocaelispor",
+    "comp": "turkey-cup",
+    "m": "2_101",
+    "l": "3.5",
+    "o": "Alt",
+    "odd": 1.32,
+    "wodd": 1.29,
+    "p": 0.6529,
+    "sp": 0.0298,
+    "ev": -0.1382,
+    "mbc": 1
    },
    {
     "i": 3402736,
@@ -118,41 +198,9 @@
     "o": "0",
     "odd": 2.7,
     "wodd": 2.63,
-    "p": 0.3144,
-    "sp": 0.005,
-    "ev": -0.1512,
-    "mbc": 2
-   },
-   {
-    "i": 3494874,
-    "ko": 1798077600,
-    "h": "Alajuelense",
-    "a": "CS Cartagines",
-    "comp": "costa-rica-primera-division",
-    "m": "2_92",
-    "l": "",
-    "o": "1 ve 0",
-    "odd": 1.16,
-    "wodd": 1.13,
-    "p": 0.726,
-    "sp": 0.0181,
-    "ev": -0.1579,
-    "mbc": 3
-   },
-   {
-    "i": 3402737,
-    "ko": 1798135200,
-    "h": "Ceramica Cleopatra",
-    "a": "El Ahly (MISIR)",
-    "comp": "egypt-premier-league",
-    "m": "2_89",
-    "l": "",
-    "o": "Var",
-    "odd": 1.66,
-    "wodd": 1.62,
-    "p": 0.5055,
-    "sp": 0.0382,
-    "ev": -0.1609,
+    "p": 0.3192,
+    "sp": 0.0154,
+    "ev": -0.1382,
     "mbc": 2
    },
    {
@@ -161,79 +209,31 @@
     "h": "Petrojet Fc",
     "a": "Modern Sport Club",
     "comp": "egypt-premier-league",
-    "m": "2_92",
-    "l": "",
-    "o": "0 ve 2",
-    "odd": 1.21,
-    "wodd": 1.17,
-    "p": 0.6926,
-    "sp": 0.0172,
-    "ev": -0.1619,
-    "mbc": 2
-   },
-   {
-    "i": 3494874,
-    "ko": 1798077600,
-    "h": "Alajuelense",
-    "a": "CS Cartagines",
-    "comp": "costa-rica-primera-division",
-    "m": "2_89",
-    "l": "",
-    "o": "Var",
-    "odd": 1.54,
-    "wodd": 1.5,
-    "p": 0.54,
-    "sp": 0.0379,
-    "ev": -0.1683,
-    "mbc": 3
-   },
-   {
-    "i": 3494874,
-    "ko": 1798077600,
-    "h": "Alajuelense",
-    "a": "CS Cartagines",
-    "comp": "costa-rica-primera-division",
     "m": "2_101",
-    "l": "2.5",
-    "o": "Alt",
-    "odd": 1.58,
-    "wodd": 1.53,
-    "p": 0.5255,
-    "sp": 0.0303,
-    "ev": -0.1698,
-    "mbc": 3
+    "l": "1.5",
+    "o": "Üst",
+    "odd": 1.26,
+    "wodd": 1.23,
+    "p": 0.6832,
+    "sp": 0.0282,
+    "ev": -0.1392,
+    "mbc": 2
    },
    {
-    "i": 3494874,
-    "ko": 1798077600,
-    "h": "Alajuelense",
-    "a": "CS Cartagines",
-    "comp": "costa-rica-primera-division",
-    "m": "1_1",
-    "l": "",
-    "o": "1",
-    "odd": 1.96,
-    "wodd": 1.91,
-    "p": 0.4227,
-    "sp": 0.0181,
-    "ev": -0.1715,
-    "mbc": 3
-   },
-   {
-    "i": 3402736,
-    "ko": 1798135200,
-    "h": "Petrojet Fc",
-    "a": "Modern Sport Club",
-    "comp": "egypt-premier-league",
+    "i": 3402748,
+    "ko": 1798110000,
+    "h": "Pattani FC",
+    "a": "Chonburi FC",
+    "comp": "thailand-league-1",
     "m": "1_1",
     "l": "",
     "o": "2",
-    "odd": 2.16,
-    "wodd": 2.11,
-    "p": 0.3782,
-    "sp": 0.0172,
-    "ev": -0.183,
-    "mbc": 2
+    "odd": 1.8,
+    "wodd": 1.75,
+    "p": 0.4781,
+    "sp": 0.0137,
+    "ev": -0.1393,
+    "mbc": 3
    }
   ]
  },
@@ -4643,6 +4643,126 @@
      "pos": 0,
      "val": 0,
      "best": -0.1363
+    }
+   }
+  },
+  {
+   "t": "2026-12-23T21:36+00:00",
+   "iddaa": 38,
+   "matched": 4,
+   "n": 42,
+   "markets": {
+    "1_1": {
+     "name": "Maç sonucu",
+     "n": 6,
+     "ev": -0.3233,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1245
+    },
+    "2_92": {
+     "name": "Çifte şans",
+     "n": 3,
+     "ev": -0.3332,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1572
+    },
+    "2_101": {
+     "name": "Alt/Üst",
+     "n": 4,
+     "ev": -0.2107,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1568
+    },
+    "2_89": {
+     "name": "Karşılıklı gol",
+     "n": 5,
+     "ev": -0.1703,
+     "pos": 0,
+     "val": 0,
+     "best": -0.138
+    }
+   }
+  },
+  {
+   "t": "2026-12-24T05:14+00:00",
+   "iddaa": 36,
+   "matched": 17,
+   "n": 183,
+   "markets": {
+    "1_1": {
+     "name": "Maç sonucu",
+     "n": 21,
+     "ev": -0.1862,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1238
+    },
+    "2_92": {
+     "name": "Çifte şans",
+     "n": 18,
+     "ev": -0.1837,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1396
+    },
+    "2_101": {
+     "name": "Alt/Üst",
+     "n": 24,
+     "ev": -0.1871,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1462
+    },
+    "2_89": {
+     "name": "Karşılıklı gol",
+     "n": 11,
+     "ev": -0.1707,
+     "pos": 0,
+     "val": 0,
+     "best": -0.125
+    }
+   }
+  },
+  {
+   "t": "2026-12-24T07:01+00:00",
+   "iddaa": 41,
+   "matched": 26,
+   "n": 262,
+   "markets": {
+    "1_1": {
+     "name": "Maç sonucu",
+     "n": 34,
+     "ev": -0.2297,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1232
+    },
+    "2_92": {
+     "name": "Çifte şans",
+     "n": 25,
+     "ev": -0.2272,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1358
+    },
+    "2_101": {
+     "name": "Alt/Üst",
+     "n": 45,
+     "ev": -0.1887,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1219
+    },
+    "2_89": {
+     "name": "Karşılıklı gol",
+     "n": 17,
+     "ev": -0.1734,
+     "pos": 0,
+     "val": 0,
+     "best": -0.1238
     }
    }
   }
