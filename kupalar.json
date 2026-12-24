@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 17:06 UTC",
+ "generated": "2026-12-24 20:37 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -5771,60 +5771,7 @@
    "table": [],
    "last_md": null,
    "next_md": null,
-   "upcoming": [
-    {
-     "date": "2026-12-24",
-     "time": "19:00",
-     "home": "Trabzonspor",
-     "away": "Sebat Spor Kulübü",
-     "iddaa": "Trabzonspor – Sebat Spor Kulübü",
-     "eid": 3452289,
-     "tr": true,
-     "status": "LIVE",
-     "ko": "2026-12-24T16:00Z",
-     "th": [
-      "t1",
-      "Trabzonspor"
-     ],
-     "odds": [
-      null,
-      10.45,
-      17.6
-     ],
-     "probs": [
-      0.8682,
-      0.0827,
-      0.0491
-     ],
-     "closed": 0
-    },
-    {
-     "date": "2026-12-24",
-     "time": "20:30",
-     "home": "Beşiktaş",
-     "away": "Eskişehirspor",
-     "iddaa": "Beşiktaş – Eskişehirspor",
-     "eid": 3452283,
-     "tr": true,
-     "status": "SCHEDULED",
-     "ko": "2026-12-24T17:30Z",
-     "th": [
-      "t1",
-      "Besiktas"
-     ],
-     "odds": [
-      null,
-      12.85,
-      17.6
-     ],
-     "probs": [
-      0.8836,
-      0.0673,
-      0.0491
-     ],
-     "closed": 0
-    }
-   ],
+   "upcoming": [],
    "results": [
     {
      "date": "2026-12-22",
@@ -6297,6 +6244,66 @@
      "p_over": 0.6178,
      "flat_ms": -100.0,
      "flat_ou": -100.0
+    },
+    {
+     "date": "2026-12-24",
+     "time": "19:00",
+     "home": "Trabzonspor",
+     "away": "Sebat Spor Kulübü",
+     "iddaa": "Trabzonspor – Sebat Spor Kulübü",
+     "eid": 3452289,
+     "tr": true,
+     "status": "FINISHED",
+     "ko": "2026-12-24T16:00Z",
+     "score": [
+      4,
+      1
+     ],
+     "th": [
+      "t1",
+      "Trabzonspor"
+     ],
+     "odds": [
+      null,
+      10.45,
+      17.6
+     ],
+     "probs": [
+      0.8682,
+      0.0827,
+      0.0491
+     ],
+     "closed": 0
+    },
+    {
+     "date": "2026-12-24",
+     "time": "20:30",
+     "home": "Beşiktaş",
+     "away": "Eskişehirspor",
+     "iddaa": "Beşiktaş – Eskişehirspor",
+     "eid": 3452283,
+     "tr": true,
+     "status": "FINISHED",
+     "ko": "2026-12-24T17:30Z",
+     "score": [
+      5,
+      0
+     ],
+     "th": [
+      "t1",
+      "Besiktas"
+     ],
+     "odds": [
+      null,
+      12.85,
+      17.6
+     ],
+     "probs": [
+      0.8836,
+      0.0673,
+      0.0491
+     ],
+     "closed": 0
     }
    ],
    "turkish": [],
