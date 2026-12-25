@@ -184,6 +184,14 @@ dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .cl .r.tuttu{background:var(--hit);color:var(--surface)} .cl .r.yatti{background:var(--miss);color:var(--surface)} .cl .r.iptal{background:var(--market-soft);color:var(--market)}
 .cl .o{font-family:var(--f-num);font-size:13.5px;text-align:right}
 .cl .o small{font-family:var(--f-body)}
+.neden{margin:0;padding:9px 14px;border-bottom:1px solid var(--line);font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.neden small{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--muted);font-size:12px}
+.neden .linkb{font-size:12px}
+.cp.mini .neden{padding:6px 10px;font-size:13px}
+.cp.mini .neden span.t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nbox{display:grid;gap:3px}
+.nbox label{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--muted)}
+.nbox textarea{width:100%;box-sizing:border-box;resize:none;font:inherit;font-size:16px;line-height:1.35;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
 .cf{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:8px 14px 12px}
 .reacts{display:flex;flex-wrap:wrap;gap:5px}
 .re{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 9px;cursor:pointer;font-size:14px;display:inline-flex;gap:5px;align-items:center}
@@ -443,7 +451,7 @@ footer p{margin:0}
     <ul>
       <li><b>Kullanıcı adın:</b> sıralamada, kuponlarında ve oyuncu sayfanda herkese görünür.</li>
       <li><b>Şifren:</b> kendisi değil, geri çevrilemeyen özeti (PBKDF2). Kurtarma kodunun da yalnız özeti.</li>
-      <li><b>Oyun verilerin:</b> kuponların, seçimlerin, puanların, attığın emojiler, takip ettiklerin, günün maçı tahminlerin, yaptığın bildirimler. Kuponların ve puanların herkese görünür.</li>
+      <li><b>Oyun verilerin:</b> kuponların, seçimlerin, kuponuna istersen yazdığın not, puanların, attığın emojiler, takip ettiklerin, günün maçı tahminlerin, yaptığın bildirimler. Kuponların, notların ve puanların herkese görünür.</li>
       <li><b>Bildirim açarsan:</b> tarayıcının bildirim adresi ve şifreleme anahtarları.</li>
       <li><b>Güvenlik için:</b> oturum anahtarının özeti ve çok sayıda hatalı girişi engellemek için IP adresinin geri çevrilemeyen özeti (en çok 1 gün).</li>
     </ul>
@@ -457,8 +465,14 @@ footer p{margin:0}
     <h3>Hakların</h3>
     <p>KVKK'nın 11. maddesindeki haklara sahipsin: verilerinin işlenip işlenmediğini öğrenme, düzeltilmesini ya da silinmesini isteme ve diğerleri. Silme hakkını "Hesap" menüsündeki "Hesabımı sil" ile kendin, hemen kullanabilirsin; diğer talepler için yukarıdaki adrese yazabilirsin.</p>
     <p>Kupon Ligi gerçek parayla oynanmaz, ödül yoktur, bahis tavsiyesi değildir. 18 yaşından büyükler içindir.</p>
-    <p class="muted" style="font-size:12.5px">Son güncelleme: 19 Aralık 2026</p>
+    <p class="muted" style="font-size:12.5px">Son güncelleme: 25 Aralık 2026</p>
     <form method="dialog"><button class="btn">Kapat</button></form>
+  </dialog>
+  <dialog class="dlg" id="nedend"><h2>Neden bu kupon?</h2>
+    <p>Kuponunda herkese görünür. İlk maç başlayana kadar değiştirebilirsin; sonra yalnız silebilirsin.</p>
+    <div class="nbox"><label for="nd-t"><span>Notun</span><span class="num" id="nd-say"></span></label><textarea id="nd-t" rows="4"></textarea></div>
+    <p class="err" id="nd-err" hidden></p>
+    <div class="row" style="margin-top:10px"><button class="btn pri" id="nd-ok">Kaydet</button><form method="dialog"><button class="btn">Vazgeç</button></form></div>
   </dialog>
   <dialog class="dlg" id="hesapd"><div class="hesap" id="hesap"></div></dialog>
   <dialog class="dlg" id="kodd"><h2>Kurtarma kodun</h2>
@@ -476,6 +490,9 @@ footer p{margin:0}
 <div class="slip" id="slip" hidden><div class="in">
   <h3 class="dock-only">Kupon kağıdın</h3>
   <div class="slegs" id="slegs" hidden></div>
+  <button class="linkb" type="button" id="snac" hidden>+ Neden bu kupon? (isteğe bağlı)</button>
+  <div class="nbox" id="snbox" hidden><label for="sneden"><span>Neden bu kupon? (isteğe bağlı, herkes görür)</span><span class="num" id="snsay"></span></label>
+    <textarea id="sneden" rows="2" placeholder="Örn. Ev sahibi son 5 maçını kazandı"></textarea></div>
   <p class="err" id="serr" hidden></p>
   <div class="sbar">
     <div class="tot"><span><small class="muted">Toplam oran</small><br><b class="num" id="stot">1,00</b></span><span class="muted" id="sinfo"></span></div>
@@ -896,6 +913,7 @@ async function loadBulten(){
     <li>Kupon tutarsa <b>toplam oran kadar puan</b> alırsın (oran 4,52 → 4,52 puan). Yatan kupon 0 puan. Ertelenen ya da iptal edilen maç 1,00 sayılır.</li>
     <li><b>Günün maçı:</b> her gün bir maçın skorunu tahmin et (normal süre skoru, uzatma ve penaltılar sayılmaz). Tam skor <b>5 puan</b>; skor tutmazsa ama kazananı ya da beraberliği bildiysen (1/X/2) 1 puan; ikisi de tutmazsa 0. Tahminini maç başlayana kadar değiştirebilirsin. Maç iptal olursa puan yok. Maç her gün kendiliğinden seçilir: Avrupa kupasında Türk takımı oynuyorsa o maç; yoksa lig önceliğine göre (Süper Lig, Şampiyonlar / Avrupa / Konferans Ligi, Premier Lig, La Liga…) iki takımın sıralaması en iyi, güçleri en yakın maç.</li>
     <li>Sıralama toplam puana göre (kupon puanı + günün maçı puanı). Puan yoksa ya da eşitse bekleyen kuponlarının toplam oranı yüksek olan öne geçer.</li>
+    ${d.kurallar.neden ? `<li>İstersen kuponuna neden yaptığını yazabilirsin (en çok ${d.kurallar.neden} harf, bağlantı olmaz). İlk maç başlayınca not değiştirilemez, yalnız silinebilir.</li>` : ""}
     <li>Gerçek para yok, yalnız puan.</li>`;
   // kupon kağıdındaki başlamış/kalkmış maçları ayıkla, oranları tazele
   const before = S.slip.length;
@@ -1086,7 +1104,25 @@ function placeSlip(){
   renderSlip(); if (WIDE.matches) loadRails();
 }
 WIDE.addEventListener("change", placeSlip);
+// 25 Ara 2026: kupon notu. Taslak kağıtla birlikte tarayıcıda durur. rules.neden: harf sınırı (yoksa sunucu eski, kutu çıkmaz)
+const harf = t => [...t].length;
+function bindNote(ta, say, onIn){
+  const f = ()=>{ const mx = S.rules.neden || 200, a = [...ta.value]; if (a.length > mx) ta.value = a.slice(0, mx).join(""); say.textContent = `${harf(ta.value)}/${mx}`; };
+  ta.addEventListener("input", ()=>{ f(); if (onIn) onIn(ta.value); }); return f;
+}
+$("#sneden").value = localStorage.getItem("kl_neden") || "";
+const sayNote = bindNote($("#sneden"), $("#snsay"), v => localStorage.setItem("kl_neden", v));
+function setNoteDraft(t){ $("#sneden").value = t || ""; localStorage.setItem("kl_neden", t || ""); sayNote(); }
+$("#snac").onclick = ()=>{ S.showSlip = true; renderSlip(); $("#sneden").focus(); };
+function renderNoteBox(n){
+  const on = !!S.rules.neden && n > 0, open = WIDE.matches || S.showSlip;
+  $("#snbox").hidden = !(on && open);
+  $("#snac").hidden = !(on && !open && n >= S.rules.min);
+  $("#snac").textContent = $("#sneden").value.trim() ? "✎ Notun eklendi, düzenle" : "+ Neden bu kupon? (isteğe bağlı)";
+  sayNote();
+}
 function renderSlip(chg){
+  renderNoteBox(S.slip.length);
   const n = S.slip.length, slip = $("#slip"), docked = WIDE.matches;
   slip.hidden = !docked && (!n || !location.hash.match(/^#?(yap)?$/) && !S.showSlip);
   $("#sshow").hidden = docked;
@@ -1119,7 +1155,7 @@ function renderSlip(chg){
   btn.textContent = !S.ad ? "Giriş yap ve gönder" : S.bugun >= S.gunluk ? "Bugünkü hakkın bitti" : "Kuponu yap";
 }
 $("#sshow").onclick = ()=>{ S.showSlip = !S.showSlip; renderSlip(); };
-$("#sclear").onclick = ()=>{ S.slip = []; S.kopya = null; saveSlip(); renderSlip(); renderBulten(); $("#serr").hidden = true; };
+$("#sclear").onclick = ()=>{ S.slip = []; S.kopya = null; setNoteDraft(""); saveSlip(); renderSlip(); renderBulten(); $("#serr").hidden = true; };
 $("#slegs").addEventListener("click", e => { const b = e.target.closest("[data-rm]"); if (!b) return;
   S.slip = S.slip.filter(x=>x.m!==b.dataset.rm); saveSlip(); renderSlip(); renderBulten(); });
 $("#ssend").onclick = async ()=>{
@@ -1127,8 +1163,8 @@ $("#ssend").onclick = async ()=>{
   if (!S.ad) { showAuth("kayit"); window.scrollTo({top:0, behavior:"smooth"}); return; }
   const btn = $("#ssend"); btn.disabled = true;
   try {
-    const d = await api("/kupon", { secimler: S.slip, kopya: S.kopya });
-    S.bugun = d.bugun; S.slip = []; S.kopya = null; S.showSlip = false; saveSlip(); renderAcct(); renderBulten(); renderSlip();
+    const d = await api("/kupon", { secimler: S.slip, kopya: S.kopya, neden: $("#sneden").value });
+    S.bugun = d.bugun; S.slip = []; S.kopya = null; S.showSlip = false; setNoteDraft(""); saveSlip(); renderAcct(); renderBulten(); renderSlip();
     refreshMe();
     toast(`Kupon yapıldı! Oran ${f2(d.kupon.odds)} · tutarsa ${f2(d.kupon.odds)} puan`, 3500);
     location.hash = "#oyuncu/" + encodeURIComponent(S.ad);
@@ -1157,6 +1193,30 @@ function couponProb(c){
   return { p0, now };
 }
 const PROB_TIP = "Kupon yapıldığında her seçimin Tahmin Masası olasılığı (modeli olmayan maçlarda iddaa marjı ayıklanmış piyasa olasılığı) çarpılarak bulunur; maçlar birbirinden bağımsız sayılır.";
+// Not satırı: sahibine yaz / düzenle / sil, başkasına bildir. "neden" alanı yoksa (eski sunucu) hiçbir şey çıkmaz.
+function nedenHtml(c, now){
+  if (c.neden === undefined) return "";
+  const yaz = c.sahibi && !c.bot && c.legs.every(l => Date.parse(l.ko) > now);
+  if (!c.neden) return yaz ? `<p class="neden"><button class="linkb" data-neden="${c.id}">+ Neden bu kupon?</button></p>` : "";
+  const ek = c.bot ? "" : c.sahibi ? `<span>${yaz ? `<button class="linkb" data-neden="${c.id}">Düzenle</button> · ` : ""}<button class="linkb" data-nedensil="${c.id}">Sil</button></span>`
+    : `<button class="flag" data-flag="kupon|${c.id}" title="Uygunsuz notu bildir" aria-label="Uygunsuz notu bildir">⚑</button>`;
+  return `<p class="neden"><small><span>💬 Neden bu kupon?</span>${ek}</small><span class="t">${esc(c.neden)}</span></p>`;
+}
+const swapCard = c => { CACHE.set(c.id, c); document.querySelectorAll(`[data-k="${c.id}"]`).forEach(el=>el.outerHTML = couponCard(c, el.classList.contains("mini"))); };
+const sayNd = bindNote($("#nd-t"), $("#nd-say"));
+$("#nd-ok").onclick = async ()=>{
+  const b = $("#nd-ok"), er = $("#nd-err"); b.disabled = true; er.hidden = true;
+  try { swapCard((await api("/kupon/neden", {kupon: Number(b.dataset.k), neden: $("#nd-t").value})).kupon); $("#nedend").close(); toast("Notun kaydedildi."); }
+  catch (x) { er.textContent = x.message; er.hidden = false; }
+  b.disabled = false;
+};
+document.addEventListener("click", async e => {
+  const d = e.target.closest("[data-neden]"), s = e.target.closest("[data-nedensil]");
+  if (d) { const c = CACHE.get(Number(d.dataset.neden)); if (!c) return;
+    $("#nd-t").value = c.neden || ""; sayNd(); $("#nd-err").hidden = true; $("#nd-ok").dataset.k = c.id; $("#nedend").showModal(); }
+  if (s && confirm("Kupondaki notun silinsin mi?")) {
+    try { swapCard((await api("/kupon/neden", {kupon: Number(s.dataset.nedensil), neden: ""})).kupon); toast("Not silindi."); } catch (x) { toast(x.message); } }
+});
 function couponCard(c, mini){
   const now = Date.now(), MAXL = 4;
   const canCopy = c.status === "bekliyor" && c.legs.every(l => S.byId.has(l.m) && Date.parse(l.ko) > now + 60e3);
@@ -1168,6 +1228,7 @@ function couponCard(c, mini){
     <div class="ch"><div class="who"><span class="av" style="background:${avColor(c.ad)}">${esc([...c.ad][0].toLocaleUpperCase("tr"))}</span>
       <span><a href="#oyuncu/${encodeURIComponent(c.ad)}">${esc(c.ad)}</a>${c.bot ? `<span class="botb" title="Tahmin Masası modelinin her gün kendi yaptığı kuponlar">BOT</span>` : ""}<small>${ago(c.created)} · ${c.n} maç${c.copy_of ? ` · 🔁 <a href="#kupon/${c.copy_of}" style="font-weight:400;color:inherit">kopya</a>` : ""}</small></span></div>
       <div class="codds"><b class="num">${f2(c.odds)}</b><span class="badge ${c.status}">${ST[c.status]}${c.status==="tuttu" ? ` · +${f2(c.points)} puan` : ""}</span>${(pr => pr ? `<span class="prob cprob" title="${PROB_TIP}">ihtimal <b>${probTxt(pr.p0)}</b>${pr.now != null ? ` · şimdi <b>${probTxt(pr.now)}</b>` : ""}</span>` : "")(couponProb(c))}</div></div>
+    ${nedenHtml(c, now)}
     <ul class="cl">${legs.map(l=>{
       const started = Date.parse(l.ko) <= now, lv = !l.result && started ? liveOf(l.m) : null, nowWon = lv ? legNow(l, lv.h, lv.a, lv.ih, lv.ia) : null;
       const ic = l.result==="tuttu" ? "✓" : l.result==="yatti" ? "✗" : l.result==="iptal" ? "–" : nowWon === true ? "✓" : nowWon === false ? "✗" : started ? "•" : "";
@@ -1219,7 +1280,7 @@ document.addEventListener("click", async e => {
       for (const k in S.oynanan) S.oynanan[k] = S.oynanan[k].filter(x=>x.k!==id);   // refreshMe gelene kadar yanlış uyarı çıkmasın
       for (const k in S.bekleyen) S.bekleyen[k] = S.bekleyen[k].filter(x=>x!==id);
       document.querySelectorAll(`[data-k="${id}"]`).forEach(el=>el.remove());
-      if (duz) { S.slip = legs; S.kopya = null; S.showSlip = true; saveSlip(); location.hash = "#yap"; }
+      if (duz) { setNoteDraft(c.neden); S.slip = legs; S.kopya = null; S.showSlip = true; saveSlip(); location.hash = "#yap"; }
       else if (location.hash === "#kupon/" + id) location.hash = "#oyuncu/" + encodeURIComponent(S.ad);
       renderAcct(); renderSlip(); renderBulten(); refreshMe();
       toast(duz ? "Kupon iptal edildi, maçları kupon kağıdında. Değiştirip yeniden gönder." : "Kupon iptal edildi. Günlük hakkın geri geldi.", 4000);
@@ -1232,7 +1293,7 @@ document.addEventListener("click", async e => {
     const legs = c.legs.map(l=>{ const m = S.byId.get(l.m); const o = m && findOpt(m, l.code, l.line, l.outcome);
       return o && Date.parse(m.ko) > Date.now() + 60e3 ? {m:l.m, code:o[0], line:o[1], outcome:o[2], oran:o[3], p:o[4]} : null; });
     if (legs.some(x=>!x)) { toast("Bu kupondaki bazı maçlar başladı; aynısı oynanamaz."); return; }
-    S.slip = legs; S.kopya = c.id; S.showSlip = true; saveSlip();
+    setNoteDraft(""); S.slip = legs; S.kopya = c.id; S.showSlip = true; saveSlip();
     const diff = legs.some((x,i)=>Math.abs(x.oran - c.legs[i].odds) > 1e-6);
     location.hash = "#yap"; renderBulten(); renderSlip();
     toast(diff ? "Kupon kağıdına eklendi. Bazı oranlar o zamandan beri değişti." : "Kupon kağıdına eklendi. Göndermek için “Kuponu yap”a bas.", 3500);
