@@ -357,6 +357,15 @@ footer p{margin:0}
 .ligb.on{border-color:var(--model);color:var(--model);background:var(--model-soft)}
 .ligb i{display:inline-flex;gap:2px} .ligb i b{width:8px;height:8px;border-radius:2px;background:var(--lc)}
 .seg.gor button{padding:7px 11px;font-size:13px}
+.esik{display:flex;align-items:center;gap:12px;font-size:13.5px;color:var(--muted);flex-wrap:wrap}
+.esik input{flex:1;min-width:150px;max-width:320px;accent-color:var(--model);height:28px;cursor:pointer}
+.esik b{font-family:var(--f-num);color:var(--model)}
+.uyl{display:grid;gap:5px}
+.uyl .opt{display:flex;align-items:center;gap:10px;text-align:left;padding:7px 10px}
+.uyl .opt span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.seg.gor.pasif{opacity:.45}
+.uyl .opt i{font-style:normal;font-size:12px;min-width:34px;text-align:right}
+.mkt .opt.uy:not([aria-pressed="true"]){border-color:var(--model);background:var(--model-soft)}
 .ligp{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;gap:12px}
 .ligp[hidden]{display:none}
 .ligp .lg-g{display:grid;gap:6px}
@@ -409,7 +418,9 @@ footer p{margin:0}
     <div class="filt">
       <div class="frow"><input id="ara" type="search" placeholder="Takım ara (bütün günler)" autocomplete="off" aria-label="Takım ya da lig ara">
         <button class="ligb" id="ligb" type="button" aria-expanded="false" aria-controls="lig"></button>
-        <div class="seg gor" id="gor" role="group" aria-label="Küçük kartlarda gösterilen pazar"><button type="button" data-g="ms">1 · X · 2</button><button type="button" data-g="au">2,5 Alt/Üst</button></div></div>
+        <div class="seg gor" id="gor" role="group" aria-label="Küçük kartlarda gösterilen pazar"><button type="button" data-g="ms">1 · X · 2</button><button type="button" data-g="au">2,5 Alt/Üst</button></div>
+        <select class="ligb" id="sira" aria-label="Maçları sırala"></select></div>
+      <div class="esik"><label for="esik">Bahis ihtimali</label><input type="range" id="esik" min="45" max="75" step="5"><span id="esik-v" aria-live="polite"></span></div>
       <div class="ligp" id="lig" hidden></div>
     </div>
     <div id="bulten" class="feed" style="margin-top:4px"><p class="load">Bülten yükleniyor…</p></div>
@@ -936,8 +947,43 @@ const LGRUP = [
 const norm = t => String(t || "").toLocaleLowerCase("tr").replace(/[ıi̇]/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 // 23 Ara 2026: programı belli, oranı açılmamış maçlar da gün listesine girer (kullanıcı: "oranlar açıklanmadı yazar")
 const gunList = B => [...new Set([...B.maclar, ...(B.oransiz || [])].map(m=>dk(m.ko)))].sort();
+// Sıralama (25 Ara 2026, kullanıcı isteği). Oran sıraları kartta görünen pazara göre (1·X·2 ya da 2,5 Alt/Üst); o pazarı olmayan
+// maç sona gider, eşitlikte saat. Aramada önce gün, gün içinde seçilen sıra.
+const SIRA = [["saat", "Saat"], ["lig", "Lig"], ["favori", "En düşük oran"], ["yuksek", "En yüksek oran"], ["denk", "En çekişmeli"], ["cok", "En çok oynanan"]];
+$("#sira").innerHTML = SIRA.map(([k, ad]) => `<option value="${k}">Sırala: ${ad}</option>`).join("");
+$("#sira").value = S.sira = SIRA.some(x => x[0] === localStorage.getItem("kl_sira")) ? localStorage.getItem("kl_sira") : "saat";
+$("#sira").onchange = e => { S.sira = e.target.value; localStorage.setItem("kl_sira", S.sira); renderBulten(); };
+// İhtimal kaydırıcısı (25 Ara 2026, kullanıcı isteği): en az %X ihtimalli bahsi olan maçlar; kartta o bahislerden oranı en yüksek 3'ü.
+// En sol (45) kapalı. Üst sınır bültendeki en yüksek ihtimale göre. Karşılaştırma ekranda görünen yuvarlanmış yüzdeyle.
+const ESIK0 = 45;
+S.esik = Number(localStorage.getItem("kl_esik")) || ESIK0;
+const esikOn = () => S.esik > ESIK0;
+const uyar = o => esikOn() && o[4] != null && Math.round(o[4] * 100) >= S.esik;
+const uyanlar = m => allOpts(m).filter(o => MDEF[o[0]] && uyar(o)).sort((a, b) => b[3] - a[3] || b[4] - a[4]);
+function esikUi(){
+  const mx = Math.max(ESIK0 + 5, ...S.bulten.maclar.map(m => allOpts(m).reduce((t, o) => MDEF[o[0]] && o[4] > t ? o[4] : t, 0)).map(p => Math.floor(Math.round(p * 100) / 5) * 5));
+  if (S.esik > mx) S.esik = mx;
+  const e = $("#esik"); e.max = mx; e.value = S.esik;
+  const t = esikOn() ? `en az %${S.esik}` : "hepsi";
+  $("#esik-v").innerHTML = esikOn() ? `<b>${t}</b>` : t; e.setAttribute("aria-valuetext", t);
+}
+$("#esik").oninput = e => { S.esik = Number(e.target.value); localStorage.setItem("kl_esik", S.esik); renderBulten(); };
+function siraKey(m){
+  if (S.sira === "lig") return ligRank(m.lig);
+  if (S.sira === "cok") return -Object.values((S.bulten.secimler || {})[m.id] || {}).reduce((a, b) => a + b, 0);
+  if (S.sira === "saat") return 0;
+  const os = esikOn() && S.sira !== "denk" ? uyanlar(m).slice(0, 3).map(o => o[3]) : (m.o || []).filter(o => S.gor === "au" ? o[0] === "2_101" && o[1] === "2.5" : o[0] === "1_1").map(o => o[3]);
+  if (os.length < (esikOn() && S.sira !== "denk" ? 1 : 2)) return Infinity;
+  const mn = Math.min(...os), mx = Math.max(...os);
+  return S.sira === "favori" ? mn : S.sira === "yuksek" ? -mx : mx / mn;
+}
+function sirala(ms, arama){
+  return ms.map(m => ({ m, d: arama ? dk(m.ko) : "", k: siraKey(m) })).sort((a, b) => a.d.localeCompare(b.d) || (a.k === b.k ? 0 : a.k - b.k)
+    || (S.sira === "lig" ? a.m.lig.localeCompare(b.m.lig, "tr") : 0) || a.m.ko.localeCompare(b.m.ko)).map(x => x.m);
+}
 function renderBulten(){
   const B = S.bulten; if (!B) return;
+  esikUi();
   const q = norm(S.q.trim());
   const hit = m => !q || norm(m.ev).includes(q) || norm(m.dep).includes(q) || norm(m.lig).includes(q);
   // gün: TR tarih anahtarı; açılışta bugün (bugün maç yoksa ilk gün). Aramada bütün günler.
@@ -945,11 +991,11 @@ function renderBulten(){
   const today = dk(new Date().toISOString()), tom = dk(new Date(Date.now() + 864e5).toISOString());
   if (!gunler.includes(S.gun)) S.gun = gunler.includes(today) ? today : gunler.find(g => g > today) || gunler[0] || "";
   const arama = !!q, gi = gunler.indexOf(S.gun);
-  const byDay = B.maclar.filter(m => (arama || dk(m.ko) === S.gun) && hit(m));
-  const ms = byDay.filter(m => !S.ligs.size || S.ligs.has(m.lig));
-  const osDay = (B.oransiz || []).filter(m => (arama || dk(m.ko) === S.gun) && hit(m));
-  const os = osDay.filter(m => !S.ligs.size || S.ligs.has(m.lig));
-  const say = `${ms.length} maç${os.length ? ` · ${os.length} oranı bekleniyor` : ""}`;
+  const byDay = B.maclar.filter(m => (arama || dk(m.ko) === S.gun) && hit(m) && (!esikOn() || uyanlar(m).length));
+  const ms = sirala(byDay.filter(m => !S.ligs.size || S.ligs.has(m.lig)), arama);
+  const osDay = esikOn() ? [] : (B.oransiz || []).filter(m => (arama || dk(m.ko) === S.gun) && hit(m));
+  const osF = osDay.filter(m => !S.ligs.size || S.ligs.has(m.lig)), os = S.sira === "lig" ? sirala(osF, arama) : osF;
+  const say = `${ms.length} maç${esikOn() ? ` · en az %${S.esik} ihtimalli bahis` : ""}${os.length ? ` · ${os.length} oranı bekleniyor` : ""}`;
   const gbaslik = g => g === today ? "Bugün" : g === tom ? "Yarın" : GUN_TAM[new Date(g + "T12:00:00Z").getUTCDay()];
   $("#gun").innerHTML = arama
     ? `<button type="button" disabled aria-label="Önceki gün">‹</button><div class="dlab">Arama<small>bütün günler · ${say}</small></div><button type="button" disabled aria-label="Sonraki gün">›</button>`
@@ -972,18 +1018,20 @@ function renderBulten(){
         `<button type="button" class="chip" data-lig="${esc(l)}" aria-pressed="${S.ligs.has(l)}" style="--lc:${ligCol(l)}"><i></i>${esc(l)} <span class="muted">${nLig(l)}</span></button>`).join("")}</div></div>` : ""; }).join("")
       + `<div class="row"><button type="button" class="linkb" data-lig-tumu ${secili.length ? "" : "disabled"}>Bütün ligler</button><button type="button" class="btn sm pri" data-lig-kapat>Tamam</button></div>`;
   }
+  $("#gor").classList.toggle("pasif", esikOn()); $("#gor").title = esikOn() ? "İhtimal seçiliyken kartlarda şarta uyan bahisler görünür" : "";
   $("#gor").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.g === S.gor));
   if (!ms.length && !os.length) { $("#bulten").innerHTML = `<p class="empty">${!B.maclar.length ? "Şu an bültende oynanabilir maç yok. Yeni maçlar sitenin bir sonraki güncellemesiyle gelir."
-      : arama ? "Aramana uyan maç yok." : S.ligs.size ? "Bu günde seçtiğin liglerde maç yok. Başka bir güne bak ya da lig seçimini değiştir." : "Bu günde maç yok."}</p>`; return; }
+      : esikOn() ? `En az %${S.esik} ihtimalli bahsi olan maç yok. Kaydırıcıyı sola çek${S.ligs.size ? " ya da lig seçimini değiştir" : ""}.` : arama ? "Aramana uyan maç yok." : S.ligs.size ? "Bu günde seçtiğin liglerde maç yok. Başka bir güne bak ya da lig seçimini değiştir." : "Bu günde maç yok."}</p>`; return; }
   const sel = new Map(S.slip.map(x=>[x.m, x]));
   const optN = (pl, o) => pl ? pl.filter(x => sameSel(x, o[0], o[1], o[2])).length : 0;
   const optDup = (pl, o) => { const n = optN(pl, o); return dupB(n, `Bu seçim ${n} bekleyen kuponunda var`); };
   const optBtn = (m, mine, pl) => o => { const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
-    return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${esc(shortText(o[0],o[1],o[2]))}</span><b>${f2(o[3])}</b>${optDup(pl, o)}</button>`; };
+    return `<button class="opt${uyar(o) ? " uy" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${esc(shortText(o[0],o[1],o[2]))}</span><b>${f2(o[3])}</b>${optDup(pl, o)}</button>`; };
   const mkt = (m, mine, pl) => g => `<div class="mkt${g.os.length > 9 ? " wide" : ""}"><small>${esc(g.name)}</small><div class="opts">${g.os.map(optBtn(m, mine, pl)).join("")}</div></div>`;
-  let html = "", lastDay = "";
+  let html = "", lastDay = "", lastLig = "";
   for (const m of ms){
-    const d = dk(m.ko); if (arama && d !== lastDay) { html += `<div class="day">${gbaslik(d)} · ${tamTarih(d)}</div>`; lastDay = d; }
+    const d = dk(m.ko); if (arama && d !== lastDay) { html += `<div class="day">${gbaslik(d)} · ${tamTarih(d)}</div>`; lastDay = d; lastLig = ""; }
+    if (S.sira === "lig" && m.lig !== lastLig) { html += `<div class="day">${esc(m.lig)}</div>`; lastLig = m.lig; }
     const mine = sel.get(m.id), open = S.open.has(m.id);
     // 21 Ara 2026: bekleyen kuponlarında bu maç var mı, hangi seçimle (kullanıcı: "git gel yapmak zorunda kalmasın")
     const pl = played(m.id), pk = pl ? new Set(pl.map(x => x.k)).size : 0;
@@ -999,12 +1047,15 @@ function renderBulten(){
     if (!S.big.has(m.id)) {                    // küçük kart: maç sonucu (yoksa ilk ana pazar) + olasılık; basınca büyür
       const g0 = (S.gor === "au" && main.find(g => g.c === "2_101" && g.l === "2.5")) || main.find(g => g.c === "1_1") || main[0];
       const n = groups.reduce((t,g)=>t+g.os.length, 0) - (g0 ? g0.os.length : 0);
-      const other = mine && !(g0 && mine.code === g0.c && mine.line === g0.l);
-      const plOther = pl ? [...new Set(pl.filter(x => !(g0 && x.code === g0.c && x.line === g0.l)).map(x => selText(x, m.ev, m.dep)))] : [];
+      const uy = esikOn() ? uyanlar(m).slice(0, 3) : null;      // kaydırıcı açıkken 1·X·2 yerine şartı sağlayan bahisler
+      const gorunen = x => uy ? uy.some(o => sameSel(x, o[0], o[1], o[2])) : !!g0 && x.code === g0.c && x.line === g0.l;
+      const other = mine && !gorunen(mine);
+      const plOther = pl ? [...new Set(pl.filter(x => !gorunen(x)).map(x => selText(x, m.ev, m.dep)))] : [];
       html += `<div class="match mini${mine?" sel":""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}" title="Bütün pazarlar için bas">
-        <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}${mBadge}</small>${n ? `<button class="grow" data-grow="${m.id}">+${n} ›</button>` : ""}</div>
+        <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}${mBadge}</small>${n ? `<button class="grow" data-grow="${m.id}">+${uy ? n + (g0 ? g0.os.length : 0) - uy.length : n} ›</button>` : ""}</div>
         <div class="tms"><span title="${esc(m.ev)}">${esc(m.ev)}</span><em>–</em><span title="${esc(m.dep)}">${esc(m.dep)}</span></div>
-        ${g0 ? `<div class="o3${g0.os.length === 2 ? " two" : ""}">${g0.os.map(o=>{ const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
+        ${uy ? `<div class="uyl">${uy.map(o=>{ const on = mine && sameSel(mine, o[0], o[1], o[2]), t = esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep));
+          return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${t}"><span>${t}</span><b>${f2(o[3])}</b><i>%${Math.round(o[4]*100)}</i>${optDup(pl, o)}</button>`; }).join("")}</div>` : g0 ? `<div class="o3${g0.os.length === 2 ? " two" : ""}">${g0.os.map(o=>{ const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
           return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${g0.c === "1_1" ? RX[o[2]] : g0.c === "2_101" ? `${LN(g0.l)} ${esc(o[2])}` : esc(g0.name + " " + o[2])}</span><b>${f2(o[3])}</b>${o[4] != null ? `<i>%${Math.round(o[4]*100)}</i>` : ""}${optDup(pl, o)}</button>`; }).join("")}</div>` : ""}
         ${plOther.length ? `<div class="mysel dup">Kuponunda: ${esc(plOther.join(", "))}</div>` : ""}
         ${other ? `<div class="mysel">Seçimin: ${esc(selText(mine, m.ev, m.dep))} · <b>${f2(mine.oran)}</b></div>` : ""}
@@ -1021,6 +1072,7 @@ function renderBulten(){
     </div>`;
   }
   let od = "";
+  if (S.sira === "lig" && !arama && os.length) html += `<div class="day">Oranı bekleniyor</div>`;
   for (const m of os) {                     // oranı açılmamış: oynanamaz, yalnız programda görünür
     const d = dk(m.ko); if (arama && d !== od) { html += `<div class="day">${gbaslik(d)} · ${tamTarih(d)} · oranı bekleniyor</div>`; od = d; }
     m.oransiz = true;
