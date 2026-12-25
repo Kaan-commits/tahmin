@@ -1372,12 +1372,29 @@ document.addEventListener("click", async e => {
 // ---- kuponu resim olarak paylaş (canvas; telefonda paylaşım menüsü, bilgisayarda indir) ----
 function rrect(x, X, Y, w, h, r){ x.beginPath(); x.moveTo(X + r, Y); x.arcTo(X + w, Y, X + w, Y + h, r); x.arcTo(X + w, Y + h, X, Y + h, r); x.arcTo(X, Y + h, X, Y, r); x.arcTo(X, Y, X + w, Y, r); x.closePath(); }
 function fit(x, t, w){ if (x.measureText(t).width <= w) return t; while (t.length > 1 && x.measureText(t + "…").width > w) t = t.slice(0, -1); return t + "…"; }
+// metni satırlara böler (en çok mx satır, sığmazsa son satır …); tek başına sığmayan uzun kelime harften bölünür
+function wrapText(x, t, w, mx){
+  const out = []; let cur = "";
+  for (let k of t.split(" ")) {
+    const d = cur ? cur + " " + k : k;
+    if (x.measureText(d).width <= w) { cur = d; continue; }
+    if (cur) out.push(cur);
+    let h = [...k];
+    while (x.measureText(h.join("")).width > w) { let i = h.length; while (i > 1 && x.measureText(h.slice(0, i).join("")).width > w) i--; out.push(h.slice(0, i).join("")); h = h.slice(i); }
+    cur = h.join("");
+  }
+  if (cur) out.push(cur);
+  return out.length > mx ? [...out.slice(0, mx - 1), fit(x, out.slice(mx - 1).join(" "), w)] : out;
+}
 async function couponImage(c){
   await document.fonts.ready.catch(()=>{});
-  const W = 1080, P = 56, RH = 112, n = c.legs.length, H = 330 + n * RH + 130;
-  const cv = document.createElement("canvas"); cv.width = W; cv.height = H; const x = cv.getContext("2d");
+  const W = 1080, P = 56, RH = 112, n = c.legs.length;
+  const cv = document.createElement("canvas"), x = cv.getContext("2d");
   const C = {bg:"#f2f5f3", card:"#ffffff", ink:"#15211b", mut:"#5d6b64", line:"#d9e1dc", model:"#0f6b5c", hit:"#1f7a3f", hitS:"#dcefe2", miss:"#b4442f", missS:"#f6e1dc", cell:"#eef2ef"};
   const F = (w, s, f) => `${w} ${s}px ${f === "n" ? '"JetBrains Mono",ui-monospace,Menlo,monospace' : f === "d" ? '"Barlow Condensed","Arial Narrow",sans-serif' : 'Inter,system-ui,-apple-system,sans-serif'}`;
+  // not (25 Ara 2026): başlıkla seçimler arasında; tuvalin boyu satır sayısına göre
+  x.font = F(400, 28); const NL = c.neden ? wrapText(x, c.neden, W - 2 * P - 16, 6) : [], NH = NL.length ? 62 + NL.length * 38 : 0;
+  const H = 330 + NH + n * RH + 130; cv.width = W; cv.height = H;
   x.fillStyle = C.bg; x.fillRect(0, 0, W, H);
   x.fillStyle = C.model; x.fillRect(0, 0, W, 120);
   x.fillStyle = "#fff"; x.font = F(700, 64, "d"); x.textBaseline = "middle"; x.fillText("🎟️ KUPON LİGİ", P, 62);
@@ -1398,9 +1415,14 @@ async function couponImage(c){
   const bt = canli ? `● CANLI · ${tutan}/${c.n} tutuyor` : ST[c.status] + (c.status === "tuttu" ? ` · +${f2(c.points)} puan` : ""); x.font = F(600, 22);
   const bw = x.measureText(bt).width + 28; rrect(x, W - P - 8 - bw, 230, bw, 38, 8); x.fillStyle = canli ? C.miss : stc[0]; x.fill(); x.fillStyle = canli ? "#fff" : stc[1]; x.fillText(bt, W - P - 22, 250); x.textAlign = "left";
   x.strokeStyle = C.line; x.beginPath(); x.moveTo(P, 290); x.lineTo(W - P, 290); x.stroke();
+  if (NH) {
+    x.fillStyle = C.mut; x.font = F(600, 22); x.fillText("💬 Neden bu kupon?", P + 8, 320);
+    x.fillStyle = C.ink; x.font = F(400, 28); NL.forEach((t, i) => x.fillText(t, P + 8, 360 + i * 38));
+    x.strokeStyle = C.line; x.beginPath(); x.moveTo(P, 290 + NH); x.lineTo(W - P, 290 + NH); x.stroke();
+  }
   // seçimler
   c.legs.forEach((l, i) => {
-    const y = 300 + i * RH, cy = y + RH / 2;
+    const y = 300 + NH + i * RH, cy = y + RH / 2;
     const v = LV[i], nw = v ? legNow(l, v.h, v.a, v.ih, v.ia) : null;
     const [ic, bg, fg] = l.result === "tuttu" ? ["✓", C.hitS, C.hit] : l.result === "yatti" ? ["✗", C.missS, C.miss] : l.result === "iptal" ? ["–", C.cell, C.mut]
       : nw === true ? ["✓", C.hitS, C.hit] : nw === false ? ["✗", C.missS, C.miss] : ["", C.cell, C.mut];
