@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 13:39 UTC",
+ "generated": "2026-12-25 21:36 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -7734,42 +7734,6 @@
    "upcoming": [],
    "results": [
     {
-     "date": "2026-12-15",
-     "time": "23:00",
-     "home": "Manchester City",
-     "away": "Bradford",
-     "iddaa": "Manchester City – Bradford",
-     "eid": 3382127,
-     "tr": false,
-     "status": "FINISHED",
-     "ko": "2026-12-15T20:00Z",
-     "score": [
-      5,
-      0
-     ],
-     "th": [
-      "pl",
-      "Man City"
-     ],
-     "odds": [
-      null,
-      8.05,
-      13.3
-     ],
-     "probs": [
-      0.8276,
-      0.1074,
-      0.065
-     ],
-     "closed": 0,
-     "ou": [
-      1.15,
-      3.34
-     ],
-     "p_over": 0.7439,
-     "flat_ou": 15.0
-    },
-    {
      "date": "2026-12-16",
      "time": "22:30",
      "home": "Crystal Palace",
@@ -7888,8 +7852,8 @@
    ],
    "turkish": [],
    "flat": {
-    "n": 7,
-    "profit": 185.0
+    "n": 6,
+    "profit": 170.0
    },
    "unmatched": 0
   },
@@ -7907,174 +7871,6 @@
    "next_md": null,
    "upcoming": [],
    "results": [
-    {
-     "date": "2026-12-15",
-     "time": "21:00",
-     "home": "CE Europa",
-     "away": "Malaga CF",
-     "iddaa": "CE Europa – Malaga CF",
-     "eid": 3425435,
-     "tr": false,
-     "status": "FINISHED",
-     "ko": "2026-12-15T18:00Z",
-     "score": [
-      1,
-      0
-     ],
-     "ta": [
-      "laliga",
-      "Malaga"
-     ],
-     "odds": [
-      2.58,
-      3.07,
-      1.99
-     ],
-     "probs": [
-      0.3188,
-      0.2679,
-      0.4133
-     ],
-     "ou": [
-      1.47,
-      1.87
-     ],
-     "p_over": 0.5599,
-     "flat_ms": -100.0,
-     "flat_ou": -100.0
-    },
-    {
-     "date": "2026-12-15",
-     "time": "21:00",
-     "home": "Zamora CF",
-     "away": "Real Betis",
-     "iddaa": "Zamora CF – Real Betis",
-     "eid": 3425440,
-     "tr": false,
-     "status": "FINISHED",
-     "ko": "2026-12-15T18:00Z",
-     "score": [
-      0,
-      3
-     ],
-     "ta": [
-      "laliga",
-      "Betis"
-     ],
-     "odds": [
-      6.11,
-      4.39,
-      1.21
-     ],
-     "probs": [
-      0.1344,
-      0.187,
-      0.6786
-     ],
-     "ou": [
-      1.37,
-      2.04
-     ],
-     "p_over": 0.5982,
-     "flat_ms": 21.0,
-     "flat_ou": 37.0
-    },
-    {
-     "date": "2026-12-15",
-     "time": "23:00",
-     "home": "Antequera CF",
-     "away": "Villarreal",
-     "iddaa": "Antequera CF – Villarreal",
-     "eid": 3425439,
-     "tr": false,
-     "status": "FINISHED",
-     "ko": "2026-12-15T20:00Z",
-     "score": [
-      1,
-      1
-     ],
-     "ta": [
-      "laliga",
-      "Villarreal"
-     ],
-     "odds": [
-      7.08,
-      4.96,
-      1.14
-     ],
-     "probs": [
-      0.1158,
-      0.1652,
-      0.719
-     ],
-     "flat_ms": -100.0
-    },
-    {
-     "date": "2026-12-15",
-     "time": "23:00",
-     "home": "Cartagena",
-     "away": "Sevilla",
-     "iddaa": "Cartagena – Sevilla",
-     "eid": 3425438,
-     "tr": false,
-     "status": "FINISHED",
-     "ko": "2026-12-15T20:00Z",
-     "score": [
-      1,
-      1
-     ],
-     "ta": [
-      "laliga",
-      "Sevilla"
-     ],
-     "odds": [
-      4.34,
-      3.81,
-      1.38
-     ],
-     "probs": [
-      0.1892,
-      0.2156,
-      0.5952
-     ],
-     "ou": [
-      1.36,
-      2.06
-     ],
-     "p_over": 0.6023,
-     "flat_ms": -100.0,
-     "flat_ou": -100.0
-    },
-    {
-     "date": "2026-12-15",
-     "time": "23:00",
-     "home": "Zaragoza",
-     "away": "Barcelona",
-     "iddaa": "Zaragoza – Barcelona",
-     "eid": 3425429,
-     "tr": false,
-     "status": "FINISHED",
-     "ko": "2026-12-15T20:00Z",
-     "score": [
-      0,
-      3
-     ],
-     "ta": [
-      "laliga",
-      "Barcelona"
-     ],
-     "odds": [
-      13.55,
-      9.2,
-      null
-     ],
-     "probs": [
-      0.0638,
-      0.0939,
-      0.8423
-     ],
-     "closed": 2
-    },
     {
      "date": "2026-12-16",
      "time": "21:00",
@@ -8444,8 +8240,8 @@
    ],
    "turkish": [],
    "flat": {
-    "n": 24,
-    "profit": 12.0
+    "n": 17,
+    "profit": 454.0
    },
    "unmatched": 0
   },
@@ -8463,42 +8259,6 @@
    "next_md": null,
    "upcoming": [],
    "results": [
-    {
-     "date": "2026-12-15",
-     "time": "23:00",
-     "home": "Bologna",
-     "away": "US Palermo",
-     "iddaa": "Bologna – US Palermo",
-     "eid": 3381965,
-     "tr": false,
-     "status": "FINISHED",
-     "ko": "2026-12-15T20:00Z",
-     "score": [
-      1,
-      1
-     ],
-     "th": [
-      "seriea",
-      "Bologna"
-     ],
-     "odds": [
-      1.43,
-      3.78,
-      4.76
-     ],
-     "probs": [
-      0.5957,
-      0.2254,
-      0.179
-     ],
-     "ou": [
-      1.55,
-      1.91
-     ],
-     "p_over": 0.552,
-     "flat_ms": -100.0,
-     "flat_ou": -100.0
-    },
     {
      "date": "2026-12-16",
      "time": "23:00",
@@ -8542,8 +8302,8 @@
    ],
    "turkish": [],
    "flat": {
-    "n": 4,
-    "profit": -400.0
+    "n": 2,
+    "profit": -200.0
    },
    "unmatched": 0
   },
