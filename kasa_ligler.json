@@ -9206,28 +9206,28 @@
    "home": "Coventry",
    "away": "Chelsea",
    "model": {
-    "home": 0.2621,
-    "draw": 0.2504,
-    "away": 0.4876,
-    "over25": 0.5899
+    "home": 0.2634,
+    "draw": 0.2581,
+    "away": 0.4785,
+    "over25": 0.5999
    },
    "market": {
-    "home": 0.1991,
-    "draw": 0.2236,
-    "away": 0.5772,
+    "home": 0.2026,
+    "draw": 0.2261,
+    "away": 0.5713,
     "over25": 0.6061
    },
    "blend": {
-    "home": 0.1991,
-    "draw": 0.2236,
-    "away": 0.5772,
+    "home": 0.2026,
+    "draw": 0.2261,
+    "away": 0.5713,
     "over25": 0.6061,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.5772,
-   "odds": 1.48,
-   "written": "2026-12-26 20:35 UTC",
+   "p": 0.5713,
+   "odds": 1.5,
+   "written": "2026-12-26 21:34 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -9249,35 +9249,35 @@
    "home": "Man United",
    "away": "Nott'm Forest",
    "model": {
-    "home": 0.4842,
-    "draw": 0.2622,
-    "away": 0.2536,
-    "over25": 0.5619
+    "home": 0.4761,
+    "draw": 0.2594,
+    "away": 0.2645,
+    "over25": 0.5458
    },
    "market": {
-    "home": 0.4574,
-    "draw": 0.2546,
-    "away": 0.288,
-    "over25": 0.5949
+    "home": 0.4516,
+    "draw": 0.254,
+    "away": 0.2943,
+    "over25": 0.5983
    },
    "blend": {
-    "home": 0.4574,
-    "draw": 0.2546,
-    "away": 0.288,
-    "over25": 0.5949,
+    "home": 0.4516,
+    "draw": 0.254,
+    "away": 0.2943,
+    "over25": 0.5983,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.4574,
-   "odds": 1.87,
-   "written": "2026-12-26 20:35 UTC",
+   "p": 0.4516,
+   "odds": 1.89,
+   "written": "2026-12-26 21:34 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5949,
+    "p": 0.5983,
     "odds": 1.43,
     "won": null,
     "profit": null
@@ -9292,10 +9292,10 @@
    "home": "Crystal Palace",
    "away": "Arsenal",
    "model": {
-    "home": 0.1275,
-    "draw": 0.1795,
-    "away": 0.693,
-    "over25": 0.6102
+    "home": 0.1316,
+    "draw": 0.1781,
+    "away": 0.6904,
+    "over25": 0.611
    },
    "market": {
     "home": 0.1285,
@@ -9313,7 +9313,7 @@
    "pick": "2",
    "p": 0.6883,
    "odds": 1.24,
-   "written": "2026-12-26 20:35 UTC",
+   "written": "2026-12-26 21:34 UTC",
    "result": null,
    "hit": null,
    "profit": null,
