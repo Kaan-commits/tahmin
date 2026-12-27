@@ -9206,36 +9206,36 @@
    "home": "Coventry",
    "away": "Chelsea",
    "model": {
-    "home": 0.2604,
-    "draw": 0.2523,
-    "away": 0.4873,
-    "over25": 0.6026
+    "home": 0.2547,
+    "draw": 0.2535,
+    "away": 0.4918,
+    "over25": 0.6044
    },
    "market": {
-    "home": 0.204,
-    "draw": 0.2336,
-    "away": 0.5624,
-    "over25": 0.5648
+    "home": 0.1931,
+    "draw": 0.2288,
+    "away": 0.5781,
+    "over25": 0.5921
    },
    "blend": {
-    "home": 0.204,
-    "draw": 0.2336,
-    "away": 0.5624,
-    "over25": 0.5648,
+    "home": 0.1931,
+    "draw": 0.2288,
+    "away": 0.5781,
+    "over25": 0.5921,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.5624,
-   "odds": 1.52,
-   "written": "2026-12-27 05:09 UTC",
+   "p": 0.5781,
+   "odds": 1.48,
+   "written": "2026-12-27 11:50 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5648,
-    "odds": 1.51,
+    "p": 0.5921,
+    "odds": 1.44,
     "won": null,
     "profit": null
    }
@@ -9249,36 +9249,36 @@
    "home": "Man United",
    "away": "Nott'm Forest",
    "model": {
-    "home": 0.4778,
-    "draw": 0.2613,
-    "away": 0.261,
-    "over25": 0.5402
+    "home": 0.4787,
+    "draw": 0.2546,
+    "away": 0.2667,
+    "over25": 0.5406
    },
    "market": {
-    "home": 0.4575,
-    "draw": 0.2554,
-    "away": 0.2871,
-    "over25": 0.5983
+    "home": 0.4568,
+    "draw": 0.2604,
+    "away": 0.2828,
+    "over25": 0.569
    },
    "blend": {
-    "home": 0.4575,
-    "draw": 0.2554,
-    "away": 0.2871,
-    "over25": 0.5983,
+    "home": 0.4568,
+    "draw": 0.2604,
+    "away": 0.2828,
+    "over25": 0.569,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.4575,
+   "p": 0.4568,
    "odds": 1.87,
-   "written": "2026-12-27 05:09 UTC",
+   "written": "2026-12-27 11:50 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5983,
-    "odds": 1.43,
+    "p": 0.569,
+    "odds": 1.5,
     "won": null,
     "profit": null
    }
@@ -9292,36 +9292,36 @@
    "home": "Crystal Palace",
    "away": "Arsenal",
    "model": {
-    "home": 0.1278,
-    "draw": 0.1713,
-    "away": 0.7009,
-    "over25": 0.5963
+    "home": 0.1335,
+    "draw": 0.1665,
+    "away": 0.7,
+    "over25": 0.6043
    },
    "market": {
-    "home": 0.1306,
-    "draw": 0.1848,
-    "away": 0.6845,
-    "over25": 0.5892
+    "home": 0.129,
+    "draw": 0.1877,
+    "away": 0.6833,
+    "over25": 0.5921
    },
    "blend": {
-    "home": 0.1306,
-    "draw": 0.1848,
-    "away": 0.6845,
-    "over25": 0.5892,
+    "home": 0.129,
+    "draw": 0.1877,
+    "away": 0.6833,
+    "over25": 0.5921,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.6845,
+   "p": 0.6833,
    "odds": 1.25,
-   "written": "2026-12-27 05:09 UTC",
+   "written": "2026-12-27 11:50 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5892,
-    "odds": 1.45,
+    "p": 0.5921,
+    "odds": 1.44,
     "won": null,
     "profit": null
    }
