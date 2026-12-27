@@ -9228,16 +9228,16 @@
    "p": 0.5781,
    "odds": 1.48,
    "written": "2026-12-27 11:50 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "1-3",
+   "hit": true,
+   "profit": 48.0,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
     "p": 0.5921,
     "odds": 1.44,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 44.0
    }
   },
   {
@@ -9271,16 +9271,16 @@
    "p": 0.4568,
    "odds": 1.87,
    "written": "2026-12-27 11:50 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "2-0",
+   "hit": true,
+   "profit": 87.0,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
     "p": 0.569,
     "odds": 1.5,
-    "won": null,
-    "profit": null
+    "won": false,
+    "profit": -100.0
    }
   },
   {
@@ -9329,14 +9329,14 @@
  ],
  "summary": {
   "pl": {
-   "matches": 47,
-   "n": 94,
-   "won": 53,
-   "staked": 9400.0,
-   "profit": -1394.0,
-   "roi": -0.1483,
-   "ll_model": 1.0622,
-   "ll_market": 1.0265
+   "matches": 49,
+   "n": 98,
+   "won": 56,
+   "staked": 9800.0,
+   "profit": -1315.0,
+   "roi": -0.1342,
+   "ll_model": 1.0484,
+   "ll_market": 1.0118
   },
   "laliga": {
    "matches": 31,
@@ -9389,14 +9389,14 @@
    "ll_market": 1.1241
   },
   "total": {
-   "matches": 207,
-   "n": 412,
-   "won": 240,
-   "staked": 41200.0,
-   "profit": -5764.0,
-   "roi": -0.1399,
-   "ll_model": 1.072,
-   "ll_market": 1.046
+   "matches": 209,
+   "n": 416,
+   "won": 243,
+   "staked": 41600.0,
+   "profit": -5685.0,
+   "roi": -0.1367,
+   "ll_model": 1.0686,
+   "ll_market": 1.0423
   }
  },
  "kuponlar": [
@@ -20129,9 +20129,9 @@
    "odds": 9.82,
    "p": 0.0723,
    "ev": -0.2902,
-   "status": "Bekliyor",
+   "status": "Kaybetti",
    "payout": 0.0,
-   "profit": 0.0,
+   "profit": -100.0,
    "legs": [
     {
      "comp": "Premier Lig",
@@ -20156,7 +20156,11 @@
      "p_model": 0.2873,
      "p_market": 0.2838,
      "p_src": "iddaa",
-     "won": null
+     "won": false,
+     "score": [
+      1,
+      3
+     ]
     },
     {
      "comp": "Premier Lig",
@@ -20181,7 +20185,11 @@
      "p_model": 0.2366,
      "p_market": 0.2548,
      "p_src": "iddaa",
-     "won": null
+     "won": false,
+     "score": [
+      2,
+      0
+     ]
     }
    ],
    "group": "pl"
