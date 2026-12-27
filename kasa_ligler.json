@@ -9314,29 +9314,29 @@
    "p": 0.6833,
    "odds": 1.25,
    "written": "2026-12-27 11:50 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "1-1",
+   "hit": false,
+   "profit": -100.0,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
     "p": 0.5921,
     "odds": 1.44,
-    "won": null,
-    "profit": null
+    "won": false,
+    "profit": -100.0
    }
   }
  ],
  "summary": {
   "pl": {
-   "matches": 49,
-   "n": 98,
+   "matches": 50,
+   "n": 100,
    "won": 56,
-   "staked": 9800.0,
-   "profit": -1315.0,
-   "roi": -0.1342,
-   "ll_model": 1.0484,
-   "ll_market": 1.0118
+   "staked": 10000.0,
+   "profit": -1515.0,
+   "roi": -0.1515,
+   "ll_model": 1.0633,
+   "ll_market": 1.025
   },
   "laliga": {
    "matches": 31,
@@ -9389,14 +9389,14 @@
    "ll_market": 1.1241
   },
   "total": {
-   "matches": 209,
-   "n": 416,
+   "matches": 210,
+   "n": 418,
    "won": 243,
-   "staked": 41600.0,
-   "profit": -5685.0,
-   "roi": -0.1367,
-   "ll_model": 1.0686,
-   "ll_market": 1.0423
+   "staked": 41800.0,
+   "profit": -5885.0,
+   "roi": -0.1408,
+   "ll_model": 1.0721,
+   "ll_market": 1.0453
   }
  },
  "kuponlar": [
