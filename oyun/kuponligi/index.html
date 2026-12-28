@@ -386,6 +386,7 @@ footer p{margin:0}
 .ppg button{border:2px solid transparent;background:none;border-radius:10px;padding:5px;cursor:pointer;display:grid;justify-items:center;gap:4px;font-size:11px;line-height:1.2;color:var(--muted)}
 .ppg button:hover{background:var(--cell)} .ppg button[aria-pressed="true"]{border-color:var(--model);background:var(--model-soft);color:var(--ink)}
 .ppg .av{width:52px;height:52px;font-size:22px}
+.ppg h3{grid-column:1/-1;margin:6px 0 0}
 .emg{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:4px;margin:10px 0}
 .emg button{border:0;background:none;border-radius:8px;font-size:24px;line-height:1;padding:8px 0;cursor:pointer} .emg button:hover{background:var(--cell)}
 .dlg .in1,.gm select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-width:0;max-width:100%}
@@ -875,7 +876,10 @@ let PPL = null, TKM = null;
 async function showPp(){
   const g = $("#pp-g"), er = $("#pp-err"); er.hidden = true; if (!$("#ppd").open) $("#ppd").showModal();
   try { PPL = PPL || await (await fetch("/pp/liste.json", {cache: "no-cache"})).json(); } catch (_) { PPL = null; er.hidden = false; er.textContent = "Resimler yüklenemedi, biraz sonra tekrar dene."; return; }
-  g.innerHTML = [{f: null, ad: "Baş harf"}, ...PPL].map(x => `<button type="button" data-ppf="${esc(x.f || "")}" aria-pressed="${(S.pp || null) === x.f}">${avHtml(S.ad, x.f)}<span>${esc(x.ad)}${x.kaynak ? `<br>${esc(x.kaynak)}` : ""}</span></button>`).join("");
+  const btn = x => `<button type="button" data-ppf="${esc(x.f || "")}" aria-pressed="${(S.pp || null) === x.f}">${avHtml(S.ad, x.f)}<span>${esc(x.ad)}${x.kaynak ? `<br>${esc(x.kaynak)}` : ""}</span></button>`;
+  // iki başlık dosya türünden çıkar: çizimler .svg, fotoğraflar diğerleri (listeye eklenen yeni resim kendiliğinden yerine gider)
+  g.innerHTML = btn({f: null, ad: "Baş harf"}) + [["Futbol yıldızları", x => !x.f.endsWith(".svg")], ["Çizimler", x => x.f.endsWith(".svg")]]
+    .map(([baslik, sec]) => { const l = PPL.filter(sec); return l.length ? `<h3>${baslik}</h3>${l.map(btn).join("")}` : ""; }).join("");
 }
 $("#pp-g").onclick = async e => {
   const b = e.target.closest("[data-ppf]"); if (!b) return;
