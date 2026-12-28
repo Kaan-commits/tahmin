@@ -153,6 +153,11 @@ dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .sleg .x{border:0;background:none;cursor:pointer;color:var(--muted);font-size:18px;line-height:1;padding:2px 6px}
 .sleg.chg b{color:var(--market)}
 .sleg small.dup{color:var(--market)} .sleg small.dup a{color:inherit}
+/* 28 Ara 2026: bekleyen kupondaki seçimle birlikte tutması imkânsız seçim (kırmızı) */
+.sleg.zit{background:var(--miss-soft);border:1px solid var(--miss);border-radius:8px;padding:6px 8px}
+.sleg small.zitt,.zitk{color:var(--miss);font-weight:600} .zitt a,.zitk a{color:inherit}
+.zitk{margin:0;font-size:13.5px;background:var(--miss-soft);border:1px solid var(--miss);border-radius:8px;padding:8px 10px}
+.toast.kir{background:var(--miss);color:var(--bg)}
 /* 21 Ara 2026: bekleyen kuponlarındaki maç / seçim sayacı (turuncu yuvarlak) */
 .dupb{display:inline-grid;place-items:center;min-width:17px;height:17px;padding:0 4px;box-sizing:border-box;border-radius:999px;background:var(--market);color:var(--bg);
   font:700 11px/1 var(--f-num);vertical-align:middle;margin-left:6px;top:0;opacity:.72}   /* yarı saydam (kullanıcı isteği) */
@@ -529,6 +534,7 @@ footer p{margin:0}
   <button class="linkb" type="button" id="snac" hidden>+ Neden bu kupon? (isteğe bağlı)</button>
   <div class="nbox" id="snbox" hidden><label for="sneden"><span>Neden bu kupon? (isteğe bağlı, herkes görür)</span><span class="num" id="snsay"></span></label>
     <textarea id="sneden" rows="2" placeholder="Örn. Ev sahibi son 5 maçını kazandı"></textarea></div>
+  <p class="zitk" id="szit" role="alert" hidden></p>
   <p class="err" id="serr" hidden></p>
   <div class="sbar">
     <div class="tot"><span><small class="muted">Toplam oran</small><br><b class="num" id="stot">1,00</b></span><span class="muted" id="sinfo"></span></div>
@@ -551,7 +557,7 @@ const when = iso => `${dayLabel(iso)} ${hm(iso)}`;
 function ago(iso){ const s = (Date.now() - Date.parse(iso))/1000;
   if (s < 60) return "az önce"; if (s < 3600) return `${Math.floor(s/60)} dk önce`; if (s < 86400) return `${Math.floor(s/3600)} sa önce`;
   return when(iso); }
-function toast(msg, ms=2600){ const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(()=>t.classList.remove("on"), ms); }
+function toast(msg, ms=2600, kir=false){ const t = $("#toast"); t.textContent = msg; t.classList.toggle("kir", kir); t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(()=>t.classList.remove("on"), ms); }
 const avColor = s => `hsl(${[...s].reduce((h,c)=>(h*31 + c.charCodeAt(0))>>>0, 7) % 360} 45% 42%)`;
 
 // Profil resmi (28 Ara 2026): site/pp/ içindeki hazır dosya; seçilmemişse ya da dosya yoksa baş harf
@@ -1215,7 +1221,8 @@ $("#bulten").addEventListener("click", e => {
   if (!same) {
     if (S.slip.length >= S.rules.max) { toast(`Kuponda en çok ${S.rules.max} maç olabilir.`); renderBulten(); return; }
     S.slip.push({m:id, code:o[0], line:o[1], outcome:o[2], oran:o[3], p:o[4]});
-    if (!cur && dupOf(id)) toast("Dikkat: bu maç bekleyen kuponlarından birinde zaten var.", 3500);
+    if (zitOf(S.slip[S.slip.length-1]).length) toast("Dikkat: bu seçim bekleyen kuponundaki seçiminle birlikte tutamaz, kuponlardan biri kesin yatar!", 5000, true);
+    else if (!cur && dupOf(id)) toast("Dikkat: bu maç bekleyen kuponlarından birinde zaten var.", 3500);
   }
   S.kopya = null; saveSlip(); renderBulten(); renderSlip();
 });
@@ -1227,6 +1234,21 @@ const played = m => S.ad && S.oynanan[m] && S.oynanan[m].length ? S.oynanan[m] :
 const dupOf = m => { const p = played(m), b = S.ad && S.bekleyen[m];                               // kupon id'leri
   return p ? [...new Set(p.map(x => x.k))] : b && b.length ? b : null; };                         // bekleyen: oynanan'sız eski sunucu
 const sameSel = (x, c, l, o) => x.code === c && x.line === l && x.outcome === o;
+// 28 Ara 2026: birbirini götüren seçimler (2,5 Alt / 2,5 Üst, MS 1 / MS 2, KG Yok / 2-1 …). Pazar pazar kural yazılmaz: iki seçimi
+// birlikte tutturan tek bir skor (devre skoruyla) bile yoksa çelişir, yani iki kupondan en az biri kesin yatar.
+const SKORLAR = []; for (let h = 0; h < 10; h++) for (let a = 0; a < 10; a++) for (let i = 0; i <= h; i++) for (let j = 0; j <= a; j++) SKORLAR.push([h, a, i, j]);
+const ZITC = new Map();
+function zit(x, y){
+  const key = [x.code, x.line, x.outcome, y.code, y.line, y.outcome].join("|");
+  if (!ZITC.has(key)) {
+    let z = false;
+    const w = (s, q) => legNow(s, ...q);
+    try { z = SKORLAR.some(q => w(x, q)) && SKORLAR.some(q => w(y, q)) && !SKORLAR.some(q => w(x, q) && w(y, q)); } catch (e) {}   // bilinmeyen pazar: uyarma
+    ZITC.set(key, z);
+  }
+  return ZITC.get(key);
+}
+const zitOf = x => (played(x.m) || []).filter(p => zit(x, p));                                  // kağıttaki seçimin çeliştiği bekleyen seçimler
 // turuncu sayaç: kaç bekleyen kuponunda (maç başlığında: maç; seçeneğin köşesinde: o seçim)
 const dupB = (n, t) => n ? `<sup class="dupb" title="${esc(t)}">${n}</sup>` : "";
 const WIDE = matchMedia("(min-width:1380px)");
@@ -1256,6 +1278,9 @@ function renderNoteBox(n){
 }
 function renderSlip(chg){
   renderNoteBox(S.slip.length);
+  const zs = S.slip.filter(x => S.byId.get(x.m) && zitOf(x).length), zk = $("#szit");   // kağıt kapalıyken de görünür
+  zk.hidden = !zs.length;
+  zk.textContent = zs.length ? `⛔ ${zs.length > 1 ? `${zs.length} seçimin` : "Bir seçimin"} bekleyen kuponunla çelişiyor: ikisi birden tutamaz, kuponlardan en az biri kesin yatar.` : "";
   const n = S.slip.length, slip = $("#slip"), docked = WIDE.matches;
   slip.hidden = !docked && (!n || !location.hash.match(/^#?(yap)?$/) && !S.showSlip);
   $("#sshow").hidden = docked;
@@ -1280,8 +1305,10 @@ function renderSlip(chg){
   const sl = $("#slegs"); sl.hidden = !docked && !S.showSlip;
   $("#sshow").textContent = S.showSlip ? "Gizle" : "Kuponu gör";
   sl.innerHTML = S.slip.map(x=>{ const m = S.byId.get(x.m); if (!m) return "";
-    const dup = dupOf(x.m);
-    return `<div class="sleg${chg && chg.has(x.m) ? " chg" : ""}"><span>${esc(selText(x, m.ev, m.dep))}<small>${esc(m.ev)} – ${esc(m.dep)} · ${esc(m.lig)} · ${when(m.ko)}</small>${dup ? `<small class="dup">⚠ Bu maç bekleyen <a href="#kupon/${dup[0]}">kuponunda</a> da var${dup.length > 1 ? ` (${dup.length} kupon)` : ""}</small>` : ""}</span>
+    const dup = dupOf(x.m), z = zitOf(x);
+    const uy = z.length ? `<small class="zitt">⛔ Bekleyen <a href="#kupon/${z[0].k}">kuponundaki</a> “${esc(selText(z[0], m.ev, m.dep))}” ile birlikte tutamaz${new Set(z.map(p => p.k)).size > 1 ? ` (${new Set(z.map(p => p.k)).size} kupon)` : ""}</small>`
+      : dup ? `<small class="dup">⚠ Bu maç bekleyen <a href="#kupon/${dup[0]}">kuponunda</a> da var${dup.length > 1 ? ` (${dup.length} kupon)` : ""}</small>` : "";
+    return `<div class="sleg${z.length ? " zit" : ""}${chg && chg.has(x.m) ? " chg" : ""}"><span>${esc(selText(x, m.ev, m.dep))}<small>${esc(m.ev)} – ${esc(m.dep)} · ${esc(m.lig)} · ${when(m.ko)}</small>${uy}</span>
       <b class="num">${f2(x.oran)}</b><button class="x" data-rm="${x.m}" aria-label="Çıkar">×</button></div>`; }).join("");
   const btn = $("#ssend");
   btn.disabled = !!need || (S.ad && S.bugun >= S.gunluk);
