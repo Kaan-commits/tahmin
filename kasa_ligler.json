@@ -9972,36 +9972,79 @@
    "home": "Fulham",
    "away": "Arsenal",
    "model": {
-    "home": 0.193,
-    "draw": 0.243,
-    "away": 0.564,
-    "over25": 0.5546
+    "home": 0.1951,
+    "draw": 0.2374,
+    "away": 0.5675,
+    "over25": 0.568
    },
    "market": {
-    "home": 0.1565,
-    "draw": 0.2197,
-    "away": 0.6238,
-    "over25": 0.5103
+    "home": 0.1522,
+    "draw": 0.2213,
+    "away": 0.6265,
+    "over25": 0.5029
    },
    "blend": {
-    "home": 0.1565,
-    "draw": 0.2197,
-    "away": 0.6238,
-    "over25": 0.5103,
+    "home": 0.1522,
+    "draw": 0.2213,
+    "away": 0.6265,
+    "over25": 0.5029,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.6238,
-   "odds": 1.37,
-   "written": "2026-12-30 05:10 UTC",
+   "p": 0.6265,
+   "odds": 1.36,
+   "written": "2026-12-30 10:08 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5103,
-    "odds": 1.67,
+    "p": 0.5029,
+    "odds": 1.7,
+    "won": null,
+    "profit": null
+   }
+  },
+  {
+   "id": "PL-560713",
+   "league": "pl",
+   "code": "PL",
+   "date": "2026-12-30",
+   "time": "22:30",
+   "home": "Coventry",
+   "away": "Brentford",
+   "model": {
+    "home": 0.2848,
+    "draw": 0.2595,
+    "away": 0.4557,
+    "over25": 0.5684
+   },
+   "market": {
+    "home": 0.218,
+    "draw": 0.2341,
+    "away": 0.5478,
+    "over25": 0.596
+   },
+   "blend": {
+    "home": 0.218,
+    "draw": 0.2341,
+    "away": 0.5478,
+    "over25": 0.596,
+    "method": "piyasa"
+   },
+   "pick": "2",
+   "p": 0.5478,
+   "odds": 1.56,
+   "written": "2026-12-30 10:08 UTC",
+   "result": null,
+   "hit": null,
+   "profit": null,
+   "basis": "harman",
+   "goal": {
+    "selection": "Üst",
+    "p": 0.596,
+    "odds": 1.43,
     "won": null,
     "profit": null
    }
@@ -10015,36 +10058,36 @@
    "home": "Newcastle",
    "away": "Nott'm Forest",
    "model": {
-    "home": 0.4767,
-    "draw": 0.2669,
-    "away": 0.2563,
-    "over25": 0.5147
+    "home": 0.4643,
+    "draw": 0.276,
+    "away": 0.2598,
+    "over25": 0.5226
    },
    "market": {
-    "home": 0.4493,
-    "draw": 0.2727,
-    "away": 0.278,
-    "over25": 0.5219
+    "home": 0.4597,
+    "draw": 0.2697,
+    "away": 0.2706,
+    "over25": 0.5058
    },
    "blend": {
-    "home": 0.4493,
-    "draw": 0.2727,
-    "away": 0.278,
-    "over25": 0.5219,
+    "home": 0.4597,
+    "draw": 0.2697,
+    "away": 0.2706,
+    "over25": 0.5058,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.4493,
-   "odds": 1.9,
-   "written": "2026-12-30 05:10 UTC",
+   "p": 0.4597,
+   "odds": 1.86,
+   "written": "2026-12-30 10:08 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5219,
-    "odds": 1.64,
+    "p": 0.5058,
+    "odds": 1.69,
     "won": null,
     "profit": null
    }
@@ -10058,36 +10101,36 @@
    "home": "Man United",
    "away": "Sunderland",
    "model": {
-    "home": 0.5909,
-    "draw": 0.2323,
-    "away": 0.1767,
-    "over25": 0.5692
+    "home": 0.5992,
+    "draw": 0.2256,
+    "away": 0.1752,
+    "over25": 0.5615
    },
    "market": {
-    "home": 0.5979,
-    "draw": 0.2209,
-    "away": 0.1811,
-    "over25": 0.5743
+    "home": 0.6016,
+    "draw": 0.223,
+    "away": 0.1754,
+    "over25": 0.5465
    },
    "blend": {
-    "home": 0.5979,
-    "draw": 0.2209,
-    "away": 0.1811,
-    "over25": 0.5743,
+    "home": 0.6016,
+    "draw": 0.223,
+    "away": 0.1754,
+    "over25": 0.5465,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.5979,
-   "odds": 1.43,
-   "written": "2026-12-30 05:10 UTC",
+   "p": 0.6016,
+   "odds": 1.42,
+   "written": "2026-12-30 10:08 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5743,
-    "odds": 1.49,
+    "p": 0.5465,
+    "odds": 1.56,
     "won": null,
     "profit": null
    }
@@ -10102,35 +10145,35 @@
    "away": "Bournemouth",
    "model": {
     "home": 0.1943,
-    "draw": 0.2391,
-    "away": 0.5666,
-    "over25": 0.5587
+    "draw": 0.2454,
+    "away": 0.5603,
+    "over25": 0.5575
    },
    "market": {
-    "home": 0.2623,
-    "draw": 0.2599,
-    "away": 0.4777,
-    "over25": 0.5478
+    "home": 0.2714,
+    "draw": 0.2639,
+    "away": 0.4647,
+    "over25": 0.5335
    },
    "blend": {
-    "home": 0.2623,
-    "draw": 0.2599,
-    "away": 0.4777,
-    "over25": 0.5478,
+    "home": 0.2714,
+    "draw": 0.2639,
+    "away": 0.4647,
+    "over25": 0.5335,
     "method": "piyasa"
    },
    "pick": "2",
-   "p": 0.4777,
-   "odds": 1.79,
-   "written": "2026-12-30 05:10 UTC",
+   "p": 0.4647,
+   "odds": 1.84,
+   "written": "2026-12-30 10:08 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5478,
-    "odds": 1.56,
+    "p": 0.5335,
+    "odds": 1.6,
     "won": null,
     "profit": null
    }
@@ -10144,36 +10187,79 @@
    "home": "Aston Villa",
    "away": "Liverpool",
    "model": {
-    "home": 0.435,
-    "draw": 0.2724,
-    "away": 0.2926,
-    "over25": 0.6091
+    "home": 0.4339,
+    "draw": 0.2725,
+    "away": 0.2936,
+    "over25": 0.6071
    },
    "market": {
-    "home": 0.3786,
-    "draw": 0.2509,
-    "away": 0.3704,
-    "over25": 0.6525
+    "home": 0.3791,
+    "draw": 0.2451,
+    "away": 0.3758,
+    "over25": 0.694
    },
    "blend": {
-    "home": 0.3786,
-    "draw": 0.2509,
-    "away": 0.3704,
-    "over25": 0.6525,
+    "home": 0.3791,
+    "draw": 0.2451,
+    "away": 0.3758,
+    "over25": 0.694,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.3786,
-   "odds": 2.26,
-   "written": "2026-12-30 05:10 UTC",
+   "p": 0.3791,
+   "odds": 2.25,
+   "written": "2026-12-30 10:08 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6525,
-    "odds": 1.31,
+    "p": 0.694,
+    "odds": 1.23,
+    "won": null,
+    "profit": null
+   }
+  },
+  {
+   "id": "PL-560718",
+   "league": "pl",
+   "code": "PL",
+   "date": "2026-12-30",
+   "time": "23:15",
+   "home": "Ipswich",
+   "away": "Chelsea",
+   "model": {
+    "home": 0.2227,
+    "draw": 0.2374,
+    "away": 0.5399,
+    "over25": 0.5936
+   },
+   "market": {
+    "home": 0.1921,
+    "draw": 0.2381,
+    "away": 0.5698,
+    "over25": 0.5263
+   },
+   "blend": {
+    "home": 0.1921,
+    "draw": 0.2381,
+    "away": 0.5698,
+    "over25": 0.5263,
+    "method": "piyasa"
+   },
+   "pick": "2",
+   "p": 0.5698,
+   "odds": 1.5,
+   "written": "2026-12-30 10:08 UTC",
+   "result": null,
+   "hit": null,
+   "profit": null,
+   "basis": "harman",
+   "goal": {
+    "selection": "Üst",
+    "p": 0.5263,
+    "odds": 1.62,
     "won": null,
     "profit": null
    }
