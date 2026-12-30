@@ -387,6 +387,7 @@ footer p{margin:0}
 .ppg button:hover{background:var(--cell)} .ppg button[aria-pressed="true"]{border-color:var(--model);background:var(--model-soft);color:var(--ink)}
 .ppg .av{width:52px;height:52px;font-size:22px}
 .ppg h3{grid-column:1/-1;margin:6px 0 0}
+.pp-on{display:flex;justify-content:center} .pp-on .av{width:128px;height:128px;font-size:52px}
 .emg{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:4px;margin:10px 0}
 .emg button{border:0;background:none;border-radius:8px;font-size:24px;line-height:1;padding:8px 0;cursor:pointer} .emg button:hover{background:var(--cell)}
 .dlg .in1,.gm select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-width:0;max-width:100%}
@@ -507,7 +508,7 @@ footer p{margin:0}
     <p class="err" id="nd-err" hidden></p>
     <div class="row" style="margin-top:10px"><button class="btn pri" id="nd-ok">Kaydet</button><form method="dialog"><button class="btn">Vazgeç</button></form></div>
   </dialog>
-  <dialog class="dlg" id="ppd"><h2>Profil resmini seç</h2><div class="ppg" id="pp-g"></div><p class="err" id="pp-err" hidden></p><form method="dialog"><button class="btn">Kapat</button></form></dialog>
+  <dialog class="dlg" id="ppd"><h2>Profil resmini seç</h2><div class="pp-on" id="pp-on"></div><div class="ppg" id="pp-g"></div><p class="err" id="pp-err" hidden></p><form method="dialog"><button class="btn">Kapat</button></form></dialog>
   <dialog class="dlg" id="favd"><h2>Favori takımların</h2><p>Takımının maçı olduğu gün sabah bildirim gelir. Favorilerin yalnız sana görünür.</p>
     <div id="fav-b"></div><div class="chips" id="fav-l" style="margin:10px 0"></div>
     <div class="row"><select class="in1" id="fav-lig" aria-label="Lig"></select><input class="in1" id="fav-q" type="search" placeholder="Takım ara" autocomplete="off" aria-label="Takım ara"></div>
@@ -877,6 +878,7 @@ async function showPp(){
   const g = $("#pp-g"), er = $("#pp-err"); er.hidden = true; if (!$("#ppd").open) $("#ppd").showModal();
   try { PPL = PPL || await (await fetch("/pp/liste.json", {cache: "no-cache"})).json(); } catch (_) { PPL = null; er.hidden = false; er.textContent = "Resimler yüklenemedi, biraz sonra tekrar dene."; return; }
   const btn = x => `<button type="button" data-ppf="${esc(x.f || "")}" aria-pressed="${(S.pp || null) === x.f}">${avHtml(S.ad, x.f)}<span>${esc(x.ad)}${x.kaynak ? `<br>${esc(x.kaynak)}` : ""}</span></button>`;
+  $("#pp-on").innerHTML = avHtml(S.ad, S.pp);
   // iki başlık dosya türünden çıkar: çizimler .svg, fotoğraflar diğerleri (listeye eklenen yeni resim kendiliğinden yerine gider)
   g.innerHTML = btn({f: null, ad: "Baş harf"}) + [["Futbol yıldızları", x => !x.f.endsWith(".svg")], ["Çizimler", x => x.f.endsWith(".svg")]]
     .map(([baslik, sec]) => { const l = PPL.filter(sec); return l.length ? `<h3>${baslik}</h3>${l.map(btn).join("")}` : ""; }).join("");
@@ -1802,7 +1804,7 @@ async function loadPlayer(ad){
   try {
     const p = await api("/oyuncu?ad=" + encodeURIComponent(ad)); plAd = p.ad;
     const t = p.donem.tum, w = p.donem.hafta;
-    h.innerHTML = `<div class="who" style="gap:14px">${p.ad===S.ad ? `<button class="avb" data-pp title="Profil resmini seç" aria-label="Profil resmini seç">` : ""}${avHtml(p.ad, p.pp, "width:52px;height:52px;font-size:22px;")}${p.ad===S.ad ? "</button>" : ""}
+    h.innerHTML = `<div class="who" style="gap:14px">${p.ad===S.ad ? `<button class="avb" data-pp title="Profil resmini seç" aria-label="Profil resmini seç">` : ""}${avHtml(p.ad, p.pp, "width:96px;height:96px;font-size:40px;")}${p.ad===S.ad ? "</button>" : ""}
         <span><h2>${esc(p.ad)}${p.bot ? `<span class="botb" style="font-size:12px">BOT</span>` : ""}</h2><small class="muted">${p.bot ? "Tahmin Masası modelinin her gün yaptığı 3 kupon: en olası, en kazançlı, çılgın. Geçebilir misin? · " : ""}Üye: ${dayLabel(p.uye+"T12:00:00Z")} ${p.uye.slice(0,4)}${p.ad===S.ad ? " · bu sensin" : ""}</small>
           <span class="fl"><span><b id="pl-tc">${p.takipci}</b> takipçi · <b>${p.takip_ettigi}</b> takip</span>${p.ad!==S.ad ? `<button class="btn sm${p.ben_takip ? " on" : ""}" data-follow="${esc(p.ad)}" data-on="${p.ben_takip ? 1 : ""}">${p.ben_takip ? "✓ Takip ediliyor" : "+ Takip et"}</button>` : ""}${p.ad!==S.ad && !p.bot ? `<button class="flag" data-flag="oyuncu|${esc(p.ad)}" title="Uygunsuz kullanıcı adını bildir">⚑ Bildir</button>` : ""}</span></span></div>
       ${p.ad===S.ad ? `<div class="row" style="margin-top:12px"><button class="btn sm" data-pp>Profil resmini seç</button><button class="btn sm" data-fav>⭐ Favori takımların${(S.favoriler || []).length ? ` (${S.favoriler.length})` : ""}</button></div>` : ""}
