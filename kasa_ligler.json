@@ -9994,16 +9994,16 @@
    "p": 0.6283,
    "odds": 1.36,
    "written": "2026-12-30 10:40 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "1-2",
+   "hit": true,
+   "profit": 36.0,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
     "p": 0.5029,
     "odds": 1.7,
-    "won": null,
-    "profit": null
+    "won": true,
+    "profit": 70.0
    }
   },
   {
@@ -10123,16 +10123,16 @@
    "p": 0.6016,
    "odds": 1.42,
    "written": "2026-12-30 10:40 UTC",
-   "result": null,
-   "hit": null,
-   "profit": null,
+   "result": "2-0",
+   "hit": true,
+   "profit": 42.0,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
     "p": 0.5465,
     "odds": 1.56,
-    "won": null,
-    "profit": null
+    "won": false,
+    "profit": -100.0
    }
   },
   {
@@ -10267,14 +10267,14 @@
  ],
  "summary": {
   "pl": {
-   "matches": 53,
-   "n": 106,
-   "won": 58,
-   "staked": 10600.0,
-   "profit": -1827.0,
-   "roi": -0.1724,
-   "ll_model": 1.0688,
-   "ll_market": 1.0319
+   "matches": 55,
+   "n": 110,
+   "won": 61,
+   "staked": 11000.0,
+   "profit": -1779.0,
+   "roi": -0.1617,
+   "ll_model": 1.0497,
+   "ll_market": 1.0121
   },
   "laliga": {
    "matches": 31,
@@ -10327,14 +10327,14 @@
    "ll_market": 1.1194
   },
   "total": {
-   "matches": 224,
-   "n": 446,
-   "won": 258,
-   "staked": 44600.0,
-   "profit": -6545.0,
-   "roi": -0.1467,
-   "ll_model": 1.0768,
-   "ll_market": 1.0492
+   "matches": 226,
+   "n": 450,
+   "won": 261,
+   "staked": 45000.0,
+   "profit": -6497.0,
+   "roi": -0.1444,
+   "ll_model": 1.072,
+   "ll_market": 1.0442
   }
  },
  "kuponlar": [
@@ -21732,7 +21732,11 @@
      "p_model": 0.6732,
      "p_market": 0.6793,
      "p_src": "borsa",
-     "won": null
+     "won": true,
+     "score": [
+      1,
+      2
+     ]
     },
     {
      "comp": "Premier Lig",
@@ -21775,9 +21779,9 @@
    "odds": 8.69,
    "p": 0.0778,
    "ev": -0.3237,
-   "status": "Bekliyor",
+   "status": "Kaybetti",
    "payout": 0.0,
-   "profit": 0.0,
+   "profit": -100.0,
    "legs": [
     {
      "comp": "Premier Lig",
@@ -21802,7 +21806,11 @@
      "p_model": 0.2871,
      "p_market": 0.2885,
      "p_src": "iddaa",
-     "won": null
+     "won": false,
+     "score": [
+      2,
+      0
+     ]
     },
     {
      "comp": "Premier Lig",
