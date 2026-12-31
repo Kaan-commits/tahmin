@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 05:10 UTC",
+ "generated": "2026-12-31 17:07 UTC",
  "season": "2026-27",
  "source": "UEFA (sonuç, puan durumu) · iddaa (oranlar)",
  "comps": [
@@ -6310,6 +6310,96 @@
    "flat": {
     "n": 17,
     "profit": -183.0
+   },
+   "unmatched": 0
+  },
+  {
+   "key": "trs",
+   "name": "Türkiye Süper Kupa",
+   "yerli": true,
+   "tr": true,
+   "col": "#be123c",
+   "ci": 1982,
+   "direct": 0,
+   "playoff": 0,
+   "table": [],
+   "last_md": null,
+   "next_md": null,
+   "upcoming": [
+    {
+     "date": "2027-01-04",
+     "time": "20:30",
+     "home": "Galatasaray",
+     "away": "Konyaspor",
+     "iddaa": "Galatasaray – Konyaspor",
+     "eid": 3464404,
+     "tr": true,
+     "status": "SCHEDULED",
+     "ko": "2027-01-04T17:30Z",
+     "th": [
+      "t1",
+      "Galatasaray"
+     ],
+     "ta": [
+      "t1",
+      "Konyaspor"
+     ],
+     "odds": [
+      1.28,
+      4.5,
+      6.06
+     ],
+     "probs": [
+      0.6686,
+      0.1902,
+      0.1412
+     ],
+     "ou": [
+      1.38,
+      2.24
+     ],
+     "p_over": 0.6188
+    },
+    {
+     "date": "2027-01-05",
+     "time": "20:30",
+     "home": "Trabzonspor",
+     "away": "Fenerbahçe",
+     "iddaa": "Trabzonspor – Fenerbahçe",
+     "eid": 3464396,
+     "tr": true,
+     "status": "SCHEDULED",
+     "ko": "2027-01-05T17:30Z",
+     "th": [
+      "t1",
+      "Trabzonspor"
+     ],
+     "ta": [
+      "t1",
+      "Fenerbahce"
+     ],
+     "odds": [
+      2.74,
+      3.42,
+      1.95
+     ],
+     "probs": [
+      0.3119,
+      0.2499,
+      0.4382
+     ],
+     "ou": [
+      1.43,
+      2.14
+     ],
+     "p_over": 0.5994
+    }
+   ],
+   "results": [],
+   "turkish": [],
+   "flat": {
+    "n": 0,
+    "profit": 0
    },
    "unmatched": 0
   },
