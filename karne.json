@@ -100,39 +100,46 @@
     "roi": null
    },
    "av": {
-    "n": 29,
-    "won": 16,
-    "net": -507.0,
-    "roi": -0.1748
+    "n": 64,
+    "won": 34,
+    "net": -1438.0,
+    "roi": -0.2247
    },
    "total": {
-    "n": 29,
-    "won": 16,
-    "net": -507.0,
-    "roi": -0.1748
+    "n": 64,
+    "won": 34,
+    "net": -1438.0,
+    "roi": -0.2247
    },
    "kupon": {
-    "n": 5,
-    "won": 0,
-    "net": -500.0,
-    "best": null
+    "n": 11,
+    "won": 1,
+    "net": -897.0,
+    "best": {
+     "pool": "av",
+     "name": "En yüksek ihtimal",
+     "group": "laliga",
+     "status": "Kazandı",
+     "profit": 103.0,
+     "odds": 2.03
+    }
    },
    "isabet": {
-    "n": 12,
-    "rate": 0.667
+    "n": 26,
+    "rate": 0.538
    },
    "piyasa": {
     "model": {
-     "n": 12,
-     "ll": 0.8028
+     "n": 27,
+     "ll": 0.8649
     },
     "market": {
-     "n": 12,
-     "ll": 0.8278
+     "n": 26,
+     "ll": 0.9146
     },
     "blend": {
-     "n": 12,
-     "ll": 0.8278
+     "n": 26,
+     "ll": 0.9305
     }
    }
   }
