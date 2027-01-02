@@ -10796,10 +10796,10 @@
    "home": "Cagliari",
    "away": "Genoa",
    "model": {
-    "home": 0.4474,
-    "draw": 0.2846,
-    "away": 0.2679,
-    "over25": 0.496
+    "home": 0.4444,
+    "draw": 0.2924,
+    "away": 0.2632,
+    "over25": 0.4832
    },
    "market": {
     "home": 0.3506,
@@ -10808,23 +10808,23 @@
     "over25": 0.385
    },
    "blend": {
-    "home": 0.3433,
-    "draw": 0.3473,
-    "away": 0.3094,
-    "over25": 0.3903,
+    "home": 0.3397,
+    "draw": 0.3517,
+    "away": 0.3085,
+    "over25": 0.3902,
     "method": "lig harman."
    },
    "pick": "X",
-   "p": 0.3473,
+   "p": 0.3517,
    "odds": 2.68,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.6097,
+    "p": 0.6098,
     "odds": 1.39,
     "won": null,
     "profit": null
@@ -10839,10 +10839,10 @@
    "home": "Brighton",
    "away": "Man United",
    "model": {
-    "home": 0.6276,
-    "draw": 0.2181,
-    "away": 0.1543,
-    "over25": 0.6487
+    "home": 0.6235,
+    "draw": 0.2186,
+    "away": 0.1579,
+    "over25": 0.6496
    },
    "market": {
     "home": 0.5251,
@@ -10860,7 +10860,7 @@
    "pick": "1",
    "p": 0.5251,
    "odds": 1.63,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -10882,36 +10882,36 @@
    "home": "Vallecano",
    "away": "Ath Madrid",
    "model": {
-    "home": 0.2649,
-    "draw": 0.2401,
-    "away": 0.495,
-    "over25": 0.6231
+    "home": 0.2681,
+    "draw": 0.2387,
+    "away": 0.4932,
+    "over25": 0.6214
    },
    "market": {
-    "home": 0.1856,
-    "draw": 0.2295,
-    "away": 0.5848,
-    "over25": 0.5677
+    "home": 0.1936,
+    "draw": 0.2333,
+    "away": 0.5731,
+    "over25": 0.552
    },
    "blend": {
-    "home": 0.1614,
-    "draw": 0.225,
-    "away": 0.6136,
-    "over25": 0.5705,
+    "home": 0.1706,
+    "draw": 0.2296,
+    "away": 0.5998,
+    "over25": 0.5523,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.6136,
-   "odds": 1.46,
-   "written": "2027-01-02 09:23 UTC",
+   "p": 0.5998,
+   "odds": 1.49,
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5705,
-    "odds": 1.5,
+    "p": 0.5523,
+    "odds": 1.55,
     "won": null,
     "profit": null
    }
@@ -10925,10 +10925,10 @@
    "home": "Torino",
    "away": "Venezia",
    "model": {
-    "home": 0.432,
-    "draw": 0.312,
-    "away": 0.256,
-    "over25": 0.5181
+    "home": 0.4285,
+    "draw": 0.3143,
+    "away": 0.2572,
+    "over25": 0.5232
    },
    "market": {
     "home": 0.4096,
@@ -10937,16 +10937,16 @@
     "over25": 0.4781
    },
    "blend": {
-    "home": 0.3803,
-    "draw": 0.3308,
+    "home": 0.3799,
+    "draw": 0.3312,
     "away": 0.2889,
-    "over25": 0.482,
+    "over25": 0.4821,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.3803,
+   "p": 0.3799,
    "odds": 2.09,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -10960,7 +10960,7 @@
    },
    "goal": {
     "selection": "Alt",
-    "p": 0.518,
+    "p": 0.5179,
     "odds": 1.64,
     "won": null,
     "profit": null
@@ -10975,10 +10975,10 @@
    "home": "Fiorentina",
    "away": "Lazio",
    "model": {
-    "home": 0.2247,
-    "draw": 0.2439,
-    "away": 0.5314,
-    "over25": 0.6045
+    "home": 0.2264,
+    "draw": 0.2411,
+    "away": 0.5325,
+    "over25": 0.6069
    },
    "market": {
     "home": 0.2812,
@@ -10987,16 +10987,16 @@
     "over25": 0.6264
    },
    "blend": {
-    "home": 0.2154,
-    "draw": 0.2388,
-    "away": 0.5458,
+    "home": 0.2162,
+    "draw": 0.2377,
+    "away": 0.5461,
     "over25": 0.6279,
     "method": "lig harman."
    },
    "pick": "2",
-   "p": 0.5458,
+   "p": 0.5461,
    "odds": 1.81,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -11018,10 +11018,10 @@
    "home": "Brentford",
    "away": "Crystal Palace",
    "model": {
-    "home": 0.6795,
-    "draw": 0.2001,
-    "away": 0.1204,
-    "over25": 0.5847
+    "home": 0.6846,
+    "draw": 0.1975,
+    "away": 0.1179,
+    "over25": 0.591
    },
    "market": {
     "home": 0.6141,
@@ -11039,7 +11039,7 @@
    "pick": "1",
    "p": 0.6141,
    "odds": 1.39,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -11061,10 +11061,10 @@
    "home": "Arsenal",
    "away": "Ipswich",
    "model": {
-    "home": 0.8218,
-    "draw": 0.1212,
-    "away": 0.057,
-    "over25": 0.5944
+    "home": 0.8226,
+    "draw": 0.119,
+    "away": 0.0585,
+    "over25": 0.6002
    },
    "market": null,
    "blend": null,
@@ -11072,7 +11072,7 @@
    "p": null,
    "odds": null,
    "ms_note": "iddaa maç sonucu oranlarının hepsini açmadı",
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -11094,10 +11094,10 @@
    "home": "Sunderland",
    "away": "Hull",
    "model": {
-    "home": 0.5008,
-    "draw": 0.2675,
-    "away": 0.2318,
-    "over25": 0.4735
+    "home": 0.499,
+    "draw": 0.2758,
+    "away": 0.2252,
+    "over25": 0.4714
    },
    "market": {
     "home": 0.4758,
@@ -11115,7 +11115,7 @@
    "pick": "1",
    "p": 0.4758,
    "odds": 1.8,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -11144,35 +11144,35 @@
    "home": "Liverpool",
    "away": "Coventry",
    "model": {
-    "home": 0.745,
-    "draw": 0.1742,
-    "away": 0.0808,
-    "over25": 0.6649
+    "home": 0.7467,
+    "draw": 0.1731,
+    "away": 0.0802,
+    "over25": 0.6688
    },
    "market": {
-    "home": 0.7761,
-    "draw": 0.1336,
-    "away": 0.0902,
-    "over25": 0.723
+    "home": 0.7769,
+    "draw": 0.1327,
+    "away": 0.0903,
+    "over25": 0.7237
    },
    "blend": {
-    "home": 0.7761,
-    "draw": 0.1336,
-    "away": 0.0902,
-    "over25": 0.723,
+    "home": 0.7769,
+    "draw": 0.1327,
+    "away": 0.0903,
+    "over25": 0.7237,
     "method": "piyasa"
    },
    "pick": "1",
-   "p": 0.7761,
+   "p": 0.7769,
    "odds": 1.1,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.723,
+    "p": 0.7237,
     "odds": 1.18,
     "won": null,
     "profit": null
@@ -11187,10 +11187,10 @@
    "home": "Nott'm Forest",
    "away": "Fulham",
    "model": {
-    "home": 0.5012,
-    "draw": 0.2532,
-    "away": 0.2456,
-    "over25": 0.5015
+    "home": 0.4937,
+    "draw": 0.2612,
+    "away": 0.245,
+    "over25": 0.5052
    },
    "market": {
     "home": 0.5053,
@@ -11208,7 +11208,7 @@
    "pick": "1",
    "p": 0.5053,
    "odds": 1.69,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -11230,10 +11230,10 @@
    "home": "Levante",
    "away": "Valencia",
    "model": {
-    "home": 0.4469,
-    "draw": 0.2804,
-    "away": 0.2727,
-    "over25": 0.5115
+    "home": 0.4313,
+    "draw": 0.2932,
+    "away": 0.2755,
+    "over25": 0.4969
    },
    "market": {
     "home": 0.3473,
@@ -11242,16 +11242,16 @@
     "over25": 0.4493
    },
    "blend": {
-    "home": 0.3348,
-    "draw": 0.3034,
-    "away": 0.3618,
-    "over25": 0.4397,
+    "home": 0.3315,
+    "draw": 0.3031,
+    "away": 0.3655,
+    "over25": 0.4406,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.3618,
+   "p": 0.3655,
    "odds": 2.38,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -11259,13 +11259,13 @@
    "cs": {
     "sel": "X2",
     "odds": 1.31,
-    "p": 0.6652,
+    "p": 0.6686,
     "won": null,
     "profit": null
    },
    "goal": {
     "selection": "Alt",
-    "p": 0.5603,
+    "p": 0.5594,
     "odds": 1.55,
     "won": null,
     "profit": null
@@ -11280,10 +11280,10 @@
    "home": "Brest",
    "away": "Marseille",
    "model": {
-    "home": 0.4001,
-    "draw": 0.2422,
-    "away": 0.3577,
-    "over25": 0.5728
+    "home": 0.3996,
+    "draw": 0.2459,
+    "away": 0.3545,
+    "over25": 0.5874
    },
    "market": {
     "home": 0.3366,
@@ -11292,23 +11292,23 @@
     "over25": 0.5743
    },
    "blend": {
-    "home": 0.3295,
-    "draw": 0.2695,
-    "away": 0.401,
-    "over25": 0.5815,
+    "home": 0.328,
+    "draw": 0.2696,
+    "away": 0.4024,
+    "over25": 0.5806,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.401,
+   "p": 0.4024,
    "odds": 2.14,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5815,
+    "p": 0.5806,
     "odds": 1.49,
     "won": null,
     "profit": null
@@ -11323,10 +11323,10 @@
    "home": "Roma",
    "away": "Frosinone",
    "model": {
-    "home": 0.7783,
-    "draw": 0.136,
-    "away": 0.0857,
-    "over25": 0.7196
+    "home": 0.778,
+    "draw": 0.1349,
+    "away": 0.0871,
+    "over25": 0.7264
    },
    "market": {
     "home": 0.6802,
@@ -11335,16 +11335,16 @@
     "over25": 0.8044
    },
    "blend": {
-    "home": 0.6088,
-    "draw": 0.2047,
-    "away": 0.1865,
+    "home": 0.6107,
+    "draw": 0.2029,
+    "away": 0.1864,
     "over25": 0.8032,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.6088,
+   "p": 0.6107,
    "odds": 1.26,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -11366,10 +11366,10 @@
    "home": "Sociedad",
    "away": "Osasuna",
    "model": {
-    "home": 0.513,
-    "draw": 0.2566,
-    "away": 0.2304,
-    "over25": 0.568
+    "home": 0.4986,
+    "draw": 0.2655,
+    "away": 0.2359,
+    "over25": 0.5854
    },
    "market": {
     "home": 0.5767,
@@ -11378,23 +11378,23 @@
     "over25": 0.5949
    },
    "blend": {
-    "home": 0.5855,
-    "draw": 0.2275,
-    "away": 0.187,
-    "over25": 0.6057,
+    "home": 0.5836,
+    "draw": 0.2278,
+    "away": 0.1886,
+    "over25": 0.6046,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5855,
+   "p": 0.5836,
    "odds": 1.48,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6057,
+    "p": 0.6046,
     "odds": 1.43,
     "won": null,
     "profit": null
@@ -11409,36 +11409,36 @@
    "home": "Bournemouth",
    "away": "Aston Villa",
    "model": {
-    "home": 0.5203,
-    "draw": 0.2468,
-    "away": 0.2329,
-    "over25": 0.6226
+    "home": 0.5205,
+    "draw": 0.2502,
+    "away": 0.2293,
+    "over25": 0.6065
    },
    "market": {
     "home": 0.4516,
     "draw": 0.2571,
     "away": 0.2913,
-    "over25": 0.6061
+    "over25": 0.5994
    },
    "blend": {
     "home": 0.4516,
     "draw": 0.2571,
     "away": 0.2913,
-    "over25": 0.6061,
+    "over25": 0.5994,
     "method": "piyasa"
    },
    "pick": "1",
    "p": 0.4516,
    "odds": 1.89,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6061,
-    "odds": 1.41,
+    "p": 0.5994,
+    "odds": 1.43,
     "won": null,
     "profit": null
    }
@@ -11452,10 +11452,10 @@
    "home": "Monza",
    "away": "Milan",
    "model": {
-    "home": 0.182,
-    "draw": 0.234,
-    "away": 0.584,
-    "over25": 0.5715
+    "home": 0.1847,
+    "draw": 0.2413,
+    "away": 0.574,
+    "over25": 0.5603
    },
    "market": {
     "home": 0.2354,
@@ -11464,23 +11464,23 @@
     "over25": 0.5058
    },
    "blend": {
-    "home": 0.1888,
-    "draw": 0.2446,
-    "away": 0.5666,
-    "over25": 0.5095,
+    "home": 0.1869,
+    "draw": 0.248,
+    "away": 0.5651,
+    "over25": 0.5094,
     "method": "lig harman."
    },
    "pick": "2",
-   "p": 0.5666,
+   "p": 0.5651,
    "odds": 1.7,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5095,
+    "p": 0.5094,
     "odds": 1.69,
     "won": null,
     "profit": null
@@ -11495,10 +11495,10 @@
    "home": "Troyes",
    "away": "Rennes",
    "model": {
-    "home": 0.2928,
-    "draw": 0.2323,
-    "away": 0.4749,
-    "over25": 0.5568
+    "home": 0.2907,
+    "draw": 0.2332,
+    "away": 0.4761,
+    "over25": 0.5715
    },
    "market": {
     "home": 0.2684,
@@ -11507,23 +11507,23 @@
     "over25": 0.6274
    },
    "blend": {
-    "home": 0.2528,
-    "draw": 0.2442,
-    "away": 0.503,
-    "over25": 0.6439,
+    "home": 0.2525,
+    "draw": 0.2441,
+    "away": 0.5035,
+    "over25": 0.643,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.503,
+   "p": 0.5035,
    "odds": 1.75,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6439,
+    "p": 0.643,
     "odds": 1.36,
     "won": null,
     "profit": null
@@ -11538,10 +11538,10 @@
    "home": "Toulouse",
    "away": "Angers",
    "model": {
-    "home": 0.6128,
-    "draw": 0.2271,
-    "away": 0.1601,
-    "over25": 0.5438
+    "home": 0.6055,
+    "draw": 0.2332,
+    "away": 0.1613,
+    "over25": 0.5418
    },
    "market": {
     "home": 0.6421,
@@ -11550,23 +11550,23 @@
     "over25": 0.5771
    },
    "blend": {
-    "home": 0.6549,
-    "draw": 0.205,
-    "away": 0.1401,
-    "over25": 0.5866,
+    "home": 0.6533,
+    "draw": 0.2055,
+    "away": 0.1412,
+    "over25": 0.5868,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.6549,
+   "p": 0.6533,
    "odds": 1.33,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5866,
+    "p": 0.5868,
     "odds": 1.48,
     "won": null,
     "profit": null
@@ -11581,10 +11581,10 @@
    "home": "Monaco",
    "away": "Nice",
    "model": {
-    "home": 0.4597,
-    "draw": 0.2768,
-    "away": 0.2634,
-    "over25": 0.571
+    "home": 0.4678,
+    "draw": 0.276,
+    "away": 0.2562,
+    "over25": 0.5618
    },
    "market": {
     "home": 0.4694,
@@ -11593,23 +11593,23 @@
     "over25": 0.5449
    },
    "blend": {
-    "home": 0.4672,
-    "draw": 0.269,
-    "away": 0.2638,
-    "over25": 0.5474,
+    "home": 0.4665,
+    "draw": 0.2694,
+    "away": 0.264,
+    "over25": 0.548,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4672,
+   "p": 0.4665,
    "odds": 1.82,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5474,
+    "p": 0.548,
     "odds": 1.57,
     "won": null,
     "profit": null
@@ -11624,35 +11624,35 @@
    "home": "Lorient",
    "away": "Auxerre",
    "model": {
-    "home": 0.5801,
-    "draw": 0.2491,
-    "away": 0.1708,
-    "over25": 0.5173
+    "home": 0.5754,
+    "draw": 0.2527,
+    "away": 0.1719,
+    "over25": 0.5154
    },
    "market": {
-    "home": 0.5805,
-    "draw": 0.2502,
-    "away": 0.1693,
+    "home": 0.5841,
+    "draw": 0.2486,
+    "away": 0.1672,
     "over25": 0.4522
    },
    "blend": {
-    "home": 0.5961,
-    "draw": 0.2513,
-    "away": 0.1526,
-    "over25": 0.4427,
+    "home": 0.5992,
+    "draw": 0.2497,
+    "away": 0.1511,
+    "over25": 0.4428,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5961,
-   "odds": 1.47,
-   "written": "2027-01-02 09:23 UTC",
+   "p": 0.5992,
+   "odds": 1.46,
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5573,
+    "p": 0.5572,
     "odds": 1.56,
     "won": null,
     "profit": null
@@ -11667,10 +11667,10 @@
    "home": "Espanol",
    "away": "Barcelona",
    "model": {
-    "home": 0.1002,
-    "draw": 0.1519,
-    "away": 0.7479,
-    "over25": 0.6415
+    "home": 0.1036,
+    "draw": 0.1476,
+    "away": 0.7488,
+    "over25": 0.6422
    },
    "market": {
     "home": 0.0887,
@@ -11679,16 +11679,16 @@
     "over25": 0.7559
    },
    "blend": {
-    "home": 0.0627,
-    "draw": 0.106,
-    "away": 0.8314,
+    "home": 0.0636,
+    "draw": 0.1067,
+    "away": 0.8297,
     "over25": 0.7826,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.8314,
+   "p": 0.8297,
    "odds": 1.08,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -11710,10 +11710,10 @@
    "home": "Inter",
    "away": "Sassuolo",
    "model": {
-    "home": 0.8212,
-    "draw": 0.1149,
-    "away": 0.0639,
-    "over25": 0.7608
+    "home": 0.8255,
+    "draw": 0.1117,
+    "away": 0.0628,
+    "over25": 0.7613
    },
    "market": {
     "home": 0.7707,
@@ -11722,16 +11722,16 @@
     "over25": 0.7237
    },
    "blend": {
-    "home": 0.7519,
-    "draw": 0.1528,
-    "away": 0.0952,
+    "home": 0.753,
+    "draw": 0.152,
+    "away": 0.0951,
     "over25": 0.724,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.7519,
+   "p": 0.753,
    "odds": 1.11,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -11753,10 +11753,10 @@
    "home": "Villarreal",
    "away": "Sevilla",
    "model": {
-    "home": 0.6009,
-    "draw": 0.2146,
-    "away": 0.1846,
-    "over25": 0.6282
+    "home": 0.6027,
+    "draw": 0.2141,
+    "away": 0.1832,
+    "over25": 0.6411
    },
    "market": {
     "home": 0.496,
@@ -11765,23 +11765,23 @@
     "over25": 0.6111
    },
    "blend": {
-    "home": 0.4984,
-    "draw": 0.2514,
+    "home": 0.4983,
+    "draw": 0.2515,
     "away": 0.2503,
-    "over25": 0.6206,
+    "over25": 0.6197,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.4984,
+   "p": 0.4983,
    "odds": 1.72,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6206,
+    "p": 0.6197,
     "odds": 1.4,
     "won": null,
     "profit": null
@@ -11796,10 +11796,10 @@
    "home": "Le Mans",
    "away": "Lyon",
    "model": {
-    "home": 0.197,
-    "draw": 0.2345,
-    "away": 0.5685,
-    "over25": 0.5099
+    "home": 0.2004,
+    "draw": 0.2328,
+    "away": 0.5669,
+    "over25": 0.5057
    },
    "market": {
     "home": 0.2502,
@@ -11808,23 +11808,23 @@
     "over25": 0.4971
    },
    "blend": {
-    "home": 0.2407,
-    "draw": 0.269,
-    "away": 0.4903,
-    "over25": 0.4956,
+    "home": 0.2414,
+    "draw": 0.2692,
+    "away": 0.4893,
+    "over25": 0.4958,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.4903,
+   "p": 0.4893,
    "odds": 1.79,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5044,
+    "p": 0.5042,
     "odds": 1.7,
     "won": null,
     "profit": null
@@ -11839,10 +11839,10 @@
    "home": "Chelsea",
    "away": "Newcastle",
    "model": {
-    "home": 0.5586,
-    "draw": 0.2314,
-    "away": 0.21,
-    "over25": 0.6389
+    "home": 0.5498,
+    "draw": 0.2366,
+    "away": 0.2136,
+    "over25": 0.6295
    },
    "market": {
     "home": 0.536,
@@ -11860,7 +11860,7 @@
    "pick": "1",
    "p": 0.536,
    "odds": 1.59,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -11882,10 +11882,10 @@
    "home": "Udinese",
    "away": "Atalanta",
    "model": {
-    "home": 0.2457,
-    "draw": 0.2619,
-    "away": 0.4924,
-    "over25": 0.6013
+    "home": 0.2495,
+    "draw": 0.264,
+    "away": 0.4865,
+    "over25": 0.6127
    },
    "market": {
     "home": 0.2795,
@@ -11894,23 +11894,23 @@
     "over25": 0.5824
    },
    "blend": {
-    "home": 0.2252,
-    "draw": 0.2635,
-    "away": 0.5112,
-    "over25": 0.5847,
+    "home": 0.2244,
+    "draw": 0.265,
+    "away": 0.5106,
+    "over25": 0.5848,
     "method": "lig harman."
    },
    "pick": "2",
-   "p": 0.5112,
+   "p": 0.5106,
    "odds": 1.87,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.5847,
+    "p": 0.5848,
     "odds": 1.47,
     "won": null,
     "profit": null
@@ -11925,10 +11925,10 @@
    "home": "Como",
    "away": "Lecce",
    "model": {
-    "home": 0.736,
-    "draw": 0.1861,
-    "away": 0.0779,
-    "over25": 0.5773
+    "home": 0.7326,
+    "draw": 0.19,
+    "away": 0.0774,
+    "over25": 0.5811
    },
    "market": {
     "home": 0.7629,
@@ -11937,16 +11937,16 @@
     "over25": 0.6415
    },
    "blend": {
-    "home": 0.7404,
-    "draw": 0.1747,
-    "away": 0.0849,
+    "home": 0.7382,
+    "draw": 0.1767,
+    "away": 0.0851,
     "over25": 0.6426,
     "method": "lig harman."
    },
    "pick": "1",
-   "p": 0.7404,
+   "p": 0.7382,
    "odds": 1.12,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -11969,9 +11969,9 @@
    "away": "Getafe",
    "model": {
     "home": 0.8776,
-    "draw": 0.0777,
-    "away": 0.0447,
-    "over25": 0.7215
+    "draw": 0.0774,
+    "away": 0.045,
+    "over25": 0.7273
    },
    "market": null,
    "blend": null,
@@ -11979,14 +11979,14 @@
    "p": null,
    "odds": null,
    "ms_note": "iddaa maç sonucu oranlarının hepsini açmadı",
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.7308,
+    "p": 0.7304,
     "odds": 1.2,
     "won": null,
     "profit": null
@@ -12001,10 +12001,10 @@
    "home": "Paris FC",
    "away": "Le Havre",
    "model": {
-    "home": 0.6189,
-    "draw": 0.218,
-    "away": 0.1631,
-    "over25": 0.5502
+    "home": 0.6231,
+    "draw": 0.2152,
+    "away": 0.1617,
+    "over25": 0.5498
    },
    "market": {
     "home": 0.7051,
@@ -12013,16 +12013,16 @@
     "over25": 0.615
    },
    "blend": {
-    "home": 0.7235,
-    "draw": 0.1702,
-    "away": 0.1063,
+    "home": 0.724,
+    "draw": 0.1701,
+    "away": 0.106,
     "over25": 0.6301,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.7235,
+   "p": 0.724,
    "odds": 1.21,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -12044,10 +12044,10 @@
    "home": "Lille",
    "away": "Strasbourg",
    "model": {
-    "home": 0.4312,
-    "draw": 0.289,
-    "away": 0.2798,
-    "over25": 0.5398
+    "home": 0.4317,
+    "draw": 0.2802,
+    "away": 0.2881,
+    "over25": 0.5448
    },
    "market": {
     "home": 0.5036,
@@ -12056,24 +12056,24 @@
     "over25": 0.5029
    },
    "blend": {
-    "home": 0.5099,
-    "draw": 0.2676,
-    "away": 0.2225,
-    "over25": 0.5004,
+    "home": 0.5135,
+    "draw": 0.2665,
+    "away": 0.2199,
+    "over25": 0.5,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5099,
+   "p": 0.5135,
    "odds": 1.7,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
-    "selection": "Üst",
-    "p": 0.5004,
-    "odds": 1.7,
+    "selection": "Alt",
+    "p": 0.5,
+    "odds": 1.72,
     "won": null,
     "profit": null
    }
@@ -12087,10 +12087,10 @@
    "home": "Man City",
    "away": "Tottenham",
    "model": {
-    "home": 0.5763,
-    "draw": 0.2372,
-    "away": 0.1865,
-    "over25": 0.5933
+    "home": 0.5747,
+    "draw": 0.2418,
+    "away": 0.1835,
+    "over25": 0.5985
    },
    "market": {
     "home": 0.5644,
@@ -12108,7 +12108,7 @@
    "pick": "1",
    "p": 0.5644,
    "odds": 1.51,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -12130,10 +12130,10 @@
    "home": "Parma",
    "away": "Napoli",
    "model": {
-    "home": 0.1183,
-    "draw": 0.1978,
-    "away": 0.6839,
-    "over25": 0.5857
+    "home": 0.1166,
+    "draw": 0.1967,
+    "away": 0.6866,
+    "over25": 0.5989
    },
    "market": {
     "home": 0.1351,
@@ -12142,16 +12142,16 @@
     "over25": 0.5755
    },
    "blend": {
-    "home": 0.0717,
-    "draw": 0.1628,
-    "away": 0.7655,
+    "home": 0.0718,
+    "draw": 0.1623,
+    "away": 0.7659,
     "over25": 0.5779,
     "method": "lig harman."
    },
    "pick": "2",
-   "p": 0.7655,
+   "p": 0.7659,
    "odds": 1.27,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -12173,10 +12173,10 @@
    "home": "Santander",
    "away": "Ath Bilbao",
    "model": {
-    "home": 0.2699,
-    "draw": 0.2444,
-    "away": 0.4857,
-    "over25": 0.6136
+    "home": 0.2605,
+    "draw": 0.2456,
+    "away": 0.4939,
+    "over25": 0.6032
    },
    "market": {
     "home": 0.2222,
@@ -12185,23 +12185,23 @@
     "over25": 0.6675
    },
    "blend": {
-    "home": 0.1935,
-    "draw": 0.2179,
-    "away": 0.5886,
-    "over25": 0.6862,
+    "home": 0.1931,
+    "draw": 0.2174,
+    "away": 0.5895,
+    "over25": 0.6868,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.5886,
+   "p": 0.5895,
    "odds": 1.54,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6862,
+    "p": 0.6868,
     "odds": 1.28,
     "won": null,
     "profit": null
@@ -12216,10 +12216,10 @@
    "home": "Malaga",
    "away": "Elche",
    "model": {
-    "home": 0.323,
-    "draw": 0.2763,
-    "away": 0.4008,
-    "over25": 0.4806
+    "home": 0.3197,
+    "draw": 0.2845,
+    "away": 0.3958,
+    "over25": 0.4814
    },
    "market": {
     "home": 0.3766,
@@ -12228,16 +12228,16 @@
     "over25": 0.552
    },
    "blend": {
-    "home": 0.3705,
-    "draw": 0.2759,
-    "away": 0.3536,
+    "home": 0.3676,
+    "draw": 0.276,
+    "away": 0.3563,
     "over25": 0.5615,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.3705,
+   "p": 0.3676,
    "odds": 2.27,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -12259,10 +12259,10 @@
    "home": "Lens",
    "away": "Paris SG",
    "model": {
-    "home": 0.2257,
-    "draw": 0.2144,
-    "away": 0.5599,
-    "over25": 0.64
+    "home": 0.2255,
+    "draw": 0.2211,
+    "away": 0.5535,
+    "over25": 0.6438
    },
    "market": {
     "home": 0.1903,
@@ -12271,23 +12271,23 @@
     "over25": 0.657
    },
    "blend": {
-    "home": 0.1666,
-    "draw": 0.2057,
-    "away": 0.6277,
-    "over25": 0.6726,
+    "home": 0.1648,
+    "draw": 0.2052,
+    "away": 0.63,
+    "over25": 0.6724,
     "method": "ortak harman."
    },
    "pick": "2",
-   "p": 0.6277,
+   "p": 0.63,
    "odds": 1.43,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Üst",
-    "p": 0.6726,
+    "p": 0.6724,
     "odds": 1.3,
     "won": null,
     "profit": null
@@ -12302,10 +12302,10 @@
    "home": "Bologna",
    "away": "Juventus",
    "model": {
-    "home": 0.2954,
-    "draw": 0.253,
-    "away": 0.4516,
-    "over25": 0.557
+    "home": 0.2949,
+    "draw": 0.2567,
+    "away": 0.4485,
+    "over25": 0.5569
    },
    "market": {
     "home": 0.2416,
@@ -12314,16 +12314,16 @@
     "over25": 0.4451
    },
    "blend": {
-    "home": 0.2022,
-    "draw": 0.2836,
-    "away": 0.5142,
+    "home": 0.2011,
+    "draw": 0.2853,
+    "away": 0.5135,
     "over25": 0.4498,
     "method": "lig harman."
    },
    "pick": "2",
-   "p": 0.5142,
+   "p": 0.5135,
    "odds": 1.79,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
@@ -12331,7 +12331,7 @@
    "cs": {
     "sel": "X2",
     "odds": 1.14,
-    "p": 0.7978,
+    "p": 0.7988,
     "won": null,
     "profit": null
    },
@@ -12352,10 +12352,10 @@
    "home": "Celta",
    "away": "La Coruna",
    "model": {
-    "home": 0.4982,
-    "draw": 0.2756,
-    "away": 0.2261,
-    "over25": 0.5055
+    "home": 0.4954,
+    "draw": 0.2778,
+    "away": 0.2268,
+    "over25": 0.5161
    },
    "market": {
     "home": 0.4927,
@@ -12364,23 +12364,23 @@
     "over25": 0.4593
    },
    "blend": {
-    "home": 0.497,
-    "draw": 0.279,
-    "away": 0.224,
-    "over25": 0.4517,
+    "home": 0.4964,
+    "draw": 0.2791,
+    "away": 0.2245,
+    "over25": 0.451,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.497,
+   "p": 0.4964,
    "odds": 1.73,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,
    "basis": "harman",
    "goal": {
     "selection": "Alt",
-    "p": 0.5483,
+    "p": 0.549,
     "odds": 1.58,
     "won": null,
     "profit": null
@@ -12395,10 +12395,10 @@
    "home": "Betis",
    "away": "Alaves",
    "model": {
-    "home": 0.5307,
-    "draw": 0.2334,
-    "away": 0.2359,
-    "over25": 0.6259
+    "home": 0.5308,
+    "draw": 0.2354,
+    "away": 0.2339,
+    "over25": 0.6251
    },
    "market": {
     "home": 0.566,
@@ -12407,16 +12407,16 @@
     "over25": 0.5864
    },
    "blend": {
-    "home": 0.5832,
-    "draw": 0.2307,
-    "away": 0.1861,
+    "home": 0.5822,
+    "draw": 0.231,
+    "away": 0.1868,
     "over25": 0.5921,
     "method": "ortak harman."
    },
    "pick": "1",
-   "p": 0.5832,
+   "p": 0.5822,
    "odds": 1.51,
-   "written": "2027-01-02 09:23 UTC",
+   "written": "2027-01-02 09:32 UTC",
    "result": null,
    "hit": null,
    "profit": null,

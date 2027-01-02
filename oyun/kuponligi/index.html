@@ -387,6 +387,12 @@ footer p{margin:0}
 .ppg button:hover{background:var(--cell)} .ppg button[aria-pressed="true"]{border-color:var(--model);background:var(--model-soft);color:var(--ink)}
 .ppg .av{width:52px;height:52px;font-size:22px}
 .ppg h3{grid-column:1/-1;margin:6px 0 0}
+/* kral oran */
+.match.kralli{border-color:#d4a017;box-shadow:0 0 0 1px #d4a017}
+.kraltag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:99px;background:linear-gradient(135deg,#ffe58a,#d4a017);color:#3b2a00;font-size:11px;font-weight:700;white-space:nowrap}
+.match .opt.kral{background:linear-gradient(135deg,#ffe58a,#e0ad1f);border-color:#b8860b;color:#3b2a00}
+.match .opt.kral span,.match .opt.kral b,.match .opt.kral i{color:#3b2a00}
+.match .opt.kral[aria-pressed="true"]{box-shadow:inset 0 0 0 2px #3b2a00}
 .tl{display:grid;gap:10px;margin:0 0 14px;min-width:min(280px,80vw)} .tl a{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
 .pp-on{display:flex;justify-content:center} .pp-on .av{width:128px;height:128px;font-size:52px}
 .emg{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:4px;margin:10px 0}
@@ -486,7 +492,7 @@ footer p{margin:0}
     <ul>
       <li><b>Kullanıcı adın:</b> sıralamada, kuponlarında ve oyuncu sayfanda herkese görünür.</li>
       <li><b>Şifren:</b> kendisi değil, geri çevrilemeyen özeti (PBKDF2). Kurtarma kodunun da yalnız özeti.</li>
-      <li><b>Oyun verilerin:</b> kuponların, seçimlerin, kuponuna istersen yazdığın not, puanların, seçtiğin profil resmi, attığın emojiler, takip ettiklerin, favori takımların, skor tahminlerin, yaptığın bildirimler. Kuponların, notların, puanların, profil resmin ve bir kupona attığın emoji (adınla birlikte) herkese görünür; 28 Aralık 2026'dan önce attığın emojilerde adın görünmez. Favori takımların yalnız sana görünür.</li>
+      <li><b>Oyun verilerin:</b> kuponların, seçimlerin, kuponuna istersen yazdığın not, puanların, seçtiğin profil resmi, attığın emojiler, takip ettiklerin, favori takımların, skor tahminlerin, yaptığın bildirimler. Kuponların, notların, puanların, profil resmin, takipçi ve takip listen ve bir kupona attığın emoji (adınla birlikte) herkese görünür; 28 Aralık 2026'dan önce attığın emojilerde adın görünmez. Favori takımların yalnız sana görünür.</li>
       <li><b>Bildirim açarsan:</b> tarayıcının bildirim adresi ve şifreleme anahtarları.</li>
       <li><b>Güvenlik için:</b> oturum anahtarının özeti ve çok sayıda hatalı girişi engellemek için IP adresinin geri çevrilemeyen özeti (en çok 1 gün).</li>
     </ul>
@@ -597,6 +603,14 @@ function selText(l, ev, dep){
     case "2_90": { const [p,q] = o.split("/"); return `İY/MS ${RX[p]}/${RX[q]}`; }
     case "2_36": return `İkinci yarı ${RX[o]}`;
     case "2_6": return o === "Eşit" ? "İki yarıda eşit gol" : `En çok gol ${o === "1." ? "ilk" : "ikinci"} yarıda`;
+    case "2_727": return `${ev} en az bir yarı kazanır: ${o}`;
+    case "2_728": return `${dep} en az bir yarı kazanır: ${o}`;
+    case "2_861": return `${ev} iki yarıda da gol atar: ${o}`;
+    case "2_862": return `${dep} iki yarıda da gol atar: ${o}`;
+    case "2_821": return `İkinci yarı KG ${o}`;
+    case "2_722": return `İlk yarı ${ev} ${ln} ${o}`;
+    case "2_723": return `İlk yarı ${dep} ${ln} ${o}`;
+    case "2_717": return `İlk yarı skoru ${o.replace(":", "-")}`;
   }
   return o;
 }
@@ -609,7 +623,7 @@ function shortText(code, line, o){
     case "2_700": return `${a} + KG ${b}`;
     case "2_4": return o.replace(" gol", "");
     case "2_11": return o === "0" ? "X" : o.replace("Ev ", "1 · ").replace("Dep ", "2 · ");
-    case "2_86": return o.replace(":", "-");
+    case "2_86": case "2_717": return o.replace(":", "-");
     case "2_90": { const [p,q] = o.split("/"); return `${RX[p]}/${RX[q]}`; }
     case "2_6": return {"1.":"1. yarı","2.":"2. yarı","Eşit":"Eşit"}[o] || o;
   }
@@ -627,11 +641,15 @@ const MDEF = {
   "2_88": ["iy", 0, () => "İlk yarı sonucu"], "2_77": ["iy", 1, () => "İlk yarı çifte şans"], "2_60": ["iy", 2, l => `İlk yarı ${LN(l)} Alt/Üst`],
   "2_720": ["iy", 3, () => "İlk yarı karşılıklı gol"], "2_90": ["iy", 4, () => "İlk yarı / maç sonucu"], "2_36": ["iy", 5, () => "İkinci yarı sonucu"],
   "2_6": ["iy", 6, () => "Hangi yarıda daha çok gol"],
+  "2_821": ["iy", 7, () => "İkinci yarı karşılıklı gol"], "2_717": ["iy", 8, () => "İlk yarı skoru"],
+  "2_722": ["iy", 9, (l, m) => `İlk yarı ${m.ev} ${LN(l)} gol`], "2_723": ["iy", 10, (l, m) => `İlk yarı ${m.dep} ${LN(l)} gol`],
+  "2_727": ["iy", 11, (l, m) => `${m.ev} yarı kazanır`], "2_728": ["iy", 12, (l, m) => `${m.dep} yarı kazanır`],
+  "2_861": ["iy", 13, (l, m) => `${m.ev} iki yarıda da gol`], "2_862": ["iy", 14, (l, m) => `${m.dep} iki yarıda da gol`],
   "2_100": ["hs", 0, l => `Handikaplı maç sonucu ${hcap(l)}`], "2_11": ["hs", 1, () => "Kaç farkla kazanır"], "2_86": ["hs", 2, () => "Maç skoru"],
 };
 const CATS = [["gol","Gol"],["bir","Birleşik"],["iy","İlk yarı"],["hs","Handikap / skor"]];
 const catOf = (c, l) => { const k = MDEF[c][0]; return typeof k === "function" ? k(l) : k; };
-const ORDER = {"1":0,"0":1,"2":2,"1 ve 0":0,"1 ve 2":1,"0 ve 2":2,"Alt":0,"Üst":1,"Var":0,"Yok":1,"Tek":0,"Çift":1,
+const ORDER = {"1":0,"0":1,"2":2,"1 ve 0":0,"1 ve 2":1,"0 ve 2":2,"Alt":0,"Üst":1,"Var":0,"Yok":1,"Tek":0,"Çift":1,"Evet":0,"Hayır":1,
   "0-1 gol":0,"2-3 gol":1,"4-5 gol":2,"6+ gol":3,"1.":0,"Eşit":1,"2.":2,"Ev 3+":0,"Ev 2":1,"Ev 1":2,"Dep 1":4,"Dep 2":5,"Dep 3+":6};
 function oOrd(o){
   let m = /^(\d+):(\d+)$/.exec(o); if (m) { const h = +m[1], a = +m[2]; return (h > a ? 0 : h === a ? 1000 : 2000) + h * 10 + a; }
@@ -645,6 +663,9 @@ function allOpts(m){
   if (!v) { v = m.o.concat(m.x ? m.x.split(";").map(r => { const p = r.split("|"); return [p[0], p[1], p[2], +p[3], +p[4]]; }) : []); XC.set(m, v); }
   return v;
 }
+// kral oran (2 Oca 2027): bültende m.kral = {code, line, o, eski}; oran zaten yükseltilmiş gelir
+const isKral = (m, o) => !!(m.kral && m.kral.code === o[0] && m.kral.line === o[1] && m.kral.o === o[2]);
+const kralTxt = m => `Kral oran: ${f2(m.kral.eski)} yerine`;
 const findOpt = (m, code, line, o) => allOpts(m).find(x => x[0] === code && x[1] === (line || "") && x[2] === o);
 function marketGroups(m){
   const by = new Map();
@@ -742,7 +763,7 @@ function liveTag(v){
   return `<span class="live on" title="Canlı">${v.min ? v.min + "' " : "CANLI "}${v.h}-${v.a}</span>`;
 }
 // sunucudaki legWon'un aynısı: skora göre seçim şu an tutuyor mu (ilk yarı pazarında devre skoru yoksa null)
-const IY_CODES = new Set(["2_88","2_77","2_60","2_720","2_90","2_36","2_6"]);
+const IY_CODES = new Set(["2_88","2_77","2_60","2_720","2_90","2_36","2_6","2_727","2_728","2_861","2_862","2_821","2_722","2_723","2_717"]);
 function legNow(l, h, a, ih, ia){
   if (IY_CODES.has(l.code) && (ih == null || ia == null)) return null;
   const res = (x, y) => x > y ? "1" : x === y ? "0" : "2", R = {"1": h > a, "0": h === a, "2": h < a};
@@ -770,6 +791,14 @@ function legNow(l, h, a, ih, ia){
     case "2_90": { const [p, q] = o.split("/"); return res(ih, ia) === p && res(h, a) === q; }
     case "2_36": return res(h - ih, a - ia) === o;
     case "2_6": { const f = ih + ia, s2 = t - f; return o === "1." ? f > s2 : o === "2." ? s2 > f : f === s2; }
+    case "2_727": return (ih > ia || h - ih > a - ia) === (o === "Evet");
+    case "2_728": return (ia > ih || a - ia > h - ih) === (o === "Evet");
+    case "2_861": return (ih > 0 && h - ih > 0) === (o === "Evet");
+    case "2_862": return (ia > 0 && a - ia > 0) === (o === "Evet");
+    case "2_821": return kg(o, h - ih, a - ia);
+    case "2_722": return ou(o, ih);
+    case "2_723": return ou(o, ia);
+    case "2_717": { const [x, y] = o.split(":"); return ih === +x && ia === +y; }
   }
   return null;
 }
@@ -1023,6 +1052,7 @@ async function loadBulten(){
   $("#rules").innerHTML = `<li>Kuponda en az <b>${d.kurallar.min}</b>, en çok ${d.kurallar.max} maç olur; bir maçtan yalnız bir seçim yapılır.</li>
     <li>Günde en çok <b>${d.kurallar.gunluk} kupon</b> yapabilirsin (Türkiye saatiyle gece 00:00'da yenilenir).</li>
     <li>Oranları site belirler, kupona girdiği anda sabitlenir. Başlamış maç kupona eklenemez.</li>
+    <li><b>👑 Kral oran:</b> her sabah 3 maçta birer maç sonucu seçeneği %10 yüksek oranla gelir. Herkese aynıdır, gün içinde seçenek değişmez.</li>
     <li>Bütün seçimler <b>normal süre</b> skoruyla sonuçlanır (uzatma ve penaltılar sayılmaz). İlk yarı pazarları devre skoruyla; devre skoru açıklanmazsa o seçim 1,00 sayılır. Handikaplı maç sonucunda parantezdeki sayı ev sahibinin golüne eklenir: (-1:0) 1 seçimi ev sahibinin en az 2 farkla kazanmasıdır. Maç skorunda yalnız listedeki skorlar oynanır.</li>
     <li>Kupon tutarsa <b>toplam oran kadar puan</b> alırsın (oran 4,52 → 4,52 puan). Yatan kupon 0 puan. Ertelenen ya da iptal edilen maç 1,00 sayılır.</li>
     <li><b>Günün maçı:</b> her gün bir maçın skorunu tahmin et (normal süre skoru, uzatma ve penaltılar sayılmaz). Tam skor <b>5 puan</b>; skor tutmazsa ama kazananı ya da beraberliği bildiysen (1/X/2) 1 puan; ikisi de tutmazsa 0. Tahminini maç başlayana kadar değiştirebilirsin. Maç iptal olursa puan yok. Maç her gün kendiliğinden seçilir: Avrupa kupasında Türk takımı oynuyorsa o maç; yoksa lig önceliğine göre (Süper Lig, Şampiyonlar / Avrupa / Konferans Ligi, Premier Lig, La Liga…) iki takımın sıralaması en iyi, güçleri en yakın maç.</li>
@@ -1130,7 +1160,7 @@ function renderBulten(){
   const optN = (pl, o) => pl ? pl.filter(x => sameSel(x, o[0], o[1], o[2])).length : 0;
   const optDup = (pl, o) => { const n = optN(pl, o); return dupB(n, `Bu seçim ${n} bekleyen kuponunda var`); };
   const optBtn = (m, mine, pl) => o => { const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
-    return `<button class="opt${uyar(o) ? " uy" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${esc(shortText(o[0],o[1],o[2]))}</span><b>${f2(o[3])}</b>${optDup(pl, o)}</button>`; };
+    return `<button class="opt${uyar(o) ? " uy" : ""}${isKral(m, o) ? " kral" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${isKral(m, o) ? "👑 " : ""}${esc(shortText(o[0],o[1],o[2]))}</span><b>${f2(o[3])}</b>${optDup(pl, o)}</button>`; };
   const mkt = (m, mine, pl) => g => `<div class="mkt${g.os.length > 9 ? " wide" : ""}"><small>${esc(g.name)}</small><div class="opts">${g.os.map(optBtn(m, mine, pl)).join("")}</div></div>`;
   let html = "", lastDay = "", lastLig = "";
   for (const m of ms){
@@ -1154,20 +1184,23 @@ function renderBulten(){
       const uy = esikOn() ? uyanlar(m).slice(0, 3) : null;      // kaydırıcı açıkken 1·X·2 yerine şartı sağlayan bahisler
       const gorunen = x => uy ? uy.some(o => sameSel(x, o[0], o[1], o[2])) : !!g0 && x.code === g0.c && x.line === g0.l;
       const other = mine && !gorunen(mine);
+      // kral seçeneği küçük kartta görünmüyorsa (2,5 Alt/Üst görünümü) ayrı satırda
+      const ko_ = m.kral && !gorunen(m.kral.code === "1_1" ? {code: "1_1", line: m.kral.line, outcome: m.kral.o} : {}) ? allOpts(m).find(o => isKral(m, o)) : null;
       const plOther = pl ? [...new Set(pl.filter(x => !gorunen(x)).map(x => selText(x, m.ev, m.dep)))] : [];
-      html += `<div class="match mini${mine?" sel":""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}" title="Bütün pazarlar için bas">
-        <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}${mBadge}</small>${n ? `<button class="grow" data-grow="${m.id}">+${uy ? n + (g0 ? g0.os.length : 0) - uy.length : n} ›</button>` : ""}</div>
+      html += `<div class="match mini${mine?" sel":""}${m.kral ? " kralli" : ""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}" title="Bütün pazarlar için bas">
+        <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}${mBadge}${m.kral ? `<span class="kraltag">👑 Kral oran</span>` : ""}</small>${n ? `<button class="grow" data-grow="${m.id}">+${uy ? n + (g0 ? g0.os.length : 0) - uy.length : n} ›</button>` : ""}</div>
         <div class="tms"><span title="${esc(m.ev)}">${esc(m.ev)}</span><em>–</em><span title="${esc(m.dep)}">${esc(m.dep)}</span></div>
         ${uy ? `<div class="uyl">${uy.map(o=>{ const on = mine && sameSel(mine, o[0], o[1], o[2]), t = esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep));
-          return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${t}"><span>${t}</span><b>${f2(o[3])}</b><i>%${Math.round(o[4]*100)}</i>${optDup(pl, o)}</button>`; }).join("")}</div>` : g0 ? `<div class="o3${g0.os.length === 2 ? " two" : ""}">${g0.os.map(o=>{ const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
-          return `<button class="opt" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${g0.c === "1_1" ? RX[o[2]] : g0.c === "2_101" ? `${LN(g0.l)} ${esc(o[2])}` : esc(g0.name + " " + o[2])}</span><b>${f2(o[3])}</b>${o[4] != null ? `<i>%${Math.round(o[4]*100)}</i>` : ""}${optDup(pl, o)}</button>`; }).join("")}</div>` : ""}
+          return `<button class="opt${isKral(m, o) ? " kral" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${t}"><span>${isKral(m, o) ? "👑 " : ""}${t}</span><b>${f2(o[3])}</b><i>%${Math.round(o[4]*100)}</i>${optDup(pl, o)}</button>`; }).join("")}</div>` : g0 ? `<div class="o3${g0.os.length === 2 ? " two" : ""}">${g0.os.map(o=>{ const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
+          return `<button class="opt${isKral(m, o) ? " kral" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${isKral(m, o) ? kralTxt(m) + " · " : ""}${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${isKral(m, o) ? "👑 " : ""}${g0.c === "1_1" ? RX[o[2]] : g0.c === "2_101" ? `${LN(g0.l)} ${esc(o[2])}` : esc(g0.name + " " + o[2])}</span><b>${f2(o[3])}</b>${o[4] != null ? `<i>%${Math.round(o[4]*100)}</i>` : ""}${optDup(pl, o)}</button>`; }).join("")}</div>` : ""}
+        ${ko_ ? `<div class="uyl"><button class="opt kral" aria-pressed="${!!(mine && sameSel(mine, ko_[0], ko_[1], ko_[2]))}" data-o="${esc(JSON.stringify(ko_.slice(0,5)))}" title="${kralTxt(m)}"><span>👑 ${esc(selText({code:ko_[0],line:ko_[1],outcome:ko_[2]}, m.ev, m.dep))}</span><b>${f2(ko_[3])}</b></button></div>` : ""}
         ${plOther.length ? `<div class="mysel dup">Kuponunda: ${esc(plOther.join(", "))}</div>` : ""}
         ${other ? `<div class="mysel">Seçimin: ${esc(selText(mine, m.ev, m.dep))} · <b>${f2(mine.oran)}</b></div>` : ""}
       </div>`;
       continue;
     }
-    html += `<div class="match big${mine?" sel":""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}">
-      <div class="mh"><span class="teams">${esc(m.ev)} – ${esc(m.dep)}${mBadge}</span><small>${lgTag(m.lig)}${hm(m.ko)} <button class="grow" data-grow="${m.id}" style="margin-left:8px">Küçült ‹</button></small></div>
+    html += `<div class="match big${mine?" sel":""}${m.kral ? " kralli" : ""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}">
+      <div class="mh"><span class="teams">${esc(m.ev)} – ${esc(m.dep)}${mBadge}${m.kral ? `<span class="kraltag">👑 Kral oran</span>` : ""}</span><small>${lgTag(m.lig)}${hm(m.ko)} <button class="grow" data-grow="${m.id}" style="margin-left:8px">Küçült ‹</button></small></div>
       ${statsHtml(m)}
       ${GM && GM.serbest && !GM.gunler.some(g => g.m === m.id) ? `<button class="more" data-sbm="${m.id}">🎯 Skorunu tahmin et</button>` : ""}
       <div class="mgrid">${main.map(mkt(m, mine, pl)).join("")}</div>
@@ -1327,7 +1360,7 @@ function renderSlip(chg){
     const dup = dupOf(x.m), z = zitOf(x);
     const uy = z.length ? `<small class="zitt">⛔ Bekleyen <a href="#kupon/${z[0].k}">kuponundaki</a> “${esc(selText(z[0], m.ev, m.dep))}” ile birlikte tutamaz${new Set(z.map(p => p.k)).size > 1 ? ` (${new Set(z.map(p => p.k)).size} kupon)` : ""}</small>`
       : dup ? `<small class="dup">⚠ Bu maç bekleyen <a href="#kupon/${dup[0]}">kuponunda</a> da var${dup.length > 1 ? ` (${dup.length} kupon)` : ""}</small>` : "";
-    return `<div class="sleg${z.length ? " zit" : ""}${chg && chg.has(x.m) ? " chg" : ""}"><span>${esc(selText(x, m.ev, m.dep))}<small>${esc(m.ev)} – ${esc(m.dep)} · ${esc(m.lig)} · ${when(m.ko)}</small>${uy}</span>
+    return `<div class="sleg${z.length ? " zit" : ""}${chg && chg.has(x.m) ? " chg" : ""}"><span>${isKral(m, [x.code, x.line, x.outcome]) ? "👑 " : ""}${esc(selText(x, m.ev, m.dep))}<small>${esc(m.ev)} – ${esc(m.dep)} · ${esc(m.lig)} · ${when(m.ko)}</small>${uy}</span>
       <b class="num">${f2(x.oran)}</b><button class="x" data-rm="${x.m}" aria-label="Çıkar">×</button></div>`; }).join("");
   const btn = $("#ssend");
   btn.disabled = !!need || (S.ad && S.bugun >= S.gunluk);
@@ -1419,7 +1452,7 @@ function couponCard(c, mini){
       const cls = l.result || (nowWon === true ? "lt" : nowWon === false ? "ly" : "");
       const tip = l.result ? {tuttu:"Tuttu",yatti:"Yattı",iptal:"İptal (1,00)"}[l.result] : lv ? (nowWon ? "Şu anki skorla tutuyor" : "Şu anki skorla tutmuyor") + (MS_S.has(lv.s) ? " · maç bitti, puan bir sonraki işlemede" : "") : started ? "Oynanıyor / sonuç bekleniyor" : "Başlamadı";
       return `<li><span class="r ${cls}" title="${tip}">${ic}</span>
-        <span>${esc(selText(l, l.ev, l.dep))}<small>${esc(l.ev)} – ${esc(l.dep)}${l.score ? ` <b>${esc(l.score)}</b>` : liveTag(lv)} · ${esc(l.lig)} · ${when(l.ko)}</small></span>
+        <span>${l.kral ? `<span title="Kral oran">👑</span> ` : ""}${esc(selText(l, l.ev, l.dep))}<small>${esc(l.ev)} – ${esc(l.dep)}${l.score ? ` <b>${esc(l.score)}</b>` : liveTag(lv)} · ${esc(l.lig)} · ${when(l.ko)}</small></span>
         <span class="o">${f2(l.odds)}${l.result==="iptal" ? "<small><br>1,00 sayıldı</small>" : l.p != null ? `<small title="Bu seçimin olasılığı">${probTxt(l.p)}</small>` : ""}</span></li>`; }).join("")}</ul>
     ${mini && c.legs.length > MAXL ? `<a class="morelegs" href="#kupon/${c.id}">+${c.legs.length - MAXL} maç daha →</a>` : ""}
     <div class="cf"><div class="reacts">${reacts}</div>
@@ -1672,7 +1705,7 @@ async function couponImage(c){
     const lt = v ? (MS_S.has(v.s) ? `MS ${v.h}-${v.a}` : IY_S.has(v.s) ? `İY ${v.h}-${v.a}` : `${v.min ? v.min + "' " : "CANLI "}${v.h}-${v.a}`) : "";
     x.fillStyle = bg; x.beginPath(); x.arc(P + 20, cy, 20, 0, 7); x.fill();
     if (ic) { x.fillStyle = fg; x.font = F(700, 24); x.textAlign = "center"; x.fillText(ic, P + 20, cy + 1); x.textAlign = "left"; }
-    x.fillStyle = C.ink; x.font = F(600, 32); x.fillText(fit(x, selText(l, l.ev, l.dep), W - 2 * P - 230), P + 60, cy - 18);
+    x.fillStyle = C.ink; x.font = F(600, 32); x.fillText(fit(x, (l.kral ? "👑 " : "") + selText(l, l.ev, l.dep), W - 2 * P - 230), P + 60, cy - 18);
     let sx = P + 60, sw = W - 2 * P - 230;
     if (lt) {                                 // canlı skor kutucuğu (MS siyah, devre mor, canlı kırmızı: sayfadaki etiketlerle aynı)
       x.font = F(600, 22, "n"); const lw = x.measureText(lt).width + 18;
