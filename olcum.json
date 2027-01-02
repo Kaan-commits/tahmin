@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 21:39 UTC",
+ "generated": "2027-01-02 05:15 UTC",
  "clv": {
   "all": {
    "n": 433,
@@ -249,31 +249,31 @@
  },
  "erken": {
   "all": {
-   "n": 572,
-   "early_better": 0.395,
-   "early_worse": 0.409,
+   "n": 576,
+   "early_better": 0.396,
+   "early_worse": 0.408,
    "odds_gain": -0.0014,
-   "profit_close": -7490.0,
-   "profit_early": -7420.0,
+   "profit_close": -7728.0,
+   "profit_early": -7656.0,
    "lead_days": 2.5
   },
   "by": {
    "Avrupa ligleri · 2,5 gol": {
-    "n": 241,
-    "early_better": 0.448,
-    "early_worse": 0.361,
-    "odds_gain": 0.0031,
-    "profit_close": -1666.0,
-    "profit_early": -1571.0,
+    "n": 243,
+    "early_better": 0.449,
+    "early_worse": 0.362,
+    "odds_gain": 0.0029,
+    "profit_close": -1866.0,
+    "profit_early": -1771.0,
     "lead_days": 2.4
    },
    "Avrupa ligleri · Maç sonucu": {
-    "n": 188,
-    "early_better": 0.378,
-    "early_worse": 0.505,
-    "odds_gain": -0.0071,
-    "profit_close": -3454.0,
-    "profit_early": -3483.0,
+    "n": 190,
+    "early_better": 0.379,
+    "early_worse": 0.5,
+    "odds_gain": -0.007,
+    "profit_close": -3492.0,
+    "profit_early": -3519.0,
     "lead_days": 2.3
    },
    "Avrupa ligleri · Çifte şans": {
