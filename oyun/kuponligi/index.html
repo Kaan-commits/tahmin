@@ -387,6 +387,7 @@ footer p{margin:0}
 .ppg button:hover{background:var(--cell)} .ppg button[aria-pressed="true"]{border-color:var(--model);background:var(--model-soft);color:var(--ink)}
 .ppg .av{width:52px;height:52px;font-size:22px}
 .ppg h3{grid-column:1/-1;margin:6px 0 0}
+.tl{display:grid;gap:10px;margin:0 0 14px;min-width:min(280px,80vw)} .tl a{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
 .pp-on{display:flex;justify-content:center} .pp-on .av{width:128px;height:128px;font-size:52px}
 .emg{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:4px;margin:10px 0}
 .emg button{border:0;background:none;border-radius:8px;font-size:24px;line-height:1;padding:8px 0;cursor:pointer} .emg button:hover{background:var(--cell)}
@@ -509,6 +510,7 @@ footer p{margin:0}
     <div class="row" style="margin-top:10px"><button class="btn pri" id="nd-ok">Kaydet</button><form method="dialog"><button class="btn">Vazgeç</button></form></div>
   </dialog>
   <dialog class="dlg" id="ppd"><h2>Profil resmini seç</h2><div class="pp-on" id="pp-on"></div><div class="ppg" id="pp-g"></div><p class="err" id="pp-err" hidden></p><form method="dialog"><button class="btn">Kapat</button></form></dialog>
+  <dialog class="dlg" id="tld"><h2 id="tl-b"></h2><div class="tl" id="tl-l"></div><form method="dialog"><button class="btn">Kapat</button></form></dialog>
   <dialog class="dlg" id="favd"><h2>Favori takımların</h2><p>Takımının maçı olduğu gün sabah bildirim gelir. Favorilerin yalnız sana görünür.</p>
     <div id="fav-b"></div><div class="chips" id="fav-l" style="margin:10px 0"></div>
     <div class="row"><select class="in1" id="fav-lig" aria-label="Lig"></select><input class="in1" id="fav-q" type="search" placeholder="Takım ara" autocomplete="off" aria-label="Takım ara"></div>
@@ -892,6 +894,17 @@ $("#pp-g").onclick = async e => {
     if (location.hash.startsWith("#oyuncu/") || location.hash === "#siralama") route();
   } catch (x) { $("#pp-err").hidden = false; $("#pp-err").textContent = x.message; }
 };
+async function showTl(tur){
+  const l = $("#tl-l"); $("#tl-b").textContent = tur === "takip" ? "Takip edilenler" : "Takipçiler";
+  l.innerHTML = `<p class="load">Yükleniyor…</p>`; $("#tld").showModal();
+  try {
+    const d = await api(`/takip?ad=${encodeURIComponent(plAd)}&tur=${tur}`);
+    l.innerHTML = d.liste.map(u => `<a href="#oyuncu/${encodeURIComponent(u.ad)}">${avHtml(u.ad, u.pp)}<b>${esc(u.ad)}</b>${u.bot ? `<span class="botb">BOT</span>` : ""}</a>`).join("")
+      || `<p class="muted">${tur === "takip" ? "Henüz kimseyi takip etmiyor." : "Henüz takipçisi yok."}</p>`;
+  } catch (x) { l.innerHTML = `<p class="err">${esc(x.message)}</p>`; }
+}
+$("#tl-l").onclick = e => { if (e.target.closest("a")) $("#tld").close(); };
+document.addEventListener("click", e => { const b = e.target.closest("[data-tl]"); if (b) showTl(b.dataset.tl); });
 async function showFav(){
   const er = $("#fav-err"); er.hidden = true; $("#fav-q").value = ""; if (!$("#favd").open) $("#favd").showModal();
   try { if (!TKM || !TKM.ligler.length) TKM = await api("/takimlar"); } catch (x) { er.hidden = false; er.textContent = x.message; return; }
@@ -1042,8 +1055,8 @@ const gunList = B => [...new Set([...B.maclar, ...(B.oransiz || [])].map(m=>dk(m
 // maç sona gider, eşitlikte saat. Aramada önce gün, gün içinde seçilen sıra.
 const SIRA = [["saat", "Saat"], ["lig", "Lig"], ["favori", "En düşük oran"], ["yuksek", "En yüksek oran"], ["denk", "En çekişmeli"], ["cok", "En çok oynanan"]];
 $("#sira").innerHTML = SIRA.map(([k, ad]) => `<option value="${k}">Sırala: ${ad}</option>`).join("");
-$("#sira").value = S.sira = SIRA.some(x => x[0] === localStorage.getItem("kl_sira")) ? localStorage.getItem("kl_sira") : "saat";
-$("#sira").onchange = e => { S.sira = e.target.value; localStorage.setItem("kl_sira", S.sira); renderBulten(); };
+$("#sira").value = S.srl = SIRA.some(x => x[0] === localStorage.getItem("kl_sira")) ? localStorage.getItem("kl_sira") : "saat";
+$("#sira").onchange = e => { S.srl = e.target.value; localStorage.setItem("kl_sira", S.srl); renderBulten(); };
 // İhtimal kaydırıcısı (25 Ara 2026, kullanıcı isteği): en az %X ihtimalli bahsi olan maçlar; kartta o bahislerden oranı en yüksek 3'ü.
 // En sol (45) kapalı. Üst sınır bültendeki en yüksek ihtimale göre. Karşılaştırma ekranda görünen yuvarlanmış yüzdeyle.
 const ESIK0 = 45;
@@ -1060,17 +1073,17 @@ function esikUi(){
 }
 $("#esik").oninput = e => { S.esik = Number(e.target.value); localStorage.setItem("kl_esik", S.esik); renderBulten(); };
 function siraKey(m){
-  if (S.sira === "lig") return ligRank(m.lig);
-  if (S.sira === "cok") return -Object.values((S.bulten.secimler || {})[m.id] || {}).reduce((a, b) => a + b, 0);
-  if (S.sira === "saat") return 0;
-  const os = esikOn() && S.sira !== "denk" ? uyanlar(m).slice(0, 3).map(o => o[3]) : (m.o || []).filter(o => S.gor === "au" ? o[0] === "2_101" && o[1] === "2.5" : o[0] === "1_1").map(o => o[3]);
-  if (os.length < (esikOn() && S.sira !== "denk" ? 1 : 2)) return Infinity;
+  if (S.srl === "lig") return ligRank(m.lig);
+  if (S.srl === "cok") return -Object.values((S.bulten.secimler || {})[m.id] || {}).reduce((a, b) => a + b, 0);
+  if (S.srl === "saat") return 0;
+  const os = esikOn() && S.srl !== "denk" ? uyanlar(m).slice(0, 3).map(o => o[3]) : (m.o || []).filter(o => S.gor === "au" ? o[0] === "2_101" && o[1] === "2.5" : o[0] === "1_1").map(o => o[3]);
+  if (os.length < (esikOn() && S.srl !== "denk" ? 1 : 2)) return Infinity;
   const mn = Math.min(...os), mx = Math.max(...os);
-  return S.sira === "favori" ? mn : S.sira === "yuksek" ? -mx : mx / mn;
+  return S.srl === "favori" ? mn : S.srl === "yuksek" ? -mx : mx / mn;
 }
 function sirala(ms, arama){
   return ms.map(m => ({ m, d: arama ? dk(m.ko) : "", k: siraKey(m) })).sort((a, b) => a.d.localeCompare(b.d) || (a.k === b.k ? 0 : a.k - b.k)
-    || (S.sira === "lig" ? a.m.lig.localeCompare(b.m.lig, "tr") : 0) || a.m.ko.localeCompare(b.m.ko)).map(x => x.m);
+    || (S.srl === "lig" ? a.m.lig.localeCompare(b.m.lig, "tr") : 0) || a.m.ko.localeCompare(b.m.ko)).map(x => x.m);
 }
 function renderBulten(){
   const B = S.bulten; if (!B) return;
@@ -1085,7 +1098,7 @@ function renderBulten(){
   const byDay = B.maclar.filter(m => (arama || dk(m.ko) === S.gun) && hit(m) && (!esikOn() || uyanlar(m).length));
   const ms = sirala(byDay.filter(m => !S.ligs.size || S.ligs.has(m.lig)), arama);
   const osDay = esikOn() ? [] : (B.oransiz || []).filter(m => (arama || dk(m.ko) === S.gun) && hit(m));
-  const osF = osDay.filter(m => !S.ligs.size || S.ligs.has(m.lig)), os = S.sira === "lig" ? sirala(osF, arama) : osF;
+  const osF = osDay.filter(m => !S.ligs.size || S.ligs.has(m.lig)), os = S.srl === "lig" ? sirala(osF, arama) : osF;
   const say = `${ms.length} maç${esikOn() ? ` · en az %${S.esik} ihtimalli bahis` : ""}${os.length ? ` · ${os.length} oranı bekleniyor` : ""}`;
   const gbaslik = g => g === today ? "Bugün" : g === tom ? "Yarın" : GUN_TAM[new Date(g + "T12:00:00Z").getUTCDay()];
   $("#gun").innerHTML = arama
@@ -1122,7 +1135,7 @@ function renderBulten(){
   let html = "", lastDay = "", lastLig = "";
   for (const m of ms){
     const d = dk(m.ko); if (arama && d !== lastDay) { html += `<div class="day">${gbaslik(d)} · ${tamTarih(d)}</div>`; lastDay = d; lastLig = ""; }
-    if (S.sira === "lig" && m.lig !== lastLig) { html += `<div class="day">${esc(m.lig)}</div>`; lastLig = m.lig; }
+    if (S.srl === "lig" && m.lig !== lastLig) { html += `<div class="day">${esc(m.lig)}</div>`; lastLig = m.lig; }
     const mine = sel.get(m.id), open = S.open.has(m.id);
     // 21 Ara 2026: bekleyen kuponlarında bu maç var mı, hangi seçimle (kullanıcı: "git gel yapmak zorunda kalmasın")
     const pl = played(m.id), pk = pl ? new Set(pl.map(x => x.k)).size : 0;
@@ -1164,7 +1177,7 @@ function renderBulten(){
     </div>`;
   }
   let od = "";
-  if (S.sira === "lig" && !arama && os.length) html += `<div class="day">Oranı bekleniyor</div>`;
+  if (S.srl === "lig" && !arama && os.length) html += `<div class="day">Oranı bekleniyor</div>`;
   for (const m of os) {                     // oranı açılmamış: oynanamaz, yalnız programda görünür
     const d = dk(m.ko); if (arama && d !== od) { html += `<div class="day">${gbaslik(d)} · ${tamTarih(d)} · oranı bekleniyor</div>`; od = d; }
     m.oransiz = true;
@@ -1806,7 +1819,7 @@ async function loadPlayer(ad){
     const t = p.donem.tum, w = p.donem.hafta;
     h.innerHTML = `<div class="who" style="gap:14px">${p.ad===S.ad ? `<button class="avb" data-pp title="Profil resmini seç" aria-label="Profil resmini seç">` : ""}${avHtml(p.ad, p.pp, "width:96px;height:96px;font-size:40px;")}${p.ad===S.ad ? "</button>" : ""}
         <span><h2>${esc(p.ad)}${p.bot ? `<span class="botb" style="font-size:12px">BOT</span>` : ""}</h2><small class="muted">${p.bot ? "Tahmin Masası modelinin her gün yaptığı 3 kupon: en olası, en kazançlı, çılgın. Geçebilir misin? · " : ""}Üye: ${dayLabel(p.uye+"T12:00:00Z")} ${p.uye.slice(0,4)}${p.ad===S.ad ? " · bu sensin" : ""}</small>
-          <span class="fl"><span><b id="pl-tc">${p.takipci}</b> takipçi · <b>${p.takip_ettigi}</b> takip</span>${p.ad!==S.ad ? `<button class="btn sm${p.ben_takip ? " on" : ""}" data-follow="${esc(p.ad)}" data-on="${p.ben_takip ? 1 : ""}">${p.ben_takip ? "✓ Takip ediliyor" : "+ Takip et"}</button>` : ""}${p.ad!==S.ad && !p.bot ? `<button class="flag" data-flag="oyuncu|${esc(p.ad)}" title="Uygunsuz kullanıcı adını bildir">⚑ Bildir</button>` : ""}</span></span></div>
+          <span class="fl"><span><button type="button" class="linkb" data-tl="takipci"><b id="pl-tc">${p.takipci}</b> takipçi</button> · <button type="button" class="linkb" data-tl="takip"><b>${p.takip_ettigi}</b> takip</button></span>${p.ad!==S.ad ? `<button class="btn sm${p.ben_takip ? " on" : ""}" data-follow="${esc(p.ad)}" data-on="${p.ben_takip ? 1 : ""}">${p.ben_takip ? "✓ Takip ediliyor" : "+ Takip et"}</button>` : ""}${p.ad!==S.ad && !p.bot ? `<button class="flag" data-flag="oyuncu|${esc(p.ad)}" title="Uygunsuz kullanıcı adını bildir">⚑ Bildir</button>` : ""}</span></span></div>
       ${p.ad===S.ad ? `<div class="row" style="margin-top:12px"><button class="btn sm" data-pp>Profil resmini seç</button><button class="btn sm" data-fav>⭐ Favori takımların${(S.favoriler || []).length ? ` (${S.favoriler.length})` : ""}</button></div>` : ""}
       <div class="stats" style="margin-top:14px">
         <div><small>Toplam puan</small><b>${f2(t.puan)}</b></div>
