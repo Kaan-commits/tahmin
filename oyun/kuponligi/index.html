@@ -1208,8 +1208,6 @@ function renderBulten(){
       const uy = esikOn() ? uyanlar(m).slice(0, 3) : null;      // kaydırıcı açıkken 1·X·2 yerine şartı sağlayan bahisler
       const gorunen = x => uy ? uy.some(o => sameSel(x, o[0], o[1], o[2])) : !!g0 && x.code === g0.c && x.line === g0.l;
       const other = mine && !gorunen(mine);
-      // kral seçeneği küçük kartta görünmüyorsa (2,5 Alt/Üst görünümü) ayrı satırda
-      const ko_ = m.kral && !gorunen(m.kral.code === "1_1" ? {code: "1_1", line: m.kral.line, outcome: m.kral.o} : {}) ? allOpts(m).find(o => isKral(m, o)) : null;
       const plOther = pl ? [...new Set(pl.filter(x => !gorunen(x)).map(x => selText(x, m.ev, m.dep)))] : [];
       html += `<div class="match mini${mine?" sel":""}${m.kral ? " kralli" : ""}" data-m="${m.id}" style="--lc:${ligCol(m.lig)}" title="Bütün pazarlar için bas">
         <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}${mBadge}${m.kral ? `<span class="kraltag">👑 Kral oran</span>` : ""}</small>${n ? `<button class="grow" data-grow="${m.id}">+${uy ? n + (g0 ? g0.os.length : 0) - uy.length : n} ›</button>` : ""}</div>
@@ -1217,7 +1215,6 @@ function renderBulten(){
         ${uy ? `<div class="uyl">${uy.map(o=>{ const on = mine && sameSel(mine, o[0], o[1], o[2]), t = esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep));
           return `<button class="opt${isKral(m, o) ? " kral" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${t}"><span>${isKral(m, o) ? "👑 " : ""}${t}</span><b>${oranHtml(m, o)}</b><i>%${Math.round(o[4]*100)}</i>${optDup(pl, o)}</button>`; }).join("")}</div>` : g0 ? `<div class="o3${g0.os.length === 2 ? " two" : ""}">${g0.os.map(o=>{ const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
           return `<button class="opt${isKral(m, o) ? " kral" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${isKral(m, o) ? kralTxt(m) + " · " : ""}${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${isKral(m, o) ? "👑 " : ""}${g0.c === "1_1" ? RX[o[2]] : g0.c === "2_101" ? `${LN(g0.l)} ${esc(o[2])}` : esc(g0.name + " " + o[2])}</span><b>${oranHtml(m, o)}</b>${o[4] != null ? `<i>%${Math.round(o[4]*100)}</i>` : ""}${optDup(pl, o)}</button>`; }).join("")}</div>` : ""}
-        ${ko_ ? `<div class="uyl"><button class="opt kral" aria-pressed="${!!(mine && sameSel(mine, ko_[0], ko_[1], ko_[2]))}" data-o="${esc(JSON.stringify(ko_.slice(0,5)))}" title="${kralTxt(m)}"><span>👑 ${esc(selText({code:ko_[0],line:ko_[1],outcome:ko_[2]}, m.ev, m.dep))}</span><b>${oranHtml(m, ko_)}</b></button></div>` : ""}
         ${plOther.length ? `<div class="mysel dup">Kuponunda: ${esc(plOther.join(", "))}</div>` : ""}
         ${other ? `<div class="mysel">Seçimin: ${esc(selText(mine, m.ev, m.dep))} · <b>${f2(mine.oran)}</b></div>` : ""}
       </div>`;
