@@ -12,11 +12,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<script>try{const t=localStorage.getItem("kl_tema");if(t)document.documentElement.dataset.tema=t}catch(_){}</script>
 <style>
 :root{
   --bg:#f2f5f3; --surface:#ffffff; --ink:#15211b; --muted:#5d6b64; --line:#d9e1dc;
   --model:#0f6b5c; --model-soft:#e1f0ec; --market:#a8641a; --market-soft:#f1dfc8;
-  --hit:#1f7a3f; --hit-soft:#dcefe2; --miss:#b4442f; --miss-soft:#f6e1dc; --cell:#eef2ef; --draw:#8a8f8c;
+  --hit:#1f7a3f; --hit-soft:#dcefe2; --miss:#b4442f; --miss-soft:#f6e1dc; --cell:#eef2ef; --draw:#8a8f8c; --on-model:#fff;
   --f-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
   --f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-num:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
@@ -24,7 +25,26 @@
 @media (prefers-color-scheme:dark){:root{
   --bg:#0f1613; --surface:#16201b; --ink:#e6eee9; --muted:#97a69e; --line:#26332c;
   --model:#4fc1a9; --model-soft:#1a302a; --market:#e0a25a; --market-soft:#3b2c19;
-  --hit:#5cc483; --hit-soft:#1c3826; --miss:#e07a64; --miss-soft:#3a201a; --cell:#1c2822; --draw:#7d8781; color-scheme:dark}}
+  --hit:#5cc483; --hit-soft:#1c3826; --miss:#e07a64; --miss-soft:#3a201a; --cell:#1c2822; --draw:#7d8781; --on-model:#0f1613; color-scheme:dark}}
+/* temalar (2 Oca 2027): üst çubuktaki 🎨; seçim yoksa cihazın açık/koyu ayarı */
+:root[data-tema="acik"]{--bg:#f2f5f3; --surface:#ffffff; --ink:#15211b; --muted:#5d6b64; --line:#d9e1dc; --model:#0f6b5c; --model-soft:#e1f0ec; --market:#a8641a; --market-soft:#f1dfc8;
+  --hit:#1f7a3f; --hit-soft:#dcefe2; --miss:#b4442f; --miss-soft:#f6e1dc; --cell:#eef2ef; --draw:#8a8f8c; --on-model:#fff; color-scheme:light}
+:root[data-tema="koyu"]{--bg:#0f1613; --surface:#16201b; --ink:#e6eee9; --muted:#97a69e; --line:#26332c; --model:#4fc1a9; --model-soft:#1a302a; --market:#e0a25a; --market-soft:#3b2c19;
+  --hit:#5cc483; --hit-soft:#1c3826; --miss:#e07a64; --miss-soft:#3a201a; --cell:#1c2822; --draw:#7d8781; --on-model:#0f1613; color-scheme:dark}
+:root[data-tema="cim"]{--bg:#0c3b22; --surface:#11492c; --ink:#f1f8f2; --muted:#b4d2bd; --line:#2d6b47; --model:#ffffff; --model-soft:#1f603c; --market:#e0a25a; --market-soft:#3b2c19;
+  --hit:#8ef0a8; --hit-soft:#1f6b3c; --miss:#ffab94; --miss-soft:#5a2f22; --cell:#175535; --draw:#7d8781; --on-model:#0c3b22; color-scheme:dark}
+:root[data-tema="altin"]{--bg:#0b0a07; --surface:#15130d; --ink:#f5eeda; --muted:#ab9f7d; --line:#37301c; --model:#e4b83c; --model-soft:#2c240f; --market:#e0a25a; --market-soft:#3b2c19;
+  --hit:#5cc483; --hit-soft:#1c3826; --miss:#e07a64; --miss-soft:#3a201a; --cell:#1e1b12; --draw:#7d8781; --on-model:#1a1405; color-scheme:dark}
+:root[data-tema="gs"]{--bg:#3d0a12; --surface:#52101a; --ink:#fff3e0; --muted:#dcb0a6; --line:#7c2531; --model:#fdb912; --model-soft:#6b2a14; --market:#e0a25a; --market-soft:#3b2c19;
+  --hit:#7fe29a; --hit-soft:#27502f; --miss:#ff9d8a; --miss-soft:#7a1f24; --cell:#66161f; --draw:#7d8781; --on-model:#3d0a12; color-scheme:dark}
+:root[data-tema="fb"]{--bg:#081236; --surface:#0f1d4d; --ink:#f2f5ff; --muted:#a6b3de; --line:#26377a; --model:#ffed00; --model-soft:#34390f; --market:#e0a25a; --market-soft:#3b2c19;
+  --hit:#5cc483; --hit-soft:#1c3826; --miss:#e07a64; --miss-soft:#3a201a; --cell:#17275f; --draw:#7d8781; --on-model:#081236; color-scheme:dark}
+:root[data-tema="bjk"]{--bg:#0a0a0a; --surface:#161616; --ink:#f5f5f5; --muted:#a3a3a3; --line:#333333; --model:#ffffff; --model-soft:#2e2e2e; --market:#e0a25a; --market-soft:#3b2c19;
+  --hit:#5cc483; --hit-soft:#1c3826; --miss:#e07a64; --miss-soft:#3a201a; --cell:#222222; --draw:#7d8781; --on-model:#0a0a0a; color-scheme:dark}
+:root[data-tema="ts"]{--bg:#2e0a1c; --surface:#42102a; --ink:#eef8fd; --muted:#c9a9bb; --line:#6d2148; --model:#6cc6ee; --model-soft:#1f3450; --market:#e0a25a; --market-soft:#3b2c19;
+  --hit:#5cc483; --hit-soft:#1c3826; --miss:#e07a64; --miss-soft:#3a201a; --cell:#541736; --draw:#7d8781; --on-model:#2e0a1c; color-scheme:dark}
+/* çim saha: biçilmiş çim şeritleri */
+:root[data-tema="cim"] body{background-image:repeating-linear-gradient(180deg,transparent 0 90px,rgb(255 255 255 / .035) 90px 180px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
 .wrap{max-width:880px;margin:0 auto;padding-block:28px 160px;padding-inline:max(16px,env(safe-area-inset-left,0px));display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
@@ -48,10 +68,9 @@ section[hidden],[hidden]{display:none!important}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px}
 .btn{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:8px 14px;font-weight:600;font-size:14px;cursor:pointer}
 .btn:hover{border-color:var(--model);color:var(--model)}
-.btn.pri{background:var(--model);border-color:var(--model);color:#fff}
-.btn.pri:hover{filter:brightness(1.08);color:#fff}
+.btn.pri{background:var(--model);border-color:var(--model);color:var(--on-model)}
+.btn.pri:hover{filter:brightness(1.08);color:var(--on-model)}
 .btn:disabled{opacity:.55;cursor:default;filter:none}
-@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0f1613}}
 .btn.sm{padding:5px 10px;font-size:13px}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .seg{display:inline-flex;max-width:100%;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface)}
@@ -249,7 +268,7 @@ dialog.dlg p,dialog.dlg li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .pbar{display:flex;height:22px;border-radius:5px;overflow:hidden;font:600 11px/22px var(--f-num);color:#fff}
 .pbar i{font-style:normal;text-align:center;white-space:nowrap;overflow:hidden;min-width:2px}
 .pbar .h{background:var(--model)} .pbar .d{background:var(--draw)} .pbar .a{background:var(--market)}
-@media (prefers-color-scheme:dark){.pbar{color:#0f1613}}
+.pbar{color:var(--on-model)}
 .pcap{font-size:11px;color:var(--muted);text-align:center;margin-top:2px}
 .ist2{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;color:var(--muted);align-items:center}
 .ist2 b{color:var(--ink);font-weight:600}
@@ -388,6 +407,7 @@ footer p{margin:0}
 .ppg .av{width:52px;height:52px;font-size:22px}
 .ppg h3{grid-column:1/-1;margin:6px 0 0}
 /* kral oran */
+s.eski{font-size:.85em;font-weight:500;opacity:.85;text-decoration:line-through;text-decoration-thickness:1px;margin-right:3px}
 .match.kralli{border-color:#d4a017;box-shadow:0 0 0 1px #d4a017}
 .kraltag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:99px;background:linear-gradient(135deg,#ffe58a,#d4a017);color:#3b2a00;font-size:11px;font-weight:700;white-space:nowrap}
 .match .opt.kral{background:linear-gradient(135deg,#ffe58a,#e0ad1f);border-color:#b8860b;color:#3b2a00}
@@ -421,7 +441,7 @@ footer p{margin:0}
 .sw-u a small{font-family:var(--f-num);color:var(--muted)}
 </style>
 
-<script>window.UST_AYAR = {sayfa: "kuponligi", marka: "Kupon <i>Ligi</i>", markaHref: "#yap", kendi: true, aktif: "yap", bolumler: [["#yap", "Kupon yap", "yap"], ["#akis", "Son kuponlar", "akis"], ["#siralama", "Sıralama", "siralama"]]};</script>
+<script>window.UST_AYAR = {sayfa: "kuponligi", temalar: true, marka: "Kupon <i>Ligi</i>", markaHref: "#yap", kendi: true, aktif: "yap", bolumler: [["#yap", "Kupon yap", "yap"], ["#akis", "Son kuponlar", "akis"], ["#siralama", "Sıralama", "siralama"]]};</script>
 <script src="/ust.js"></script>
 <div class="shell">
 <aside class="rail" id="rail-l" aria-label="Öne çıkanlar">
@@ -665,6 +685,10 @@ function allOpts(m){
 }
 // kral oran (2 Oca 2027): bültende m.kral = {code, line, o, eski}; oran zaten yükseltilmiş gelir
 const isKral = (m, o) => !!(m.kral && m.kral.code === o[0] && m.kral.line === o[1] && m.kral.o === o[2]);
+const eskiHtml = v => `<s class="eski" title="Normal oran">${f2(v)}</s> `;
+const oranHtml = (m, o) => (isKral(m, o) ? eskiHtml(m.kral.eski) : "") + f2(o[3]);
+// kayıtlı kuponda yalnız yükseltilmiş oran durur; %10 öncesi ondan aynen bulunur
+const KRAL_ARTIS = 1.1, kralEski = v => Math.round(v / KRAL_ARTIS * 100) / 100;
 const kralTxt = m => `Kral oran: ${f2(m.kral.eski)} yerine`;
 const findOpt = (m, code, line, o) => allOpts(m).find(x => x[0] === code && x[1] === (line || "") && x[2] === o);
 function marketGroups(m){
@@ -1160,7 +1184,7 @@ function renderBulten(){
   const optN = (pl, o) => pl ? pl.filter(x => sameSel(x, o[0], o[1], o[2])).length : 0;
   const optDup = (pl, o) => { const n = optN(pl, o); return dupB(n, `Bu seçim ${n} bekleyen kuponunda var`); };
   const optBtn = (m, mine, pl) => o => { const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
-    return `<button class="opt${uyar(o) ? " uy" : ""}${isKral(m, o) ? " kral" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${isKral(m, o) ? "👑 " : ""}${esc(shortText(o[0],o[1],o[2]))}</span><b>${f2(o[3])}</b>${optDup(pl, o)}</button>`; };
+    return `<button class="opt${uyar(o) ? " uy" : ""}${isKral(m, o) ? " kral" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${isKral(m, o) ? "👑 " : ""}${esc(shortText(o[0],o[1],o[2]))}</span><b>${oranHtml(m, o)}</b>${optDup(pl, o)}</button>`; };
   const mkt = (m, mine, pl) => g => `<div class="mkt${g.os.length > 9 ? " wide" : ""}"><small>${esc(g.name)}</small><div class="opts">${g.os.map(optBtn(m, mine, pl)).join("")}</div></div>`;
   let html = "", lastDay = "", lastLig = "";
   for (const m of ms){
@@ -1191,9 +1215,9 @@ function renderBulten(){
         <div class="mh"><small>${lgTag(m.lig)}${hm(m.ko)}${mBadge}${m.kral ? `<span class="kraltag">👑 Kral oran</span>` : ""}</small>${n ? `<button class="grow" data-grow="${m.id}">+${uy ? n + (g0 ? g0.os.length : 0) - uy.length : n} ›</button>` : ""}</div>
         <div class="tms"><span title="${esc(m.ev)}">${esc(m.ev)}</span><em>–</em><span title="${esc(m.dep)}">${esc(m.dep)}</span></div>
         ${uy ? `<div class="uyl">${uy.map(o=>{ const on = mine && sameSel(mine, o[0], o[1], o[2]), t = esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep));
-          return `<button class="opt${isKral(m, o) ? " kral" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${t}"><span>${isKral(m, o) ? "👑 " : ""}${t}</span><b>${f2(o[3])}</b><i>%${Math.round(o[4]*100)}</i>${optDup(pl, o)}</button>`; }).join("")}</div>` : g0 ? `<div class="o3${g0.os.length === 2 ? " two" : ""}">${g0.os.map(o=>{ const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
-          return `<button class="opt${isKral(m, o) ? " kral" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${isKral(m, o) ? kralTxt(m) + " · " : ""}${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${isKral(m, o) ? "👑 " : ""}${g0.c === "1_1" ? RX[o[2]] : g0.c === "2_101" ? `${LN(g0.l)} ${esc(o[2])}` : esc(g0.name + " " + o[2])}</span><b>${f2(o[3])}</b>${o[4] != null ? `<i>%${Math.round(o[4]*100)}</i>` : ""}${optDup(pl, o)}</button>`; }).join("")}</div>` : ""}
-        ${ko_ ? `<div class="uyl"><button class="opt kral" aria-pressed="${!!(mine && sameSel(mine, ko_[0], ko_[1], ko_[2]))}" data-o="${esc(JSON.stringify(ko_.slice(0,5)))}" title="${kralTxt(m)}"><span>👑 ${esc(selText({code:ko_[0],line:ko_[1],outcome:ko_[2]}, m.ev, m.dep))}</span><b>${f2(ko_[3])}</b></button></div>` : ""}
+          return `<button class="opt${isKral(m, o) ? " kral" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${t}"><span>${isKral(m, o) ? "👑 " : ""}${t}</span><b>${oranHtml(m, o)}</b><i>%${Math.round(o[4]*100)}</i>${optDup(pl, o)}</button>`; }).join("")}</div>` : g0 ? `<div class="o3${g0.os.length === 2 ? " two" : ""}">${g0.os.map(o=>{ const on = mine && mine.code===o[0] && mine.line===o[1] && mine.outcome===o[2];
+          return `<button class="opt${isKral(m, o) ? " kral" : ""}" aria-pressed="${!!on}" data-o="${esc(JSON.stringify(o.slice(0,5)))}" title="${isKral(m, o) ? kralTxt(m) + " · " : ""}${esc(selText({code:o[0],line:o[1],outcome:o[2]}, m.ev, m.dep))}"><span>${isKral(m, o) ? "👑 " : ""}${g0.c === "1_1" ? RX[o[2]] : g0.c === "2_101" ? `${LN(g0.l)} ${esc(o[2])}` : esc(g0.name + " " + o[2])}</span><b>${oranHtml(m, o)}</b>${o[4] != null ? `<i>%${Math.round(o[4]*100)}</i>` : ""}${optDup(pl, o)}</button>`; }).join("")}</div>` : ""}
+        ${ko_ ? `<div class="uyl"><button class="opt kral" aria-pressed="${!!(mine && sameSel(mine, ko_[0], ko_[1], ko_[2]))}" data-o="${esc(JSON.stringify(ko_.slice(0,5)))}" title="${kralTxt(m)}"><span>👑 ${esc(selText({code:ko_[0],line:ko_[1],outcome:ko_[2]}, m.ev, m.dep))}</span><b>${oranHtml(m, ko_)}</b></button></div>` : ""}
         ${plOther.length ? `<div class="mysel dup">Kuponunda: ${esc(plOther.join(", "))}</div>` : ""}
         ${other ? `<div class="mysel">Seçimin: ${esc(selText(mine, m.ev, m.dep))} · <b>${f2(mine.oran)}</b></div>` : ""}
       </div>`;
@@ -1361,7 +1385,7 @@ function renderSlip(chg){
     const uy = z.length ? `<small class="zitt">⛔ Bekleyen <a href="#kupon/${z[0].k}">kuponundaki</a> “${esc(selText(z[0], m.ev, m.dep))}” ile birlikte tutamaz${new Set(z.map(p => p.k)).size > 1 ? ` (${new Set(z.map(p => p.k)).size} kupon)` : ""}</small>`
       : dup ? `<small class="dup">⚠ Bu maç bekleyen <a href="#kupon/${dup[0]}">kuponunda</a> da var${dup.length > 1 ? ` (${dup.length} kupon)` : ""}</small>` : "";
     return `<div class="sleg${z.length ? " zit" : ""}${chg && chg.has(x.m) ? " chg" : ""}"><span>${isKral(m, [x.code, x.line, x.outcome]) ? "👑 " : ""}${esc(selText(x, m.ev, m.dep))}<small>${esc(m.ev)} – ${esc(m.dep)} · ${esc(m.lig)} · ${when(m.ko)}</small>${uy}</span>
-      <b class="num">${f2(x.oran)}</b><button class="x" data-rm="${x.m}" aria-label="Çıkar">×</button></div>`; }).join("");
+      <b class="num">${isKral(m, [x.code, x.line, x.outcome]) ? eskiHtml(m.kral.eski) : ""}${f2(x.oran)}</b><button class="x" data-rm="${x.m}" aria-label="Çıkar">×</button></div>`; }).join("");
   const btn = $("#ssend");
   btn.disabled = !!need || (S.ad && S.bugun >= S.gunluk);
   btn.textContent = !S.ad ? "Giriş yap ve gönder" : S.bugun >= S.gunluk ? "Bugünkü hakkın bitti" : "Kuponu yap";
@@ -1453,7 +1477,7 @@ function couponCard(c, mini){
       const tip = l.result ? {tuttu:"Tuttu",yatti:"Yattı",iptal:"İptal (1,00)"}[l.result] : lv ? (nowWon ? "Şu anki skorla tutuyor" : "Şu anki skorla tutmuyor") + (MS_S.has(lv.s) ? " · maç bitti, puan bir sonraki işlemede" : "") : started ? "Oynanıyor / sonuç bekleniyor" : "Başlamadı";
       return `<li><span class="r ${cls}" title="${tip}">${ic}</span>
         <span>${l.kral ? `<span title="Kral oran">👑</span> ` : ""}${esc(selText(l, l.ev, l.dep))}<small>${esc(l.ev)} – ${esc(l.dep)}${l.score ? ` <b>${esc(l.score)}</b>` : liveTag(lv)} · ${esc(l.lig)} · ${when(l.ko)}</small></span>
-        <span class="o">${f2(l.odds)}${l.result==="iptal" ? "<small><br>1,00 sayıldı</small>" : l.p != null ? `<small title="Bu seçimin olasılığı">${probTxt(l.p)}</small>` : ""}</span></li>`; }).join("")}</ul>
+        <span class="o">${l.kral ? eskiHtml(kralEski(l.odds)) : ""}${f2(l.odds)}${l.result==="iptal" ? "<small><br>1,00 sayıldı</small>" : l.p != null ? `<small title="Bu seçimin olasılığı">${probTxt(l.p)}</small>` : ""}</span></li>`; }).join("")}</ul>
     ${mini && c.legs.length > MAXL ? `<a class="morelegs" href="#kupon/${c.id}">+${c.legs.length - MAXL} maç daha →</a>` : ""}
     <div class="cf"><div class="reacts">${reacts}</div>
       <div class="row"><button class="shr" data-share="${c.id}" title="Kuponu resim olarak paylaş" aria-label="Kuponu resim olarak paylaş">📷</button>${!c.sahibi && !c.bot ? `<button class="flag" data-flag="oyuncu|${esc(c.ad)}" title="Uygunsuz kullanıcı adını bildir" aria-label="Uygunsuz kullanıcı adını bildir">⚑</button>` : ""}${c.kopya ? `<small class="muted">🔁 ${c.kopya} kişi oynadı</small>` : ""}
@@ -1713,7 +1737,12 @@ async function couponImage(c){
       x.fillStyle = "#fff"; x.fillText(lt, sx + 9, cy + 23); sx += lw + 12; sw -= lw + 12;
     }
     x.fillStyle = C.mut; x.font = F(400, 23); x.fillText(fit(x, `${l.ev} – ${l.dep}${l.score ? " " + l.score : ""} · ${l.lig}${lt ? "" : " · " + when(l.ko)}`, sw), sx, cy + 22);
-    x.fillStyle = C.ink; x.font = F(500, 34, "n"); x.textAlign = "right"; x.fillText(f2(l.odds), W - P - 8, cy); x.textAlign = "left";
+    x.fillStyle = C.ink; x.font = F(500, 34, "n"); x.textAlign = "right"; x.fillText(f2(l.odds), W - P - 8, cy);
+    if (l.kral) {                              // kral oran: eski oran soluk ve üstü çizili, yenisinin solunda
+      const sag = W - P - 20 - x.measureText(f2(l.odds)).width; x.fillStyle = C.mut; x.font = F(500, 24, "n"); x.fillText(f2(kralEski(l.odds)), sag, cy);
+      x.fillRect(sag - x.measureText(f2(kralEski(l.odds))).width, cy - 1, x.measureText(f2(kralEski(l.odds))).width, 2);
+    }
+    x.textAlign = "left";
     if (i < n - 1) { x.strokeStyle = C.line; x.lineWidth = 1; x.beginPath(); x.moveTo(P + 60, y + RH); x.lineTo(W - P, y + RH); x.stroke(); }
   });
   const url = "tahmin.kaankara.com.tr/oyun/kuponligi";

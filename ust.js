@@ -3,6 +3,7 @@
 // Kullanım: <script>window.UST_AYAR = {sayfa: "tahmin", bolumler: [["#maclar", "Maçlar", "maclar"], …]}</script><script src="/ust.js"></script>
 //   sayfa: tahmin | oyun | kupa | kuponligi (kendi bağlantısı site listesinde gösterilmez)
 //   kendi: true → hesap bilgisini sayfa verir (UST.set), çubuk /ben çağırmaz (Kupon Ligi)
+//   temalar: true → 🎨 tema seçimi (renkleri sayfa tanımlar: :root[data-tema=…]; seçim localStorage kl_tema)
 //   marka / markaHref: soldaki ad ve bağlantısı (varsayılan "Tahmin Masası", ana sayfa)
 // Sayfaya açılan API: UST.aktif(anahtar) geçerli bölüm · UST.set(veri | null) hesap · UST.kapat() menüleri kapat.
 // Çubuğun görünen yüksekliği CSS'te --tbh (0px ya da 56px): yapışkan öğeler top:var(--tbh,0px) kullanır.
@@ -40,6 +41,13 @@ body{padding-top:var(--tb)}
 .tb-ham[aria-expanded="true"] i::before{transform:translateY(6px) rotate(45deg)}
 .tb-ham[aria-expanded="true"] i::after{transform:translateY(-6px) rotate(-45deg)}
 .tb-me{position:relative;margin-left:auto;display:flex;gap:6px;align-items:center;flex:none}
+.tb-tema{position:relative;margin-left:auto;flex:none}
+.tb-tema~.tb-me{margin-left:0}
+.tb-tema .tb-tb{display:grid;font-size:18px}
+.tb-tema .tb-menu{width:200px}
+.tb-menu button[data-tema-k]{display:flex;align-items:center;gap:10px}
+.tb-menu button[data-tema-k] i{width:18px;height:18px;border-radius:50%;border:1px solid var(--line);flex:none}
+.tb-menu button[data-tema-k][aria-pressed="true"]{background:var(--model-soft);font-weight:600}
 .tb-me .tb-b{font:600 13.5px var(--f-body);border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px;padding:7px 12px;text-decoration:none;white-space:nowrap}
 .tb-me .tb-b.pri{background:var(--model);border-color:var(--model);color:var(--surface)}
 .tb-pb{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 12px 3px 3px;cursor:pointer;color:var(--ink);font:inherit;max-width:230px}
@@ -75,6 +83,17 @@ body{padding-top:var(--tb)}
   const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
   document.documentElement.style.setProperty("--tbh", "var(--tb)");
 
+  const TEMALAR = [["", "Otomatik", "#f2f5f3", "#0f1613"], ["acik", "Açık", "#ffffff", "#0f6b5c"], ["koyu", "Koyu", "#16201b", "#4fc1a9"],
+    ["cim", "Çim saha", "#11492c", "#ffffff"], ["altin", "Gece altın", "#0b0a07", "#e4b83c"], ["gs", "Sarı-kırmızı", "#a90432", "#fdb912"],
+    ["fb", "Sarı-lacivert", "#0f1d4d", "#ffed00"], ["bjk", "Siyah-beyaz", "#0a0a0a", "#ffffff"], ["ts", "Bordo-mavi", "#7a1740", "#6cc6ee"]];
+  const tema = () => document.documentElement.dataset.tema || "";
+  const temaHtml = () => !cfg.temalar ? "" : `<div class="tb-tema"><button class="tb-ham tb-tb" id="tb-tb" type="button" aria-label="Tema seç" title="Tema" aria-haspopup="true" aria-expanded="false">🎨</button>
+    <div class="tb-menu" id="tb-tm" hidden>${TEMALAR.map(([k, ad, a, b]) => `<button type="button" data-tema-k="${k}" aria-pressed="${tema() === k}"><i style="background:linear-gradient(135deg,${a} 50%,${b} 50%)"></i>${ad}</button>`).join("")}</div></div>`;
+  function temaSec(k){
+    if (k) document.documentElement.dataset.tema = k; else delete document.documentElement.dataset.tema;
+    try { k ? localStorage.setItem("kl_tema", k) : localStorage.removeItem("kl_tema"); } catch (_) {}
+    document.querySelectorAll("[data-tema-k]").forEach(b => b.setAttribute("aria-pressed", b.dataset.temaK === k));
+  }
   let me = undefined, aktif = cfg.aktif || null, root = null;   // me: undefined = bilinmiyor, null = giriş yok
 
   function navHtml(){
@@ -113,7 +132,7 @@ body{padding-top:var(--tb)}
         <button class="tb-ham" id="tb-ham" type="button" aria-label="Menü" aria-expanded="false" aria-controls="tb-nav"><i></i></button>
         <a class="tb-brand" href="${cfg.markaHref || HOME}">${cfg.marka || "Tahmin <i>Masası</i>"}</a>
         <nav class="tb-nav" id="tb-nav" aria-label="Site menüsü">${navHtml()}</nav>
-        <div class="tb-me" id="tb-me"></div></div></div>`);
+        ${temaHtml()}<div class="tb-me" id="tb-me"></div></div></div>`);
       root = document.getElementById("tb");
       bind();
     }
@@ -130,6 +149,7 @@ body{padding-top:var(--tb)}
     if (!root) return;
     const mn = document.getElementById("tb-menu"), pb = document.getElementById("tb-pb");
     if (mn) mn.hidden = true; if (pb) pb.setAttribute("aria-expanded", "false");
+    const tm = document.getElementById("tb-tm"); if (tm) { tm.hidden = true; document.getElementById("tb-tb").setAttribute("aria-expanded", "false"); }
     document.getElementById("tb-nav").classList.remove("open"); document.getElementById("tb-ham").setAttribute("aria-expanded", "false");
   }
   async function cikis(){
@@ -142,6 +162,9 @@ body{padding-top:var(--tb)}
   function bind(){
     document.addEventListener("click", e => {
       const pb = e.target.closest("#tb-pb"), hm = e.target.closest("#tb-ham");
+      const tb = e.target.closest("#tb-tb"), sec = e.target.closest("[data-tema-k]");
+      if (tb) { const mn = document.getElementById("tb-tm"), open = mn.hidden; kapat(); mn.hidden = !open; tb.setAttribute("aria-expanded", open); return; }
+      if (sec) { temaSec(sec.dataset.temaK); return; }                  // menü açık kalır: temalar denenebilsin
       if (pb) { const mn = document.getElementById("tb-menu"), open = mn.hidden; kapat(); mn.hidden = !open; pb.setAttribute("aria-expanded", open); return; }
       if (hm) { const nav = document.getElementById("tb-nav"), open = !nav.classList.contains("open"); kapat(); nav.classList.toggle("open", open); hm.setAttribute("aria-expanded", open); return; }
       if (e.target.closest("[data-tb=cikis]")) { kapat(); cikis(); return; }
